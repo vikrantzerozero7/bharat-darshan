@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chhattisgarh ke must-visit places — Bharat Darshan</title>
+<script>
+  try {
+    var bdTheme = localStorage.getItem('bd-theme');
+    if (bdTheme !== 'dark' && bdTheme !== 'light') {
+      bdTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = bdTheme;
+  } catch (e) { /* ignore */ }
+</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .doc { max-width: 1080px; margin: 0 auto; padding: 26px 20px 70px; }
+  .doc a { color: var(--brand); }
+  .sg-back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13px; margin-bottom: 16px; }
+  .sg-hero {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 22px 24px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm);
+  }
+  .sg-eyebrow {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--brand);
+    background: color-mix(in srgb, var(--brand) 10%, var(--surface));
+    border-radius: 99px; padding: 4px 10px; margin-bottom: 12px;
+  }
+  .sg-hero h1 {
+    font-family: var(--font-hi); font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.1; letter-spacing: -.03em; overflow-wrap: anywhere;
+  }
+  .sg-lede { color: var(--ink-soft); font-size: 14px; line-height: 1.7; margin-top: 10px; max-width: 76ch; }
+  .sg-stats { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 18px; }
+  .sg-stats b { display: block; font-size: 21px; line-height: 1.1; letter-spacing: -.02em; }
+  .sg-stats span { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+  .sg-hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+  .sg-hero-actions .btn { padding: 9px 14px; font-size: 13px; }
+  .sg-section { margin: 0 0 30px; }
+  .sg-section > h2 { font-size: 17px; letter-spacing: -.02em; margin-bottom: 4px; }
+  .sg-hint { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+  .sg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
+  .sg-card {
+    display: flex; flex-direction: column; min-width: 0; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius-sm); transition: border-color .15s ease, transform .15s ease;
+  }
+  .sg-card:hover { border-color: var(--brand); transform: translateY(-2px); }
+  .sg-media { position: relative; aspect-ratio: 4 / 2.6; background: linear-gradient(135deg, #0d6e6e, #0a3d40); }
+  .sg-media img { width: 100%; height: 100%; object-fit: cover; }
+  .sg-media-empty { display: grid; place-items: center; }
+  .sg-fallback { font-size: 34px; opacity: .85; }
+  .sg-badge {
+    position: absolute; left: 8px; top: 8px; max-width: calc(100% - 16px);
+    font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+    color: #fff; background: rgba(9, 34, 36, .68); border: 1px solid rgba(255,255,255,.24);
+    border-radius: 99px; padding: 3px 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .sg-body { padding: 10px 12px 12px; }
+  .sg-body h3 { font-size: 14px; line-height: 1.3; overflow-wrap: anywhere; }
+  .sg-body p { font-size: 11.5px; color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
+  .sg-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .sg-chip {
+    display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+    font-size: 12px; font-weight: 600; color: var(--ink-soft); padding: 6px 10px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 99px;
+    overflow-wrap: anywhere;
+  }
+  .sg-chip:hover { border-color: var(--brand); color: var(--brand); }
+  .sg-chip b { color: var(--brand); font-size: 11px; }
+  .sg-note {
+    background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+    padding: 13px 15px; border-radius: 12px; font-size: 13px;
+    color: var(--ink-soft); line-height: 1.65; overflow-wrap: anywhere;
+  }
+  .sg-states a {
+    display: inline-block; max-width: 100%; font-size: 11.5px; font-weight: 700;
+    padding: 5px 9px; border-radius: 99px; background: var(--surface);
+    border: 1px solid var(--line); overflow-wrap: anywhere;
+  }
+  .sg-states a:hover { border-color: var(--brand); color: var(--brand); }
+  .sg-doc .foot-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; font-size: 13px; }
+  .sg-doc .foot-links a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 620px) {
+    .doc { padding: 20px 14px 50px; }
+    .sg-hero { padding: 18px; }
+    .sg-grid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 9px; }
+    .sg-hero-actions .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">🕌</span>
+      <span class="brand-text"><strong>भारत दर्शन</strong><span data-i18n="brandExplore">Explore</span></span>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Dark mode toggle" title="Light / dark">
+        <svg id="themeIcon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="doc sg-doc">
+  <a class="back sg-back" href="../index.html" data-i18n="backPlaces">← Places par wapas</a>
+  <section class="sg-hero">
+    <span class="sg-eyebrow">State guide · Bharat Darshan</span>
+    <h1>Chhattisgarh <span data-i18n="sgTitleSuffix">ke must-visit places</span></h1>
+    <p class="sg-lede" data-i18n="sgIntro" data-i18n-vars='{"kind": "State", "n": 51, "cats": "Temple (18), Wildlife (9), Monument (6)", "districts": "Bastar (9), Bilaspur (5), Durg (5)"}'>Is State me 51 published places hain. Sabse zyada Temple (18), Wildlife (9), Monument (6) categories dikhti hain; places Bastar (9), Bilaspur (5), Durg (5) districts me mile. Poora India. Har khoobsurat jagah.</p>
+    <div class="sg-stats">
+      <div><b>51</b><span data-i18n="statPlaces">Places</span></div>
+      <div><b>20</b><span data-i18n="statDistricts">Districts</span></div>
+      <div><b>46</b><span data-i18n="sgStatPhotos">Photos</span></div>
+    </div>
+    <div class="sg-hero-actions">
+      <a class="btn btn-primary" href="../index.html#s=chhattisgarh" data-i18n="sgAllPlaces">Saare places dekhein →</a>
+      <a class="btn btn-ghost" href="../explore.html#chhattisgarh" data-i18n="sgDirectory">Directory me dekhein →</a>
+    </div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="sgMustVisit">Must-visit places</h2>
+    <p class="sg-hint" data-i18n="sgMustVisitHint" data-i18n-vars='{"n": 12}'>12 places · har category se thoda-thoda</p>
+    <div class="sg-grid"><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-siddheshwar-mandir-palari"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/0012523_Siddheshwar_temple%2C_Palari%2C_Chhattisgarh_045.jpg/1280px-0012523_Siddheshwar_temple%2C_Palari%2C_Chhattisgarh_045.jpg" alt="Siddheshwar Mandir, Palari" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🛕 <span data-cat="Temple">Temple</span></span></div><div class="sg-body"><h3 data-name="Siddheshwar Mandir, Palari">Siddheshwar Mandir, Palari</h3><p>Baloda Bazar · <span data-cat="Temple">Temple</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-barnawapara-wildlife-sanctuary"><div class="sg-media"><img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Barnawapara_Wildlife_Sanctuary_Chhattisgarh_India.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Barnawapara Wildlife Sanctuary" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🐅 <span data-cat="Wildlife">Wildlife</span></span></div><div class="sg-body"><h3 data-name="Barnawapara Wildlife Sanctuary" data-name-hi="बारनवापारा वन्य अभयारण्य">Barnawapara Wildlife Sanctuary</h3><p>Baloda Bazar · <span data-cat="Wildlife">Wildlife</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-mandwa-waterfalls"><div class="sg-media"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Mandwa_Waterfall%2C_Bastar.jpg" alt="Mandwa Waterfalls" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🗿 <span data-cat="Monument">Monument</span></span></div><div class="sg-body"><h3 data-name="Mandwa Waterfalls">Mandwa Waterfalls</h3><p>Bastar · <span data-cat="Monument">Monument</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-chitrakote-falls"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chitrakot_waterfalls.JPG/1280px-Chitrakot_waterfalls.JPG" alt="Chitrakote Falls" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">💧 <span data-cat="Waterfall">Waterfall</span></span></div><div class="sg-body"><h3 data-name="Chitrakote Falls" data-name-hi="चित्रकोट जलप्रपात">Chitrakote Falls</h3><p>Bastar · <span data-cat="Waterfall">Waterfall</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-champa-chhattisgarh"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hamar_champa_logo_from_duggad_garden%27s_entrance.jpg/1280px-Hamar_champa_logo_from_duggad_garden%27s_entrance.jpg" alt="Champa, Chhattisgarh" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🏰 <span data-cat="Fort">Fort</span></span></div><div class="sg-body"><h3 data-name="Champa, Chhattisgarh" data-name-hi="चम्पा">Champa, Chhattisgarh</h3><p>Janjgir-Champa · <span data-cat="Fort">Fort</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-kotumsar-cave"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kanger_valley2.JPG/1280px-Kanger_valley2.JPG" alt="Kotumsar Cave" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🕳️ <span data-cat="Cave">Cave</span></span></div><div class="sg-body"><h3 data-name="Kotumsar Cave" data-name-hi="कुटुमसर गुफा">Kotumsar Cave</h3><p>Bastar · <span data-cat="Cave">Cave</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-mahant-ghasidas-memorial-museum"><div class="sg-media"><img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Pillar_relief_showing_Nagapurusha%2C_circa_8th-9th_century_CE%2C_Sirpur%2C_Mahasamund%2C_Chattisgarh._Housed_in_the_Mahant_Ghasidas_Memorial_Museum%2C_Raipur%2C_Chhattisgarh.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Mahant Ghasidas Memorial Museum" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🏛️ <span data-cat="Museum">Museum</span></span></div><div class="sg-body"><h3 data-name="Mahant Ghasidas Memorial Museum">Mahant Ghasidas Memorial Museum</h3><p>Raipur · <span data-cat="Museum">Museum</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-kawardha-palace"><div class="sg-media sg-media-empty"><span class="sg-fallback" aria-hidden="true">📍</span><span class="sg-badge">👑 <span data-cat="Palace">Palace</span></span></div><div class="sg-body"><h3 data-name="Kawardha Palace">Kawardha Palace</h3><p>Kabirdham · <span data-cat="Palace">Palace</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-bastar-dussehra"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bastar_Dusshera_Unexplored_Bastar.jpg/1280px-Bastar_Dusshera_Unexplored_Bastar.jpg" alt="Bastar Dussehra" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🎉 <span data-cat="Festival">Festival</span></span></div><div class="sg-body"><h3 data-name="Bastar Dussehra" data-name-hi="बस्तर का दशहरा">Bastar Dussehra</h3><p>Bastar · <span data-cat="Festival">Festival</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-maitri-bagh"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Maitri_bagh4_%28cropped%29.JPG/1280px-Maitri_bagh4_%28cropped%29.JPG" alt="Maitri Bagh" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🌳 <span data-cat="Garden">Garden</span></span></div><div class="sg-body"><h3 data-name="Maitri Bagh" data-name-hi="मैत्रीबाग भिलाई">Maitri Bagh</h3><p>Durg · <span data-cat="Garden">Garden</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-mainpat"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/MAINPAT%2CAMBIKAPUR_CG.jpg/1280px-MAINPAT%2CAMBIKAPUR_CG.jpg" alt="Mainpat" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">⛰️ <span data-cat="Hill Station">Hill Station</span></span></div><div class="sg-body"><h3 data-name="Mainpat" data-name-hi="mainpat">Mainpat</h3><p>Surguja · <span data-cat="Hill Station">Hill Station</span></p></div></a><a class="sg-card" href="../index.html#s=chhattisgarh&amp;id=chhattisgarh-gangrel-dam"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RAVISHANKAR_SAGAR_PROJECT_GANGREL-_2.jpg/1280px-RAVISHANKAR_SAGAR_PROJECT_GANGREL-_2.jpg" alt="Gangrel Dam" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🌊 <span data-cat="Lake">Lake</span></span></div><div class="sg-body"><h3 data-name="Gangrel Dam">Gangrel Dam</h3><p>Dhamtari · <span data-cat="Lake">Lake</span></p></div></a></div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="districtsLabel">Districts</h2>
+    <p class="sg-hint" data-i18n="sgDistrictHint">District chip se app me wahi filter lag jayega.</p>
+    <div class="sg-chips"><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Bastar">Bastar <b>9</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Bilaspur">Bilaspur <b>5</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Durg">Durg <b>5</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Raipur">Raipur <b>5</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Gariaband">Gariaband <b>3</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Kabirdham">Kabirdham <b>3</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Koriya">Koriya <b>3</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Baloda%20Bazar">Baloda Bazar <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Bijapur">Bijapur <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Dhamtari">Dhamtari <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Janjgir-Champa">Janjgir-Champa <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Rajnandgaon">Rajnandgaon <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Dantewada">Dantewada <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Kanker">Kanker <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Korba">Korba <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Mahasamund">Mahasamund <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Narayanpur">Narayanpur <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Raigarh">Raigarh <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Sakti">Sakti <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;d=Surguja">Surguja <b>1</b></a></div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="categoriesLabel">Categories</h2>
+    <p class="sg-hint" data-i18n="sgCategoryHint" data-i18n-vars='{"n": 13}'>13 categories is state me milti hain.</p>
+    <div class="sg-chips"><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Temple">🛕 <span data-cat="Temple">Temple</span> <b>18</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Wildlife">🐅 <span data-cat="Wildlife">Wildlife</span> <b>9</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Monument">🗿 <span data-cat="Monument">Monument</span> <b>6</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Waterfall">💧 <span data-cat="Waterfall">Waterfall</span> <b>4</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Fort">🏰 <span data-cat="Fort">Fort</span> <b>3</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Cave">🕳️ <span data-cat="Cave">Cave</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Museum">🏛️ <span data-cat="Museum">Museum</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Palace">👑 <span data-cat="Palace">Palace</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Festival">🎉 <span data-cat="Festival">Festival</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Garden">🌳 <span data-cat="Garden">Garden</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Hill%20Station">⛰️ <span data-cat="Hill Station">Hill Station</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Lake">🌊 <span data-cat="Lake">Lake</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=chhattisgarh&amp;c=Nature">🍃 <span data-cat="Nature">Nature</span> <b>1</b></a></div>
+  </section>
+  <section class="sg-section">
+    <p class="sg-note" data-i18n-html="sgCoverageMissing" data-i18n-vars='{"kind": "State", "n": 14}'>Coverage note: is State ke 14 districts me abhi koi published place nahi hai.</p>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="sgAllStates">Saare states</h2>
+    <p class="sg-hint" data-i18n="sgAllStatesHint">Har state ka apna guide page — 28 states aur 7 UTs.</p>
+    <div class="sg-chips sg-states"><a href="andhra-pradesh.html">Andhra Pradesh</a><a href="arunachal-pradesh.html">Arunachal Pradesh</a><a href="assam.html">Assam</a><a href="bihar.html">Bihar</a><a href="chhattisgarh.html">Chhattisgarh</a><a href="goa.html">Goa</a><a href="gujarat.html">Gujarat</a><a href="haryana.html">Haryana</a><a href="himachal-pradesh.html">Himachal Pradesh</a><a href="jharkhand.html">Jharkhand</a><a href="karnataka.html">Karnataka</a><a href="kerala.html">Kerala</a><a href="madhya-pradesh.html">Madhya Pradesh</a><a href="maharashtra.html">Maharashtra</a><a href="manipur.html">Manipur</a><a href="meghalaya.html">Meghalaya</a><a href="mizoram.html">Mizoram</a><a href="nagaland.html">Nagaland</a><a href="odisha.html">Odisha</a><a href="punjab.html">Punjab</a><a href="rajasthan.html">Rajasthan</a><a href="sikkim.html">Sikkim</a><a href="tamil-nadu.html">Tamil Nadu</a><a href="telangana.html">Telangana</a><a href="tripura.html">Tripura</a><a href="uttar-pradesh.html">Uttar Pradesh</a><a href="uttarakhand.html">Uttarakhand</a><a href="west-bengal.html">West Bengal</a><a href="andaman-nicobar.html">Andaman and Nicobar Islands</a><a href="chandigarh.html">Chandigarh</a><a href="dadra-nagar-haveli-daman-diu.html">Dadra and Nagar Haveli and Daman and Diu</a><a href="delhi.html">Delhi</a><a href="jammu-kashmir.html">Jammu and Kashmir</a><a href="ladakh.html">Ladakh</a><a href="puducherry.html">Puducherry</a></div>
+  </section>
+  <div class="foot-links">
+    <a href="../index.html" data-i18n="navPlaces">Places</a>
+    <a href="../explore.html" data-i18n="navExplore">Explore</a>
+    <a href="../coverage.html" data-i18n="navCoverageReport">Coverage report</a>
+    <a href="../credits.html" data-i18n="navCredits">Credits</a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>भारत दर्शन</strong> <span data-i18n="footState">— state guide.</span>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html" data-i18n="navPlaces">Places</a>
+      <a href="../explore.html" data-i18n="navExplore">Explore</a>
+      <a href="../coverage.html" data-i18n="navCoverage">Coverage</a>
+      <a href="../credits.html" data-i18n="navCredits">Credits</a>
+    </div>
+  </div>
+</footer>
+<script>
+  (function () {
+    var theme = document.getElementById('themeToggle');
+    if (theme) theme.addEventListener('click', function () {
+      var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('bd-theme', next); } catch (e) { /* ignore */ }
+      var icon = document.getElementById('themeIcon');
+      if (icon) icon.innerHTML = next === 'dark'
+        ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>';
+    });
+  })();
+</script>
+<script src="../js/i18n.js?v=20"></script>
+</body>
+</html>

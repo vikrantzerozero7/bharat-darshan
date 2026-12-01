@@ -1,0 +1,117 @@
+name: Complete refresh
+
+
+on:
+  workflow_dispatch:
+    inputs:
+      discover_limit:
+        description: "Naye places per state (0 = sirf rebuild, zyada = gehra search)"
+        default: "12"
+        required: false
+      gap_per_state:
+        description: "Khaali districts me targeted candidates per state"
+        default: "4"
+        required: false
+      max_passes:
+        description: "Max passes (99 = tab tak jab tak cancel ya koi change na ho)"
+        default: "99"
+        required: false
+      offline:
+        description: "Sirf committed cache se chalao (network nahi)"
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            [ -f "state/$f" ] && cp "state/$f" "scripts/$f"
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image + OCR dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin
+
+      - name: Complete refresh (checkpoint har state ke baad)
+        env:
+          PYTHONIOENCODING: utf-8
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          python scripts/complete_refresh.py \
+            --discover-limit "${{ github.event.inputs.discover_limit || '12' }}" \
+            --gap-per-state "${{ github.event.inputs.gap_per_state || '4' }}" \
+            --max-passes "${{ github.event.inputs.max_passes || '99' }}" \
+            ${{ github.event.inputs.offline == 'true' && '--offline' || '' }}
+
+      - name: Persist + commit complete refresh
+        if: ${{ always() }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          if [ -d scripts ]; then
+            mkdir -p state/seed state/cache
+            cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+            cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+            for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+              [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
+            done
+          fi
+          git rm -r --cached --quiet scripts/seed scripts/cache 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            git rm --cached --quiet "scripts/$f" 2>/dev/null || true
+          done
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi - nothing to commit"
+            exit 0
+          fi
+          git commit -m "data: complete refresh (run ${GITHUB_RUN_ID})"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then echo "pushed"; exit 0; fi
+          done
+          echo "push fail"
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml
+          echo "cloudflare-pages-deploy dispatched"

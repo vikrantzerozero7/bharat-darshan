@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coverage Report — Bharat Darshan</title>
+<script>
+  try {
+    var bdTheme = localStorage.getItem('bd-theme');
+    if (bdTheme !== 'dark' && bdTheme !== 'light') {
+      bdTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = bdTheme;
+  } catch (e) { /* ignore */ }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  .doc { max-width: 980px; margin: 0 auto; padding: 34px 20px 70px; }
+  .doc h1 { font-family: var(--font-hi); font-size: clamp(28px, 4vw, 40px); letter-spacing: -.03em; margin-bottom: 8px; }
+  .doc .intro { color: var(--muted); font-size: 15px; margin-bottom: 26px; max-width: 70ch; }
+  .doc h2 { font-size: 21px; margin: 34px 0 12px; letter-spacing: -.02em; }
+  .doc p, .doc li { font-size: 14.5px; color: var(--ink-soft); line-height: 1.7; }
+  .doc a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+  .doc .back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13.5px; margin-bottom: 18px; }
+  .stat-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 22px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 16px; min-width: 130px;
+  }
+  .stat b { display: block; font-size: 22px; letter-spacing: -.02em; }
+  .stat span { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .bar { height: 9px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin: 8px 0 4px; }
+  .bar > i { display: block; height: 100%; background: var(--brand); border-radius: 99px; }
+  .mini { font-size: 12.5px; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 16px; }
+  .chips span {
+    font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 99px;
+    background: var(--surface-2); border: 1px solid var(--line); color: var(--ink-soft);
+  }
+  .gap-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13.5px; }
+  .gap-table th, .gap-table td { text-align: left; padding: 8px 9px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .gap-table th { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .07em; }
+  .note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--gold); padding: 13px 15px; border-radius: 12px; margin: 18px 0;
+    font-size: 13.5px; color: var(--ink-soft); line-height: 1.65;
+  }
+  .loading { color: var(--muted); font-size: 14px; }
+  .heatmap-map {
+    height: 340px; width: 100%; max-width: 100%; box-sizing: border-box;
+    border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: var(--surface-2);
+  }
+  .heatmap-note:empty { display: none; }
+  .heatmap-note { color: var(--muted); font-size: 12.5px; margin: 8px 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 9px 0 4px; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">🕌</span>
+      <span class="brand-text">
+        <strong>भारत दर्शन</strong>
+        <span data-i18n="brandTourism">Tourism Explorer</span>
+      </span>
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn" href="index.html" aria-label="Back to places" title="Back to places">✕</a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <a class="back" href="index.html" data-i18n="backPlaces">← Places par wapas</a>
+  <h1 data-i18n="coverageTitle">Coverage Report</h1>
+  <p class="intro" data-i18n="coverageIntro">
+    Yeh page automatic audit se banti hai: kitne districts cover hue, kaunsi category khaali hai,
+    aur discovery pipeline me kaunse notable spots review queue me wait kar rahe hain.
+    Har weekly refresh ke baad yeh data khud update hota hai.
+  </p>
+  <div id="summary" class="stat-row"><span class="loading">Loading report…</span></div>
+
+  <h2 data-i18n="heatmapTitle">Coverage heatmap — kahan data kam hai?</h2>
+  <p class="mini" data-i18n="heatmapIntro">Har circle ek ~0.5° grid cell hai jahan kam se kam ek published place hai.
+    Kam circle matlab wahan data patla hai — woh jagah review queue ke liye good candidate.</p>
+  <div id="heatmap-note" class="heatmap-note"></div>
+  <div id="heatmap-map" class="heatmap-map" role="img" aria-label="India coverage heatmap by 0.5 degree grid cells"></div>
+  <div class="legend" aria-label="Heatmap legend">
+    <span><i style="background:#e0a131"></i><span data-i18n="legend1">1 place</span></span>
+    <span><i style="background:#4fb3ad"></i><span data-i18n="legend23">2–3 places</span></span>
+    <span><i style="background:#0d6e6e"></i><span data-i18n="legend4">4+ places</span></span>
+  </div>
+
+  <div id="states"></div>
+  <div class="note" data-i18n-html="coverageRead">
+    <b>Kaise padhein:</b> “Districts” sirf published places se count hote hain — 0 wale district
+    matlab wahan abhi koi entry nahi hai, tourist spot nahi hai aisa nahi. “Review queue” me woh
+    candidates hain jinke paas Wikipedia/Wikidata entry hai lekin reusable photo nahi mili —
+    inhe manually verify karke add kiya ja sakta hai.
+  </div>
+  <p class="mini">
+    <span data-i18n="machineData">Machine-readable data:</span> <a href="data/coverage.json">coverage.json</a> ·
+    <span data-i18n="updateLogLabel">Update log:</span> <a href="data/changelog.json">changelog.json</a> ·
+    <span data-i18n="dataSourcesLabel">Data sources:</span> <a href="credits.html">credits</a>
+  </p>
+</main>
+
+<script>
+const $ = (sel) => document.querySelector(sel);
+const tr = (k) => (window.BD_I18N ? window.BD_I18N.t(k) : k);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => (
+  { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+));
+
+function stat(value, label) {
+  return `<div class="stat"><b>${esc(value)}</b><span>${esc(label)}</span></div>`;
+}
+
+function heatmapColor(count) {
+  return count >= 4 ? '#0d6e6e' : (count >= 2 ? '#4fb3ad' : '#e0a131');
+}
+
+function heatmapNote(message) {
+  const el = $('#heatmap-note');
+  if (el) el.textContent = message;
+}
+
+function loadLeaflet(done) {
+  if (window.L) { done(); return; }
+  const script = document.createElement('script');
+  script.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+  script.onload = done;
+  script.onerror = () => heatmapNote('Map library abhi load nahi hua — neeche wale stats se kaam chalao.');
+  document.head.appendChild(script);
+}
+
+function renderHeatmap(heatmap) {
+  const states = Object.entries(heatmap || {});
+  if (!states.length) { heatmapNote('Heatmap data abhi available nahi hai.'); return; }
+  loadLeaflet(() => {
+    try {
+      const map = L.map('heatmap-map', { scrollWheelZoom: false, worldCopyJump: true })
+        .setView([22, 79], 5);
+      const dark = document.documentElement.dataset.theme === 'dark';
+      L.tileLayer(dark
+        ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+        : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        }).addTo(map);
+      const group = L.featureGroup();
+      states.forEach(([slug, cells]) => {
+        (cells || []).forEach(([lat, lon, count]) => {
+          const color = heatmapColor(count);
+          L.circle([lat, lon], {
+            radius: 16000, weight: 1, color, fillColor: color, fillOpacity: 0.45
+          }).bindTooltip(`${esc(slug)} · ${count} place${count === 1 ? '' : 's'}`).addTo(group);
+        });
+      });
+      group.addTo(map);
+      if (group.getBounds().isValid()) map.fitBounds(group.getBounds().pad(0.1));
+    } catch (e) {
+      heatmapNote('Map abhi render nahi hua — neeche wale stats dekho.');
+    }
+  });
+}
+
+function render(report) {
+  const totals = report.totals || {};
+  $('#summary').innerHTML = [
+    stat(totals.places ?? 0, 'Places'),
+    stat(totals.photos ?? 0, 'Photos'),
+    stat(`${totals.districtsCovered ?? 0}/${totals.districtsReference ?? 0}`, 'Districts'),
+    stat(totals.reviewQueue ?? 0, 'In review queue'),
+    stat((report.generatedAt || '').slice(0, 10), 'Last audit'),
+  ].join('');
+
+  const html = Object.values(report.states || {}).map((state) => {
+    const pct = state.districtsReference
+      ? Math.round((state.districtsCovered / state.districtsReference) * 100) : 0;
+    const cats = Object.entries(state.categories || {})
+      .map(([cat, count]) => `<span>${esc(cat)} ${count}</span>`).join('');
+    const missing = (state.missingDistricts || []).length
+      ? state.missingDistricts.map(esc).join(', ')
+      : tr('noneYet');
+    const gaps = (state.famousGaps || []).slice(0, 10);
+    return `
+      <h2>${esc(state.state)}</h2>
+      <div class="stat-row">
+        ${stat(state.places, tr('statPlaces'))}
+        ${stat(state.photos, tr('sgStatPhotos'))}
+        ${stat(`${state.districtsCovered}/${state.districtsReference}`, tr('statDistricts'))}
+        ${stat(Object.keys(state.categories || {}).length, tr('categoriesLabel'))}
+        ${stat(state.reviewQueue, tr('reviewQueue'))}
+      </div>
+      <div class="bar" role="img" aria-label="${pct}% districts covered"><i style="width:${pct}%"></i></div>
+      <p class="mini">${pct}% districts me kam se kam ek published place hai ·
+        grid cells with places: ${state.grid?.cellsWithPlaces ?? 0}/${state.grid?.totalCells ?? 0}</p>
+      <div class="chips">${cats || `<span>${tr('noCategories')}</span>`}</div>
+      <p class="mini"><b>${tr('zeroPlaceDistricts')}:</b> ${missing}</p>
+      ${(state.missingCategories || []).length
+        ? `<p class="mini"><b>${tr('missingCategories')}:</b> ${state.missingCategories.map(esc).join(', ')}</p>` : ''}
+      ${gaps.length ? `
+        <table class="gap-table">
+          <thead><tr><th>${tr('notableSpot')}</th><th>${tr('districtWordCap')}</th><th>${tr('typeLabel')}</th><th>${tr('signalsLabel')}</th></tr></thead>
+          <tbody>
+            ${gaps.map((g) => `<tr>
+              <td>${g.wikiUrl ? `<a href="${esc(g.wikiUrl)}" target="_blank" rel="noopener">${esc(g.name)}</a>` : esc(g.name)}</td>
+              <td>${esc(g.district || '—')}</td>
+              <td>${esc(g.category || '—')}</td>
+              <td>${esc((g.signals || []).join(', '))}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>` : ''}
+    `;
+  }).join('');
+
+  $('#states').innerHTML = html;
+  renderHeatmap(report.heatmap || {});   // same fetch — alag request nahi
+}
+
+fetch('data/coverage.json', { cache: 'no-cache' })
+  .then((res) => {
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    return res.json();
+  })
+  .then(render)
+  .catch((err) => {
+    $('#states').innerHTML = `<div class="note">Coverage report abhi generate nahi hua.
+      Pehle <code>python scripts/coverage_audit.py</code> chalao. (${esc(err.message)})</div>`;
+  });
+</script>
+<script src="js/i18n.js?v=20"></script>
+</body>
+</html>

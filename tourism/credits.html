@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credits &amp; Licenses — Bharat Darshan</title>
+<script>
+  try {
+    var bdTheme = localStorage.getItem('bd-theme');
+    if (bdTheme !== 'dark' && bdTheme !== 'light') {
+      bdTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = bdTheme;
+  } catch (e) { /* ignore */ }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .doc { max-width: 880px; margin: 0 auto; padding: 34px 20px 70px; }
+  .doc h1 { font-family: var(--font-hi); font-size: clamp(28px, 4vw, 40px); letter-spacing: -.03em; margin-bottom: 8px; }
+  .doc .intro { color: var(--muted); font-size: 15px; margin-bottom: 30px; max-width: 65ch; }
+  .doc h2 { font-size: 20px; margin: 32px 0 10px; letter-spacing: -.02em; }
+  .doc h3 { font-size: 15px; margin: 18px 0 6px; }
+  .doc p, .doc li { font-size: 14.5px; color: var(--ink-soft); line-height: 1.7; }
+  .doc ul { padding-left: 20px; margin: 8px 0; }
+  .doc a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+  .doc code { background: var(--surface-2); padding: 2px 6px; border-radius: 5px; font-size: 13px; }
+  .doc .note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    padding: 14px 16px; border-radius: 12px; margin: 18px 0;
+  }
+  .doc table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; }
+  .doc th, .doc td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .doc th { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .07em; }
+  .doc .back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13.5px; margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">🕌</span>
+      <span class="brand-text">
+        <strong>भारत दर्शन</strong>
+        <span data-i18n="brandTourism">Tourism Explorer</span>
+      </span>
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn" href="index.html" aria-label="Back to places" title="Back to places">✕</a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <a class="back" href="index.html" data-i18n="backPlaces">← Places par wapas</a>
+  <h1 data-i18n="creditsTitle">Credits &amp; Licenses</h1>
+  <p class="intro" data-i18n="creditsIntro">
+    Bharat Darshan free aur open data par bana hai. Neeche har source aur uska license diya hai —
+    taaki aap jaanein kaunsi cheez kahan se aayi aur use karne ke rules kya hain.
+  </p>
+
+  <h2 data-i18n="crPlaceData">1. Place data</h2>
+  <table>
+    <thead><tr><th>Source</th><th>Kya use hua</th><th>License</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="https://www.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a></td>
+        <td>Place ke article links, coordinates, kuch photos</td>
+        <td><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></td>
+      </tr>
+      <tr>
+        <td><a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a></td>
+        <td>Structured facts, coordinates, image references</td>
+        <td><a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a></td>
+      </tr>
+      <tr>
+        <td><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></td>
+        <td>Kuch jagahon ke coordinates (Nominatim / Photon geocoding)</td>
+        <td><a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <b>OpenStreetMap attribution:</b> Location data © OpenStreetMap contributors, available under the
+    Open Database License (ODbL). Is dataset ka OSM-derived hissa bhi ODbL ke under available hai.
+    Download: <span id="dataLinks">poore India ka data</span> ·
+    <a href="data/coverage.json">coverage.json</a>.
+  </div>
+
+  <p>
+    Har place ki <b>Hinglish description</b> is project ke liye original likhi gayi hai.
+    Factual information (location, timings, history) copyright ke under nahi aati, lekin
+    timings aur entry fees badal sakte hain — travel se pehle official tourism site se confirm karein.
+  </p>
+
+  <div class="note">
+    <b>Auto-discovered entries:</b> kuch places Wikipedia categories, Wikidata (SPARQL) aur
+    Wikipedia geosearch se automatically add hote hain (weekly refresh pipeline). Unki description
+    short hoti hai aur detail popup me "Auto-discovered" note + date dikhta hai. Agar reusable
+    photo/license ya district confirm nahi hota to candidate publish nahi hota —
+    <a href="coverage.html">coverage report</a> me review queue ke roop me dikhta hai.
+    Update history: <a href="data/changelog.json">changelog.json</a> · current counts:
+    <a href="data/manifest.json">manifest.json</a>.
+  </div>
+
+  <h2 data-i18n="crPhotos">2. Photos</h2>
+  <p>
+    Saari photos <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>
+    se hain. Har place ke detail popup mein us photo ka <b>author, license aur original file ka link</b>
+    diya jata hai. Website par sirf reusable licenses wali photos rakhi gayi hain — non-free ya
+    unknown-license images automatically hata di jaati hain.
+  </p>
+  <ul>
+    <li>CC BY / CC BY-SA (2.0, 2.5, 3.0, 4.0) — author credit + license link zaroori.</li>
+    <li>CC0 / Public Domain — credit optional, phir bhi diya gaya hai.</li>
+    <li>GODL-India — Government Open Data License, attribution ke saath.</li>
+  </ul>
+  <p>
+    Agar aap kisi photo ka author hain aur credit theek nahi lagta, toh detail popup ke
+    Commons link se original file page par jaakar correction dekh sakte hain.
+  </p>
+
+  <h2 data-i18n="crMap">3. Map</h2>
+  <ul>
+    <li>Basemap: <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> (light / dark) — map data © OpenStreetMap contributors.</li>
+    <li>Map library: <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a> (BSD-2-Clause).</li>
+    <li>Marker clustering: <a href="https://github.com/Leaflet/Leaflet.markercluster" target="_blank" rel="noopener">Leaflet.markercluster</a> (MIT).</li>
+  </ul>
+
+  <h2 data-i18n="crFonts">4. Fonts</h2>
+  <p>
+    Plus Jakarta Sans aur Noto Sans Devanagari — Google Fonts ke through,
+    <a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License</a> ke under.
+  </p>
+
+  <h2 data-i18n="crDisclaimer">5. Disclaimer</h2>
+  <p>
+    Yeh site kisi bhi state tourism department se affiliated nahi hai. Data curated hai,
+    lekin 100% accurate hone ki guarantee nahi — kuch coordinates approximate ho sakte hain.
+    Safari, boating ya waterfall jaise activities ke liye local authorities se current status
+    zaroor check karein (monsoon mein kai jagah band rehti hain).
+  </p>
+
+  <h2 data-i18n="crReuse">6. Reuse</h2>
+  <p>
+    Aap is data ko apne project mein use kar sakte hain, bas yeh rules follow karein:
+  </p>
+  <ul>
+    <li>OSM-derived location data ke liye "© OpenStreetMap contributors" credit dein aur ODbL follow karein.</li>
+    <li>Photos use karein toh original author + license (Commons link) credit karein.</li>
+    <li>Wikipedia text copy karein toh CC BY-SA 4.0 ke terms follow karein.</li>
+  </ul>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><strong>भारत दर्शन</strong> <span data-i18n="footCredits">— curated tourism explorer.</span></div>
+    <div class="footer-links">
+      <a href="index.html" data-i18n="navPlaces">Places</a>
+      <a href="coverage.html" data-i18n="navCoverageReport">Coverage report</a>
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+    </div>
+  </div>
+</footer>
+<script>
+  (function () {
+    var box = document.getElementById('dataLinks');
+    if (!box) return;
+    fetch('data/index.json', { cache: 'no-cache' })
+      .then(function (r) { return r.json(); })
+      .then(function (idx) {
+        box.innerHTML = (idx.states || []).map(function (s) {
+          return '<a href="data/' + encodeURIComponent(s.slug) + '.json">' +
+            String(s.state || '').replace(/[&<>"]/g, '') + '</a>';
+        }).join(' · ');
+      })
+      .catch(function () { /* index.json na mile to default text rehta hai */ });
+  }());
+</script>
+<script src="js/i18n.js?v=20"></script>
+</body>
+</html>

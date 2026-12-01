@@ -1,0 +1,10 @@
+_code/
+_runtime_cache_backup/
+scripts/*.py
+scripts/requirements.txt
+scripts/discover_sources.json
+scripts/install_schedule.ps1
+scripts/__pycache__/
+**/__pycache__/
+*.pyc
+.aider*

@@ -1,0 +1,255 @@
+name: Tourism data refresh
+
+
+on:
+  schedule:
+    - cron: "30 2 * * 0"
+  workflow_dispatch:
+    inputs:
+      discover_limit:
+        description: "Kitne naye places per state (0 = sirf rebuild)"
+        default: "6"
+        required: false
+      discover_total:
+        description: "TOTAL kitne naye places (0 = per-state use karo)"
+        default: "0"
+        required: false
+      crop_state:
+        description: "PURANA option — OCR alag workflow me gaya. Blank rakho."
+        default: ""
+        required: false
+      ocr_debug:
+        description: "Debug: print OCR words for credit-matched photos"
+        type: boolean
+        default: false
+        required: false
+      offline:
+        description: "Sirf committed cache se chalao (teek, network nahi)"
+        type: boolean
+        default: false
+        required: false
+      gaps:
+        description: "Khaali districts me targeted discovery (full run me)"
+        type: boolean
+        default: true
+      mode:
+        description: "direct = seedha commit, pr = review ke liye PR"
+        type: choice
+        options:
+          - direct
+          - pr
+        default: direct
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            [ -f "state/$f" ] && cp "state/$f" "scripts/$f"
+          done
+          echo "code files: $(find scripts -maxdepth 1 -name '*.py' | wc -l)"
+          echo "seed files: $(find scripts/seed -maxdepth 1 -name '*.json' | wc -l)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image + OCR dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin
+
+      - name: Ensure all-India seeds
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/seed_all_india.py
+
+      - name: Decide run mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            LIMIT="${{ github.event.inputs.discover_limit || '6' }}"
+            DISCOVER_TOTAL="${{ github.event.inputs.discover_total || '0' }}"
+            GAPS="${{ github.event.inputs.gaps || 'true' }}"
+            OFFLINE="${{ github.event.inputs.offline || 'false' }}"
+            CROP_STATE="${{ github.event.inputs.crop_state || '' }}"
+            OCR_DEBUG="${{ github.event.inputs.ocr_debug || 'false' }}"
+          else
+            LIMIT=6
+            DISCOVER_TOTAL=0
+            GAPS=true
+            OFFLINE=false
+            CROP_STATE=""
+            OCR_DEBUG="false"
+          fi
+          echo "LIMIT=$LIMIT" >> "$GITHUB_ENV"
+          echo "DISCOVER_TOTAL=$DISCOVER_TOTAL" >> "$GITHUB_ENV"
+          echo "GAPS=$GAPS" >> "$GITHUB_ENV"
+          echo "OFFLINE=$OFFLINE" >> "$GITHUB_ENV"
+          echo "CROP_STATE=$CROP_STATE" >> "$GITHUB_ENV"
+          echo "OCR_DEBUG=$OCR_DEBUG" >> "$GITHUB_ENV"
+          echo "MODE -> per-state=$LIMIT total=$DISCOVER_TOTAL gaps=$GAPS offline=$OFFLINE crop_state=$CROP_STATE debug=$OCR_DEBUG"
+
+      - name: OCR debug (optional)
+        if: ${{ github.event.inputs.ocr_debug == 'true' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/ocr_debug.py "${{ github.event.inputs.crop_state || 'chhattisgarh' }}" jitendra
+
+      - name: Refresh dataset
+        env:
+          PYTHONIOENCODING: utf-8
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
+          BD_DEADLINE_MIN: "300"
+        run: |
+          if [ -n "$CROP_STATE" ]; then
+            echo "crop-only state: $CROP_STATE (OCR ke liye 'Watermark OCR refresh' use karo)"
+            python scripts/build_dataset.py --state "$CROP_STATE" --no-watermark
+            python scripts/rebuild_indexes.py
+            exit 0
+          fi
+          if [ "$OFFLINE" = "true" ]; then
+            ARGS="--no-discover --offline"
+          else
+            find scripts/cache -name '*.json' -exec touch -d '31 days ago' {} +
+            if [ -n "$DISCOVER_TOTAL" ] && [ "$DISCOVER_TOTAL" != "0" ]; then
+              ARGS="--discover-limit $DISCOVER_TOTAL"
+            else
+              ARGS="--per-state $LIMIT"
+            fi
+            if [ "$GAPS" = "true" ]; then ARGS="$ARGS --gaps --gap-rotate 6"; fi
+            if [ "${{ github.event.inputs.mode || 'direct' }}" = "pr" ]; then
+              ARGS="$ARGS --pr"
+            else
+              ARGS="$ARGS --checkpoint --checkpoint-every 5"
+            fi
+          fi
+          echo "python scripts/refresh.py $ARGS"
+          echo "checkpoint=$BD_CHECKPOINT"
+          python scripts/refresh.py $ARGS
+
+      - name: Repair mojibake (safety net)
+        if: ${{ always() }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/fix_seed_encoding.py --write
+
+      - name: Persist discovery state to public repo
+        if: ${{ always() }}
+        run: |
+          mkdir -p state/seed state/cache
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
+          done
+
+      - name: Remove runtime scripts data from index
+        if: ${{ always() }}
+        run: |
+          git rm -r --cached --quiet scripts/seed scripts/cache 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            git rm --cached --quiet "scripts/$f" 2>/dev/null || true
+          done
+
+      - name: Save progress (runs even on cancel)
+        if: ${{ always() && env.BD_CHECKPOINT == '1' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi - nothing to save"
+            exit 0
+          fi
+          git commit -m "data: auto refresh (partial, run ${GITHUB_RUN_ID})"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then echo "partial progress pushed"; exit 0; fi
+          done
+          echo "partial push fail"
+
+      - name: License recheck (non-blocking)
+        continue-on-error: true
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/license_recheck.py --offline
+
+      - name: Show diff
+        run: git --no-pager diff --stat
+
+      - name: Commit changes
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.mode != 'pr'
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi mila - commit skip"
+            exit 0
+          fi
+          SUMMARY=$(python -c "import json; m=json.load(open('tourism/data/manifest.json')); c=m['lastChange']; t=m['totals']; cv=json.load(open('tourism/data/coverage.json')).get('totals',{}); print(f\"{t['places']} places, {t['photos']} photos, {cv.get('districtsCovered',0)}/{cv.get('districtsReference',0)} districts, {cv.get('reviewQueue',0)} review | +{c['added']} -{c['removed']} ~{c['updated']}\")")
+          git commit -m "data: auto refresh - $SUMMARY"
+          pushed=0
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 1
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict - push skip"
+              break
+            fi
+            if git push origin HEAD:main; then pushed=1; break; fi
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Push retry bhi fail hua"
+            exit 1
+          fi
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() && github.event.inputs.mode != 'pr' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml
+          echo "cloudflare-pages-deploy dispatched"
+
+      - name: Signal alive-refresh (chain next run)
+        if: ${{ always() && github.event.inputs.mode != 'pr' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "tourism-refresh khatam (${{ job.status }}) — alive-refresh ko signal"
+          gh workflow run alive-refresh.yml \
+            -f reason="finished" \
+            -f run_id="${{ github.run_id }}" || echo "alive-refresh signal skip (expected if already queued)"
+          echo "signal step done"

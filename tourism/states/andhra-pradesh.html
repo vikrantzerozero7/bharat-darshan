@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andhra Pradesh ke must-visit places — Bharat Darshan</title>
+<script>
+  try {
+    var bdTheme = localStorage.getItem('bd-theme');
+    if (bdTheme !== 'dark' && bdTheme !== 'light') {
+      bdTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = bdTheme;
+  } catch (e) { /* ignore */ }
+</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .doc { max-width: 1080px; margin: 0 auto; padding: 26px 20px 70px; }
+  .doc a { color: var(--brand); }
+  .sg-back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 13px; margin-bottom: 16px; }
+  .sg-hero {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 22px 24px; margin-bottom: 28px;
+    box-shadow: var(--shadow-sm);
+  }
+  .sg-eyebrow {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--brand);
+    background: color-mix(in srgb, var(--brand) 10%, var(--surface));
+    border-radius: 99px; padding: 4px 10px; margin-bottom: 12px;
+  }
+  .sg-hero h1 {
+    font-family: var(--font-hi); font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.1; letter-spacing: -.03em; overflow-wrap: anywhere;
+  }
+  .sg-lede { color: var(--ink-soft); font-size: 14px; line-height: 1.7; margin-top: 10px; max-width: 76ch; }
+  .sg-stats { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 18px; }
+  .sg-stats b { display: block; font-size: 21px; line-height: 1.1; letter-spacing: -.02em; }
+  .sg-stats span { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+  .sg-hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+  .sg-hero-actions .btn { padding: 9px 14px; font-size: 13px; }
+  .sg-section { margin: 0 0 30px; }
+  .sg-section > h2 { font-size: 17px; letter-spacing: -.02em; margin-bottom: 4px; }
+  .sg-hint { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+  .sg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
+  .sg-card {
+    display: flex; flex-direction: column; min-width: 0; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius-sm); transition: border-color .15s ease, transform .15s ease;
+  }
+  .sg-card:hover { border-color: var(--brand); transform: translateY(-2px); }
+  .sg-media { position: relative; aspect-ratio: 4 / 2.6; background: linear-gradient(135deg, #0d6e6e, #0a3d40); }
+  .sg-media img { width: 100%; height: 100%; object-fit: cover; }
+  .sg-media-empty { display: grid; place-items: center; }
+  .sg-fallback { font-size: 34px; opacity: .85; }
+  .sg-badge {
+    position: absolute; left: 8px; top: 8px; max-width: calc(100% - 16px);
+    font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+    color: #fff; background: rgba(9, 34, 36, .68); border: 1px solid rgba(255,255,255,.24);
+    border-radius: 99px; padding: 3px 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .sg-body { padding: 10px 12px 12px; }
+  .sg-body h3 { font-size: 14px; line-height: 1.3; overflow-wrap: anywhere; }
+  .sg-body p { font-size: 11.5px; color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
+  .sg-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .sg-chip {
+    display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+    font-size: 12px; font-weight: 600; color: var(--ink-soft); padding: 6px 10px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 99px;
+    overflow-wrap: anywhere;
+  }
+  .sg-chip:hover { border-color: var(--brand); color: var(--brand); }
+  .sg-chip b { color: var(--brand); font-size: 11px; }
+  .sg-note {
+    background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold);
+    padding: 13px 15px; border-radius: 12px; font-size: 13px;
+    color: var(--ink-soft); line-height: 1.65; overflow-wrap: anywhere;
+  }
+  .sg-states a {
+    display: inline-block; max-width: 100%; font-size: 11.5px; font-weight: 700;
+    padding: 5px 9px; border-radius: 99px; background: var(--surface);
+    border: 1px solid var(--line); overflow-wrap: anywhere;
+  }
+  .sg-states a:hover { border-color: var(--brand); color: var(--brand); }
+  .sg-doc .foot-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; font-size: 13px; }
+  .sg-doc .foot-links a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 620px) {
+    .doc { padding: 20px 14px 50px; }
+    .sg-hero { padding: 18px; }
+    .sg-grid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 9px; }
+    .sg-hero-actions .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">🕌</span>
+      <span class="brand-text"><strong>भारत दर्शन</strong><span data-i18n="brandExplore">Explore</span></span>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Dark mode toggle" title="Light / dark">
+        <svg id="themeIcon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="doc sg-doc">
+  <a class="back sg-back" href="../index.html" data-i18n="backPlaces">← Places par wapas</a>
+  <section class="sg-hero">
+    <span class="sg-eyebrow">State guide · Bharat Darshan</span>
+    <h1>Andhra Pradesh <span data-i18n="sgTitleSuffix">ke must-visit places</span></h1>
+    <p class="sg-lede" data-i18n="sgIntro" data-i18n-vars='{"kind": "State", "n": 34, "cats": "Temple (15), Fort (6), Cave (2)", "districts": "Palnadu District (4), Alluri Sitharama Raju (3), Eluru (3)"}'>Is State me 34 published places hain. Sabse zyada Temple (15), Fort (6), Cave (2) categories dikhti hain; places Palnadu District (4), Alluri Sitharama Raju (3), Eluru (3) districts me mile. Poora India. Har khoobsurat jagah.</p>
+    <div class="sg-stats">
+      <div><b>34</b><span data-i18n="statPlaces">Places</span></div>
+      <div><b>19</b><span data-i18n="statDistricts">Districts</span></div>
+      <div><b>34</b><span data-i18n="sgStatPhotos">Photos</span></div>
+    </div>
+    <div class="sg-hero-actions">
+      <a class="btn btn-primary" href="../index.html#s=andhra-pradesh" data-i18n="sgAllPlaces">Saare places dekhein →</a>
+      <a class="btn btn-ghost" href="../explore.html#andhra-pradesh" data-i18n="sgDirectory">Directory me dekhein →</a>
+    </div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="sgMustVisit">Must-visit places</h2>
+    <p class="sg-hint" data-i18n="sgMustVisitHint" data-i18n-vars='{"n": 12}'>12 places · har category se thoda-thoda</p>
+    <div class="sg-grid"><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-maddi-anjaneya-temple"><div class="sg-media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Maddi_Anjaneya_Swami_Temple_Guravayigudemm.jpg" alt="Maddi Anjaneya Temple" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🛕 <span data-cat="Temple">Temple</span></span></div><div class="sg-body"><h3 data-name="Maddi Anjaneya Temple" data-name-hi="मद्दी अंजनेय मंदिर">Maddi Anjaneya Temple</h3><p>Eluru · <span data-cat="Temple">Temple</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-gooty-fort"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gooty_Fort.JPG/1280px-Gooty_Fort.JPG" alt="Gooty Fort" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🏰 <span data-cat="Fort">Fort</span></span></div><div class="sg-body"><h3 data-name="Gooty Fort">Gooty Fort</h3><p>Anantapuramu District · <span data-cat="Fort">Fort</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-borra-caves"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Borra_caves%2C_Viskhapatnam.jpg/1280px-Borra_caves%2C_Viskhapatnam.jpg" alt="Borra Caves" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🕳️ <span data-cat="Cave">Cave</span></span></div><div class="sg-body"><h3 data-name="Borra Caves" data-name-hi="बोर्रा गुफाएँ">Borra Caves</h3><p>Alluri Sitharama Raju · <span data-cat="Cave">Cave</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-kolleru-lake"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/A_bridge_over_Kolleru.jpg/1280px-A_bridge_over_Kolleru.jpg" alt="Kolleru Lake" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🌊 <span data-cat="Lake">Lake</span></span></div><div class="sg-body"><h3 data-name="Kolleru Lake" data-name-hi="कोल्लेरू झील">Kolleru Lake</h3><p>Eluru · <span data-cat="Lake">Lake</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-bapu-museum-vijayawada"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bapu_museum_18.jpg/1280px-Bapu_museum_18.jpg" alt="Bapu Museum, Vijayawada" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🏛️ <span data-cat="Museum">Museum</span></span></div><div class="sg-body"><h3 data-name="Bapu Museum, Vijayawada">Bapu Museum, Vijayawada</h3><p>NTR District · <span data-cat="Museum">Museum</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-duduma-waterfalls"><div class="sg-media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Raniduduma_Koraput.jpg" alt="Duduma Waterfalls" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">💧 <span data-cat="Waterfall">Waterfall</span></span></div><div class="sg-body"><h3 data-name="Duduma Waterfalls" data-name-hi="डुडुमा जल प्रपात">Duduma Waterfalls</h3><p>Alluri Sitharama Raju · <span data-cat="Waterfall">Waterfall</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-coringa-wildlife-sanctuary"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Coringa_Wildlife_Sanctuary_1.jpg/1280px-Coringa_Wildlife_Sanctuary_1.jpg" alt="Coringa Wildlife Sanctuary" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🐅 <span data-cat="Wildlife">Wildlife</span></span></div><div class="sg-body"><h3 data-name="Coringa Wildlife Sanctuary" data-name-hi="कोरिंगा वन्यजीव अभ्यारण्य">Coringa Wildlife Sanctuary</h3><p>Kakinada District · <span data-cat="Wildlife">Wildlife</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-araku-valley"><div class="sg-media"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Araku-valley.jpg" alt="Araku Valley" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">⛰️ <span data-cat="Hill Station">Hill Station</span></span></div><div class="sg-body"><h3 data-name="Araku Valley" data-name-hi="अरकु घाटी">Araku Valley</h3><p>Alluri Sitharama Raju · <span data-cat="Hill Station">Hill Station</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-bhavanarayana-temple-sarpavaram"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gopuram_of_Sarpavaram_temple.JPG/1280px-Gopuram_of_Sarpavaram_temple.JPG" alt="Bhavanarayana Temple, Sarpavaram" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🗿 <span data-cat="Monument">Monument</span></span></div><div class="sg-body"><h3 data-name="Bhavanarayana Temple, Sarpavaram">Bhavanarayana Temple, Sarpavaram</h3><p>Kakinada District · <span data-cat="Monument">Monument</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-rushikonda-beach"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rushikonda_beach_view_001.jpg/1280px-Rushikonda_beach_view_001.jpg" alt="Rushikonda Beach" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🍃 <span data-cat="Nature">Nature</span></span></div><div class="sg-body"><h3 data-name="Rushikonda Beach">Rushikonda Beach</h3><p>Visakhapatnam · <span data-cat="Nature">Nature</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-venkateswara-temple-dwaraka-tirumala"><div class="sg-media"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/East_Gopuram_of_Dwaraka_Tirumala_Temple.jpg/1280px-East_Gopuram_of_Dwaraka_Tirumala_Temple.jpg" alt="Venkateswara Temple, Dwaraka Tirumala" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🛕 <span data-cat="Temple">Temple</span></span></div><div class="sg-body"><h3 data-name="Venkateswara Temple, Dwaraka Tirumala">Venkateswara Temple, Dwaraka Tirumala</h3><p>Eluru · <span data-cat="Temple">Temple</span></p></div></a><a class="sg-card" href="../index.html#s=andhra-pradesh&amp;id=andhra-pradesh-gurramkonda-fort"><div class="sg-media"><img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Gurramkonda_Hill_Fort.jpg" alt="Gurramkonda Fort" loading="lazy" referrerpolicy="no-referrer"><span class="sg-badge">🏰 <span data-cat="Fort">Fort</span></span></div><div class="sg-body"><h3 data-name="Gurramkonda Fort" data-name-hi="गुर्रामकोंडा दुर्ग">Gurramkonda Fort</h3><p>Annamayya · <span data-cat="Fort">Fort</span></p></div></a></div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="districtsLabel">Districts</h2>
+    <p class="sg-hint" data-i18n="sgDistrictHint">District chip se app me wahi filter lag jayega.</p>
+    <div class="sg-chips"><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Palnadu%20District">Palnadu District <b>4</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Alluri%20Sitharama%20Raju">Alluri Sitharama Raju <b>3</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Eluru">Eluru <b>3</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Kakinada%20District">Kakinada District <b>3</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Tirupati">Tirupati <b>3</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Tirupati%20District">Tirupati District <b>3</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=NTR%20District">NTR District <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Srikakulam">Srikakulam <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Anantapuramu%20District">Anantapuramu District <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Annamayya">Annamayya <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Kadapa">Kadapa <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Kurnool%20District">Kurnool District <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Markapuram">Markapuram <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Nandyal">Nandyal <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Nandyal%20District">Nandyal District <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=NTR">NTR <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Sri%20Sathya%20Sai%20District">Sri Sathya Sai District <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Visakhapatnam">Visakhapatnam <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;d=Visakhapatnam%20District">Visakhapatnam District <b>1</b></a></div>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="categoriesLabel">Categories</h2>
+    <p class="sg-hint" data-i18n="sgCategoryHint" data-i18n-vars='{"n": 10}'>10 categories is state me milti hain.</p>
+    <div class="sg-chips"><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Temple">🛕 <span data-cat="Temple">Temple</span> <b>15</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Fort">🏰 <span data-cat="Fort">Fort</span> <b>6</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Cave">🕳️ <span data-cat="Cave">Cave</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Lake">🌊 <span data-cat="Lake">Lake</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Museum">🏛️ <span data-cat="Museum">Museum</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Waterfall">💧 <span data-cat="Waterfall">Waterfall</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Wildlife">🐅 <span data-cat="Wildlife">Wildlife</span> <b>2</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Hill%20Station">⛰️ <span data-cat="Hill Station">Hill Station</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Monument">🗿 <span data-cat="Monument">Monument</span> <b>1</b></a><a class="sg-chip" href="../index.html#s=andhra-pradesh&amp;c=Nature">🍃 <span data-cat="Nature">Nature</span> <b>1</b></a></div>
+  </section>
+  <section class="sg-section">
+    <p class="sg-note" data-i18n-html="sgCoverageMissing" data-i18n-vars='{"kind": "State", "n": 18}'>Coverage note: is State ke 18 districts me abhi koi published place nahi hai.</p>
+  </section>
+  <section class="sg-section">
+    <h2 data-i18n="sgAllStates">Saare states</h2>
+    <p class="sg-hint" data-i18n="sgAllStatesHint">Har state ka apna guide page — 28 states aur 7 UTs.</p>
+    <div class="sg-chips sg-states"><a href="andhra-pradesh.html">Andhra Pradesh</a><a href="arunachal-pradesh.html">Arunachal Pradesh</a><a href="assam.html">Assam</a><a href="bihar.html">Bihar</a><a href="chhattisgarh.html">Chhattisgarh</a><a href="goa.html">Goa</a><a href="gujarat.html">Gujarat</a><a href="haryana.html">Haryana</a><a href="himachal-pradesh.html">Himachal Pradesh</a><a href="jharkhand.html">Jharkhand</a><a href="karnataka.html">Karnataka</a><a href="kerala.html">Kerala</a><a href="madhya-pradesh.html">Madhya Pradesh</a><a href="maharashtra.html">Maharashtra</a><a href="manipur.html">Manipur</a><a href="meghalaya.html">Meghalaya</a><a href="mizoram.html">Mizoram</a><a href="nagaland.html">Nagaland</a><a href="odisha.html">Odisha</a><a href="punjab.html">Punjab</a><a href="rajasthan.html">Rajasthan</a><a href="sikkim.html">Sikkim</a><a href="tamil-nadu.html">Tamil Nadu</a><a href="telangana.html">Telangana</a><a href="tripura.html">Tripura</a><a href="uttar-pradesh.html">Uttar Pradesh</a><a href="uttarakhand.html">Uttarakhand</a><a href="west-bengal.html">West Bengal</a><a href="andaman-nicobar.html">Andaman and Nicobar Islands</a><a href="chandigarh.html">Chandigarh</a><a href="dadra-nagar-haveli-daman-diu.html">Dadra and Nagar Haveli and Daman and Diu</a><a href="delhi.html">Delhi</a><a href="jammu-kashmir.html">Jammu and Kashmir</a><a href="ladakh.html">Ladakh</a><a href="puducherry.html">Puducherry</a></div>
+  </section>
+  <div class="foot-links">
+    <a href="../index.html" data-i18n="navPlaces">Places</a>
+    <a href="../explore.html" data-i18n="navExplore">Explore</a>
+    <a href="../coverage.html" data-i18n="navCoverageReport">Coverage report</a>
+    <a href="../credits.html" data-i18n="navCredits">Credits</a>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>भारत दर्शन</strong> <span data-i18n="footState">— state guide.</span>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html" data-i18n="navPlaces">Places</a>
+      <a href="../explore.html" data-i18n="navExplore">Explore</a>
+      <a href="../coverage.html" data-i18n="navCoverage">Coverage</a>
+      <a href="../credits.html" data-i18n="navCredits">Credits</a>
+    </div>
+  </div>
+</footer>
+<script>
+  (function () {
+    var theme = document.getElementById('themeToggle');
+    if (theme) theme.addEventListener('click', function () {
+      var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('bd-theme', next); } catch (e) { /* ignore */ }
+      var icon = document.getElementById('themeIcon');
+      if (icon) icon.innerHTML = next === 'dark'
+        ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>';
+    });
+  })();
+</script>
+<script src="../js/i18n.js?v=20"></script>
+</body>
+</html>
