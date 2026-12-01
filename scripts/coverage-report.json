@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:53:10",
+ "generatedAt": "2026-12-01T21:08:04",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -3760,27 +3760,8 @@
     "cellsWithPlaces": 15,
     "cellsWithCandidates": 20
    },
-   "reviewQueue": 16,
+   "reviewQueue": 15,
    "famousGaps": [
-    {
-     "name": "Bhrigu Lake",
-     "district": "Kullu",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhrigu_Lake",
-     "lat": 32.29342,
-     "lon": 77.24249
-    },
     {
      "name": "Dehnasar Lake",
      "district": "Kullu",
@@ -4525,9 +4506,9 @@
     "cellDeg": 0.5,
     "totalCells": 150,
     "cellsWithPlaces": 29,
-    "cellsWithCandidates": 33
+    "cellsWithCandidates": 34
    },
-   "reviewQueue": 46,
+   "reviewQueue": 47,
    "famousGaps": [
     {
      "name": "Pampa Sarovar",
@@ -4633,6 +4614,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Aagam_Mandir,_Tumkur",
      "lat": 13.3676927,
      "lon": 77.0999708
+    },
+    {
+     "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Abaya_Hastha_Swayambu_Sri_Lakshmi_Narasimha_Swamy_Temple,_Agaram_Village,_Hosur",
+     "lat": 12.6,
+     "lon": 77.94
     },
     {
      "name": "Agara inscriptions and hero stones",
@@ -5001,52 +4998,36 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Malleshwaram_inscriptions_and_hero_stones",
      "lat": 13.004747,
      "lon": 77.571769
-    },
-    {
-     "name": "Mariyamma Temple",
-     "district": "Mangaluru",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mariyamma_Temple",
-     "lat": 12.876119,
-     "lon": 74.831554
     }
    ]
   },
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 52,
-   "photos": 52,
+   "places": 70,
+   "photos": 70,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
+    "Thrissur": 12,
     "Pathanamthitta": 8,
-    "Thiruvananthapuram": 7,
-    "Thrissur": 7,
-    "Kollam": 5,
-    "Malappuram": 5,
+    "Thiruvananthapuram": 8,
+    "Alappuzha": 7,
+    "Kollam": 7,
+    "Ernakulam": 6,
+    "Malappuram": 6,
+    "Kottayam": 5,
     "Idukki": 4,
-    "Kottayam": 4,
-    "Alappuzha": 3,
-    "Ernakulam": 3,
     "Kasaragod": 2,
+    "Palakkad": 2,
     "Kannur": 1,
     "Kozhikode": 1,
-    "Palakkad": 1,
     "Wayanad": 1
    },
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 38,
+    "Temple": 56,
     "Nature": 3,
     "Hill Station": 3,
     "Wildlife": 2,
@@ -5067,17 +5048,17 @@
    ],
    "matrix": {
     "Temple": {
+     "Thrissur": 12,
      "Pathanamthitta": 7,
-     "Thrissur": 7,
-     "Thiruvananthapuram": 5,
-     "Kollam": 4,
-     "Malappuram": 4,
-     "Kottayam": 3,
-     "Alappuzha": 2,
-     "Ernakulam": 2,
+     "Alappuzha": 6,
+     "Kollam": 6,
+     "Thiruvananthapuram": 6,
+     "Ernakulam": 5,
+     "Malappuram": 5,
+     "Kottayam": 4,
      "Kasaragod": 2,
-     "Idukki": 1,
-     "Palakkad": 1
+     "Palakkad": 2,
+     "Idukki": 1
     },
     "Nature": {
      "Alappuzha": 1,
@@ -5112,10 +5093,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 60,
-    "cellsWithPlaces": 15,
-    "cellsWithCandidates": 18
+    "cellsWithPlaces": 16,
+    "cellsWithCandidates": 19
    },
-   "reviewQueue": 10,
+   "reviewQueue": 12,
    "famousGaps": [
     {
      "name": "Sarada Mutt",
@@ -5149,6 +5130,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Annamalaiyar_Temple,_Adi_Annamalai",
      "lat": 9.6647,
      "lon": 77.3036
+    },
+    {
+     "name": "Bhoothalingaswamy Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhoothalingaswamy_Temple",
+     "lat": 8.2631,
+     "lon": 77.44902
+    },
+    {
+     "name": "Chittoorkavu Devi Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chittoorkavu_Devi_Temple",
+     "lat": 10.7036,
+     "lon": 76.7387
     },
     {
      "name": "Fort Maidan",
@@ -5782,32 +5795,35 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 52,
-   "photos": 51,
-   "districtsCovered": 22,
+   "places": 67,
+   "photos": 66,
+   "districtsCovered": 25,
    "districtsReference": 35,
    "districts": {
-    "Thane": 7,
-    "Nashik District": 5,
-    "Ahilyanagar District": 4,
+    "Thane": 9,
+    "Nashik District": 7,
+    "Ahilyanagar District": 5,
+    "Pune District": 5,
     "Palghar": 4,
+    "Raigad": 4,
     "Ratnagiri": 4,
     "Satara": 4,
     "Dharashiv District": 3,
+    "Kolhapur District": 3,
     "Chhatrapati Sambhajinagar": 2,
-    "Kolhapur District": 2,
+    "Chhatrapati Sambhajinagar District": 2,
     "Mumbai": 2,
     "Pune": 2,
-    "Pune District": 2,
-    "Raigad": 2,
     "Akola District": 1,
+    "Beed District": 1,
     "Buldhana District": 1,
     "Chandrapur": 1,
-    "Chhatrapati Sambhajinagar District": 1,
     "Dhule District": 1,
     "Latur District": 1,
     "Mumbai City District": 1,
     "Nagpur": 1,
+    "Nanded District": 1,
+    "Sindhudurg": 1,
     "Solapur District": 1
    },
    "missingDistricts": [
@@ -5833,7 +5849,6 @@
     "Osmanabad",
     "Parbhani",
     "Sangli",
-    "Sindhudurg",
     "Solapur",
     "Wardha",
     "Washim",
@@ -5842,6 +5857,7 @@
    "extraDistricts": [
     "Ahilyanagar District",
     "Akola District",
+    "Beed District",
     "Buldhana District",
     "Chhatrapati Sambhajinagar",
     "Chhatrapati Sambhajinagar District",
@@ -5851,13 +5867,14 @@
     "Latur District",
     "Mumbai",
     "Mumbai City District",
+    "Nanded District",
     "Nashik District",
     "Pune District",
     "Solapur District"
    ],
    "categories": {
-    "Temple": 24,
-    "Fort": 20,
+    "Fort": 30,
+    "Temple": 29,
     "Monument": 3,
     "Cave": 2,
     "Hill Station": 2,
@@ -5876,15 +5893,31 @@
     "Nature"
    ],
    "matrix": {
+    "Fort": {
+     "Thane": 5,
+     "Ahilyanagar District": 4,
+     "Nashik District": 4,
+     "Palghar": 3,
+     "Raigad": 3,
+     "Dharashiv District": 2,
+     "Pune District": 2,
+     "Satara": 2,
+     "Akola District": 1,
+     "Latur District": 1,
+     "Nanded District": 1,
+     "Pune": 1,
+     "Ratnagiri": 1
+    },
     "Temple": {
      "Thane": 4,
+     "Kolhapur District": 3,
+     "Pune District": 3,
      "Ratnagiri": 3,
-     "Kolhapur District": 2,
+     "Chhatrapati Sambhajinagar District": 2,
      "Nashik District": 2,
-     "Pune District": 2,
      "Ahilyanagar District": 1,
+     "Beed District": 1,
      "Buldhana District": 1,
-     "Chhatrapati Sambhajinagar District": 1,
      "Dharashiv District": 1,
      "Dhule District": 1,
      "Mumbai City District": 1,
@@ -5892,20 +5925,8 @@
      "Palghar": 1,
      "Raigad": 1,
      "Satara": 1,
+     "Sindhudurg": 1,
      "Solapur District": 1
-    },
-    "Fort": {
-     "Ahilyanagar District": 3,
-     "Palghar": 3,
-     "Thane": 3,
-     "Dharashiv District": 2,
-     "Nashik District": 2,
-     "Satara": 2,
-     "Akola District": 1,
-     "Latur District": 1,
-     "Pune": 1,
-     "Raigad": 1,
-     "Ratnagiri": 1
     },
     "Monument": {
      "Mumbai": 2,
@@ -5925,10 +5946,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 221,
-    "cellsWithPlaces": 33,
-    "cellsWithCandidates": 36
+    "cellsWithPlaces": 39,
+    "cellsWithCandidates": 44
    },
-   "reviewQueue": 47,
+   "reviewQueue": 49,
    "famousGaps": [
     {
      "name": "Amruteshwar Temple",
@@ -6016,6 +6037,40 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gambhirgad",
      "lat": 20.05508,
      "lon": 73.05042
+    },
+    {
+     "name": "Hargad Fort",
+     "district": "",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hargad_Fort",
+     "lat": 20.75494,
+     "lon": 74.03939
+    },
+    {
+     "name": "Jamalapuram Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jamalapuram_Temple",
+     "lat": 16.8317,
+     "lon": 80.5198
     },
     {
      "name": "2004 Jalna Mosque bomb attack",
@@ -6384,38 +6439,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Mahalaxmi,_Mumbai",
      "lat": 18.98333333,
      "lon": 72.8
-    },
-    {
-     "name": "Maheshwari Udyan, Mumbai",
-     "district": "Mumbai Suburban",
-     "category": "Garden",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Maheshwari_Udyan,_Mumbai",
-     "lat": 19.026734,
-     "lon": 72.855341
-    },
-    {
-     "name": "Masunda Lake",
-     "district": "Thane",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Masunda_Lake",
-     "lat": 19.193,
-     "lon": 72.974
     }
    ]
   },
@@ -12079,10 +12102,63 @@
     "cellDeg": 0.5,
     "totalCells": 108,
     "cellsWithPlaces": 27,
-    "cellsWithCandidates": 29
+    "cellsWithCandidates": 35
    },
-   "reviewQueue": 10,
+   "reviewQueue": 18,
    "famousGaps": [
+    {
+     "name": "Jagannath Temple, Digha",
+     "district": "Purba Medinipur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Digha",
+     "lat": 21.62301,
+     "lon": 87.49236
+    },
+    {
+     "name": "Parvatinatha Temple",
+     "district": "Paschim Medinipur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 8,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parvatinatha_Temple",
+     "lat": 22.7387,
+     "lon": 87.5098
+    },
+    {
+     "name": "Ahalya Sthan",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahalya_Sthan",
+     "lat": 26.31,
+     "lon": 85.81444
+    },
     {
      "name": "Hangseshwari Temple",
      "district": "North 24 Parganas",
@@ -12101,38 +12177,38 @@
      "lon": 88.39981
     },
     {
-     "name": "Jagannath Temple, Digha",
-     "district": "Purba Medinipur",
+     "name": "Jeshorehwari Kali Temple",
+     "district": "",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "category",
-      "geosearch",
+      "hiwiki",
+      "wikidata",
       "wikipedia"
      ],
      "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Digha",
-     "lat": 21.62301,
-     "lon": 87.49236
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jeshoreshwari_Kali_Temple",
+     "lat": 22.3062,
+     "lon": 89.1128
     },
     {
-     "name": "Parvatinatha Temple",
-     "district": "Paschim Medinipur",
+     "name": "Mittheswarnath Shiv Temple",
+     "district": "",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "category",
-      "geosearch",
+      "hiwiki",
+      "wikidata",
       "wikipedia"
      ],
      "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parvatinatha_Temple",
-     "lat": 22.7387,
-     "lon": 87.5098
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mitheshwarnath_Shiva_Temple",
+     "lat": 26.16967,
+     "lon": 85.90906
     },
     {
      "name": "Radhakanta Temple, Chetla",
@@ -12150,6 +12226,86 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Radhakanta_Temple,_Chetla",
      "lat": 22.50612,
      "lon": 88.3398
+    },
+    {
+     "name": "Baba Mukteshwarnath Dham",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Mukteshwar_Dham",
+     "lat": 26.14896,
+     "lon": 85.91035
+    },
+    {
+     "name": "Baidyanath Dham",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baidyanath_Dham_(Nepal)",
+     "lat": 24.49248,
+     "lon": 86.69997
+    },
+    {
+     "name": "Basuki Nath Mahadev Mandir",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Basuki_Nath_Mahadev_Mandir",
+     "lat": 26.58703,
+     "lon": 85.83035
+    },
+    {
+     "name": "Chandika Sthan",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandika_Sthan",
+     "lat": 25.38333,
+     "lon": 86.5
+    },
+    {
+     "name": "Gopinath Temple, Pabna",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gopinath_Temple,_Pabna",
+     "lat": 24.0015,
+     "lon": 89.24502
     },
     {
      "name": "Bipadtarini Chandibari, Rajpur",
@@ -13153,7 +13309,7 @@
     "cellsWithPlaces": 12,
     "cellsWithCandidates": 14
    },
-   "reviewQueue": 11,
+   "reviewQueue": 12,
    "famousGaps": [
     {
      "name": "Jwala Ji Temple",
@@ -13354,6 +13510,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kareri_Lake",
      "lat": 32.32556,
      "lon": 76.27361
+    },
+    {
+     "name": "Parihaspore",
+     "district": "",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parihaspore",
+     "lat": 34.13333,
+     "lon": 74.63333
     }
    ]
   },
@@ -14255,10 +14428,10 @@
   }
  },
  "totals": {
-  "places": 1368,
-  "photos": 1349,
-  "reviewQueue": 666,
-  "districtsCovered": 490,
+  "places": 1401,
+  "photos": 1382,
+  "reviewQueue": 679,
+  "districtsCovered": 493,
   "districtsReference": 768
  }
 }
