@@ -1,26 +1,59 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "states": [
+  {
+   "state": "Andaman and Nicobar Islands",
+   "slug": "andaman-nicobar",
+   "kind": "UT",
+   "count": 27,
+   "center": [
+    11.35,
+    92.75
+   ],
+   "districts": [
+    "Nicobar",
+    "North and Middle Andaman",
+    "Port Blair",
+    "South Andaman"
+   ],
+   "categories": [
+    "Heritage Town",
+    "Hill Station",
+    "Monument",
+    "Nature",
+    "Temple",
+    "Wildlife"
+   ]
+  },
   {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
    "kind": "State",
-   "count": 15,
+   "count": 34,
    "center": [
     15.91,
     79.6
    ],
    "districts": [
     "Alluri Sitharama Raju",
+    "Anantapuramu District",
+    "Annamayya",
+    "Eluru",
     "Kadapa",
     "Kakinada District",
+    "Kurnool District",
+    "Markapuram",
     "NTR",
     "NTR District",
     "Nandyal",
+    "Nandyal District",
     "Palnadu District",
+    "Sri Sathya Sai District",
+    "Srikakulam",
     "Tirupati",
     "Tirupati District",
-    "Visakhapatnam"
+    "Visakhapatnam",
+    "Visakhapatnam District"
    ],
    "categories": [
     "Cave",
@@ -39,16 +72,21 @@
    "state": "Arunachal Pradesh",
    "slug": "arunachal-pradesh",
    "kind": "State",
-   "count": 14,
+   "count": 27,
    "center": [
     28.22,
     94.73
    ],
    "districts": [
     "Changlang",
+    "East Siang district",
+    "Kra Daadi",
     "Lohit",
+    "Lower Dibang Valley",
+    "Lower Siang",
     "Lower Subansiri",
     "Namsai",
+    "Pakke-Kessang",
     "Papum Pare",
     "Shi Yomi",
     "Tawang",
@@ -59,7 +97,9 @@
    "categories": [
     "Fort",
     "Hill Station",
+    "Lake",
     "Monument",
+    "Museum",
     "Nature",
     "Temple",
     "Waterfall",
@@ -70,20 +110,26 @@
    "state": "Assam",
    "slug": "assam",
    "kind": "State",
-   "count": 15,
+   "count": 42,
    "center": [
     26.2,
     92.75
    ],
    "districts": [
     "Barpeta",
+    "Charaideo",
+    "Darrang",
+    "Dibrugarh",
     "Golaghat",
     "Guwahati",
+    "Hojai",
     "Jorhat",
     "Kamrup",
     "Kamrup Metropolitan",
     "Karbi Anglong",
+    "Kokrajhar",
     "Morigaon",
+    "Nagaon",
     "Sivasagar",
     "Sonitpur",
     "Tinsukia"
@@ -91,6 +137,7 @@
    "categories": [
     "Fort",
     "Heritage Town",
+    "Lake",
     "Monument",
     "Museum",
     "Temple",
@@ -101,7 +148,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 18,
+   "count": 38,
    "center": [
     25.65,
     85.35
@@ -117,27 +164,55 @@
     "Jehanabad",
     "Kaimur",
     "Lakhisarai",
+    "Madhubani",
+    "Munger",
     "Nalanda",
     "Nawada",
     "Patna",
     "Purnia",
-    "Rohtas"
+    "Rohtas",
+    "Saharsa",
+    "West Champaran"
    ],
    "categories": [
     "Cave",
     "Fort",
     "Heritage Town",
+    "Lake",
     "Monument",
     "Museum",
+    "Palace",
     "Temple",
-    "Waterfall"
+    "Waterfall",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Chandigarh",
+   "slug": "chandigarh",
+   "kind": "UT",
+   "count": 20,
+   "center": [
+    30.73,
+    76.76
+   ],
+   "districts": [
+    "Chandigarh"
+   ],
+   "categories": [
+    "Fort",
+    "Garden",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Wildlife"
    ]
   },
   {
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
    "kind": "State",
-   "count": 49,
+   "count": 51,
    "center": [
     21.3,
     81.8
@@ -181,10 +256,58 @@
    ]
   },
   {
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "slug": "dadra-nagar-haveli-daman-diu",
+   "kind": "UT",
+   "count": 11,
+   "center": [
+    20.45,
+    72.85
+   ],
+   "districts": [
+    "Dadra and Nagar Haveli",
+    "Daman",
+    "Diu"
+   ],
+   "categories": [
+    "Cave",
+    "Fort",
+    "Heritage Town",
+    "Monument",
+    "Nature",
+    "Palace",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Delhi",
+   "slug": "delhi",
+   "kind": "UT",
+   "count": 44,
+   "center": [
+    28.65,
+    77.05
+   ],
+   "districts": [
+    "Delhi",
+    "New Delhi",
+    "Old Delhi"
+   ],
+   "categories": [
+    "Fort",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Stepwell",
+    "Temple",
+    "Wildlife"
+   ]
+  },
+  {
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 14,
+   "count": 51,
    "center": [
     15.4,
     74.05
@@ -195,10 +318,13 @@
     "South Goa"
    ],
    "categories": [
+    "Cave",
     "Fort",
+    "Lake",
     "Monument",
     "Museum",
     "Nature",
+    "Temple",
     "Waterfall",
     "Wildlife"
    ]
@@ -207,24 +333,48 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 9,
+   "count": 51,
    "center": [
     22.3,
     71.4
    ],
    "districts": [
     "Ahmedabad",
+    "Amreli",
+    "Anand",
+    "Banaskantha",
+    "Bharuch",
+    "Bhavnagar",
+    "Botad",
+    "Dahod",
+    "Dang",
     "Devbhoomi Dwarka",
+    "Devbhumi Dwaraka",
     "Gandhinagar",
     "Gir Somnath",
+    "Jamnagar",
     "Junagadh",
     "Kachchh",
-    "Mehsana"
+    "Mahesana",
+    "Mahisagar",
+    "Mehsana",
+    "Panchmahal",
+    "Patan",
+    "Porbandar",
+    "Rajkot",
+    "Sabarkantha",
+    "Surat",
+    "Vadodara"
    ],
    "categories": [
+    "Cave",
     "Desert",
     "Fort",
+    "Lake",
     "Monument",
+    "Museum",
+    "Palace",
+    "Stepwell",
     "Temple",
     "Wildlife"
    ]
@@ -233,26 +383,35 @@
    "state": "Haryana",
    "slug": "haryana",
    "kind": "State",
-   "count": 9,
+   "count": 26,
    "center": [
     29.15,
     76.0
    ],
    "districts": [
     "Faridabad",
+    "Fatehabad",
     "Gurugram",
     "Hisar",
     "Jhajjar",
+    "Jind",
+    "Kaithal",
+    "Karnal",
     "Kurukshetra",
+    "Nuh",
     "Panchkula",
     "Panipat",
+    "Rewari",
+    "Rohtak",
     "Yamunanagar"
    ],
    "categories": [
     "Garden",
     "Heritage Town",
     "Hill Station",
+    "Lake",
     "Monument",
+    "Museum",
     "Palace",
     "Temple",
     "Wildlife"
@@ -262,7 +421,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 8,
+   "count": 52,
    "center": [
     31.65,
     77.35
@@ -272,10 +431,53 @@
     "Kangra",
     "Kinnaur",
     "Kullu",
-    "Shimla"
+    "Lahaul and Spiti",
+    "Mandi",
+    "Shimla",
+    "Sirmaur",
+    "Solan"
    ],
    "categories": [
     "Hill Station",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Temple",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Jammu and Kashmir",
+   "slug": "jammu-kashmir",
+   "kind": "UT",
+   "count": 38,
+   "center": [
+    34.1,
+    76.5
+   ],
+   "districts": [
+    "Anantnag",
+    "Bandipore",
+    "Baramulla",
+    "Ganderbal",
+    "Jammu district",
+    "Kishtwar",
+    "Kulgam",
+    "Pulwama",
+    "Reasi",
+    "Reasi district",
+    "Samba district",
+    "Srinagar",
+    "Udhampur district"
+   ],
+   "categories": [
+    "Fort",
+    "Garden",
+    "Hill Station",
+    "Lake",
+    "Monument",
+    "Museum",
+    "Temple",
     "Wildlife"
    ]
   },
@@ -283,19 +485,33 @@
    "state": "Jharkhand",
    "slug": "jharkhand",
    "kind": "State",
-   "count": 6,
+   "count": 36,
    "center": [
     23.35,
     85.3
    ],
    "districts": [
+    "Bokaro",
+    "Deoghar",
+    "Dhanbad",
+    "East Singhbhum",
     "Giridih",
+    "Hazaribagh",
+    "Khunti",
+    "Latehar",
     "Palamu",
+    "Ramgarh",
     "Ranchi",
-    "Seraikela Kharsawan"
+    "Seraikela Kharsawan",
+    "Simdega",
+    "West Singhbhum"
    ],
    "categories": [
+    "Fort",
     "Hill Station",
+    "Lake",
+    "Monument",
+    "Museum",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -305,24 +521,45 @@
    "state": "Karnataka",
    "slug": "karnataka",
    "kind": "State",
-   "count": 8,
+   "count": 52,
    "center": [
     15.3,
     76.5
    ],
    "districts": [
+    "Bagalkote",
+    "Belagavi",
     "Bengaluru",
+    "Bengaluru North",
+    "Bengaluru Urban",
+    "Bidar",
     "Chamarajanagar",
+    "Chikkamagaluru",
+    "Chitradurga",
+    "Coorg",
+    "Dakshina Kannada",
+    "Hassan",
+    "Haveri",
+    "Kalaburagi",
     "Kodagu",
+    "Kolar",
+    "Koppal",
     "Mandya",
     "Mysuru",
+    "Mysuru District",
+    "Raichur",
+    "Shimoga",
     "Shivamogga",
+    "Udupi",
     "Uttara Kannada",
     "Vijayanagara"
    ],
    "categories": [
+    "Fort",
     "Heritage Town",
     "Hill Station",
+    "Lake",
+    "Monument",
     "Palace",
     "Temple",
     "Waterfall",
@@ -333,7 +570,7 @@
    "state": "Kerala",
    "slug": "kerala",
    "kind": "State",
-   "count": 8,
+   "count": 52,
    "center": [
     10.55,
     76.2
@@ -342,14 +579,51 @@
     "Alappuzha",
     "Ernakulam",
     "Idukki",
+    "Kannur",
+    "Kasaragod",
+    "Kollam",
     "Kottayam",
+    "Kozhikode",
+    "Malappuram",
+    "Palakkad",
+    "Pathanamthitta",
     "Thiruvananthapuram",
+    "Thrissur",
     "Wayanad"
+   ],
+   "categories": [
+    "Fort",
+    "Heritage Town",
+    "Hill Station",
+    "Lake",
+    "Museum",
+    "Nature",
+    "Temple",
+    "Waterfall",
+    "Wildlife"
+   ]
+  },
+  {
+   "state": "Ladakh",
+   "slug": "ladakh",
+   "kind": "UT",
+   "count": 14,
+   "center": [
+    34.3,
+    77.6
+   ],
+   "districts": [
+    "Kargil district",
+    "Leh",
+    "Leh district"
    ],
    "categories": [
     "Heritage Town",
     "Hill Station",
+    "Lake",
+    "Monument",
     "Nature",
+    "Palace",
     "Temple",
     "Wildlife"
    ]
@@ -358,23 +632,29 @@
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
    "kind": "State",
-   "count": 76,
+   "count": 103,
    "center": [
     23.3,
     78.0
    ],
    "districts": [
+    "Agar Malwa",
     "Anuppur",
     "Ashoknagar",
+    "Betul",
+    "Bhind",
     "Bhopal",
     "Burhanpur",
     "Chhatarpur",
     "Chhindwara",
+    "Damoh",
     "Datia",
     "Dhar",
+    "Guna",
     "Gwalior",
     "Indore",
     "Jabalpur",
+    "Katni",
     "Khandwa",
     "Khargone",
     "Mandla",
@@ -385,10 +665,14 @@
     "Panna",
     "Raisen",
     "Rewa",
+    "Sagar",
     "Satna",
+    "Sehore",
     "Seoni",
+    "Shahdol",
     "Sheopur",
     "Shivpuri",
+    "Singrauli",
     "Ujjain",
     "Umaria",
     "Vidisha"
@@ -412,23 +696,41 @@
    "state": "Maharashtra",
    "slug": "maharashtra",
    "kind": "State",
-   "count": 8,
+   "count": 52,
    "center": [
     18.8,
     77.0
    ],
    "districts": [
+    "Ahilyanagar District",
+    "Akola District",
+    "Buldhana District",
     "Chandrapur",
     "Chhatrapati Sambhajinagar",
+    "Chhatrapati Sambhajinagar District",
+    "Dharashiv District",
+    "Dhule District",
+    "Kolhapur District",
+    "Latur District",
     "Mumbai",
+    "Mumbai City District",
+    "Nagpur",
+    "Nashik District",
+    "Palghar",
     "Pune",
-    "Satara"
+    "Pune District",
+    "Raigad",
+    "Ratnagiri",
+    "Satara",
+    "Solapur District",
+    "Thane"
    ],
    "categories": [
     "Cave",
     "Fort",
     "Hill Station",
     "Monument",
+    "Temple",
     "Wildlife"
    ]
   },
@@ -436,21 +738,30 @@
    "state": "Manipur",
    "slug": "manipur",
    "kind": "State",
-   "count": 6,
+   "count": 19,
    "center": [
     25.3,
     94.0
    ],
    "districts": [
     "Bishnupur",
+    "Bishnupur district",
+    "Imphal East",
     "Imphal West",
+    "Kakching district",
+    "Senapati",
     "Tamenglong",
+    "Tengnoupal",
+    "Thoubal district",
     "Ukhrul"
    ],
    "categories": [
     "Fort",
+    "Garden",
     "Hill Station",
     "Lake",
+    "Monument",
+    "Museum",
     "Temple",
     "Wildlife"
    ]
@@ -459,19 +770,27 @@
    "state": "Meghalaya",
    "slug": "meghalaya",
    "kind": "State",
-   "count": 6,
+   "count": 21,
    "center": [
     25.65,
     91.3
    ],
    "districts": [
     "East Khasi Hills",
+    "Eastern West Khasi Hills",
+    "Ri-Bhoi",
+    "South Garo Hills",
     "West Garo Hills",
-    "West Jaintia Hills"
+    "West Jaintia Hills",
+    "West Khasi Hills"
    ],
    "categories": [
+    "Cave",
+    "Garden",
     "Hill Station",
+    "Monument",
     "Nature",
+    "Temple",
     "Waterfall",
     "Wildlife"
    ]
@@ -480,7 +799,7 @@
    "state": "Mizoram",
    "slug": "mizoram",
    "kind": "State",
-   "count": 6,
+   "count": 14,
    "center": [
     22.9,
     92.8
@@ -488,11 +807,15 @@
    "districts": [
     "Aizawl",
     "Champhai",
+    "Champhai district",
     "Lawngtlai",
-    "Mamit"
+    "Mamit",
+    "Saitual",
+    "Serchhip"
    ],
    "categories": [
     "Hill Station",
+    "Monument",
     "Wildlife"
    ]
   },
@@ -500,20 +823,25 @@
    "state": "Nagaland",
    "slug": "nagaland",
    "kind": "State",
-   "count": 6,
+   "count": 15,
    "center": [
     26.4,
     94.6
    ],
    "districts": [
+    "Chümoukedima",
     "Dimapur",
     "Kohima",
+    "Meluri district",
+    "Mokokchung",
     "Phek"
    ],
    "categories": [
     "Heritage Town",
     "Hill Station",
+    "Lake",
     "Monument",
+    "Museum",
     "Nature",
     "Wildlife"
    ]
@@ -522,42 +850,98 @@
    "state": "Odisha",
    "slug": "odisha",
    "kind": "State",
-   "count": 8,
+   "count": 50,
    "center": [
     20.15,
     84.45
    ],
    "districts": [
+    "Angul",
+    "Balangir",
+    "Baleshwar",
+    "Bargarh",
+    "Boudh",
+    "Cuttack",
+    "Dhenkanal",
+    "Gajapati",
+    "Ganjam",
+    "Jajpur",
+    "Kalahandi",
     "Kendrapara",
+    "Kendujhar",
     "Khordha",
     "Mayurbhanj",
-    "Puri"
+    "Nayagarh",
+    "Puri",
+    "Rayagada",
+    "Sambalpur",
+    "Subarnapur",
+    "Sundargarh"
    ],
    "categories": [
     "Cave",
+    "Fort",
     "Heritage Town",
     "Lake",
+    "Monument",
+    "Museum",
     "Temple",
+    "Waterfall",
     "Wildlife"
+   ]
+  },
+  {
+   "state": "Puducherry",
+   "slug": "puducherry",
+   "kind": "UT",
+   "count": 12,
+   "center": [
+    11.55,
+    77.75
+   ],
+   "districts": [
+    "Karaikal District",
+    "Puducherry"
+   ],
+   "categories": [
+    "Heritage Town",
+    "Lake",
+    "Museum",
+    "Nature",
+    "Temple"
    ]
   },
   {
    "state": "Punjab",
    "slug": "punjab",
    "kind": "State",
-   "count": 5,
+   "count": 40,
    "center": [
     31.05,
     75.35
    ],
    "districts": [
     "Amritsar",
+    "Bathinda",
+    "Fatehgarh Sahib",
+    "Firozpur",
+    "Gujranwala Division",
+    "Gujrat Division",
+    "Gurdaspur",
+    "Hoshiarpur",
+    "Jalandhar",
+    "Lahore District",
     "Patiala",
+    "Rupnagar",
+    "Sahibzada Ajit Singh Nagar",
     "Tarn Taran"
    ],
    "categories": [
     "Fort",
+    "Garden",
+    "Lake",
     "Monument",
+    "Museum",
     "Temple",
     "Wildlife"
    ]
@@ -566,7 +950,7 @@
    "state": "Rajasthan",
    "slug": "rajasthan",
    "kind": "State",
-   "count": 100,
+   "count": 119,
    "center": [
     26.6,
     73.8
@@ -574,14 +958,17 @@
    "districts": [
     "Ajmer",
     "Alwar",
+    "Balotra",
     "Barmer",
     "Bharatpur",
+    "Bhilwara",
     "Bikaner",
     "Bundi",
     "Chittorgarh",
     "Churu",
     "Dausa",
     "Deeg",
+    "Didwana-Kuchaman",
     "Dungarpur",
     "Jaipur",
     "Jaisalmer",
@@ -598,6 +985,7 @@
     "Sawai Madhopur",
     "Sikar",
     "Sirohi",
+    "Tonk",
     "Udaipur"
    ],
    "categories": [
@@ -622,20 +1010,25 @@
    "state": "Sikkim",
    "slug": "sikkim",
    "kind": "State",
-   "count": 7,
+   "count": 19,
    "center": [
     27.6,
     88.5
    ],
    "districts": [
     "Gangtok",
-    "Mangan"
+    "Gyalshing",
+    "Mangan",
+    "Pakyong"
    ],
    "categories": [
+    "Garden",
     "Heritage Town",
     "Hill Station",
     "Lake",
+    "Monument",
     "Temple",
+    "Waterfall",
     "Wildlife"
    ]
   },
@@ -643,24 +1036,39 @@
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
    "kind": "State",
-   "count": 8,
+   "count": 30,
    "center": [
     10.75,
     78.15
    ],
    "districts": [
+    "Chengalpattu",
     "Chennai",
+    "Coimbatore",
+    "Dharmapuri",
     "Dindigul",
+    "Erode",
+    "Kanniyakumari",
     "Madurai",
+    "Namakkal",
     "Nilgiris",
     "Ramanathapuram",
-    "Thanjavur"
+    "Salem",
+    "Tenkasi",
+    "Thanjavur",
+    "Theni",
+    "Thoothukudi",
+    "Tirunelveli",
+    "Tirupattur",
+    "Tiruppur"
    ],
    "categories": [
     "Fort",
     "Hill Station",
+    "Monument",
     "Nature",
     "Temple",
+    "Waterfall",
     "Wildlife"
    ]
   },
@@ -668,25 +1076,44 @@
    "state": "Telangana",
    "slug": "telangana",
    "kind": "State",
-   "count": 8,
+   "count": 50,
    "center": [
     17.85,
     79.25
    ],
    "districts": [
     "Adilabad",
+    "Bhadradri Kothagudem",
+    "Hanumakonda",
     "Hyderabad",
+    "Jogulamba Gadwal",
+    "Khammam",
+    "Kumuram Bheem Asifabad",
+    "Mancherial",
+    "Medak",
+    "Mulugu",
+    "Nagarkurnool",
+    "Nalgonda",
+    "Nirmal",
+    "Nizamabad",
     "Rangareddy",
+    "Sangareddy",
+    "Siddipet",
+    "Suryapet",
+    "Vikarabad",
+    "Wanaparthy",
     "Warangal",
     "Yadadri Bhuvanagiri"
    ],
    "categories": [
     "Fort",
+    "Lake",
     "Monument",
     "Museum",
     "Nature",
     "Palace",
     "Temple",
+    "Waterfall",
     "Wildlife"
    ]
   },
@@ -694,22 +1121,27 @@
    "state": "Tripura",
    "slug": "tripura",
    "kind": "State",
-   "count": 6,
+   "count": 15,
    "center": [
     23.75,
     91.7
    ],
    "districts": [
     "Gomati",
+    "North Tripura",
     "Sepahijala",
+    "Sipahijala",
+    "South Tripura",
     "Unakoti",
     "West Tripura"
    ],
    "categories": [
+    "Fort",
     "Heritage Town",
     "Lake",
     "Monument",
     "Palace",
+    "Temple",
     "Wildlife"
    ]
   },
@@ -717,22 +1149,44 @@
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
    "kind": "State",
-   "count": 8,
+   "count": 43,
    "center": [
     26.85,
     80.95
    ],
    "districts": [
     "Agra",
+    "Aligarh",
+    "Ayodhya",
+    "Baghpat",
+    "Etah",
+    "Gorakhpur",
+    "Hathras",
+    "Jaunpur",
+    "Jhansi",
+    "Kanpur Dehat",
     "Lakhimpur Kheri",
+    "Lalitpur",
     "Lucknow",
     "Mathura",
+    "Meerut",
+    "Mirzapur",
+    "Pratapgarh",
+    "Prayagraj",
+    "Rampur",
+    "Saharanpur",
+    "Sant Ravidas Nagar",
+    "Sonbhadra",
     "Varanasi"
    ],
    "categories": [
     "Fort",
+    "Garden",
     "Heritage Town",
+    "Lake",
     "Monument",
+    "Museum",
+    "Palace",
     "Temple",
     "Wildlife"
    ]
@@ -741,23 +1195,31 @@
    "state": "Uttarakhand",
    "slug": "uttarakhand",
    "kind": "State",
-   "count": 8,
+   "count": 50,
    "center": [
     30.1,
     79.25
    ],
    "districts": [
+    "Almora",
+    "Bageshwar",
     "Chamoli",
+    "Champawat",
     "Dehradun",
     "Haridwar",
     "Nainital",
-    "Rudraprayag"
+    "Pauri Garhwal",
+    "Rudraprayag",
+    "Tehri Garhwal",
+    "Uttarkashi"
    ],
    "categories": [
     "Hill Station",
     "Lake",
+    "Monument",
     "Nature",
     "Temple",
+    "Waterfall",
     "Wildlife"
    ]
   },
@@ -765,170 +1227,47 @@
    "state": "West Bengal",
    "slug": "west-bengal",
    "kind": "State",
-   "count": 8,
+   "count": 50,
    "center": [
     24.35,
     87.85
    ],
    "districts": [
+    "Alipurduar",
     "Bankura",
+    "Birbhum",
+    "Cooch Behar",
     "Darjeeling",
+    "Hooghly",
     "Howrah",
     "Jalpaiguri",
+    "Jalpaiguri District",
+    "Jhargram",
+    "Kalimpong",
     "Kolkata",
+    "Murshidabad",
+    "Nadia",
+    "North 24 Parganas",
+    "Paschim Bardhaman",
+    "Paschim Medinipur",
+    "Purba Bardhaman",
     "Purba Medinipur",
-    "South 24 Parganas"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Hill Station",
-    "Monument",
-    "Nature",
-    "Temple",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Andaman and Nicobar Islands",
-   "slug": "andaman-nicobar",
-   "kind": "UT",
-   "count": 5,
-   "center": [
-    11.35,
-    92.75
-   ],
-   "districts": [
-    "Port Blair"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Monument",
-    "Nature",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Chandigarh",
-   "slug": "chandigarh",
-   "kind": "UT",
-   "count": 4,
-   "center": [
-    30.73,
-    76.76
-   ],
-   "districts": [
-    "Chandigarh"
-   ],
-   "categories": [
-    "Garden",
-    "Lake",
-    "Monument",
-    "Museum"
-   ]
-  },
-  {
-   "state": "Dadra and Nagar Haveli and Daman and Diu",
-   "slug": "dadra-nagar-haveli-daman-diu",
-   "kind": "UT",
-   "count": 4,
-   "center": [
-    20.45,
-    72.85
-   ],
-   "districts": [
-    "Dadra and Nagar Haveli",
-    "Diu"
-   ],
-   "categories": [
-    "Cave",
-    "Fort",
-    "Heritage Town",
-    "Nature"
-   ]
-  },
-  {
-   "state": "Delhi",
-   "slug": "delhi",
-   "kind": "UT",
-   "count": 8,
-   "center": [
-    28.65,
-    77.05
-   ],
-   "districts": [
-    "Delhi",
-    "New Delhi"
+    "Purulia",
+    "South 24 Parganas",
+    "Uttar Dinajpur"
    ],
    "categories": [
     "Fort",
+    "Heritage Town",
+    "Hill Station",
+    "Lake",
     "Monument",
     "Museum",
-    "Temple"
-   ]
-  },
-  {
-   "state": "Jammu and Kashmir",
-   "slug": "jammu-kashmir",
-   "kind": "UT",
-   "count": 8,
-   "center": [
-    34.1,
-    76.5
-   ],
-   "districts": [
-    "Anantnag",
-    "Baramulla",
-    "Kishtwar",
-    "Reasi",
-    "Srinagar"
-   ],
-   "categories": [
-    "Hill Station",
-    "Lake",
+    "Nature",
     "Temple",
     "Wildlife"
-   ]
-  },
-  {
-   "state": "Ladakh",
-   "slug": "ladakh",
-   "kind": "UT",
-   "count": 6,
-   "center": [
-    34.3,
-    77.6
-   ],
-   "districts": [
-    "Leh"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Hill Station",
-    "Lake",
-    "Nature",
-    "Palace",
-    "Wildlife"
-   ]
-  },
-  {
-   "state": "Puducherry",
-   "slug": "puducherry",
-   "kind": "UT",
-   "count": 5,
-   "center": [
-    11.55,
-    77.75
-   ],
-   "districts": [
-    "Puducherry"
-   ],
-   "categories": [
-    "Heritage Town",
-    "Museum",
-    "Nature",
-    "Temple"
    ]
   }
  ],
- "total": 487
+ "total": 1368
 }
