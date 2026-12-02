@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T02:27:54",
+ "at": "2026-12-02T07:45:01",
  "sources": [
   "category",
   "geo",
@@ -1331,7 +1331,7 @@
    ]
   },
   "chhattisgarh": {
-   "candidates": 368,
+   "candidates": 374,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -3473,10 +3473,25 @@
   "karnataka": {
    "candidates": 992,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 56,
-   "added": [],
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 57,
+   "added": [
+    {
+     "name": "Virupaksha temple",
+     "district": "Bagalkote",
+     "category": "Temple",
+     "wikidata": "Q97440564",
+     "lat": 15.94915,
+     "lon": 75.81613,
+     "sources": [
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "karnataka-badami-cave-temples",
@@ -3513,22 +3528,20 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Mahabaleshwar_Temple,_Gokarna",
      "wikidata": "Q1846503",
      "source": "Wikidata"
-    },
-    {
-     "parent": "karnataka-hampi",
-     "parentName": "Hampi",
-     "name": "Virupaksha Temple",
-     "lat": 15.33516,
-     "lon": 76.45873,
-     "category": "Temple",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi",
-     "wikidata": "Q2502406",
-     "source": "Wikidata"
     }
    ],
-   "review": 5,
+   "review": 4,
    "rejected": [
+    {
+     "title": "Bhagyalakshmi temple",
+     "reason": "outside state (Telangana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhutanatha group of temples, Badami",
+     "reason": "merged into Badami cave temples",
+     "category": "Wikidata"
+    },
     {
      "title": "Birla Mandir, Hyderabad",
      "reason": "outside state (Telangana)",
@@ -3563,6 +3576,11 @@
      "title": "Chowmahalla Palace",
      "reason": "outside state (Telangana)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Chunchanakatte Falls",
+     "reason": "duplicate",
+     "category": "Waterfalls of Karnataka"
     },
     {
      "title": "Devanahalli Fort",
@@ -3805,11 +3823,6 @@
      "category": "Hindu temples in Karnataka"
     },
     {
-     "title": "Virupaksha Temple",
-     "reason": "merged into Hampi",
-     "category": "Wikidata"
-    },
-    {
      "title": "Vithoba Temple",
      "reason": "outside state (Maharashtra)",
      "category": "Wikidata"
@@ -3818,84 +3831,48 @@
      "title": "Yadgir Fort",
      "reason": "duplicate",
      "category": "Forts in Karnataka"
-    },
-    {
-     "title": "Yamai Temple",
-     "reason": "outside state (Maharashtra)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
     }
    ]
   },
   "kerala": {
-   "candidates": 972,
+   "candidates": 979,
    "considered": 80,
-   "accepted": 12,
+   "accepted": 10,
    "picked": 6,
-   "seedTotal": 76,
+   "seedTotal": 82,
    "added": [
     {
-     "name": "Chinakkathoor Temple",
-     "district": "Palakkad",
+     "name": "Dakshina Mookambika Temple, North Paravur",
+     "district": "Ernakulam",
      "category": "Temple",
-     "wikidata": "Q5100087",
-     "lat": 10.77062,
-     "lon": 76.41859,
+     "wikidata": "Q5210086",
+     "lat": 10.14662,
+     "lon": 76.232,
      "sources": [
+      "geosearch",
       "wikidata",
       "wikipedia"
      ]
     },
     {
-     "name": "Chirakkadavu Sree Mahadeva Temple",
+     "name": "Elamgulam Sree Dharma Sastha Temple",
      "district": "Kottayam",
      "category": "Temple",
-     "wikidata": "Q5101815",
-     "lat": 9.51667,
-     "lon": 76.78333,
+     "wikidata": "Q5353368",
+     "lat": 9.59424,
+     "lon": 76.73014,
      "sources": [
-      "geosearch",
       "wikidata",
       "wikipedia"
      ]
     },
     {
-     "name": "Choorakkottukavu Bhagavathy Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "wikidata": "Q13426231",
-     "lat": 10.55957,
-     "lon": 76.17738,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chowalloor Siva Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "wikidata": "Q13112094",
-     "lat": 10.60577,
-     "lon": 76.07282,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chowara Chidambaraswamy Temple",
+     "name": "Ernakulam Shiva Temple",
      "district": "Ernakulam",
      "category": "Temple",
-     "wikidata": "Q13112093",
-     "lat": 10.12605,
-     "lon": 76.3865,
+     "wikidata": "Q5392594",
+     "lat": 9.96853,
+     "lon": 76.28244,
      "sources": [
       "geosearch",
       "wikidata",
@@ -3903,13 +3880,40 @@
      ]
     },
     {
-     "name": "Cochin Thirumala Devaswom",
-     "district": "Ernakulam",
+     "name": "Erumely Sree Dharmasastha Temple",
+     "district": "Kottayam",
      "category": "Temple",
-     "wikidata": "Q24944046",
-     "lat": 9.95625,
-     "lon": 76.25015,
+     "wikidata": "Q24265929",
+     "lat": 9.47109,
+     "lon": 76.76504,
      "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ettumanoor Mahadevar Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q5405064",
+     "lat": 9.67361,
+     "lon": 76.56,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Evoor Major Sri krishnaswamy temple",
+     "district": "Alappuzha",
+     "category": "Temple",
+     "wikidata": "Q15217094",
+     "lat": 9.2305,
+     "lon": 76.4818,
+     "sources": [
+      "geosearch",
       "wikidata",
       "wikipedia"
      ]
@@ -3931,26 +3935,6 @@
    ],
    "review": 4,
    "rejected": [
-    {
-     "title": "Chottanikkara Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Guruvayur Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kasi Viswanathar temple, Tenkasi",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kaviyoor Mahadeva Temple, Kerala",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
     {
      "title": "Kodungallur Bhagavathy Temple",
      "reason": "duplicate",
@@ -4112,11 +4096,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Anjumoorthy Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Annamanada Mahadeva Temple",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -4222,6 +4201,11 @@
      "category": "Wikidata"
     },
     {
+     "title": "Chirakkadavu Sree Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
      "title": "Chirakkal Mahadeva Temple",
      "reason": "merged into Vadakkunnathan Temple, Thrissur",
      "category": "Wikidata"
@@ -4230,11 +4214,31 @@
      "title": "Chittoorkavu Devi Temple",
      "reason": "no reusable photo",
      "category": "Wikidata"
+    },
+    {
+     "title": "Choorakkottukavu Bhagavathy Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowalloor Siva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowara Chidambaraswamy Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cochin Thirumala Devaswom",
+     "reason": "duplicate",
+     "category": "Wikidata"
     }
    ]
   },
   "madhya-pradesh": {
-   "candidates": 937,
+   "candidates": 938,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -4314,18 +4318,6 @@
      "source": "Monuments and memorials in Madhya Pradesh"
     },
     {
-     "parent": "madhya-pradesh-lal-bagh-palace",
-     "parentName": "Lal Bagh Palace",
-     "name": "Lalbagh Palace",
-     "lat": 22.7001,
-     "lon": 75.8471,
-     "category": "Palace",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lalbagh_Palace",
-     "wikidata": "Q95985705",
-     "source": "Palaces in Madhya Pradesh"
-    },
-    {
      "parent": "madhya-pradesh-kandariya-mahadeva-temple",
      "parentName": "Kandariya Mahadeva Temple",
      "name": "Vamana Temple, Khajuraho",
@@ -4400,11 +4392,6 @@
    ],
    "review": 10,
    "rejected": [
-    {
-     "title": "Mohankheda",
-     "reason": "duplicate",
-     "category": "Jain temples in Madhya Pradesh"
-    },
     {
      "title": "Narwar Fort",
      "reason": "duplicate",
@@ -4699,6 +4686,11 @@
      "title": "Lakshmi Narayan Temple",
      "reason": "duplicate",
      "category": "Wikidata"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "outside state (Rajasthan)",
+     "category": "Wikidata"
     }
    ]
   },
@@ -4749,6 +4741,16 @@
    ],
    "review": 6,
    "rejected": [
+    {
+     "title": "Vithoba Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Yamai Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
     {
      "title": "Ajanta Caves",
      "reason": "duplicate",
@@ -4885,6 +4887,11 @@
      "category": "Hindu temples in Maharashtra"
     },
     {
+     "title": "Chauler Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Maharashtra"
+    },
+    {
      "title": "Dagadusheth Halwai Ganapati Temple",
      "reason": "merged into Shaniwar Wada",
      "category": "Wikidata"
@@ -4975,11 +4982,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Harihar Fort",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Harishchandragad",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -5038,16 +5040,6 @@
      "title": "Karnala Fort",
      "reason": "duplicate",
      "category": "Wikidata"
-    },
-    {
-     "title": "Kavnai fort",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Khandoba Temple, Beed",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
     }
    ]
   },
@@ -7302,7 +7294,7 @@
    ]
   },
   "rajasthan": {
-   "candidates": 915,
+   "candidates": 914,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -8036,7 +8028,7 @@
    ]
   },
   "tamil-nadu": {
-   "candidates": 1167,
+   "candidates": 1170,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -8045,11 +8037,6 @@
    "merged": [],
    "review": 8,
    "rejected": [
-    {
-     "title": "Vadakkunnathan Temple, Thrissur",
-     "reason": "outside state (Kerala)",
-     "category": "Wikidata"
-    },
     {
      "title": "Vaikom Temple",
      "reason": "outside state (Kerala)",
@@ -8342,6 +8329,11 @@
     },
     {
      "title": "Kadakkad Sree Bhadrakali Temple",
+     "reason": "outside state (Kerala)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kadakkal Devi Temple",
      "reason": "outside state (Kerala)",
      "category": "Wikidata"
     }
@@ -9142,7 +9134,7 @@
    ]
   },
   "uttar-pradesh": {
-   "candidates": 895,
+   "candidates": 888,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -9172,9 +9164,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Varanasi",
      "wikidata": "Q12452455",
      "source": "Wikidata"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jahangiri Mahal",
+     "lat": 27.17789,
+     "lon": 78.023,
+     "category": "Palace",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangiri_Mahal",
+     "wikidata": "Q3612475",
+     "source": "Wikidata",
+     "addedAt": "2026-12-02"
     }
    ],
-   "review": 9,
+   "review": 10,
    "rejected": [
     {
      "title": "Sikri Mata Temple",
@@ -9185,11 +9190,6 @@
      "title": "Sita Samahit Sthal",
      "reason": "duplicate",
      "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Swaraj Bhavan",
-     "reason": "duplicate",
-     "category": "Museums in Uttar Pradesh"
     },
     {
      "title": "Swarved Mahamandir",
@@ -9288,11 +9288,6 @@
     },
     {
      "title": "Binsar Devta",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Binsar Wildlife Sanctuary",
      "reason": "outside state (Uttarakhand)",
      "category": "Wikidata"
     },
@@ -9427,11 +9422,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Ghalib ki Haveli",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
      "title": "Ghantai temple",
      "reason": "outside state (Madhya Pradesh)",
      "category": "Wikidata"
@@ -9475,11 +9465,375 @@
      "title": "Hindu temples in Varanasi",
      "reason": "merged into Durga Mandir, Varanasi",
      "category": "Wikidata"
+    },
+    {
+     "title": "ISKCON Temple, Vrindavan",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple",
+     "reason": "outside state (Delhi)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jahangiri Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand": {
+   "candidates": 262,
+   "considered": 80,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Hindu temples in Uttarakhand"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Tourist attractions in Uttarakhand"
+    },
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata"
+    }
+   ],
+   "review": 14,
+   "rejected": [
+    {
+     "title": "Rajaji National Park",
+     "reason": "duplicate",
+     "category": "National parks in Uttarakhand"
+    },
+    {
+     "title": "Robber's Cave, India",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Uttarakhand"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Sattal",
+     "reason": "duplicate",
+     "category": "Lakes of Uttarakhand"
+    },
+    {
+     "title": "Surkanda Devi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Uttarakhand"
+    },
+    {
+     "title": "Triyuginarayan Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Umra Narayan",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate",
+     "category": "National parks in Uttarakhand"
+    },
+    {
+     "title": "Vasudhara Falls",
+     "reason": "duplicate",
+     "category": "Waterfalls of Uttarakhand"
+    },
+    {
+     "title": "Yamunotri Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Badhangarhi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Bagnath Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baijnath Temple Complex",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Binsar Devta",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandrabadani Devi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Daksheswara Mahadev Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deoria Tal",
+     "reason": "duplicate",
+     "category": "Lakes of Uttarakhand"
+    },
+    {
+     "title": "Dudhwa National Park",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Mandir",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gujrugarhi",
+     "reason": "no reusable photo",
+     "category": "Forts in Uttarakhand"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "merged into Nainital",
+     "category": "Tourist attractions in Uttarakhand"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jyotir Math",
+     "reason": "duplicate",
+     "category": "Hindu temples in Uttarakhand"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "outside state (Haryana)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kedarnath Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kedarnath Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Wildlife sanctuaries in Uttarakhand"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lakhamandal temple, ruins and images",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madhyamaheshwar",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nanda Devi and Valley of Flowers National Parks",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naukuchiatal",
+     "reason": "duplicate",
+     "category": "Lakes of Uttarakhand"
+    },
+    {
+     "title": "Neelkanth Mahadev Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudranath",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tapkeshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tiger Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Uttarakhand"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhullatal",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Govind Pashu Vihar National Park",
+     "reason": "no reusable photo",
+     "category": "National parks in Uttarakhand"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kamanda Mahadev",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad Lake",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "outside state (Sudurpashchim Province)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "outside state (Xizang)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nandhaur Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Wildlife sanctuaries in Uttarakhand"
+    },
+    {
+     "title": "Panna Tal",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
     }
    ]
   }
  },
- "written": 6,
- "merged": 105,
+ "written": 7,
+ "merged": 107,
  "review": 679
 }
