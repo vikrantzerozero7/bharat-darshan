@@ -166,13 +166,21 @@ jobs:
           echo "python scripts/refresh.py $ARGS"
           echo "checkpoint=$BD_CHECKPOINT"
           python scripts/refresh.py $ARGS
-          python scripts/record_run.py state
 
       - name: Repair mojibake (safety net)
         if: ${{ always() }}
         env:
           PYTHONIOENCODING: utf-8
         run: python scripts/fix_seed_encoding.py --write
+
+      - name: Record run schedule
+        if: ${ always() }
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          if [ "${ job.status }" = "success" ] || [ "${ job.status }" = "failure" ]; then
+            python scripts/record_run.py state || true
+          fi
 
       - name: Persist discovery state to public repo
         if: ${{ always() }}
