@@ -173,11 +173,11 @@ jobs:
         run: python scripts/fix_seed_encoding.py --write
 
       - name: Record run schedule
-        if: ${ always() }
+        if: ${{ always() }}
         env:
           PYTHONIOENCODING: utf-8
         run: |
-          if [ "${ job.status }" = "success" ] || [ "${ job.status }" = "failure" ]; then
+          python scripts/record_run.py state || true
             python scripts/record_run.py state || true
           fi
 
