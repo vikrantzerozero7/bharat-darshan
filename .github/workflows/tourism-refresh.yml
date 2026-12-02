@@ -1,6 +1,5 @@
 name: Tourism data refresh
 
-
 on:
   schedule:
     - cron: "30 2 * * 0"
