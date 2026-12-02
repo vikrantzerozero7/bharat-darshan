@@ -40,6 +40,7 @@ jobs:
 
       - name: Assemble workspace (public state + private code)
         run: |
+          rm -rf scripts
           cp -a _code/scripts ./scripts
           mkdir -p scripts/seed scripts/cache
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
@@ -65,6 +66,7 @@ jobs:
           done
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
           git add -A -- state tourism/data 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "repair: kuch nahi badla"

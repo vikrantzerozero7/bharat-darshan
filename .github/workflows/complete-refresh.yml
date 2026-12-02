@@ -43,6 +43,7 @@ jobs:
 
       - name: Assemble workspace (public state + private code)
         run: |
+          rm -rf scripts
           cp -a _code/scripts ./scripts
           mkdir -p scripts/seed scripts/cache
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
@@ -88,10 +89,7 @@ jobs:
               [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
             done
           fi
-          git rm -r --cached --quiet scripts/seed scripts/cache 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
-            git rm --cached --quiet "scripts/$f" 2>/dev/null || true
-          done
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A -- tourism state 2>/dev/null || true
