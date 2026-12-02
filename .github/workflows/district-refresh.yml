@@ -145,7 +145,7 @@ jobs:
         if: ${{ always() }}
         run: |
           mkdir -p state/seed state/cache state/district-seed
-          [ -f scripts/district-cursor.json ] && cp scripts/district-cursor.json state/district-cursor.json 2>/dev/null || true
+          if [ -f scripts/district-cursor.json ]; then cp scripts/district-cursor.json state/district-cursor.json; fi
           cp -a scripts/seed/. state/seed/ 2>/dev/null || true
           cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
