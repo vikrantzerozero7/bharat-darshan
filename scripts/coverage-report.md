@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T07:38:06
+Generated: 2026-12-02T12:47:09
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -16,8 +16,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Haryana | 26 | 26 | 15/23 | 9 | 17 | 14/56 |
 | Himachal Pradesh | 52 | 52 | 9/10 | 6 | 15 | 15/48 |
 | Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
-| Karnataka | 52 | 51 | 26/29 | 9 | 47 | 29/150 |
-| Kerala | 76 | 76 | 14/14 | 9 | 12 | 16/60 |
+| Karnataka | 57 | 56 | 27/29 | 9 | 47 | 30/150 |
+| Kerala | 82 | 82 | 14/14 | 9 | 12 | 16/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
 | Maharashtra | 67 | 66 | 25/35 | 6 | 49 | 39/221 |
 | Manipur | 19 | 19 | 10/16 | 8 | 34 | 5/35 |
@@ -268,7 +268,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Karnataka
 
-**Districts with zero published places:** Bagalkot, Ballari, Bengaluru South, Chikkaballapura, Chikmagalur, Davanagere, Dharwad, Gadag, Mangaluru, Mysore, Tumakuru, Yadgir
+**Districts with zero published places:** Bagalkot, Ballari, Bengaluru South, Chikkaballapura, Chikmagalur, Davanagere, Dharwad, Gadag, Mangaluru, Mysore, Tumakuru
 
 **Categories missing entirely:** Museum, Cave, Stepwell, Garden, Dargah, Desert, Nature
 

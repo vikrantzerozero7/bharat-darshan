@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:38:06",
+ "generatedAt": "2026-12-02T12:47:09",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -4368,12 +4368,12 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 52,
-   "photos": 51,
-   "districtsCovered": 26,
+   "places": 57,
+   "photos": 56,
+   "districtsCovered": 27,
    "districtsReference": 29,
    "districts": {
-    "Bagalkote": 6,
+    "Bagalkote": 7,
     "Bengaluru Urban": 5,
     "Mysuru District": 5,
     "Hassan": 3,
@@ -4385,7 +4385,10 @@
     "Chikkamagaluru": 2,
     "Coorg": 2,
     "Dakshina Kannada": 2,
+    "Mandya": 2,
     "Raichur": 2,
+    "Shimoga": 2,
+    "Udupi": 2,
     "Bengaluru": 1,
     "Bengaluru North": 1,
     "Chitradurga": 1,
@@ -4394,11 +4397,9 @@
     "Kodagu": 1,
     "Kolar": 1,
     "Koppal": 1,
-    "Mandya": 1,
     "Mysuru": 1,
-    "Shimoga": 1,
     "Shivamogga": 1,
-    "Udupi": 1
+    "Yadgir": 1
    },
    "missingDistricts": [
     "Bagalkot",
@@ -4411,8 +4412,7 @@
     "Gadag",
     "Mangaluru",
     "Mysore",
-    "Tumakuru",
-    "Yadgir"
+    "Tumakuru"
    ],
    "extraDistricts": [
     "Bagalkote",
@@ -4426,8 +4426,8 @@
     "Uttara Kannada"
    ],
    "categories": {
-    "Temple": 28,
-    "Fort": 9,
+    "Temple": 32,
+    "Fort": 10,
     "Lake": 4,
     "Waterfall": 4,
     "Palace": 3,
@@ -4447,11 +4447,12 @@
    ],
    "matrix": {
     "Temple": {
-     "Bagalkote": 5,
+     "Bagalkote": 6,
      "Bengaluru Urban": 3,
      "Hassan": 3,
      "Mysuru District": 3,
      "Dakshina Kannada": 2,
+     "Udupi": 2,
      "Uttara Kannada": 2,
      "Vijayanagara": 2,
      "Bidar": 1,
@@ -4461,7 +4462,8 @@
      "Kalaburagi": 1,
      "Kolar": 1,
      "Koppal": 1,
-     "Udupi": 1
+     "Mandya": 1,
+     "Shimoga": 1
     },
     "Fort": {
      "Belagavi": 2,
@@ -4471,7 +4473,8 @@
      "Chitradurga": 1,
      "Raichur": 1,
      "Shimoga": 1,
-     "Uttara Kannada": 1
+     "Uttara Kannada": 1,
+     "Yadgir": 1
     },
     "Lake": {
      "Bengaluru Urban": 2,
@@ -4505,8 +4508,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 150,
-    "cellsWithPlaces": 29,
-    "cellsWithCandidates": 34
+    "cellsWithPlaces": 30,
+    "cellsWithCandidates": 35
    },
    "reviewQueue": 47,
    "famousGaps": [
@@ -5004,18 +5007,18 @@
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 76,
-   "photos": 76,
+   "places": 82,
+   "photos": 82,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
     "Thrissur": 14,
-    "Ernakulam": 8,
+    "Ernakulam": 10,
+    "Kottayam": 9,
+    "Alappuzha": 8,
     "Pathanamthitta": 8,
     "Thiruvananthapuram": 8,
-    "Alappuzha": 7,
     "Kollam": 7,
-    "Kottayam": 6,
     "Malappuram": 6,
     "Idukki": 4,
     "Palakkad": 3,
@@ -5027,7 +5030,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 62,
+    "Temple": 68,
     "Nature": 3,
     "Hill Station": 3,
     "Wildlife": 2,
@@ -5049,12 +5052,12 @@
    "matrix": {
     "Temple": {
      "Thrissur": 14,
-     "Ernakulam": 7,
+     "Ernakulam": 9,
+     "Kottayam": 8,
+     "Alappuzha": 7,
      "Pathanamthitta": 7,
-     "Alappuzha": 6,
      "Kollam": 6,
      "Thiruvananthapuram": 6,
-     "Kottayam": 5,
      "Malappuram": 5,
      "Palakkad": 3,
      "Kasaragod": 2,
@@ -14428,10 +14431,10 @@
   }
  },
  "totals": {
-  "places": 1407,
-  "photos": 1388,
+  "places": 1418,
+  "photos": 1399,
   "reviewQueue": 679,
-  "districtsCovered": 493,
+  "districtsCovered": 494,
   "districtsReference": 768
  }
 }
