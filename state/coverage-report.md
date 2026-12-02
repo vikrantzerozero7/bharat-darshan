@@ -1,12 +1,12 @@
 # Coverage report
 
-Generated: 2026-12-02T21:07:03
+Generated: 2026-12-02T21:14:06
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 86 | 86 | 23/28 | 11 | 88 | 36/238 |
+| Andhra Pradesh | 92 | 92 | 23/28 | 11 | 91 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
 | Assam | 46 | 46 | 17/35 | 7 | 26 | 18/153 |
 | Bihar | 39 | 39 | 19/34 | 10 | 23 | 22/84 |
@@ -52,18 +52,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Kodandarama Temple, Gollala Mamidada | East Godavari | Monument | category, geosearch, wikidata, wikipedia |
 | Ameen Peer Dargah | Kadapa | Monument | category, geosearch, wikipedia |
 | Bhagwan Mahavir Government Museum | Kadapa | Monument | category, geosearch, wikipedia |
 | Dharmaraya Swamy Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Gupteswar Cave | — | Temple | hiwiki, wikidata, wikipedia |
-| Kondaveedu Fort | Palnadu | Fort | category, wikidata, wikipedia |
 | Kotasattemma Temple, Nidadavolu | East Godavari | Temple | category, geosearch, wikipedia |
 | Nookambika Temple | Anakapalli | Temple | category, geosearch, wikipedia |
 | Padmavati Temple | Tirupati | Monument | category, geosearch, wikipedia |
 | Ravishwarar Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Sri Moolastaneswara Swamy Temple, Mulapeta | Nellore | Temple | category, geosearch, wikipedia |
+| Sri Sampath Vinayagar Temple | Visakhapatnam | Temple | category, geosearch, wikipedia |
 | Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur | — | Temple | wikidata, wikipedia |
+| Hope Island | Kakinada | Hill Station | geosearch, wikipedia |
 
 ## Arunachal Pradesh
 
@@ -77,7 +77,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Ganga Lake | Papum Pare | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
 | Kane Wildlife Sanctuary | Lower Siang | Wildlife | category, geosearch, wikidata, wikipedia |
-| Mehao Wildlife Sanctuary | Lower Dibang Valley | Wildlife | category, geosearch, wikidata, wikipedia |
 | Talle Valley Wildlife Sanctuary | Lower Subansiri | Wildlife | category, geosearch, wikidata, wikipedia |
 | Dibang Wildlife Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | D'Ering Memorial Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
@@ -86,7 +85,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Lake of No Return | — | Lake | category, wikidata, wikipedia |
 | Maguri Motapung Beel | — | Lake | hiwiki, wikidata, wikipedia |
 | Pani Dihing Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
-| Parshuram Kund | Anjaw | Temple | category, geosearch, wikipedia |
+| Ringba-Roba Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
+| Tamresari Temple | — | Temple | hiwiki, wikidata, wikipedia |
 
 ## Assam
 

@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-02T21:07:03",
+ "generatedAt": "2026-12-02T21:14:06",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
-   "places": 86,
-   "photos": 86,
+   "places": 92,
+   "photos": 92,
    "districtsCovered": 23,
    "districtsReference": 28,
    "districts": {
-    "Visakhapatnam": 14,
+    "Visakhapatnam": 20,
     "Tirupati": 11,
     "Eluru": 6,
     "Anantapur": 5,
@@ -43,12 +43,12 @@
    "extraDistricts": [],
    "categories": {
     "Temple": 32,
-    "Monument": 28,
+    "Monument": 31,
+    "Lake": 6,
     "Fort": 6,
-    "Lake": 4,
+    "Garden": 4,
     "Waterfall": 3,
     "Museum": 3,
-    "Garden": 3,
     "Cave": 2,
     "Wildlife": 2,
     "Nature": 2,
@@ -84,7 +84,7 @@
      "Vizianagaram": 1
     },
     "Monument": {
-     "Visakhapatnam": 7,
+     "Visakhapatnam": 10,
      "Bapatla": 3,
      "Eluru": 3,
      "Guntur": 3,
@@ -98,6 +98,12 @@
      "Prakasam": 1,
      "Srikakulam": 1
     },
+    "Lake": {
+     "Visakhapatnam": 3,
+     "Anakapalli": 1,
+     "Eluru": 1,
+     "Tirupati": 1
+    },
     "Fort": {
      "Anantapur": 1,
      "Annamayya": 1,
@@ -106,11 +112,8 @@
      "NTR": 1,
      "Tirupati": 1
     },
-    "Lake": {
-     "Anakapalli": 1,
-     "Eluru": 1,
-     "Tirupati": 1,
-     "Visakhapatnam": 1
+    "Garden": {
+     "Visakhapatnam": 4
     },
     "Waterfall": {
      "Alluri Sitharama Raju": 1,
@@ -121,9 +124,6 @@
      "NTR": 1,
      "Palnadu": 1,
      "Visakhapatnam": 1
-    },
-    "Garden": {
-     "Visakhapatnam": 3
     },
     "Cave": {
      "Alluri Sitharama Raju": 1,
@@ -147,26 +147,8 @@
     "cellsWithPlaces": 36,
     "cellsWithCandidates": 61
    },
-   "reviewQueue": 88,
+   "reviewQueue": 91,
    "famousGaps": [
-    {
-     "name": "Kodandarama Temple, Gollala Mamidada",
-     "district": "East Godavari",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Gollala_Mamidada",
-     "lat": 16.93822,
-     "lon": 82.07378
-    },
     {
      "name": "Ameen Peer Dargah",
      "district": "Kadapa",
@@ -234,23 +216,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gupteswar_Cave",
      "lat": 18.82257,
      "lon": 82.16733
-    },
-    {
-     "name": "Kondaveedu Fort",
-     "district": "Palnadu",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kondaveedu_Fort",
-     "lat": 16.25446,
-     "lon": 80.26387
     },
     {
      "name": "Kotasattemma Temple, Nidadavolu",
@@ -336,6 +301,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Moolastaneswara_Swamy_Temple,_Mulapeta",
      "lat": 14.4483,
      "lon": 79.9695
+    },
+    {
+     "name": "Sri Sampath Vinayagar Temple",
+     "district": "Visakhapatnam",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Sampath_Vinayagar_Temple",
+     "lat": 17.7247,
+     "lon": 83.31272
     },
     {
      "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
@@ -640,6 +622,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Bengaluru",
      "lat": 13.00981,
      "lon": 77.55109
+    },
+    {
+     "name": "Jaladheeswara Temple",
+     "district": "Krishna",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaladheeswara_Temple",
+     "lat": 16.16962,
+     "lon": 80.94436
     }
    ]
   },
@@ -789,24 +787,6 @@
      "lon": 94.65
     },
     {
-     "name": "Mehao Wildlife Sanctuary",
-     "district": "Lower Dibang Valley",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mehao_Wildlife_Sanctuary",
-     "lat": 28.1575,
-     "lon": 95.94
-    },
-    {
      "name": "Talle Valley Wildlife Sanctuary",
      "district": "Lower Subansiri",
      "category": "Wildlife",
@@ -945,23 +925,6 @@
      "lon": 94.59639
     },
     {
-     "name": "Parshuram Kund",
-     "district": "Anjaw",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parshuram_Kund",
-     "lat": 27.8775,
-     "lon": 96.35917
-    },
-    {
      "name": "Ringba-Roba Wildlife Sanctuary",
      "district": "",
      "category": "Wildlife",
@@ -1062,6 +1025,22 @@
      "lon": 97.4
     },
     {
+     "name": "Mehao Wildlife Sanctuary",
+     "district": "Lower Dibang Valley",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mehao_Wildlife_Sanctuary",
+     "lat": 28.1575,
+     "lon": 95.94
+    },
+    {
      "name": "Ngagung Tso",
      "district": "",
      "category": "Lake",
@@ -1076,6 +1055,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Ngagung_Tso",
      "lat": 29.36667,
      "lon": 96.83333
+    },
+    {
+     "name": "Parshuram Kund",
+     "district": "Anjaw",
+     "category": "Stepwell",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parshuram_Kund",
+     "lat": 27.8775,
+     "lon": 96.35917
     },
     {
      "name": "Sakteng Wildlife Sanctuary",
@@ -15072,9 +15067,9 @@
   }
  },
  "totals": {
-  "places": 1580,
-  "photos": 1560,
-  "reviewQueue": 788,
+  "places": 1586,
+  "photos": 1566,
+  "reviewQueue": 791,
   "districtsCovered": 493,
   "districtsReference": 768
  }
