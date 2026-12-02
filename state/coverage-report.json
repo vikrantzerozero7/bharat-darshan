@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T21:14:06",
+ "generatedAt": "2026-12-02T22:40:16",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -1245,20 +1245,20 @@
   "assam": {
    "state": "Assam",
    "slug": "assam",
-   "places": 46,
-   "photos": 46,
+   "places": 49,
+   "photos": 49,
    "districtsCovered": 17,
    "districtsReference": 35,
    "districts": {
     "Kamrup Metropolitan": 7,
-    "Kamrup": 5,
-    "Jorhat": 4,
+    "Kamrup": 6,
+    "Jorhat": 5,
     "Nagaon": 4,
     "Sivasagar": 4,
     "Sonitpur": 4,
+    "Golaghat": 3,
     "Tinsukia": 3,
     "Dibrugarh": 2,
-    "Golaghat": 2,
     "Guwahati": 2,
     "Karbi Anglong": 2,
     "Kokrajhar": 2,
@@ -1293,9 +1293,9 @@
     "Guwahati"
    ],
    "categories": {
-    "Temple": 16,
+    "Temple": 18,
     "Wildlife": 11,
-    "Monument": 9,
+    "Monument": 10,
     "Lake": 7,
     "Museum": 1,
     "Heritage Town": 1,
@@ -1315,11 +1315,11 @@
    "matrix": {
     "Temple": {
      "Kamrup Metropolitan": 4,
+     "Kamrup": 3,
      "Nagaon": 3,
      "Guwahati": 2,
-     "Kamrup": 2,
+     "Jorhat": 2,
      "Hojai": 1,
-     "Jorhat": 1,
      "Karbi Anglong": 1,
      "Kokrajhar": 1,
      "Sonitpur": 1
@@ -1340,6 +1340,7 @@
      "Dibrugarh": 2,
      "Kamrup Metropolitan": 2,
      "Charaideo": 1,
+     "Golaghat": 1,
      "Kamrup": 1
     },
     "Lake": {
@@ -1363,10 +1364,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 153,
-    "cellsWithPlaces": 18,
-    "cellsWithCandidates": 23
+    "cellsWithPlaces": 19,
+    "cellsWithCandidates": 24
    },
-   "reviewQueue": 26,
+   "reviewQueue": 27,
    "famousGaps": [
     {
      "name": "Bhairabi Temple",
@@ -1426,24 +1427,6 @@
      "lon": 92.79639
     },
     {
-     "name": "Bagheswari Temple, Bongaigaon",
-     "district": "Kamrup",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bagheswari_Temple,_Bongaigaon",
-     "lat": 26.46932,
-     "lon": 91.56427
-    },
-    {
      "name": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
      "district": "Tinsukia",
      "category": "Wildlife",
@@ -1460,42 +1443,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Bherjan-Borajan-Padumoni_Wildlife_Sanctuary",
      "lat": 27.53,
      "lon": 95.37
-    },
-    {
-     "name": "Chakrashila Wildlife Sanctuary",
-     "district": "Kokrajhar",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
-     "lat": 26.338,
-     "lon": 90.329
-    },
-    {
-     "name": "Dirgheshwari temple",
-     "district": "Guwahati",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dirgheshwari_temple",
-     "lat": 26.24258,
-     "lon": 91.74939
     },
     {
      "name": "Aokora Mosjid",
@@ -1611,8 +1558,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Atal_Udyan",
-     "lat": 26.158158,
-     "lon": 91.686533
+     "lat": 26.15816,
+     "lon": 91.68653
     },
     {
      "name": "Baghdoba",
@@ -1629,6 +1576,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Baghdoba",
      "lat": 26.53,
      "lon": 91.69
+    },
+    {
+     "name": "Bagheswari Temple, Bongaigaon",
+     "district": "Kamrup",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bagheswari_Temple,_Bongaigaon",
+     "lat": 26.46932,
+     "lon": 91.56427
     },
     {
      "name": "Basudev Devalaya",
@@ -1659,8 +1622,40 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Bhangagarh",
-     "lat": 26.16277778,
-     "lon": 91.76972222
+     "lat": 26.16278,
+     "lon": 91.76972
+    },
+    {
+     "name": "Chakrashila Wildlife Sanctuary",
+     "district": "Kokrajhar",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+     "lat": 26.338,
+     "lon": 90.329
+    },
+    {
+     "name": "Dirgheshwari temple",
+     "district": "Kamrup Metropolitan",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dirgheshwari_temple",
+     "lat": 26.24258,
+     "lon": 91.74939
     },
     {
      "name": "Garbhanga Wildlife Sanctuary",
@@ -1675,8 +1670,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Garbhanga_Wildlife_Sanctuary",
-     "lat": 26.09333333,
-     "lon": 91.74916667
+     "lat": 26.09333,
+     "lon": 91.74917
     },
     {
      "name": "Garchuk Lachit Garh",
@@ -1709,22 +1704,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Garh_Doul",
      "lat": 26.64611111,
      "lon": 92.75527778
-    },
-    {
-     "name": "Garhgaon",
-     "district": "Charaideo",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Garhgaon",
-     "lat": 26.935531,
-     "lon": 94.744257
     },
     {
      "name": "Haleswar Temple",
@@ -1804,7 +1783,39 @@
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Silsako_Lake",
      "lat": 26.15675,
-     "lon": 91.82172222
+     "lon": 91.82172
+    },
+    {
+     "name": "British Cemetery, Golaghat",
+     "district": "Golaghat",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/British_Cemetery,_Golaghat",
+     "lat": 26.50936,
+     "lon": 93.96619
+    },
+    {
+     "name": "Shree Shyam Mandir, Guwahati",
+     "district": "Guwahati",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shree_Shyam_Mandir,_Guwahati",
+     "lat": 26.17904,
+     "lon": 91.74361
     }
    ]
   },
@@ -15067,9 +15078,9 @@
   }
  },
  "totals": {
-  "places": 1586,
-  "photos": 1566,
-  "reviewQueue": 791,
+  "places": 1589,
+  "photos": 1569,
+  "reviewQueue": 792,
   "districtsCovered": 493,
   "districtsReference": 768
  }
