@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T21:14:06
+Generated: 2026-12-02T22:40:16
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -8,7 +8,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---:|---:|---:|---:|---:|---:|
 | Andhra Pradesh | 92 | 92 | 23/28 | 11 | 91 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
-| Assam | 46 | 46 | 17/35 | 7 | 26 | 18/153 |
+| Assam | 49 | 49 | 17/35 | 7 | 27 | 19/153 |
 | Bihar | 39 | 39 | 19/34 | 10 | 23 | 22/84 |
 | Chhattisgarh | 51 | 46 | 20/30 | 13 | 22 | 24/126 |
 | Goa | 53 | 53 | 3/3 | 9 | 23 | 5/6 |
@@ -101,15 +101,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Bhairabi Temple | Sonitpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Laokhowa Wildlife Sanctuary | Sonitpur | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
 | Mahabhairav Temple | Sonitpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Bagheswari Temple, Bongaigaon | Kamrup | Temple | category, geosearch, wikidata, wikipedia |
 | Bherjan-Borajan-Padumoni Wildlife Sanctuary | Tinsukia | Wildlife | category, geosearch, wikidata, wikipedia |
-| Chakrashila Wildlife Sanctuary | Kokrajhar | Wildlife | category, geosearch, wikidata, wikipedia |
-| Dirgheshwari temple | Guwahati | Temple | category, geosearch, wikidata, wikipedia |
 | Aokora Mosjid | — | Monument | hiwiki, wikidata, wikipedia |
 | Boro Kali Bari Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Changey Falls | — | Waterfall | hiwiki, wikidata, wikipedia |
 | Ketakeshwar Dewal | — | Temple | category, wikidata, wikipedia |
 | Malinithan | — | Temple | hiwiki, wikidata, wikipedia |
+| Assam State Zoo cum Botanical Garden | Kamrup Metropolitan | Wildlife | geosearch, wikipedia |
+| Atal Udyan | Kamrup Metropolitan | Lake | geosearch, wikipedia |
+| Baghdoba | Kamrup | Garden | geosearch, wikipedia |
 
 ## Bihar
 
