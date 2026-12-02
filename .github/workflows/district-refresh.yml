@@ -5,7 +5,7 @@ on:
     inputs:
       rotate:
         description: "Ek run me kitne districts (progress se agle)"
-        default: "40"
+        default: "0"
         required: false
       district_limit:
         description: "Max naye places per district (district mode)"
@@ -88,12 +88,12 @@ jobs:
             CACHE_AGE="${{ github.event.inputs.cache_age || '30' }}"
             STATE="${{ github.event.inputs.state || '' }}"
             DISTRICT="${{ github.event.inputs.district || '' }}"
-            ROTATE="${{ github.event.inputs.rotate || '40' }}"
+            ROTATE="${{ github.event.inputs.rotate || '0' }}"
             DISTRICT_LIMIT="${{ github.event.inputs.district_limit || '6' }}"
             DISTRICT_CATEGORIES="${{ github.event.inputs.district_categories || 'true' }}"
           else
             CACHE_AGE=30
-            ROTATE=40
+            ROTATE=0
             DISTRICT_LIMIT=6
             DISTRICT_CATEGORIES=true
           fi
@@ -108,7 +108,7 @@ jobs:
           PYTHONIOENCODING: utf-8
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
-          BD_DEADLINE_MIN: "300"
+          BD_DEADLINE_MIN: "330"
         run: |
           # Sirf discovery cache expire karo (cache_age=0 => fresh).
           if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
