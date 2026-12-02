@@ -14,6 +14,23 @@ on:
         description: "TOTAL kitne naye places (0 = per-state use karo)"
         default: "0"
         required: false
+      state:
+        description: "Sirf is state ko refresh karo (slug, comma separated). Blank = poora India"
+        default: ""
+        required: false
+      district:
+        description: "Sirf in districts ko search karo (comma separated). Blank = poora state"
+        default: ""
+        required: false
+      district_limit:
+        description: "Max naye places per district (district mode)"
+        default: "2"
+        required: false
+      district_categories:
+        description: "District ke naam wali Wikipedia categories bhi scan karo"
+        type: boolean
+        default: true
+        required: false
       crop_state:
         description: "PURANA option — OCR alag workflow me gaya. Blank rakho."
         default: ""
@@ -99,6 +116,10 @@ jobs:
             OFFLINE="${{ github.event.inputs.offline || 'false' }}"
             CROP_STATE="${{ github.event.inputs.crop_state || '' }}"
             OCR_DEBUG="${{ github.event.inputs.ocr_debug || 'false' }}"
+            STATE="${{ github.event.inputs.state || '' }}"
+            DISTRICT="${{ github.event.inputs.district || '' }}"
+            DISTRICT_LIMIT="${{ github.event.inputs.district_limit || '2' }}"
+            DISTRICT_CATEGORIES="${{ github.event.inputs.district_categories || 'true' }}"
           else
             LIMIT=6
             DISCOVER_TOTAL=0
@@ -106,6 +127,10 @@ jobs:
             OFFLINE=false
             CROP_STATE=""
             OCR_DEBUG="false"
+            STATE=""
+            DISTRICT=""
+            DISTRICT_LIMIT=2
+            DISTRICT_CATEGORIES=true
           fi
           echo "LIMIT=$LIMIT" >> "$GITHUB_ENV"
           echo "DISCOVER_TOTAL=$DISCOVER_TOTAL" >> "$GITHUB_ENV"
@@ -113,7 +138,11 @@ jobs:
           echo "OFFLINE=$OFFLINE" >> "$GITHUB_ENV"
           echo "CROP_STATE=$CROP_STATE" >> "$GITHUB_ENV"
           echo "OCR_DEBUG=$OCR_DEBUG" >> "$GITHUB_ENV"
-          echo "MODE -> per-state=$LIMIT total=$DISCOVER_TOTAL gaps=$GAPS offline=$OFFLINE crop_state=$CROP_STATE debug=$OCR_DEBUG"
+          echo "STATE=$STATE" >> "$GITHUB_ENV"
+          echo "DISTRICT=$DISTRICT" >> "$GITHUB_ENV"
+          echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
+          echo "DISTRICT_CATEGORIES=$DISTRICT_CATEGORIES" >> "$GITHUB_ENV"
+          echo "MODE -> per-state=$LIMIT total=$DISCOVER_TOTAL gaps=$GAPS offline=$OFFLINE crop_state=$CROP_STATE debug=$OCR_DEBUG state=$STATE district=$DISTRICT district_limit=$DISTRICT_LIMIT district_categories=$DISTRICT_CATEGORIES"
 
       - name: OCR debug (optional)
         if: ${{ github.event.inputs.ocr_debug == 'true' }}
@@ -142,6 +171,11 @@ jobs:
               ARGS="--discover-limit $DISCOVER_TOTAL"
             else
               ARGS="--per-state $LIMIT"
+            fi
+            if [ -n "$STATE" ]; then ARGS="$ARGS --state $STATE"; fi
+            if [ -n "$DISTRICT" ]; then
+              ARGS="$ARGS --district $DISTRICT --district-limit $DISTRICT_LIMIT"
+              if [ "$DISTRICT_CATEGORIES" = "true" ]; then ARGS="$ARGS --district-categories"; fi
             fi
             if [ "$GAPS" = "true" ]; then ARGS="$ARGS --gaps --gap-rotate 6"; fi
             if [ "${{ github.event.inputs.mode || 'direct' }}" = "pr" ]; then
@@ -176,7 +210,10 @@ jobs:
           git rm -r -f --cached --quiet scripts 2>/dev/null || true
 
       - name: Save progress (runs even on cancel)
-        if: ${{ always() && env.BD_CHECKPOINT == '1' }}
+        # env.BD_CHECKPOINT sirf Refresh step me set hota hai, job-level par
+        # available nahi. Isliye mode se hi decide karo - warna cancel par
+        # ye step silently skip ho jaata tha aur progress save nahi hota.
+        if: ${{ always() && github.event.inputs.mode != 'pr' }}
         env:
           PYTHONIOENCODING: utf-8
         run: |
