@@ -1,17 +1,17 @@
 # Coverage report
 
-Generated: 2026-12-02T18:12:10
+Generated: 2026-12-02T18:48:22
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 34 | 34 | 15/28 | 10 | 6 | 23/238 |
+| Andhra Pradesh | 86 | 86 | 23/28 | 11 | 88 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
-| Assam | 47 | 47 | 17/35 | 7 | 26 | 18/153 |
+| Assam | 46 | 46 | 17/35 | 7 | 26 | 18/153 |
 | Bihar | 39 | 39 | 19/34 | 10 | 23 | 22/84 |
 | Chhattisgarh | 51 | 46 | 20/30 | 13 | 22 | 24/126 |
-| Goa | 54 | 54 | 3/3 | 9 | 23 | 5/6 |
+| Goa | 53 | 53 | 3/3 | 9 | 23 | 5/6 |
 | Gujarat | 55 | 55 | 26/33 | 10 | 13 | 36/130 |
 | Haryana | 26 | 26 | 15/23 | 9 | 17 | 14/56 |
 | Himachal Pradesh | 54 | 54 | 9/10 | 6 | 15 | 15/48 |
@@ -26,38 +26,44 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Nagaland | 15 | 14 | 6/17 | 7 | 24 | 6/20 |
 | Odisha | 61 | 61 | 22/30 | 9 | 9 | 28/130 |
 | Punjab | 40 | 40 | 14/14 | 7 | 13 | 13/49 |
-| Rajasthan | 119 | 116 | 31/49 | 15 | 12 | 42/285 |
+| Rajasthan | 118 | 115 | 31/49 | 15 | 12 | 41/285 |
 | Sikkim | 20 | 20 | 4/6 | 8 | 26 | 6/6 |
 | Tamil Nadu | 30 | 30 | 19/38 | 7 | 16 | 20/99 |
-| Telangana | 50 | 50 | 22/31 | 9 | 7 | 22/81 |
+| Telangana | 56 | 56 | 22/31 | 10 | 7 | 23/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
 | Uttar Pradesh | 43 | 42 | 23/70 | 9 | 13 | 27/224 |
 | Uttarakhand | 50 | 50 | 11/13 | 7 | 14 | 16/56 |
-| West Bengal | 50 | 50 | 20/22 | 9 | 18 | 27/108 |
+| West Bengal | 62 | 62 | 20/22 | 9 | 18 | 27/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 11 | 11 | 3/2 | 7 | 14 | 3/10 |
 | Delhi | 44 | 43 | 3/11 | 7 | 8 | 3/4 |
-| Jammu and Kashmir | 38 | 37 | 12/19 | 8 | 12 | 12/126 |
+| Jammu and Kashmir | 44 | 43 | 14/19 | 9 | 12 | 13/126 |
 | Ladakh | 14 | 14 | 2/8 | 8 | 16 | 9/88 |
 | Puducherry | 12 | 12 | 2/4 | 5 | 31 | 3/60 |
 
 ## Andhra Pradesh
 
-**Districts with zero published places:** Anakapalli, Bapatla, Chittoor, East Godavari, Guntur, Konaseema, Krishna, Nellore, Parvathipuram Manyam, Polavaram, Prakasam, Vizianagaram, West Godavari
+**Districts with zero published places:** Konaseema, Krishna, Nellore, Parvathipuram Manyam, Polavaram
 
-**Categories missing entirely:** Palace, Stepwell, Garden, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Palace, Stepwell, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
+| Ameen Peer Dargah | Kadapa | Monument | category, geosearch, wikipedia |
+| Bhagwan Mahavir Government Museum | Kadapa | Monument | category, geosearch, wikipedia |
 | Dharmaraya Swamy Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Gupteswar Cave | — | Temple | hiwiki, wikidata, wikipedia |
-| Kodandarama Temple, Gollala Mamidada | — | Monument | category, wikidata, wikipedia |
-| Kondaveedu Fort | — | Fort | category, wikidata, wikipedia |
+| Kotasattemma Temple, Nidadavolu | East Godavari | Temple | category, geosearch, wikipedia |
+| Nookambika Temple | Anakapalli | Temple | category, geosearch, wikipedia |
+| Padmavati Temple | Tirupati | Monument | category, geosearch, wikipedia |
 | Ravishwarar Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Sri Moolastaneswara Swamy Temple, Mulapeta | Nellore | Temple | category, geosearch, wikipedia |
 | Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur | — | Temple | wikidata, wikipedia |
+| Hope Island | Kakinada | Hill Station | geosearch, wikipedia |
+| Ardhagiri | Chittoor | Temple | category, wikipedia |
 
 ## Arunachal Pradesh
 
@@ -71,7 +77,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Ganga Lake | Papum Pare | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
 | Kane Wildlife Sanctuary | Lower Siang | Wildlife | category, geosearch, wikidata, wikipedia |
-| Mehao Wildlife Sanctuary | Lower Dibang Valley | Wildlife | category, geosearch, wikidata, wikipedia |
 | Talle Valley Wildlife Sanctuary | Lower Subansiri | Wildlife | category, geosearch, wikidata, wikipedia |
 | Dibang Wildlife Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | D'Ering Memorial Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
@@ -80,7 +85,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Lake of No Return | — | Lake | category, wikidata, wikipedia |
 | Maguri Motapung Beel | — | Lake | hiwiki, wikidata, wikipedia |
 | Pani Dihing Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
-| Parshuram Kund | Anjaw | Temple | category, geosearch, wikipedia |
+| Ringba-Roba Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
+| Tamresari Temple | — | Temple | hiwiki, wikidata, wikipedia |
 
 ## Assam
 
@@ -566,7 +572,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Karimnagar, Mahabubabad, Mahabubnagar, Medchal-Malkajgiri, Narayanpet, Peddapalli, Rajanna Sircilla
 
-**Categories missing entirely:** Cave, Stepwell, Garden, Hill Station, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Cave, Garden, Hill Station, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -747,9 +753,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Jammu and Kashmir
 
-**Districts with zero published places:** Budgam, Doda, Kathua, Kupwara, Rajouri, Ramban, Shopian
+**Districts with zero published places:** Doda, Kupwara, Rajouri, Ramban, Shopian
 
-**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Dargah, Desert, Heritage Town, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
