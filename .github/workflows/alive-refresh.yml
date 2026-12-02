@@ -42,10 +42,11 @@ jobs:
         run: |
           rm -rf scripts
           cp -a _code/scripts ./scripts
-          mkdir -p scripts/seed scripts/cache
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json; do
             [ -f "state/$f" ] && cp "state/$f" "scripts/$f"
           done
 
@@ -61,9 +62,11 @@ jobs:
           mkdir -p state/seed state/cache
           cp -a scripts/seed/. state/seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json run-schedule.json district-cursor.json; do
             [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
           done
+          mkdir -p state/district-seed 2>/dev/null || true
+          [ -d scripts/district-seed ] && cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
           git rm -r -f --cached --quiet scripts 2>/dev/null || true
@@ -97,22 +100,26 @@ jobs:
           from datetime import datetime
           sig = os.environ.get("SIGNAL_RUN", "")
           repo = os.environ["REPO"]
-          data = json.loads(subprocess.run(
-              ["gh", "api", f"repos/{repo}/actions/workflows/tourism-refresh.yml/runs?per_page=20"],
-              capture_output=True, text=True, check=True).stdout)
           n, now = 0, time.time()
-          for r in data.get("workflow_runs", []):
-              if r.get("status") not in ("in_progress", "queued"):
-                  continue
-              if str(r.get("id")) == sig:
-                  continue
-              started = r.get("run_started_at") or ""
+          for wf in ("state-refresh.yml", "district-refresh.yml", "tourism-refresh.yml"):
               try:
-                  ts = datetime.fromisoformat(started.replace("Z", "+00:00")).timestamp()
+                  data = json.loads(subprocess.run(
+                      ["gh", "api", f"repos/{repo}/actions/workflows/{wf}/runs?per_page=10"],
+                      capture_output=True, text=True, check=True).stdout)
               except Exception:
-                  ts = now
-              if now - ts < 21600:
-                  n += 1
+                  continue
+              for r in data.get("workflow_runs", []):
+                  if r.get("status") not in ("in_progress", "queued"):
+                      continue
+                  if str(r.get("id")) == sig:
+                      continue
+                  started = r.get("run_started_at") or ""
+                  try:
+                      ts = datetime.fromisoformat(started.replace("Z", "+00:00")).timestamp()
+                  except Exception:
+                      ts = now
+                  if now - ts < 21600:
+                      n += 1
           print(n)
           PY
           )
@@ -123,14 +130,33 @@ jobs:
             exit 0
           fi
 
-          echo "Chain ruki hui thi — naya tourism refresh dispatch."
-          gh workflow run tourism-refresh.yml \
-            -f discover_total=0 \
-            -f discover_limit=6 \
-            -f gaps=false \
-            -f offline=false \
-            -f mode=direct
+          # State 48 ghante se nahi chala? -> state-refresh. Warna district.
+          NEXT=$(python - <<'PY'
+          import json, time
+          from datetime import datetime
+          try:
+              data = json.load(open("scripts/run-schedule.json", encoding="utf-8"))
+          except Exception:
+              data = {}
+          last = data.get("lastStateRun") or ""
+          try:
+              ts = datetime.fromisoformat(last.replace("Z", "+00:00")).timestamp()
+          except Exception:
+              ts = 0
+          gap = (time.time() - ts) / 3600 if ts else 1e9
+          print("state-refresh.yml" if gap >= 48 else "district-refresh.yml")
+          print(f"# lastStateRun={last or 'never'} gap={gap:.1f}h", file=__import__("sys").stderr)
+          PY
+          )
+          NEXT=$(echo "$NEXT" | head -1)
+          echo "chain ruki hui thi - agla workflow: $NEXT"
+
+          if [ "$NEXT" = "state-refresh.yml" ]; then
+            gh workflow run state-refresh.yml -f discover_limit=6 -f gaps=false -f mode=direct
+          else
+            gh workflow run district-refresh.yml -f rotate=40 -f district_limit=6 -f district_categories=true -f mode=direct
+          fi
 
           sleep 5
-          gh api "repos/$REPO/actions/workflows/tourism-refresh.yml/runs?per_page=1" \
+          gh api "repos/$REPO/actions/workflows/$NEXT/runs?per_page=1" \
             --jq '.workflow_runs[0] | "naya run: #\(.run_number) (\(.status))"' || true
