@@ -178,8 +178,6 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: |
           python scripts/record_run.py state || true
-            python scripts/record_run.py state || true
-          fi
 
       - name: Persist discovery state to public repo
         if: ${{ always() }}
