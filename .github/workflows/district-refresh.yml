@@ -10,7 +10,7 @@ on:
         required: false
       district_limit:
         description: "Max naye places per district (district mode)"
-        default: "2"
+        default: "6"
         required: false
       district_categories:
         description: "District ke naam wali Wikipedia categories bhi scan karo"
