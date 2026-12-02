@@ -66,7 +66,7 @@ jobs:
           cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
           for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json; do
-            [ -f "state/$f" ] && cp "state/$f" "scripts/$f"
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
           echo "code files: $(find scripts -maxdepth 1 -name '*.py' | wc -l)"
           echo "seed files: $(find scripts/seed -maxdepth 1 -name '*.json' | wc -l)"
@@ -183,7 +183,7 @@ jobs:
           cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
           for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json; do
-            [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
           done
 
       - name: Remove runtime scripts data from index
