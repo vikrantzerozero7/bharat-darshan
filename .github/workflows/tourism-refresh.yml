@@ -31,6 +31,10 @@ on:
         type: boolean
         default: true
         required: false
+      cache_age:
+        description: "Cache kitna din purana ho to dobara fetch (0 = poora fresh)"
+        default: "30"
+        required: false
       crop_state:
         description: "PURANA option — OCR alag workflow me gaya. Blank rakho."
         default: ""
@@ -116,6 +120,7 @@ jobs:
             OFFLINE="${{ github.event.inputs.offline || 'false' }}"
             CROP_STATE="${{ github.event.inputs.crop_state || '' }}"
             OCR_DEBUG="${{ github.event.inputs.ocr_debug || 'false' }}"
+            CACHE_AGE="${{ github.event.inputs.cache_age || '30' }}"
             STATE="${{ github.event.inputs.state || '' }}"
             DISTRICT="${{ github.event.inputs.district || '' }}"
             DISTRICT_LIMIT="${{ github.event.inputs.district_limit || '2' }}"
@@ -125,6 +130,7 @@ jobs:
             DISCOVER_TOTAL=0
             GAPS=true
             OFFLINE=false
+            CACHE_AGE=30
             CROP_STATE=""
             OCR_DEBUG="false"
             STATE=""
@@ -138,6 +144,7 @@ jobs:
           echo "OFFLINE=$OFFLINE" >> "$GITHUB_ENV"
           echo "CROP_STATE=$CROP_STATE" >> "$GITHUB_ENV"
           echo "OCR_DEBUG=$OCR_DEBUG" >> "$GITHUB_ENV"
+          echo "CACHE_AGE=$CACHE_AGE" >> "$GITHUB_ENV"
           echo "STATE=$STATE" >> "$GITHUB_ENV"
           echo "DISTRICT=$DISTRICT" >> "$GITHUB_ENV"
           echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
@@ -166,7 +173,16 @@ jobs:
           if [ "$OFFLINE" = "true" ]; then
             ARGS="--no-discover --offline"
           else
-            find scripts/cache -name '*.json' -exec touch -d '31 days ago' {} +
+            # Sirf discovery cache expire karo, aur tabhi jab user chahe (cache_age>0).
+            # Pehle har run me poora cache 31 din purana kar diya jaata tha,
+            # isliye har run network par 5 ghante jaata tha. find paths par
+            # `touch -d` (2 args) karta hai - files aur subdirs dono chalte hain.
+            if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
+              echo "cache: discovery cache ${CACHE_AGE} din purana"
+              find scripts/cache -name 'discover_*.json' -exec touch -d "${CACHE_AGE} days ago" {} +
+            else
+              echo "cache: fresh discovery (cache chhodo)"
+            fi
             if [ -n "$DISCOVER_TOTAL" ] && [ "$DISCOVER_TOTAL" != "0" ]; then
               ARGS="--discover-limit $DISCOVER_TOTAL"
             else
