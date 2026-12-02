@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T20:49:16
+Generated: 2026-12-02T21:07:03
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -19,7 +19,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Karnataka | 62 | 61 | 26/29 | 9 | 54 | 30/150 |
 | Kerala | 86 | 86 | 14/14 | 9 | 12 | 16/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
-| Maharashtra | 79 | 78 | 24/35 | 6 | 51 | 40/221 |
+| Maharashtra | 85 | 84 | 24/35 | 6 | 52 | 41/221 |
 | Manipur | 19 | 19 | 9/16 | 8 | 34 | 5/35 |
 | Meghalaya | 21 | 21 | 7/12 | 8 | 34 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
@@ -29,11 +29,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Rajasthan | 118 | 115 | 31/49 | 15 | 12 | 41/285 |
 | Sikkim | 20 | 20 | 4/6 | 8 | 26 | 6/6 |
 | Tamil Nadu | 30 | 30 | 19/38 | 7 | 16 | 20/99 |
-| Telangana | 62 | 62 | 22/31 | 10 | 13 | 23/81 |
+| Telangana | 63 | 63 | 22/31 | 10 | 12 | 23/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
-| Uttar Pradesh | 49 | 48 | 23/70 | 9 | 13 | 28/224 |
+| Uttar Pradesh | 50 | 49 | 24/70 | 9 | 13 | 28/224 |
 | Uttarakhand | 50 | 50 | 11/13 | 7 | 14 | 16/56 |
-| West Bengal | 68 | 67 | 20/22 | 9 | 21 | 27/108 |
+| West Bengal | 74 | 73 | 20/22 | 9 | 21 | 28/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 11 | 11 | 3/2 | 7 | 14 | 3/10 |
@@ -358,11 +358,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Riwa Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
 | Shri Dev Rameshwar Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Bahadur Fort | — | Fort | category, wikidata, wikipedia |
+| Bhavangad Fort | — | Fort | category, wikidata, wikipedia |
 | Birla Mandir, Shahad | — | Temple | category, wikidata, wikipedia |
 | Changdeva Temple | — | Temple | category, wikidata, wikipedia |
 | Gambhirgad | — | Fort | category, wikidata, wikipedia |
 | Hargad Fort | — | Fort | category, wikidata, wikipedia |
-| Jamalapuram Temple | — | Temple | hiwiki, wikidata, wikipedia |
 
 ## Manipur
 
@@ -581,15 +581,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kasu Brahmananda Reddy National Park | Hyderabad | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Mrugavani National Park | Hyderabad | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Akkanna Madanna Temple | Hyderabad | Temple | category, geosearch, wikidata, wikipedia |
+| Chilkoor Balaji Temple | Ranga Reddy | Monument | category, geosearch, wikidata, wikipedia |
 | Katta Maisamma Temple | Yadadri Bhuvanagiri | Temple | category, geosearch, wikidata, wikipedia |
-| Khajaguda Lake | Hyderabad | Lake | category, geosearch, wikidata, wikipedia |
 | Sanghi Temple | Ranga Reddy | Temple | category, geosearch, wikidata, wikipedia |
-| Chilkoor Balaji Temple | — | Monument | category, wikidata, wikipedia |
 | Eturnagaram Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Kolleru Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | Pocharam Lake | — | Lake | category, wikidata, wikipedia |
 | Ranganathaswamy Temple, Jiyaguda | — | Temple | category, wikidata, wikipedia |
 | Saroornagar Lake | — | Lake | category, wikidata, wikipedia |
+| Shamirpet Lake | — | Lake | category, wikidata, wikipedia |
 
 ## Tripura
 
@@ -616,7 +616,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Uttar Pradesh
 
-**Districts with zero published places:** Ambedkar Nagar, Amethi, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Bareilly, Basti, Bhadohi, Bijnor, Budaun, Bulandshahr, Chandauli, Chitrakoot, Deoria, Etawah, Farrukhabad, Fatehpur, Firozabad, Gautam Buddha Nagar, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kanpur Nagar, Kasganj, Kaushambi, Kushinagar, Maharajganj, Mahoba, Mainpuri, Mau, Moradabad, Muzaffarnagar, Pilibhit, Raebareli, Sambhal, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
+**Districts with zero published places:** Ambedkar Nagar, Amethi, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Bareilly, Basti, Bhadohi, Bijnor, Budaun, Bulandshahr, Chitrakoot, Deoria, Etawah, Farrukhabad, Fatehpur, Firozabad, Gautam Buddha Nagar, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kanpur Nagar, Kasganj, Kaushambi, Kushinagar, Maharajganj, Mahoba, Mainpuri, Mau, Moradabad, Muzaffarnagar, Pilibhit, Raebareli, Sambhal, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
 
 **Categories missing entirely:** Waterfall, Cave, Stepwell, Hill Station, Dargah, Desert, Nature
 
@@ -670,7 +670,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Parvatinatha Temple | Paschim Medinipur | Temple | category, geosearch, wikidata, wikipedia |
 | Ahalya Sthan | — | Temple | hiwiki, wikidata, wikipedia |
 | Ananta Basudeba Temple | North 24 Parganas | Temple | category, geosearch, wikipedia |
 | Birla Industrial & Technological Museum | Howrah | Museum | category, geosearch, wikipedia |
@@ -678,6 +677,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Jagannath Temple, Digha | Purba Medinipur | Temple | category, geosearch, wikipedia |
 | Jeshorehwari Kali Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Mittheswarnath Shiv Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Parvatinatha Temple | Paschim Medinipur | Temple | category, geosearch, wikipedia |
 | Radhakanta Temple, Chetla | Kolkata | Temple | category, geosearch, wikipedia |
 | Baba Mukteshwarnath Dham | — | Temple | wikidata, wikipedia |
 | Baidyanath Dham | — | Temple | wikidata, wikipedia |
