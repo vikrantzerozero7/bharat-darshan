@@ -1,13 +1,56 @@
 {
- "at": "2026-12-02T07:45:01",
+ "at": "2026-12-02T12:54:14",
  "sources": [
   "category",
   "geo",
   "sparql"
  ],
+ "target": {
+  "states": [
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "goa",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "kerala",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
+  ],
+  "districts": [],
+  "districtCategories": false
+ },
  "states": {
   "andhra-pradesh": {
-   "candidates": 830,
+   "state": "andhra-pradesh",
+   "district": "",
+   "candidates": 852,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -29,6 +72,16 @@
    ],
    "review": 6,
    "rejected": [
+    {
+     "title": "Dodda Ganeshana Gudi",
+     "reason": "outside state (Karnataka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Draupadi Ratha",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Wikidata"
+    },
     {
      "title": "Ekambareswarar Temple",
      "reason": "outside state (Tamil Nadu)",
@@ -240,11 +293,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Simhachalam Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Srikalahasti Temple",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -295,11 +343,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Veerabhadra Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Vellore Fort",
      "reason": "outside state (Tamil Nadu)",
      "category": "Wikidata"
@@ -332,6 +375,8 @@
    ]
   },
   "arunachal-pradesh": {
+   "state": "arunachal-pradesh",
+   "district": "",
    "candidates": 102,
    "considered": 80,
    "accepted": 0,
@@ -657,12 +702,86 @@
    ]
   },
   "assam": {
-   "candidates": 581,
+   "state": "assam",
+   "district": "",
+   "candidates": 587,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 42,
-   "added": [],
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 47,
+   "added": [
+    {
+     "name": "Lankeshwar Temple",
+     "district": "Kamrup Metropolitan",
+     "category": "Temple",
+     "wikidata": "Q6487206",
+     "lat": 26.1444,
+     "lon": 91.64752,
+     "sources": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sukreswar Temple",
+     "district": "Kamrup Metropolitan",
+     "category": "Temple",
+     "wikidata": "Q7635896",
+     "lat": 26.18781,
+     "lon": 91.74101,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ugratara Devalaya",
+     "district": "Kamrup Metropolitan",
+     "category": "Temple",
+     "wikidata": "Q7877918",
+     "lat": 26.18911,
+     "lon": 91.75377,
+     "sources": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Assam State Museum",
+     "district": "Kamrup Metropolitan",
+     "category": "Monument",
+     "wikidata": "Q4808390",
+     "lat": 26.18534,
+     "lon": 91.7519,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bhimeswar Dham",
+     "district": "Kamrup Metropolitan",
+     "category": "Monument",
+     "wikidata": "Q19882332",
+     "lat": 26.0971,
+     "lon": 91.6961,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "assam-hajo",
@@ -679,6 +798,41 @@
    ],
    "review": 11,
    "rejected": [
+    {
+     "title": "Manas National Park",
+     "reason": "duplicate",
+     "category": "National parks in Assam"
+    },
+    {
+     "title": "Nameri National Park",
+     "reason": "duplicate",
+     "category": "National parks in Assam"
+    },
+    {
+     "title": "Orang National Park",
+     "reason": "duplicate",
+     "category": "National parks in Assam"
+    },
+    {
+     "title": "Pobitora Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Wildlife sanctuaries in Assam"
+    },
+    {
+     "title": "Raimona National Park",
+     "reason": "duplicate",
+     "category": "National parks in Assam"
+    },
+    {
+     "title": "Samaguri Beel",
+     "reason": "duplicate",
+     "category": "Lakes of Assam"
+    },
+    {
+     "title": "Sivasagar Sivadol",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Assam"
+    },
     {
      "title": "Aokora Mosjid",
      "reason": "no reusable photo",
@@ -697,11 +851,6 @@
     {
      "title": "Bangarh",
      "reason": "outside state (West Bengal)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Basistha Temple",
-     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -752,7 +901,7 @@
     {
      "title": "Chandubi Lake",
      "reason": "duplicate",
-     "category": "Lakes of Assam"
+     "category": "Tourist attractions in Guwahati"
     },
     {
      "title": "Changey Falls",
@@ -787,7 +936,12 @@
     {
      "title": "Dipor Bil",
      "reason": "duplicate",
-     "category": "Lakes of Assam"
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Dirgheshwari temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Guwahati"
     },
     {
      "title": "Dora Beel",
@@ -885,11 +1039,6 @@
      "category": "Lakes of Assam"
     },
     {
-     "title": "Kamakhya Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Kamlang Wildlife Sanctuary",
      "reason": "outside state (Arunachal Pradesh)",
      "category": "Wikidata"
@@ -930,11 +1079,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Lankeshwar Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Loktak Lake",
      "reason": "outside state (Manipur)",
      "category": "Wikidata"
@@ -953,42 +1097,45 @@
      "title": "Mahamaya Dham",
      "reason": "duplicate",
      "category": "Hindu temples in Assam"
-    },
-    {
-     "title": "Mahasthangarh",
-     "reason": "outside state (Rajshahi Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Malinithan",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Na-Pukhuri Shiva Dol",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Assam"
-    },
-    {
-     "title": "Namdapha National Park",
-     "reason": "outside state (Arunachal Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nartiang Durga Temple",
-     "reason": "outside state (Meghalaya)",
-     "category": "Wikidata"
     }
    ]
   },
   "bihar": {
-   "candidates": 407,
+   "state": "bihar",
+   "district": "",
+   "candidates": 427,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 38,
-   "added": [],
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 39,
+   "added": [
+    {
+     "name": "Rajendra Smriti Sangrahalaya",
+     "district": "Patna",
+     "category": "Monument",
+     "wikidata": "Q17199168",
+     "lat": 25.6325,
+     "lon": 85.11528,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
+    {
+     "parent": "bihar-son-bhandar-caves",
+     "parentName": "Son Bhandar Caves",
+     "name": "Saptaparni Cave",
+     "lat": 25.00718,
+     "lon": 85.41079,
+     "category": "Monument",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Saptaparni_Cave",
+     "wikidata": "Q7421148",
+     "source": "Tourist attractions in Nalanda district"
+    },
     {
      "parent": "bihar-golghar",
      "parentName": "Golghar",
@@ -1012,22 +1159,55 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Lomas_Rishi_Cave",
      "wikidata": "Q19323329",
      "source": "Tourist attractions in Bihar"
-    },
-    {
-     "parent": "bihar-son-bhandar-caves",
-     "parentName": "Son Bhandar Caves",
-     "name": "Saptaparni Cave",
-     "lat": 25.00718,
-     "lon": 85.41079,
-     "category": "Cave",
-     "distanceKm": 0.68,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Saptaparni_Cave",
-     "wikidata": "Q7421148",
-     "source": "Wikidata"
     }
    ],
-   "review": 12,
+   "review": 13,
    "rejected": [
+    {
+     "title": "Saptaparni Cave",
+     "reason": "merged into Son Bhandar Caves",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Shitala Mata Temple, Patna",
+     "reason": "merged into Golghar",
+     "category": "Hindu temples in Bihar"
+    },
+    {
+     "title": "Son Bhandar Caves",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bihar"
+    },
+    {
+     "title": "Telhar",
+     "reason": "duplicate",
+     "category": "Waterfalls of Bihar"
+    },
+    {
+     "title": "Tomb of Sher Shah Suri",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Rohtas district"
+    },
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "National parks in Bihar"
+    },
+    {
+     "title": "Agori Fort",
+     "reason": "outside state (Madhya Pradesh)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Alamgir Mosque",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Wikidata"
+    },
     {
      "title": "Ashokdham Temple",
      "reason": "duplicate",
@@ -1057,6 +1237,11 @@
      "title": "Bharat Mata Mandir",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Supaul district"
     },
     {
      "title": "Burhanath temple",
@@ -1104,11 +1289,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Darbhanga Planetarium",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Durga Mandir, Varanasi",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
@@ -1144,11 +1324,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Jal Mandir",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Janaki Mandir",
      "reason": "outside state (Madhesh Province)",
      "category": "Wikidata"
@@ -1176,11 +1351,6 @@
     {
      "title": "Kashi Vishwanath Temple",
      "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kumhrar",
-     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -1249,16 +1419,6 @@
      "category": "Wildlife sanctuaries in Bihar"
     },
     {
-     "title": "Nalanda Mahavihara",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Navlakha Palace",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "New Vishwanath Temple",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
@@ -1276,16 +1436,11 @@
     {
      "title": "Pant Wildlife Sanctuary",
      "reason": "no reusable photo",
-     "category": "Wildlife sanctuaries in Bihar"
+     "category": "Tourist attractions in Nalanda district"
     },
     {
      "title": "Pataleshwar Mandir",
      "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Patna Museum",
-     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -1307,30 +1462,12 @@
      "title": "Ramagrama stupa",
      "reason": "outside state (Lumbini Province)",
      "category": "Wikidata"
-    },
-    {
-     "title": "Ramnagar Fort",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ratneshwar Mahadev temple",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sankat Mochan Hanuman Temple",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Saptaparni Cave",
-     "reason": "merged into Son Bhandar Caves",
-     "category": "Wikidata"
     }
    ]
   },
   "chhattisgarh": {
+   "state": "chhattisgarh",
+   "district": "",
    "candidates": 374,
    "considered": 80,
    "accepted": 0,
@@ -1510,6 +1647,11 @@
      "title": "Madwa Mahal Temple",
      "reason": "duplicate",
      "category": "Hindu temples in Chhattisgarh"
+    },
+    {
+     "title": "Mahadev Temple, Deobaloda",
+     "reason": "duplicate",
+     "category": "Hindu temples in Durg district"
     },
     {
      "title": "Mahamaya Temple, Raipur",
@@ -1695,21 +1837,56 @@
      "title": "Kharligarh",
      "reason": "no reusable photo",
      "category": "Wikidata"
-    },
-    {
-     "title": "Kondakarla Ava Lake",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
     }
    ]
   },
   "goa": {
-   "candidates": 116,
+   "state": "goa",
+   "district": "",
+   "candidates": 122,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 51,
-   "added": [],
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 54,
+   "added": [
+    {
+     "name": "Mallikarjuna Temple, Goa",
+     "district": "Kushavati",
+     "category": "Temple",
+     "wikidata": "Q6744204",
+     "lat": 15.02213,
+     "lon": 74.07682,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Nagueshi",
+     "district": "South Goa",
+     "category": "Temple",
+     "wikidata": "Q6959056",
+     "lat": 15.40747,
+     "lon": 73.98374,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Panaji",
+     "district": "North Goa",
+     "category": "Monument",
+     "wikidata": "Q214681",
+     "lat": 15.49889,
+     "lon": 73.82778,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "goa-se-cathedral",
@@ -1724,6 +1901,32 @@
      "source": "Museums in Goa"
     },
     {
+     "parent": "goa-church-of-our-lady-of-the-rosary",
+     "parentName": "Church of Our Lady of the Rosary",
+     "name": "Convent of Our Lady of Grace, City of Goa",
+     "lat": 15.50042,
+     "lon": 73.90661,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Convent_of_Our_Lady_of_Grace,_City_of_Goa",
+     "wikidata": "Q30753669",
+     "source": "Tourist attractions in North Goa district",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "goa-se-cathedral",
+     "parentName": "Se Cathedral",
+     "name": "St. Cajetan Church",
+     "lat": 15.50569,
+     "lon": 73.91533,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Cajetan_Church",
+     "wikidata": "Q20053751",
+     "source": "Tourist attractions in North Goa district",
+     "addedAt": "2026-12-02"
+    },
+    {
      "parent": "goa-goa-state-museum",
      "parentName": "Goa State Museum",
      "name": "Adil Shah Palace",
@@ -1733,30 +1936,6 @@
      "distanceKm": 0.6,
      "wikiUrl": "https://en.wikipedia.org/wiki/Adil_Shah_Palace",
      "wikidata": "Q139676426",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "goa-church-of-our-lady-of-the-rosary",
-     "parentName": "Church of Our Lady of the Rosary",
-     "name": "Church of St. Augustine, Goa",
-     "lat": 15.50017,
-     "lon": 73.90649,
-     "category": "Monument",
-     "distanceKm": 0.24,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Convent_of_Our_Lady_of_Grace,_City_of_Goa",
-     "wikidata": "Q30753669",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "goa-se-cathedral",
-     "parentName": "Se Cathedral",
-     "name": "Church of St. Cajetan",
-     "lat": 15.50567,
-     "lon": 73.91511,
-     "category": "Monument",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/St._Cajetan_Church",
-     "wikidata": "Q20053751",
      "source": "Wikidata"
     },
     {
@@ -1796,6 +1975,19 @@
      "source": "Tourist attractions in Goa"
     },
     {
+     "parent": "goa-st-bartholomew-s-church",
+     "parentName": "St Bartholomew's Church",
+     "name": "Chorão",
+     "lat": 15.54742,
+     "lon": 73.87939,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chor%C3%A3o_(island)",
+     "wikidata": "Q5104961",
+     "source": "Tourist attractions in North Goa district",
+     "addedAt": "2026-12-02"
+    },
+    {
      "parent": "goa-church-of-our-lady-of-the-rosary",
      "parentName": "Church of Our Lady of the Rosary",
      "name": "Museum of Christian Art",
@@ -1811,14 +2003,69 @@
    "review": 20,
    "rejected": [
     {
-     "title": "Mahalasa Narayani Temple",
+     "title": "Damodar Sansthaan",
      "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Fort Naroa",
+     "reason": "no reusable photo",
+     "category": "Forts in Goa"
+    },
+    {
+     "title": "Fort Santo Estevão",
+     "reason": "no reusable photo",
+     "category": "Forts in Goa"
+    },
+    {
+     "title": "Fort Tiracol",
+     "reason": "outside state (Maharashtra)",
+     "category": "Forts in Goa"
+    },
+    {
+     "title": "Fort of São Tiago of Banastarim",
+     "reason": "duplicate",
+     "category": "Forts in Goa"
+    },
+    {
+     "title": "Gandaulim Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Goa"
+    },
+    {
+     "title": "Goa State Museum",
+     "reason": "duplicate",
+     "category": "Museums in Goa"
+    },
+    {
+     "title": "Kali Tiger Reserve",
+     "reason": "outside state (Karnataka)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Mahadev Temple, Tambdi Surla",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Mandodari Temple, Betki",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Mangueshi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in North Goa district"
     },
     {
      "title": "Mhadei Wildlife Sanctuary",
      "reason": "duplicate",
-     "category": "Wildlife sanctuaries in Goa"
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "Navdurga Temple, Madkai",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in North Goa district"
     },
     {
      "title": "Ponda Fort",
@@ -1831,19 +2078,49 @@
      "category": "Forts in Goa"
     },
     {
+     "title": "Ramnathi",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
      "title": "Safa Masjid",
      "reason": "duplicate",
      "category": "Wikidata"
     },
     {
-     "title": "Shanta Durga Temple",
+     "title": "Saptakoteshwar Temple",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Hindu temples in North Goa district"
     },
     {
-     "title": "Shantadurga Kalangutkarin Temple",
+     "title": "Sharvani Devasthan",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in North Goa district"
+    },
+    {
+     "title": "Shree Betal temple",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Hindu temples in North Goa district"
+    },
+    {
+     "title": "St Clara's Church",
+     "reason": "duplicate",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "St. Cajetan Church",
+     "reason": "merged into Se Cathedral",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "Three Kings Chapel",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Usgalimal rock engravings",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
     },
     {
      "title": "Adil Shah Palace",
@@ -1881,16 +2158,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Church of St. Augustine, Goa",
-     "reason": "merged into Church of Our Lady of the Rosary",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Church of St. Cajetan",
-     "reason": "merged into Se Cathedral",
-     "category": "Wikidata"
-    },
-    {
      "title": "Church of St. Francis of Assisi",
      "reason": "merged into Se Cathedral",
      "category": "Wikidata"
@@ -1911,33 +2178,8 @@
      "category": "Wikidata"
     },
     {
-     "title": "Mahadev Temple, Tambdi Surla",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mallikarjuna Temple, Goa",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mandodari Temple, Betki",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mangueshi Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Mayem Lake",
      "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Navdurga Temple, Madkai",
-     "reason": "no reusable photo",
      "category": "Wikidata"
     },
     {
@@ -1951,37 +2193,7 @@
      "category": "Wikidata"
     },
     {
-     "title": "Ramnathi",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Saptakoteshwar Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sharvani Devasthan",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Shree Betal temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Shri Damodar Sansthaan, Goa",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "St Bartholomew's Church",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "St Clara's Church",
      "reason": "duplicate",
      "category": "Wikidata"
     },
@@ -2001,14 +2213,9 @@
      "category": "Wikidata"
     },
     {
-     "title": "Three Kings Chapel, Goa",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Usgalimal rock engravings",
-     "reason": "duplicate",
-     "category": "Wikidata"
+     "title": "Vimleshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in South Goa district"
     },
     {
      "title": "Alorna Fort",
@@ -2036,9 +2243,14 @@
      "category": "Tourist attractions in Goa"
     },
     {
+     "title": "Chorão",
+     "reason": "merged into St Bartholomew's Church",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
      "title": "Cotigao Wildlife Sanctuary",
      "reason": "duplicate",
-     "category": "Wildlife sanctuaries in Goa"
+     "category": "Tourist attractions in South Goa district"
     },
     {
      "title": "Fortaleza de São Sebastião",
@@ -2061,6 +2273,16 @@
      "category": "Forts in Goa"
     },
     {
+     "title": "Madhav Govind Rameshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Mapusa Municipal Market",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
      "title": "Mormugão fort",
      "reason": "no reusable photo",
      "category": "Forts in Goa"
@@ -2076,49 +2298,49 @@
      "category": "Museums in Goa"
     },
     {
-     "title": "Reis Magos",
-     "reason": "duplicate",
-     "category": "Forts in Goa"
-    },
-    {
-     "title": "Vajrapoha Falls",
+     "title": "Navdurga Temple, Kundaim",
      "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Vimleshwar Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Anshi National Park",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Atal Setu, Goa",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Bhimgad Fort",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Cavelossim",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
+     "category": "Hindu temples in North Goa district"
     }
    ]
   },
   "gujarat": {
-   "candidates": 722,
+   "state": "gujarat",
+   "district": "",
+   "candidates": 723,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 53,
-   "added": [],
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 55,
+   "added": [
+    {
+     "name": "Ahmedabad Kali Bari",
+     "district": "Ahmedabad",
+     "category": "Temple",
+     "wikidata": "Q109932222",
+     "lat": 23.03566,
+     "lon": 72.48172,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jagannath Temple, Ahmedabad",
+     "district": "Ahmedabad",
+     "category": "Temple",
+     "wikidata": "Q18126156",
+     "lat": 23.01142,
+     "lon": 72.58089,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "gujarat-somnath-temple",
@@ -2171,6 +2393,26 @@
    ],
    "review": 5,
    "rejected": [
+    {
+     "title": "Vansda National Park",
+     "reason": "duplicate",
+     "category": "National parks in Gujarat"
+    },
+    {
+     "title": "Vastrapur Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Gujarat"
+    },
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "outside state (Rajasthan)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adalaj Stepwell",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
     {
      "title": "Aina Mahal",
      "reason": "duplicate",
@@ -2225,11 +2467,6 @@
      "title": "Calico Museum of Textiles",
      "reason": "duplicate",
      "category": "Museums in Gujarat"
-    },
-    {
-     "title": "Camp Hanuman Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
     },
     {
      "title": "Chharodi Lake",
@@ -2314,11 +2551,6 @@
     {
      "title": "Gori Temple",
      "reason": "outside state (Sindh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gujarat Science City",
-     "reason": "duplicate",
      "category": "Wikidata"
     },
     {
@@ -2460,28 +2692,47 @@
      "title": "Monsoon Palace",
      "reason": "outside state (Rajasthan)",
      "category": "Wikidata"
-    },
-    {
-     "title": "Mount Abu Wildlife Sanctuary",
-     "reason": "outside state (Rajasthan)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Munsar Lake",
-     "reason": "duplicate",
-     "category": "Lakes of Gujarat"
     }
    ]
   },
   "haryana": {
-   "candidates": 497,
+   "state": "haryana",
+   "district": "",
+   "candidates": 503,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 26,
    "added": [],
-   "merged": [],
-   "review": 11,
+   "merged": [
+    {
+     "parent": "haryana-firoz-shah-palace-complex",
+     "parentName": "Firoz Shah palace complex",
+     "name": "Jahaj Kothi Zonal Museum",
+     "lat": 29.16631,
+     "lon": 75.72059,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahaj_Kothi_Zonal_Museum",
+     "wikidata": "Q24950730",
+     "source": "Museums in Hisar",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "haryana-kurukshetra",
+     "parentName": "Kurukshetra",
+     "name": "Kurukshetra Panorama and Science Centre",
+     "lat": 29.966,
+     "lon": 76.8341,
+     "category": "Museum",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kurukshetra_Panorama_and_Science_Centre",
+     "wikidata": "Q24950746",
+     "source": "Museums in Kurukshetra",
+     "addedAt": "2026-12-02"
+    }
+   ],
+   "review": 12,
    "rejected": [
     {
      "title": "Bada Gaon temple",
@@ -2579,6 +2830,11 @@
      "category": "Wikidata"
     },
     {
+     "title": "Haryana Rural Antique Museum",
+     "reason": "no reusable photo",
+     "category": "Museums in Hisar"
+    },
+    {
      "title": "Hill Fort Kesroli",
      "reason": "outside state (Rajasthan)",
      "category": "Wikidata"
@@ -2602,6 +2858,11 @@
      "title": "Jagannath Temple",
      "reason": "outside state (Rajasthan)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Jahaj Kothi Zonal Museum",
+     "reason": "merged into Firoz Shah palace complex",
+     "category": "Museums in Hisar"
     },
     {
      "title": "Jama Masjid, Delhi",
@@ -2667,6 +2928,11 @@
      "title": "Krishna Janmasthan Temple Complex",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Kurukshetra Panorama and Science Centre",
+     "reason": "merged into Kurukshetra",
+     "category": "Museums in Kurukshetra"
     },
     {
      "title": "Lal Masjid, Delhi",
@@ -2767,31 +3033,32 @@
      "title": "Radha Raman Temple",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
-    },
-    {
-     "title": "Radha Vallabh Temple",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Raj Ghat and associated memorials",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Rajon Ki Baoli",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
     }
    ]
   },
   "himachal-pradesh": {
-   "candidates": 289,
+   "state": "himachal-pradesh",
+   "district": "",
+   "candidates": 301,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 53,
-   "added": [],
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 54,
+   "added": [
+    {
+     "name": "Naggar Castle",
+     "district": "Kullu",
+     "category": "Hill Station",
+     "wikidata": "Q55624548",
+     "lat": 32.112,
+     "lon": 77.165,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "himachal-pradesh-brighu-lake",
@@ -2823,39 +3090,33 @@
      "name": "Kali Bari, Shimla",
      "lat": 31.10598,
      "lon": 77.16681,
-     "category": "Temple",
+     "category": "Monument",
      "distanceKm": 0.59,
      "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Bari,_Shimla",
      "wikidata": "Q96418707",
-     "source": "Hindu temples in Himachal Pradesh"
+     "source": "Tourist attractions in Shimla"
     },
     {
      "parent": "himachal-pradesh-shimla",
      "parentName": "Shimla",
-     "name": "Christ Church (Shimla)",
-     "lat": 31.1043,
-     "lon": 77.17605,
+     "name": "Christ Church, Shimla",
+     "lat": 31.104,
+     "lon": 77.176,
      "category": "Monument",
-     "distanceKm": 0.38,
+     "distanceKm": 0.37,
      "wikiUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
      "wikidata": "Q5108761",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "himachal-pradesh-dharamshala",
-     "parentName": "Dharamshala",
-     "name": "Jama Masjid Dharamshala",
-     "lat": 32.21963,
-     "lon": 76.31879,
-     "category": "Monument",
-     "distanceKm": 0.48,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Dharamshala",
-     "wikidata": "Q16918442",
-     "source": "Wikidata"
+     "source": "Tourist attractions in Shimla",
+     "addedAt": "2026-12-02"
     }
    ],
    "review": 14,
    "rejected": [
+    {
+     "title": "Nako Lake",
+     "reason": "duplicate",
+     "category": "Lakes of Himachal Pradesh"
+    },
     {
      "title": "Pin Valley National Park",
      "reason": "duplicate",
@@ -2879,7 +3140,7 @@
     {
      "title": "Shri Mahaveer Hanuman Mandir Khushala",
      "reason": "duplicate",
-     "category": "Hindu temples in Himachal Pradesh"
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Sissu Falls",
@@ -2905,6 +3166,11 @@
      "title": "Chandratal Wildlife Sanctuary",
      "reason": "no reusable photo",
      "category": "Wildlife sanctuaries in Himachal Pradesh"
+    },
+    {
+     "title": "Christ Church, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Churdhar Sanctuary",
@@ -2939,7 +3205,7 @@
     {
      "title": "Himachal State Museum",
      "reason": "duplicate",
-     "category": "Museums in Himachal Pradesh"
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Kalatop Khajjiar Sanctuary",
@@ -2949,7 +3215,7 @@
     {
      "title": "Kamna Devi Temple",
      "reason": "duplicate",
-     "category": "Hindu temples in Himachal Pradesh"
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Kedarnath Temple",
@@ -3024,7 +3290,7 @@
     {
      "title": "Sankat Mochan Temple, Shimla",
      "reason": "duplicate",
-     "category": "Hindu temples in Himachal Pradesh"
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Seruvalsar Lake",
@@ -3054,7 +3320,7 @@
     {
      "title": "Tara Devi Temple",
      "reason": "duplicate",
-     "category": "Hindu temples in Himachal Pradesh"
+     "category": "Tourist attractions in Shimla"
     },
     {
      "title": "Tibet Museum",
@@ -3117,11 +3383,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Christ Church (Shimla)",
-     "reason": "merged into Shimla",
-     "category": "Wikidata"
-    },
-    {
      "title": "City Bird Sanctuary",
      "reason": "no reusable photo",
      "category": "Wikidata"
@@ -3150,16 +3411,13 @@
      "title": "Gurdwara Qila Anandgarh Sahib",
      "reason": "no reusable photo",
      "category": "Wikidata"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "merged into Dharamshala",
-     "category": "Wikidata"
     }
    ]
   },
   "jharkhand": {
-   "candidates": 317,
+   "state": "jharkhand",
+   "district": "",
+   "candidates": 318,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -3471,22 +3729,78 @@
    ]
   },
   "karnataka": {
-   "candidates": 992,
+   "state": "karnataka",
+   "district": "",
+   "candidates": 1003,
    "considered": 80,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 57,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 62,
    "added": [
     {
-     "name": "Virupaksha temple",
-     "district": "Bagalkote",
-     "category": "Temple",
-     "wikidata": "Q97440564",
-     "lat": 15.94915,
-     "lon": 75.81613,
+     "name": "Hebbal Lake, Bengaluru",
+     "district": "Bengaluru Urban",
+     "category": "Lake",
+     "wikidata": "Q5695346",
+     "lat": 13.04667,
+     "lon": 77.58694,
      "sources": [
+      "category",
       "geosearch",
-      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jakkur Lake",
+     "district": "Bengaluru Urban",
+     "category": "Lake",
+     "wikidata": "Q77264259",
+     "lat": 13.08488,
+     "lon": 77.60943,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Karanji Lake",
+     "district": "Mysuru",
+     "category": "Lake",
+     "wikidata": "Q6368492",
+     "lat": 12.30278,
+     "lon": 76.67361,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Puttenahalli Lake",
+     "district": "Bengaluru Urban",
+     "category": "Lake",
+     "wikidata": "Q7262461",
+     "lat": 13.11111,
+     "lon": 77.57611,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Rachenahalli Lake",
+     "district": "Bengaluru Urban",
+     "category": "Lake",
+     "wikidata": "Q107645662",
+     "lat": 13.06333,
+     "lon": 77.61194,
+     "sources": [
+      "category",
+      "geosearch",
       "wikidata",
       "wikipedia"
      ]
@@ -3530,8 +3844,43 @@
      "source": "Wikidata"
     }
    ],
-   "review": 4,
+   "review": 11,
    "rejected": [
+    {
+     "title": "Ayyanakere",
+     "reason": "duplicate",
+     "category": "Lakes of Karnataka"
+    },
+    {
+     "title": "Badami Fort",
+     "reason": "duplicate",
+     "category": "Forts in Karnataka"
+    },
+    {
+     "title": "Badami Shivalaya",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Badami cave temples",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banashankari Amma Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basavakalyana Fort",
+     "reason": "duplicate",
+     "category": "Forts in Karnataka"
+    },
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
     {
      "title": "Bhagyalakshmi temple",
      "reason": "outside state (Telangana)",
@@ -3578,11 +3927,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Chunchanakatte Falls",
-     "reason": "duplicate",
-     "category": "Waterfalls of Karnataka"
-    },
-    {
      "title": "Devanahalli Fort",
      "reason": "duplicate",
      "category": "Forts in Karnataka"
@@ -3618,9 +3962,9 @@
      "category": "Wikidata"
     },
     {
-     "title": "Hesaraghatta Lake",
-     "reason": "duplicate",
-     "category": "Wikidata"
+     "title": "Hebbal Lake, Mysore",
+     "reason": "no reusable photo",
+     "category": "Lakes of Mysore"
     },
     {
      "title": "Hosdurg Fort",
@@ -3668,11 +4012,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Kittur Fort",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Kolaramma Temple",
      "reason": "duplicate",
      "category": "Wikidata"
@@ -3688,6 +4027,11 @@
      "category": "Wikidata"
     },
     {
+     "title": "Kukkarahalli Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Mysore"
+    },
+    {
      "title": "Kundavada Kere",
      "reason": "no reusable photo",
      "category": "Lakes of Karnataka"
@@ -3698,9 +4042,19 @@
      "category": "Wikidata"
     },
     {
+     "title": "Lingambudhi Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Mysore"
+    },
+    {
      "title": "Madikeri Fort",
      "reason": "duplicate",
      "category": "Forts in Karnataka"
+    },
+    {
+     "title": "Madiwala Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Bengaluru"
     },
     {
      "title": "Mahabaleshwar Temple",
@@ -3753,14 +4107,19 @@
      "category": "Wikidata"
     },
     {
-     "title": "Parasgad Fort",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Parassinikadavu Muthappan Temple",
      "reason": "outside state (Kerala)",
      "category": "Wikidata"
+    },
+    {
+     "title": "Sankey tank",
+     "reason": "no reusable photo",
+     "category": "Lakes of Bengaluru"
+    },
+    {
+     "title": "Sarakki lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Bengaluru"
     },
     {
      "title": "Shiva temple in Narayanapur",
@@ -3786,134 +4145,64 @@
      "title": "St. Angelo Fort",
      "reason": "outside state (Kerala)",
      "category": "Wikidata"
-    },
-    {
-     "title": "The RVM Foundation Shiv Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tripurantaka Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tulja Bhavani Temple",
-     "reason": "outside state (Maharashtra)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Udgir Fort",
-     "reason": "outside state (Maharashtra)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Udupi Sri Krishna Matha",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Veerabhadra Temple",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Venugopala Swamy Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Karnataka"
-    },
-    {
-     "title": "Vithoba Temple",
-     "reason": "outside state (Maharashtra)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Yadgir Fort",
-     "reason": "duplicate",
-     "category": "Forts in Karnataka"
     }
    ]
   },
   "kerala": {
-   "candidates": 979,
+   "state": "kerala",
+   "district": "",
+   "candidates": 996,
    "considered": 80,
-   "accepted": 10,
-   "picked": 6,
-   "seedTotal": 82,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 86,
    "added": [
     {
-     "name": "Dakshina Mookambika Temple, North Paravur",
-     "district": "Ernakulam",
+     "name": "Gandhari Amman Kovil",
+     "district": "Thiruvananthapuram",
      "category": "Temple",
-     "wikidata": "Q5210086",
-     "lat": 10.14662,
-     "lon": 76.232,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Elamgulam Sree Dharma Sastha Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "wikidata": "Q5353368",
-     "lat": 9.59424,
-     "lon": 76.73014,
+     "wikidata": "Q85850652",
+     "lat": 8.49351,
+     "lon": 76.9496,
      "sources": [
       "wikidata",
       "wikipedia"
      ]
     },
     {
-     "name": "Ernakulam Shiva Temple",
-     "district": "Ernakulam",
-     "category": "Temple",
-     "wikidata": "Q5392594",
-     "lat": 9.96853,
-     "lon": 76.28244,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Erumely Sree Dharmasastha Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "wikidata": "Q24265929",
-     "lat": 9.47109,
-     "lon": 76.76504,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ettumanoor Mahadevar Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "wikidata": "Q5405064",
-     "lat": 9.67361,
-     "lon": 76.56,
-     "sources": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Evoor Major Sri krishnaswamy temple",
+     "name": "Haripad Sree Subrahmanya Swamy temple",
      "district": "Alappuzha",
      "category": "Temple",
-     "wikidata": "Q15217094",
-     "lat": 9.2305,
-     "lon": 76.4818,
+     "wikidata": "Q13115236",
+     "lat": 9.28344,
+     "lon": 76.45094,
      "sources": [
       "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Iranikulam Mahadeva Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q16136123",
+     "lat": 10.20461,
+     "lon": 76.27601,
+     "sources": [
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Iringol Kavu Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q6070008",
+     "lat": 10.10908,
+     "lon": 76.50042,
+     "sources": [
       "wikidata",
       "wikipedia"
      ]
@@ -3935,36 +4224,6 @@
    ],
    "review": 4,
    "rejected": [
-    {
-     "title": "Kodungallur Bhagavathy Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mangala Devi Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mannarasala Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Masānī Ammān",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nedumpura Kulasekharanellur Shiva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Kerala"
-    },
-    {
-     "title": "Padmanabhaswamy Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
     {
      "title": "Poonkunnam Siva Temple",
      "reason": "duplicate",
@@ -4234,11 +4493,43 @@
      "title": "Cochin Thirumala Devaswom",
      "reason": "duplicate",
      "category": "Wikidata"
+    },
+    {
+     "title": "Dakshina Mookambika Temple, North Paravur",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Sastha Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ernakulam Shiva Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Erumely Sree Dharmasastha Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ettumanoor Mahadevar Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Evoor Major Sri krishnaswamy temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
     }
    ]
   },
   "madhya-pradesh": {
-   "candidates": 938,
+   "state": "madhya-pradesh",
+   "district": "",
+   "candidates": 941,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -4392,6 +4683,16 @@
    ],
    "review": 10,
    "rejected": [
+    {
+     "title": "Mahakaleshwar Jyotirlinga",
+     "reason": "duplicate",
+     "category": "Hindu temples in Ujjain"
+    },
+    {
+     "title": "Mohankheda",
+     "reason": "duplicate",
+     "category": "Jain temples in Madhya Pradesh"
+    },
     {
      "title": "Narwar Fort",
      "reason": "duplicate",
@@ -4648,11 +4949,6 @@
      "category": "Wikidata"
     },
     {
-     "title": "Kal Bhairav temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
      "title": "Kalika Mata Temple",
      "reason": "outside state (Rajasthan)",
      "category": "Wikidata"
@@ -4686,364 +4982,271 @@
      "title": "Lakshmi Narayan Temple",
      "reason": "duplicate",
      "category": "Wikidata"
-    },
-    {
-     "title": "Madan Mohan Temple",
-     "reason": "outside state (Rajasthan)",
-     "category": "Wikidata"
     }
    ]
   },
   "maharashtra": {
-   "candidates": 1017,
+   "state": "maharashtra",
+   "district": "",
+   "candidates": 1073,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 67,
-   "added": [],
-   "merged": [
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 73,
+   "added": [
     {
-     "parent": "maharashtra-shaniwar-wada",
-     "parentName": "Shaniwar Wada",
-     "name": "Dagadusheth Halwai Ganapati Temple",
-     "lat": 18.51639,
-     "lon": 73.85583,
-     "category": "Temple",
-     "distanceKm": 0.3,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
-     "wikidata": "Q5208445",
-     "source": "Wikidata"
+     "name": "Khanderi",
+     "district": "Raigad",
+     "category": "Fort",
+     "wikidata": "Q3827817",
+     "lat": 18.7042,
+     "lon": 72.8131,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
     },
+    {
+     "name": "Lalbaugcha Raja",
+     "district": "Mumbai Suburban",
+     "category": "Temple",
+     "wikidata": "Q12061085",
+     "lat": 18.99056,
+     "lon": 72.83667,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Lenyadri",
+     "district": "Pune",
+     "category": "Temple",
+     "wikidata": "Q6523426",
+     "lat": 19.24278,
+     "lon": 73.88556,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Lohagad",
+     "district": "Pune",
+     "category": "Fort",
+     "wikidata": "Q6667935",
+     "lat": 18.70889,
+     "lon": 73.47667,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mahalakshmi Temple, Mumbai",
+     "district": "Mumbai City",
+     "category": "Temple",
+     "wikidata": "Q6732911",
+     "lat": 18.9774,
+     "lon": 72.8065,
+     "sources": [
+      "category",
+      "geosearch",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Raigad Fort",
+     "district": "Raigad",
+     "category": "Fort",
+     "wikidata": "Q3626515",
+     "lat": 18.2335,
+     "lon": 73.4406,
+     "sources": [
+      "category",
+      "hiwiki",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
     {
      "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
      "parentName": "Chhatrapati Shivaji Maharaj Terminus",
-     "name": "Fort George",
+     "name": "Fort George, Mumbai",
      "lat": 18.9409,
      "lon": 72.83759,
      "category": "Fort",
      "distanceKm": 0.25,
      "wikiUrl": "https://en.wikipedia.org/wiki/Fort_George,_Mumbai",
      "wikidata": "Q5471207",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "maharashtra-ellora-caves",
-     "parentName": "Ellora Caves",
-     "name": "Kailasa Temple, Ellora",
-     "lat": 20.02389,
-     "lon": 75.17917,
-     "category": "Temple",
-     "distanceKm": 0.39,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
-     "wikidata": "Q1268562",
-     "source": "Wikidata"
+     "source": "Forts around Mumbai",
+     "addedAt": "2026-12-02"
     }
    ],
-   "review": 6,
+   "review": 4,
    "rejected": [
     {
-     "title": "Vithoba Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Yamai Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Ajanta Caves",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Alampur Jogulamba Temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Alang Fort",
+     "title": "Ahmednagar Fort",
      "reason": "duplicate",
      "category": "Forts in Maharashtra"
     },
     {
-     "title": "Amararama",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Amruteshwar Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Ananthagiri Temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Aryadurga devi, Devihasol",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Asheri fort",
+     "title": "Ajinkyatara",
      "reason": "duplicate",
      "category": "Forts in Maharashtra"
     },
     {
-     "title": "Babulnath",
+     "title": "Arnala fort",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Forts in Maharashtra"
     },
     {
-     "title": "Badami Shivalaya",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Badami cave temples",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Balaji Temple, Ketkawla",
+     "title": "Babulnath Temple",
      "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Ballaleshwar Pali",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Banashankari Amma Temple",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bawangaja",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
+     "category": "Hindu temples in Mumbai"
     },
     {
      "title": "Belapur Fort",
      "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhadra Maruti Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Bhadrachalam Temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhagyalakshmi temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhainsdehi",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhairavgad",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Bhawani Waghjai Temple, Terav",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
+     "category": "Forts around Mumbai"
     },
     {
      "title": "Bhimashankar Temple",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Hindu temples in Pune district"
     },
     {
-     "title": "Bhutanatha group of temples, Badami",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Birla Mandir, Hyderabad",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Birla Mandir, Shahad",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Changdeva Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Chauler Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Maharashtra"
-    },
-    {
-     "title": "Dagadusheth Halwai Ganapati Temple",
-     "reason": "merged into Shaniwar Wada",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Daitya Sudan Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Dategad",
+     "title": "Dhodap",
      "reason": "duplicate",
      "category": "Forts in Maharashtra"
     },
     {
-     "title": "Dhandai Devi",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Dongri Fort",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Dragon Palace Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Durga Devi Temple, Guhagar",
-     "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Durga temple, Aihole",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Erakeswara Temple, Pillalamarri",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Fort George",
+     "title": "Fort George, Mumbai",
      "reason": "merged into Chhatrapati Shivaji Maharaj Terminus",
-     "category": "Wikidata"
+     "category": "Forts around Mumbai"
     },
     {
      "title": "Fort Vasai",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Forts around Mumbai"
     },
     {
-     "title": "Gambhirgad",
-     "reason": "no reusable photo",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Ganapati Temple, Redi",
+     "title": "Harihar fort",
      "reason": "duplicate",
-     "category": "Hindu temples in Maharashtra"
-    },
-    {
-     "title": "Ghangad",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Ghodbunder Fort",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Gnana Saraswati Temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gorakhgad",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Grishneshwar temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Forts in Nashik district"
     },
     {
      "title": "Harishchandragad",
      "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "ISKCON Temple, Pune",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Irshalgad",
-     "reason": "duplicate",
-     "category": "Forts in Maharashtra"
-    },
-    {
-     "title": "Jagannath Temple, Hyderabad",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jamalapuram Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
+     "category": "Forts in Ahmednagar district"
     },
     {
      "title": "Jivdhan",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Forts in Pune district"
     },
     {
-     "title": "Jyotiba Temple",
+     "title": "Kalaram Temple",
      "reason": "duplicate",
      "category": "Hindu temples in Maharashtra"
     },
     {
-     "title": "Kailasa Temple, Ellora",
-     "reason": "merged into Ellora Caves",
-     "category": "Wikidata"
+     "title": "Karnala Fort",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
     },
     {
-     "title": "Kanaka Durga Temple",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
+     "title": "Kopeshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
     },
     {
-     "title": "Kandhar Fort",
+     "title": "Mahalakshmi Temple, Dahanu",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Mahalakshmi Temple, Kolhapur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Malanggad",
      "reason": "duplicate",
      "category": "Forts in Maharashtra"
     },
     {
-     "title": "Karmanghat Hanuman Temple",
-     "reason": "outside state (Telangana)",
-     "category": "Wikidata"
+     "title": "Mumba Devi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Mumbai"
     },
     {
-     "title": "Karnala Fort",
+     "title": "Naldurg Fort",
      "reason": "duplicate",
-     "category": "Wikidata"
+     "category": "Forts in Maharashtra"
+    },
+    {
+     "title": "Paranda Fort",
+     "reason": "duplicate",
+     "category": "Forts in Maharashtra"
+    },
+    {
+     "title": "Ratangad",
+     "reason": "duplicate",
+     "category": "Forts in Maharashtra"
+    },
+    {
+     "title": "Riwa Fort",
+     "reason": "no reusable photo",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Salher",
+     "reason": "duplicate",
+     "category": "Forts in Maharashtra"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Shani Shingnapur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Shri Dev Rameshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Siddhivinayak Mahaganapati Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Maharashtra"
+    },
+    {
+     "title": "Sion Hillock Fort",
+     "reason": "no reusable photo",
+     "category": "Forts around Mumbai"
     }
    ]
   },
   "manipur": {
+   "state": "manipur",
+   "district": "",
    "candidates": 87,
    "considered": 80,
    "accepted": 0,
@@ -5465,6 +5668,8 @@
    ]
   },
   "meghalaya": {
+   "state": "meghalaya",
+   "district": "",
    "candidates": 128,
    "considered": 80,
    "accepted": 0,
@@ -5790,12 +5995,75 @@
    ]
   },
   "mizoram": {
-   "candidates": 74,
-   "considered": 74,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 14,
-   "added": [],
+   "state": "mizoram",
+   "district": "",
+   "candidates": 81,
+   "considered": 80,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 19,
+   "added": [
+    {
+     "name": "Darlawn",
+     "district": "Aizawl",
+     "category": "Hill Station",
+     "wikidata": "Q1190883",
+     "lat": 24.02,
+     "lon": 92.9,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sairang",
+     "district": "Aizawl",
+     "category": "Hill Station",
+     "wikidata": "Q2726267",
+     "lat": 23.8,
+     "lon": 92.67,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Saitual",
+     "district": "Saitual",
+     "category": "Hill Station",
+     "wikidata": "Q2726255",
+     "lat": 23.68963,
+     "lon": 92.95567,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Lok Bhavan, Aizawl",
+     "district": "Aizawl",
+     "category": "Hill Station",
+     "wikidata": "Q7285268",
+     "lat": 23.72345,
+     "lon": 92.7194,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sakawrdai",
+     "district": "Aizawl",
+     "category": "Hill Station",
+     "wikidata": "Q24944736",
+     "lat": 24.22688,
+     "lon": 92.95381,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "mizoram-aizawl",
@@ -5808,6 +6076,19 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Mizoram_State_Museum",
      "wikidata": "Q26218153",
      "source": "Tourist attractions in Mizoram"
+    },
+    {
+     "parent": "mizoram-solomon-s-temple-aizawl",
+     "parentName": "Solomon's Temple, Aizawl",
+     "name": "Kohhran Thianghlim",
+     "lat": 23.7461,
+     "lon": 92.6917,
+     "category": "Hill Station",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohhran_Thianghlim",
+     "wikidata": "Q17007509",
+     "source": "Aizawl",
+     "addedAt": "2026-12-02"
     },
     {
      "parent": "mizoram-aizawl",
@@ -5836,11 +6117,6 @@
    ],
    "review": 24,
    "rejected": [
-    {
-     "title": "Bagakain Lake",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
     {
      "title": "Buddha Dhatu Jadi",
      "reason": "outside state (Chattogram Division)",
@@ -5967,6 +6243,11 @@
      "category": "Wildlife sanctuaries in Mizoram"
     },
     {
+     "title": "Kohhran Thianghlim",
+     "reason": "merged into Solomon's Temple, Aizawl",
+     "category": "Aizawl"
+    },
+    {
      "title": "Lalsavunga Park",
      "reason": "no reusable photo",
      "category": "Tourist attractions in Mizoram"
@@ -6072,6 +6353,11 @@
      "category": "Wikidata"
     },
     {
+     "title": "Sesawng",
+     "reason": "no reusable photo",
+     "category": "Aizawl"
+    },
+    {
      "title": "Sreepur Bura Mosque",
      "reason": "outside state (Chattogram Division)",
      "category": "Wikidata"
@@ -6130,15 +6416,12 @@
      "title": "Tokalo Wildlife Sanctuary",
      "reason": "no reusable photo",
      "category": "Wikidata"
-    },
-    {
-     "title": "Vaipuanpho Falls",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
     }
    ]
   },
   "nagaland": {
+   "state": "nagaland",
+   "district": "",
    "candidates": 77,
    "considered": 77,
    "accepted": 0,
@@ -6512,12 +6795,95 @@
    ]
   },
   "odisha": {
-   "candidates": 594,
+   "state": "odisha",
+   "district": "",
+   "candidates": 598,
    "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 55,
-   "added": [],
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 61,
+   "added": [
+    {
+     "name": "Bhattarika Temple",
+     "district": "Cuttack",
+     "category": "Temple",
+     "wikidata": "Q4901441",
+     "lat": 20.36853,
+     "lon": 85.27171,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Durga Temple, Motia",
+     "district": "Cuttack",
+     "category": "Temple",
+     "wikidata": "Q5316395",
+     "lat": 20.0696,
+     "lon": 86.1254,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kataka Chandi Mandir",
+     "district": "Cuttack",
+     "category": "Temple",
+     "wikidata": "Q5196920",
+     "lat": 20.47724,
+     "lon": 85.86256,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Laxminrusingha Temple",
+     "district": "Cuttack",
+     "category": "Temple",
+     "wikidata": "Q97671554",
+     "lat": 20.48378,
+     "lon": 85.99517,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Leaning Temple of Huma",
+     "district": "Sambalpur",
+     "category": "Monument",
+     "wikidata": "Q6507156",
+     "lat": 21.28056,
+     "lon": 83.91222,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikidata",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Madhabananda Temple",
+     "district": "Cuttack",
+     "category": "Temple",
+     "wikidata": "Q104854135",
+     "lat": 20.51306,
+     "lon": 86.03784,
+     "sources": [
+      "category",
+      "wikidata",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "odisha-lingaraja-temple",
@@ -6578,34 +6944,45 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Rajarani_Temple",
      "wikidata": "Q6507638",
      "source": "Wikidata"
-    },
-    {
-     "parent": "odisha-jagannath-temple-puri",
-     "parentName": "Jagannath Temple, Puri",
-     "name": "Vimala Temple",
-     "lat": 19.8047,
-     "lon": 85.8183,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Vimala_Temple",
-     "wikidata": "Q83009",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "odisha-lingaraja-temple",
-     "parentName": "Lingaraja Temple",
-     "name": "Yameshwar Temple",
-     "lat": 20.2404,
-     "lon": 85.8315,
-     "category": "Temple",
-     "distanceKm": 0.32,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Yameshwar_Temple",
-     "wikidata": "Q3517635",
-     "source": "Wikidata"
     }
    ],
-   "review": 6,
+   "review": 9,
    "rejected": [
+    {
+     "title": "Phurlijharan",
+     "reason": "duplicate",
+     "category": "Waterfalls of Odisha"
+    },
+    {
+     "title": "Raibania fort",
+     "reason": "duplicate",
+     "category": "Forts in Odisha"
+    },
+    {
+     "title": "Samleswari Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Sanaghagara Waterfall",
+     "reason": "no reusable photo",
+     "category": "Waterfalls of Odisha"
+    },
+    {
+     "title": "Satkosia Tiger Reserve",
+     "reason": "duplicate",
+     "category": "Wildlife sanctuaries in Odisha"
+    },
+    {
+     "title": "Simlipal National Park",
+     "reason": "duplicate",
+     "category": "National parks in Odisha"
+    },
+    {
+     "title": "Achanakmar Wildlife Sanctuary",
+     "reason": "outside state (Chhattisgarh)",
+     "category": "Wikidata"
+    },
     {
      "title": "Alarnatha Temple",
      "reason": "duplicate",
@@ -6667,6 +7044,11 @@
      "category": "Hindu temples in Odisha"
     },
     {
+     "title": "Chateshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Cuttack"
+    },
+    {
      "title": "Chintamanisvara Siva Temple",
      "reason": "no reusable photo",
      "category": "Wikidata"
@@ -6680,6 +7062,11 @@
      "title": "Deulajhari",
      "reason": "duplicate",
      "category": "Tourist attractions in Odisha"
+    },
+    {
+     "title": "Dhabaleswar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Cuttack"
     },
     {
      "title": "Dhauli",
@@ -6797,14 +7184,14 @@
      "category": "Wikidata"
     },
     {
-     "title": "Maa Samleswari Temple",
+     "title": "Maa Tarini Temple, Ghatgaon",
      "reason": "duplicate",
      "category": "Wikidata"
     },
     {
-     "title": "Maa Tarini Temple, Ghatgaon",
-     "reason": "duplicate",
-     "category": "Wikidata"
+     "title": "Madhava Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Cuttack"
     },
     {
      "title": "Muktesvara deula",
@@ -6860,55 +7247,12 @@
      "title": "Sisupalgarh",
      "reason": "no reusable photo",
      "category": "Forts in Odisha"
-    },
-    {
-     "title": "Sitanadi Wildlife Sanctuary",
-     "reason": "outside state (Chhattisgarh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tara Tarini Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Teerathgarh Falls",
-     "reason": "outside state (Chhattisgarh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Udayagiri",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Udayagiri and Khandagiri Caves",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Vimala Temple",
-     "reason": "merged into Jagannath Temple, Puri",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Visakha Museum",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Yameshwar Temple",
-     "reason": "merged into Lingaraja Temple",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ajaikapada Bhairava Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
     }
    ]
   },
   "punjab": {
+   "state": "punjab",
+   "district": "",
    "candidates": 264,
    "considered": 80,
    "accepted": 0,
@@ -7294,7 +7638,9 @@
    ]
   },
   "rajasthan": {
-   "candidates": 914,
+   "state": "rajasthan",
+   "district": "",
+   "candidates": 926,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
@@ -7312,6 +7658,19 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
      "wikidata": "Q5589834",
      "source": "Hindu temples in Rajasthan"
+    },
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Jagat Shiromani Temple, Amer",
+     "lat": 26.99127,
+     "lon": 75.85083,
+     "category": "Temple",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagat_Shiromani_Temple,_Amer",
+     "wikidata": "Q21503605",
+     "source": "Hindu temples in Jaipur",
+     "addedAt": "2026-12-02"
     },
     {
      "parent": "rajasthan-amber-fort",
@@ -7338,6 +7697,19 @@
      "source": "Hindu temples in Rajasthan"
     },
     {
+     "parent": "rajasthan-doodh-talai-lake",
+     "parentName": "Doodh Talai Lake",
+     "name": "Karni Mata, Udaipur",
+     "lat": 24.56586,
+     "lon": 73.6883,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karni_Mata,_Udaipur",
+     "wikidata": "Q24948316",
+     "source": "Hindu temples in Udaipur",
+     "addedAt": "2026-12-02"
+    },
+    {
      "parent": "rajasthan-city-palace-udaipur",
      "parentName": "City Palace, Udaipur",
      "name": "Lake Palace",
@@ -7348,6 +7720,58 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Lake_Palace",
      "wikidata": "Q2187746",
      "source": "Palaces in Rajasthan"
+    },
+    {
+     "parent": "rajasthan-birla-mandir-jaipur",
+     "parentName": "Birla Mandir, Jaipur",
+     "name": "Moti Dungri",
+     "lat": 26.89462,
+     "lon": 75.81674,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Dungri",
+     "wikidata": "Q28154167",
+     "source": "Hindu temples in Jaipur",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "rajasthan-doodh-talai-lake",
+     "parentName": "Doodh Talai Lake",
+     "name": "Pala Ganesh Temple",
+     "lat": 24.57235,
+     "lon": 73.68745,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pala_Ganesh_Temple",
+     "wikidata": "Q26258398",
+     "source": "Hindu temples in Udaipur",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Raj Mahal",
+     "lat": 26.98583,
+     "lon": 75.85028,
+     "category": "Palace",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raj_Mahal",
+     "wikidata": "Q95720868",
+     "source": "Palaces in Jaipur",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Shila Devi",
+     "lat": 26.98688,
+     "lon": 75.85047,
+     "category": "Temple",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shila_Devi",
+     "wikidata": "Q7496623",
+     "source": "Hindu temples in Jaipur",
+     "addedAt": "2026-12-02"
     },
     {
      "parent": "rajasthan-city-palace-udaipur",
@@ -7362,6 +7786,19 @@
      "source": "Palaces in Rajasthan"
     },
     {
+     "parent": "rajasthan-jantar-mantar-jaipur",
+     "parentName": "Jantar Mantar, Jaipur",
+     "name": "Tarkeshwar Nath Temple",
+     "lat": 26.92296,
+     "lon": 75.82259,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tarkeshwar_Nath_Temple",
+     "wikidata": "Q65122612",
+     "source": "Hindu temples in Jaipur",
+     "addedAt": "2026-12-02"
+    },
+    {
      "parent": "rajasthan-achalgarh-fort",
      "parentName": "Achalgarh Fort",
      "name": "Achaleshwar Mahadev Temple",
@@ -7374,12 +7811,22 @@
      "source": "Wikidata"
     }
    ],
-   "review": 11,
+   "review": 10,
    "rejected": [
     {
      "title": "Jag Mandir Palace",
      "reason": "duplicate",
      "category": "Palaces in Rajasthan"
+    },
+    {
+     "title": "Jagat Shiromani Temple, Amer",
+     "reason": "merged into Amber Fort",
+     "category": "Hindu temples in Jaipur"
+    },
+    {
+     "title": "Jagdish Temple, Udaipur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Udaipur"
     },
     {
      "title": "Jaigarh Fort",
@@ -7425,6 +7872,11 @@
      "title": "Karni Mata Temple",
      "reason": "duplicate",
      "category": "Hindu temples in Rajasthan"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "merged into Doodh Talai Lake",
+     "category": "Hindu temples in Udaipur"
     },
     {
      "title": "Khatu Shyam Temple",
@@ -7477,6 +7929,11 @@
      "category": "Palaces in Rajasthan"
     },
     {
+     "title": "Moti Dungri",
+     "reason": "merged into Birla Mandir, Jaipur",
+     "category": "Hindu temples in Jaipur"
+    },
+    {
      "title": "Nahargarh Fort",
      "reason": "duplicate",
      "category": "Forts in Rajasthan"
@@ -7484,12 +7941,22 @@
     {
      "title": "Nakoda, Rajasthan",
      "reason": "duplicate",
-     "category": "Jain temples in Rajasthan"
+     "category": "Hindu temples in Barmer"
     },
     {
      "title": "Nareli Jain Temple",
      "reason": "duplicate",
      "category": "Jain temples in Rajasthan"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "merged into Doodh Talai Lake",
+     "category": "Hindu temples in Udaipur"
+    },
+    {
+     "title": "Raj Mahal",
+     "reason": "merged into Amber Fort",
+     "category": "Palaces in Jaipur"
     },
     {
      "title": "Ranakpur Jain temple",
@@ -7530,6 +7997,11 @@
      "title": "Sanghiji",
      "reason": "duplicate",
      "category": "Jain temples in Rajasthan"
+    },
+    {
+     "title": "Shila Devi",
+     "reason": "merged into Amber Fort",
+     "category": "Hindu temples in Jaipur"
     },
     {
      "title": "Shiv Niwas Palace",
@@ -7575,6 +8047,11 @@
      "title": "Taragarh Fort, Bundi",
      "reason": "duplicate",
      "category": "Forts in Rajasthan"
+    },
+    {
+     "title": "Tarkeshwar Nath Temple",
+     "reason": "merged into Jantar Mantar, Jaipur",
+     "category": "Hindu temples in Jaipur"
     },
     {
      "title": "Tijara Jain temple",
@@ -7635,56 +8112,31 @@
      "title": "Bada Gaon temple",
      "reason": "outside state (Uttar Pradesh)",
      "category": "Wikidata"
-    },
-    {
-     "title": "Bagalamukhi Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Banke Bihari Temple",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhandasar Jain Temple",
-     "reason": "duplicate",
-     "category": "Jain temples in Rajasthan"
-    },
-    {
-     "title": "Bhandavapur",
-     "reason": "no reusable photo",
-     "category": "Jain temples in Rajasthan"
-    },
-    {
-     "title": "Bhojeshwar Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bijolia Parshvanath temple",
-     "reason": "duplicate",
-     "category": "Jain temples in Rajasthan"
-    },
-    {
-     "title": "Bisaldeo temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Camp Hanuman Temple",
-     "reason": "outside state (Gujarat)",
-     "category": "Wikidata"
     }
    ]
   },
   "sikkim": {
-   "candidates": 61,
-   "considered": 61,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 19,
-   "added": [],
+   "state": "sikkim",
+   "district": "",
+   "candidates": 65,
+   "considered": 65,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 20,
+   "added": [
+    {
+     "name": "Tashi Namgyal Academy",
+     "district": "Gangtok",
+     "category": "Hill Station",
+     "wikidata": "Q7687199",
+     "lat": 27.33701,
+     "lon": 88.61615,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
    "merged": [
     {
      "parent": "sikkim-do-drul-chorten",
@@ -7699,16 +8151,42 @@
      "source": "Tourist attractions in Sikkim"
     },
     {
+     "parent": "sikkim-gangtok",
+     "parentName": "Gangtok",
+     "name": "Enchey Monastery",
+     "lat": 27.33583,
+     "lon": 88.61917,
+     "category": "Hill Station",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Enchey_Monastery",
+     "wikidata": "Q5375417",
+     "source": "Gangtok",
+     "addedAt": "2026-12-02"
+    },
+    {
+     "parent": "sikkim-gangtok",
+     "parentName": "Gangtok",
+     "name": "Sikkim High Court",
+     "lat": 27.3319,
+     "lon": 88.6146,
+     "category": "Hill Station",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sikkim_High_Court",
+     "wikidata": "Q3532728",
+     "source": "Gangtok",
+     "addedAt": "2026-12-02"
+    },
+    {
      "parent": "sikkim-do-drul-chorten",
      "parentName": "Do-drul Chorten",
      "name": "Tsuklakhang Palace",
      "lat": 27.326,
      "lon": 88.615,
-     "category": "Palace",
+     "category": "Hill Station",
      "distanceKm": 0.41,
      "wikiUrl": "https://en.wikipedia.org/wiki/Tsuklakhang_Palace",
      "wikidata": "Q7850089",
-     "source": "Wikipedia geosearch"
+     "source": "Gangtok"
     },
     {
      "parent": "sikkim-nathu-la",
@@ -7725,21 +8203,6 @@
    ],
    "review": 26,
    "rejected": [
-    {
-     "title": "Khangchendzonga National Park",
-     "reason": "duplicate",
-     "category": "National parks in Sikkim"
-    },
-    {
-     "title": "Kirateshwar Mahadev Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Sikkim"
-    },
-    {
-     "title": "Lake Menmecho",
-     "reason": "no reusable photo",
-     "category": "Lakes of Sikkim"
-    },
     {
      "title": "Amitabh Bachchan Falls",
      "reason": "no reusable photo",
@@ -7851,6 +8314,11 @@
      "category": "Hill stations in Sikkim"
     },
     {
+     "title": "Enchey Monastery",
+     "reason": "merged into Gangtok",
+     "category": "Gangtok"
+    },
+    {
      "title": "Fambong Lho Wildlife Sanctuary",
      "reason": "no reusable photo",
      "category": "Wildlife sanctuaries in Sikkim"
@@ -7871,14 +8339,29 @@
      "category": "Wildlife sanctuaries in Sikkim"
     },
     {
+     "title": "Rumtek Monastery",
+     "reason": "duplicate",
+     "category": "Gangtok"
+    },
+    {
      "title": "Shingba Rhododendron Sanctuary",
      "reason": "no reusable photo",
      "category": "Wildlife sanctuaries in Sikkim"
     },
     {
+     "title": "Sikkim High Court",
+     "reason": "merged into Gangtok",
+     "category": "Gangtok"
+    },
+    {
      "title": "South Lhonak Lake",
      "reason": "duplicate",
      "category": "Lakes of Sikkim"
+    },
+    {
+     "title": "Tsuklakhang Palace",
+     "reason": "merged into Do-drul Chorten",
+     "category": "Gangtok"
     },
     {
      "title": "Yuksom",
@@ -7909,11 +8392,6 @@
      "title": "Timbung Pokhari",
      "reason": "no reusable photo",
      "category": "Wikidata"
-    },
-    {
-     "title": "Tsuklakhang Palace",
-     "reason": "merged into Do-drul Chorten",
-     "category": "Wikipedia geosearch"
     },
     {
      "title": "Aritar, Sikkim",
@@ -8028,15 +8506,27 @@
    ]
   },
   "tamil-nadu": {
-   "candidates": 1170,
+   "state": "tamil-nadu",
+   "district": "",
+   "candidates": 1209,
    "considered": 80,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 30,
    "added": [],
    "merged": [],
-   "review": 8,
+   "review": 9,
    "rejected": [
+    {
+     "title": "Tirumanthamkunnu Temple",
+     "reason": "outside state (Kerala)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vadakkunnathan Temple, Thrissur",
+     "reason": "outside state (Kerala)",
+     "category": "Wikidata"
+    },
     {
      "title": "Vaikom Temple",
      "reason": "outside state (Kerala)",
@@ -8165,11 +8655,6 @@
     {
      "title": "Avanavanchery Sri Indilayappan Temple",
      "reason": "outside state (Kerala)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhoothalingaswamy Temple",
-     "reason": "no reusable photo",
      "category": "Wikidata"
     },
     {
@@ -8331,1509 +8816,11 @@
      "title": "Kadakkad Sree Bhadrakali Temple",
      "reason": "outside state (Kerala)",
      "category": "Wikidata"
-    },
-    {
-     "title": "Kadakkal Devi Temple",
-     "reason": "outside state (Kerala)",
-     "category": "Wikidata"
-    }
-   ]
-  },
-  "telangana": {
-   "candidates": 334,
-   "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 56,
-   "added": [],
-   "merged": [
-    {
-     "parent": "telangana-charminar",
-     "parentName": "Charminar",
-     "name": "Bhagyalakshmi temple",
-     "lat": 17.36139,
-     "lon": 78.47444,
-     "category": "Temple",
-     "distanceKm": 0.04,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhagyalakshmi_Temple",
-     "wikidata": "Q4900712",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-golconda-fort",
-     "parentName": "Golconda Fort",
-     "name": "Birla Mandir, Hyderabad",
-     "lat": 17.38,
-     "lon": 78.4,
-     "category": "Temple",
-     "distanceKm": 0.36,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
-     "wikidata": "Q4916532",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-charminar",
-     "parentName": "Charminar",
-     "name": "Mecca Masjid",
-     "lat": 17.36056,
-     "lon": 78.47333,
-     "category": "Monument",
-     "distanceKm": 0.19,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Makkah_Masjid,_Hyderabad",
-     "wikidata": "Q536288",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-salar-jung-museum",
-     "parentName": "Salar Jung Museum",
-     "name": "Nizam Museum",
-     "lat": 17.36649,
-     "lon": 78.48285,
-     "category": "Museum",
-     "distanceKm": 0.61,
-     "wikiUrl": "https://en.wikipedia.org/wiki/The_Nizam%27s_Museum",
-     "wikidata": "Q15727606",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-afzal-gunj-masjid",
-     "parentName": "Afzal Gunj Masjid",
-     "name": "Shahi Masjid",
-     "lat": 17.44381,
-     "lon": 78.47262,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shahi_Masjid",
-     "wikidata": "Q112316937",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-afzal-gunj-masjid",
-     "parentName": "Afzal Gunj Masjid",
-     "name": "Spanish Mosque",
-     "lat": 17.44381,
-     "lon": 78.47262,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Spanish_Mosque",
-     "wikidata": "Q7573247",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-chowmahalla-palace",
-     "parentName": "Chowmahalla Palace",
-     "name": "Akkanna Madanna Temple",
-     "lat": 17.35442,
-     "lon": 78.47637,
-     "category": "Temple",
-     "distanceKm": 0.65,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Akkanna_Madanna_Temple",
-     "wikidata": "Q4701321",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-jogulamba-temple-alampur",
-     "parentName": "Jogulamba Temple, Alampur",
-     "name": "Alampur Navabrahma Temples",
-     "lat": 15.87744,
-     "lon": 78.13565,
-     "category": "Temple",
-     "distanceKm": 0.39,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Alampur_Navabrahma_Temples",
-     "wikidata": "Q4706010",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "telangana-st-john-s-church-secunderabad",
-     "parentName": "St. John's Church, Secunderabad",
-     "name": "Basilica of Our Lady of the Assumption, Secunderabad",
-     "lat": 17.4421,
-     "lon": 78.5022,
-     "category": "Monument",
-     "distanceKm": 0.47,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Assumption,_Secunderabad",
-     "wikidata": "Q4302765",
-     "source": "Wikidata"
-    }
-   ],
-   "review": 7,
-   "rejected": [
-    {
-     "title": "Birla Mandir, Hyderabad",
-     "reason": "merged into Golconda Fort",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chowmahalla Palace",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Devunigutta Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Ethipothala Falls",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Eturnagaram Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Falaknuma Palace",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gandhari khilla",
-     "reason": "duplicate",
-     "category": "Forts in Telangana"
-    },
-    {
-     "title": "Gnana Saraswati Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Indravati National Park",
-     "reason": "outside state (Chhattisgarh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jagannath Temple, Hyderabad",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jamalapuram Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kanaka Durga Temple",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Karmanghat Hanuman Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kinnerasani Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kolleru Lake",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kota Gullu",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Kumuram Bheem Tribal Museum",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Telangana"
-    },
-    {
-     "title": "Laknavaram Lake",
-     "reason": "duplicate",
-     "category": "Lakes of Telangana"
-    },
-    {
-     "title": "Mallikarjuna Temple",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Manjira Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mecca Masjid",
-     "reason": "merged into Charminar",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Medak Fort",
-     "reason": "duplicate",
-     "category": "Forts in Telangana"
-    },
-    {
-     "title": "Nagarjunakonda",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nallagandla Lake",
-     "reason": "duplicate",
-     "category": "Lakes of Telangana"
-    },
-    {
-     "title": "Nizam Museum",
-     "reason": "merged into Salar Jung Museum",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nizamabad Fort",
-     "reason": "duplicate",
-     "category": "Forts in Telangana"
-    },
-    {
-     "title": "Pachala Someswara Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Padmakshi Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Pocharam Lake",
-     "reason": "no reusable photo",
-     "category": "Lakes of Telangana"
-    },
-    {
-     "title": "Qutb Shahi tombs",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Rachakonda Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Telangana"
-    },
-    {
-     "title": "Raichur Fort",
-     "reason": "outside state (Karnataka)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ramalingeswara Temple, Nandikandi",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Ranganathaswamy Temple, Jiyaguda",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Sanghi Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Saraswathi Kshetramu, Ananthasagar",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Shahi Masjid",
-     "reason": "merged into Afzal Gunj Masjid",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Spanish Mosque",
-     "reason": "merged into Afzal Gunj Masjid",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sri Lakshmi Narasimha Swamy Temple, Yadagirigutta",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Sri Ranganayaka Swamy Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Telangana"
-    },
-    {
-     "title": "St. John's Church, Secunderabad",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sudha Cars Museum",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Thousand Pillar Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Undavalli Caves",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Warangal Museum",
-     "reason": "duplicate",
-     "category": "Museums in Telangana"
-    },
-    {
-     "title": "Wargal Saraswati Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Telangana"
-    },
-    {
-     "title": "Akkanna Madanna Temple",
-     "reason": "merged into Chowmahalla Palace",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Akkanna Madanna caves",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Alampur Navabrahma Temples",
-     "reason": "merged into Jogulamba Temple, Alampur",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Alampur Papanasi Temples",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Amrabad Tiger Reserve",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ashtalakshmi Temple, Hyderabad",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Azizia Masjid, Hyderabad",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Balkampet Yellamma temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bansilalpet Stepwell",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bashirbagh Palace",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Basilica of Our Lady of the Assumption, Secunderabad",
-     "reason": "merged into St. John's Church, Secunderabad",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhadrakali Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhavanarayana temple",
-     "reason": "outside state (Andhra Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Birla Science Museum",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    }
-   ]
-  },
-  "tripura": {
-   "candidates": 82,
-   "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 15,
-   "added": [],
-   "merged": [
-    {
-     "parent": "tripura-neermahal",
-     "parentName": "Neermahal",
-     "name": "Rudrasagar Lake",
-     "lat": 23.504,
-     "lon": 91.315,
-     "category": "Lake",
-     "distanceKm": 0.3,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Rudrasagar_Lake",
-     "wikidata": "Q7377525",
-     "source": "Lakes of Tripura"
-    },
-    {
-     "parent": "tripura-ujjayanta-palace",
-     "parentName": "Ujjayanta Palace",
-     "name": "Lakshmi Narayan Temple, Agartala",
-     "lat": 23.83423,
-     "lon": 91.2829,
-     "category": "Temple",
-     "distanceKm": 0.35,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narayan_Temple,_Agartala",
-     "wikidata": "Q6479900",
-     "source": "Hindu temples in Tripura"
-    },
-    {
-     "parent": "tripura-ujjayanta-palace",
-     "parentName": "Ujjayanta Palace",
-     "name": "Tripura Government Museum",
-     "lat": 23.8374,
-     "lon": 91.2827,
-     "category": "Museum",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tripura_Government_Museum",
-     "wikidata": "Q24932448",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "tripura-ujjayanta-palace",
-     "parentName": "Ujjayanta Palace",
-     "name": "Agartala Jagannath Mandir",
-     "lat": 23.83628,
-     "lon": 91.27989,
-     "category": "Temple",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Agartala_Jagannath_Mandir",
-     "wikidata": "Q4691380",
-     "source": "Hindu temples in Tripura"
-    },
-    {
-     "parent": "tripura-sepahijala-wildlife-sanctuary",
-     "parentName": "Sepahijala Wildlife Sanctuary",
-     "name": "Gumti Wildlife Sanctuary",
-     "lat": 23.66444,
-     "lon": 91.31167,
-     "category": "Wildlife",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gumti_Wildlife_Sanctuary",
-     "wikidata": "Q5618257",
-     "source": "Wildlife sanctuaries in Tripura"
-    }
-   ],
-   "review": 28,
-   "rejected": [
-    {
-     "title": "Mainamati",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Neermahal",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Pablakhali Wildlife Sanctuary",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Pilak, Tripura",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Qasba Mosque",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Qutub Mosque",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Rajbari National Park",
-     "reason": "no reusable photo",
-     "category": "National parks in Tripura"
-    },
-    {
-     "title": "Rema-Kalenga Wildlife Sanctuary",
-     "reason": "outside state (Sylhet Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sat Matha",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Satchari National Park",
-     "reason": "outside state (Sylhet Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Shah Shuja Mosque",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Shalban Vihara",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tripura Government Museum",
-     "reason": "merged into Ujjayanta Palace",
-     "category": "Wikidata"
-    },
-    {
-     "title": "উচাইল ঐতিহ্যবাহী শাহী জামে মসজিদ",
-     "reason": "outside state (Sylhet Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Agartala Jagannath Mandir",
-     "reason": "merged into Ujjayanta Palace",
-     "category": "Hindu temples in Tripura"
-    },
-    {
-     "title": "Chabimura",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tripura"
-    },
-    {
-     "title": "Clouded Leopard National Park",
-     "reason": "no reusable photo",
-     "category": "National parks in Tripura"
-    },
-    {
-     "title": "Gumti Wildlife Sanctuary",
-     "reason": "merged into Sepahijala Wildlife Sanctuary",
-     "category": "Wildlife sanctuaries in Tripura"
-    },
-    {
-     "title": "Kamalasagar",
-     "reason": "duplicate",
-     "category": "Lakes of Tripura"
-    },
-    {
-     "title": "Rowa Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wildlife sanctuaries in Tripura"
-    },
-    {
-     "title": "Ujjayanta Palace",
-     "reason": "duplicate",
-     "category": "Museums in Tripura"
-    },
-    {
-     "title": "Comilla Zoo and Botanical Garden",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Devtamura",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Goyghor Mosque",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kharampur Mazar Sharif",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Khwichang Baptist Church",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Pittachhara Forest",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Pushbanta Palace",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Anand Bihar",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Anandamayi Kali Temple, Brahmanbaria",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Arifail Shrine",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bijoy Singh Dighi",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chandgaji Bhuiyan Mosque",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chandi Mura",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Fort of Shamsher Gazi",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Fort of Shamsher Gazi, Mirsharai Upazila",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Itakhola Mura",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Lotikot Mura",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mainamati Museum",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mohammad Ali Chowdhury Mosque",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Palace and Temple of Queen Mainamati",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Panchari Shantipur Aranya Kutir",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Rupban Mura",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sharshadi Shahi Mosque",
-     "reason": "outside state (Chattogram Division)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Melarmath, Agartala",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Narsingarh, Tripura",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Panisagar",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Pratapgarh, Tripura",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Charpatra Mura",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Colonel Mura",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gunavati Group of Temples",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kalyandi Durga Mondir",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q115965752",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21745873",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747594",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747676",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747688",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747694",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747844",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Q21747864",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    }
-   ]
-  },
-  "uttar-pradesh": {
-   "candidates": 888,
-   "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 43,
-   "added": [],
-   "merged": [
-    {
-     "parent": "uttar-pradesh-hanuman-garhi-temple",
-     "parentName": "Hanuman Garhi Temple",
-     "name": "Kanak Bhawan",
-     "lat": 26.79845,
-     "lon": 82.1993,
-     "category": "Temple",
-     "distanceKm": 0.4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kanak_Bhawan",
-     "wikidata": "Q115470321",
-     "source": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "parent": "uttar-pradesh-durga-mandir-varanasi",
-     "parentName": "Durga Mandir, Varanasi",
-     "name": "Hindu temples in Varanasi",
-     "lat": 25.28862,
-     "lon": 82.99928,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Varanasi",
-     "wikidata": "Q12452455",
-     "source": "Wikidata"
-    },
-    {
-     "parent": "uttar-pradesh-agra-fort",
-     "parentName": "Agra Fort",
-     "name": "Jahangiri Mahal",
-     "lat": 27.17789,
-     "lon": 78.023,
-     "category": "Palace",
-     "distanceKm": 0.26,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangiri_Mahal",
-     "wikidata": "Q3612475",
-     "source": "Wikidata",
-     "addedAt": "2026-12-02"
-    }
-   ],
-   "review": 10,
-   "rejected": [
-    {
-     "title": "Sikri Mata Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Sita Samahit Sthal",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Swarved Mahamandir",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Vijaygarh Fort",
-     "reason": "duplicate",
-     "category": "Forts in Uttar Pradesh"
-    },
-    {
-     "title": "Agra Fort",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ahinsa Sthal",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Akshardham",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Aranya Devi Temple, Arrah",
-     "reason": "outside state (Bihar)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Asola Bhatti Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Baba Gangeshwarnath Dham",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bada Gaon temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Badkhal Lake",
-     "reason": "outside state (Haryana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bageshwar Dham Balaji Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bagnath Temple",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bahuti Falls",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Baijnath Temple Complex",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Banke Bihari Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bharat Mata Mandir",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhimtal Lake",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bijai Garh",
-     "reason": "outside state (Rajasthan)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bijethua Mahavir",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Binsar Devta",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Brahma Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Brihaspati kund",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chachai Falls",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chanderi Fort",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chandi Devi Temple, Haridwar",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chandrawati Jain temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chattar Manzil",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chaturbhuj Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chaturbhuj Temple, Khajuraho",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chaturbhuj Temple, Orchha",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chausath Yogini Temple, Khajuraho",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chausath Yogini Temple, Mitaoli",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chhatarpur Temple",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chitragupta Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Daksheswara Mahadev Temple",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Datia Palace",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Deeg Palace",
-     "reason": "outside state (Rajasthan)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Deo Surya Mandir",
-     "reason": "outside state (Bihar)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Dhari Devi",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Dhua Kund",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Duladeo Temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Durga Mandir, Varanasi",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Fort Madhogarh",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gandhi Smriti",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Garhwa Fort",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Garjiya Devi Temple",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ghantai temple",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Ghuisarnath Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gohad Fort",
-     "reason": "outside state (Madhya Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gola Gokaran Nath Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttar Pradesh"
-    },
-    {
-     "title": "Gopinath Mandir",
-     "reason": "outside state (Uttarakhand)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gorakhnath Math",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Govind Ballabh Pant Sagar",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Hanuman Temple, Connaught Place",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Hindu temples in Varanasi",
-     "reason": "merged into Durga Mandir, Varanasi",
-     "category": "Wikidata"
-    },
-    {
-     "title": "ISKCON Temple, Vrindavan",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jagannath Temple",
-     "reason": "outside state (Delhi)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jahangiri Mahal",
-     "reason": "merged into Agra Fort",
-     "category": "Wikidata"
-    }
-   ]
-  },
-  "uttarakhand": {
-   "candidates": 262,
-   "considered": 80,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 50,
-   "added": [],
-   "merged": [
-    {
-     "parent": "uttarakhand-haridwar",
-     "parentName": "Haridwar",
-     "name": "Maya Devi Temple, Haridwar",
-     "lat": 29.95,
-     "lon": 78.16194,
-     "category": "Temple",
-     "distanceKm": 0.57,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
-     "wikidata": "Q6796681",
-     "source": "Hindu temples in Uttarakhand"
-    },
-    {
-     "parent": "uttarakhand-nainital",
-     "parentName": "Nainital",
-     "name": "Jama Masjid, Nainital",
-     "lat": 29.39107,
-     "lon": 79.45346,
-     "category": "Monument",
-     "distanceKm": 0.12,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
-     "wikidata": "Q131583818",
-     "source": "Tourist attractions in Uttarakhand"
-    },
-    {
-     "parent": "uttarakhand-umra-narayan",
-     "parentName": "Umra Narayan",
-     "name": "Koteshwar Mahadev",
-     "lat": 30.28,
-     "lon": 78.98,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
-     "wikidata": "Q6433940",
-     "source": "Wikidata"
-    }
-   ],
-   "review": 14,
-   "rejected": [
-    {
-     "title": "Rajaji National Park",
-     "reason": "duplicate",
-     "category": "National parks in Uttarakhand"
-    },
-    {
-     "title": "Robber's Cave, India",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Uttarakhand"
-    },
-    {
-     "title": "Sapta Badri",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Sattal",
-     "reason": "duplicate",
-     "category": "Lakes of Uttarakhand"
-    },
-    {
-     "title": "Surkanda Devi",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Uttarakhand"
-    },
-    {
-     "title": "Triyuginarayan Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Umra Narayan",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Valley of Flowers National Park",
-     "reason": "duplicate",
-     "category": "National parks in Uttarakhand"
-    },
-    {
-     "title": "Vasudhara Falls",
-     "reason": "duplicate",
-     "category": "Waterfalls of Uttarakhand"
-    },
-    {
-     "title": "Yamunotri Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Badhangarhi Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Bagnath Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Baijnath Temple Complex",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Binsar Devta",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Chandrabadani Devi",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Daksheswara Mahadev Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Deoria Tal",
-     "reason": "duplicate",
-     "category": "Lakes of Uttarakhand"
-    },
-    {
-     "title": "Dudhwa National Park",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Dudhwa Tiger Reserve",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gauri Kund",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gopinath Mandir",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Gujrugarhi",
-     "reason": "no reusable photo",
-     "category": "Forts in Uttarakhand"
-    },
-    {
-     "title": "Jama Masjid, Nainital",
-     "reason": "merged into Nainital",
-     "category": "Tourist attractions in Uttarakhand"
-    },
-    {
-     "title": "Jambudweep",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jyotir Math",
-     "reason": "duplicate",
-     "category": "Hindu temples in Uttarakhand"
-    },
-    {
-     "title": "Kalesar National Park",
-     "reason": "outside state (Haryana)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kedarnath Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kedarnath Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Wildlife sanctuaries in Uttarakhand"
-    },
-    {
-     "title": "Koteshwar Mahadev",
-     "reason": "merged into Umra Narayan",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Lakhamandal temple, ruins and images",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Madhyamaheshwar",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Masjid-e-Rasheed",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Moteshwar Mahadev",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nanda Devi and Valley of Flowers National Parks",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Naukuchiatal",
-     "reason": "duplicate",
-     "category": "Lakes of Uttarakhand"
-    },
-    {
-     "title": "Neelkanth Mahadev Temple",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Pilibhit Tiger Reserve",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Radha Raman Temple",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Rudranath",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Shahi Jama Masjid, Sambhal",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Sikri Mata Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tapkeshwar Temple",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Tiger Falls",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Uttarakhand"
-    },
-    {
-     "title": "All Saints Church, Bulandshahr",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Api Nampa Conservation Area",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Aryabhatt Planetarium",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Basilica of Our Lady of Graces",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Bhullatal",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Govind Pashu Vihar National Park",
-     "reason": "no reusable photo",
-     "category": "National parks in Uttarakhand"
-    },
-    {
-     "title": "Hastinapur Sanctuary",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Jama Masjid mosque",
-     "reason": "outside state (Uttar Pradesh)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kamanda Mahadev",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Khaptad Lake",
-     "reason": "duplicate",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Khaptad national park",
-     "reason": "outside state (Sudurpashchim Province)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Kuchesar Fort",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Mangnang Monastery",
-     "reason": "outside state (Xizang)",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Najibabad Mosque",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
-    },
-    {
-     "title": "Nandhaur Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Wildlife sanctuaries in Uttarakhand"
-    },
-    {
-     "title": "Panna Tal",
-     "reason": "no reusable photo",
-     "category": "Wikidata"
     }
    ]
   }
  },
- "written": 7,
- "merged": 107,
- "review": 679
+ "written": 39,
+ "merged": 95,
+ "review": 695
 }
