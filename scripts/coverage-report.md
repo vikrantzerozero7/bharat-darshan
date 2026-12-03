@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-03T09:01:38
+Generated: 2026-12-03T14:44:58
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -15,9 +15,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Gujarat | 100 | 99 | 29/33 | 11 | 82 | 45/130 |
 | Haryana | 39 | 39 | 16/23 | 11 | 62 | 16/56 |
 | Himachal Pradesh | 77 | 77 | 10/10 | 6 | 39 | 17/48 |
-| Jharkhand | 37 | 37 | 14/24 | 8 | 15 | 16/54 |
-| Karnataka | 62 | 61 | 26/29 | 9 | 54 | 30/150 |
-| Kerala | 86 | 86 | 14/14 | 9 | 12 | 16/60 |
+| Jharkhand | 45 | 45 | 14/24 | 8 | 17 | 16/54 |
+| Karnataka | 166 | 165 | 31/29 | 10 | 231 | 47/150 |
+| Kerala | 157 | 157 | 14/14 | 11 | 110 | 18/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
 | Maharashtra | 89 | 88 | 24/35 | 6 | 52 | 42/221 |
 | Manipur | 19 | 19 | 9/16 | 8 | 34 | 5/35 |
@@ -274,49 +274,49 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Karnataka
 
-**Districts with zero published places:** Ballari, Bengaluru South, Chikkaballapura, Davanagere, Dharwad, Gadag, Mangaluru, Mysore, Tumakuru
+**Districts with zero published places:** Ballari, Davanagere, Mangaluru, Mysore
 
-**Categories missing entirely:** Museum, Cave, Stepwell, Garden, Dargah, Desert, Nature
+**Categories missing entirely:** Cave, Stepwell, Garden, Dargah, Desert, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Pampa Sarovar | Vijayanagara | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
-| Dharmaraya Swamy Temple | Bengaluru | Temple | geosearch, hiwiki, wikidata, wikipedia |
 | Hebbal Lake, Mysore | Mysuru | Lake | category, geosearch, wikidata, wikipedia |
-| Kukkarahalli Lake | Mysuru | Lake | category, geosearch, wikidata, wikipedia |
-| Lingambudhi Lake | Mysuru | Lake | category, geosearch, wikidata, wikipedia |
-| Madiwala Lake | Bengaluru Urban | Lake | category, geosearch, wikidata, wikipedia |
 | Mallalli Falls | Coorg | Waterfall | category, geosearch, wikidata, wikipedia |
 | Sarakki lake | Bengaluru Urban | Lake | category, geosearch, wikidata, wikipedia |
-| Agara Lake | — | Lake | category, wikidata, wikipedia |
+| Atal Bihari Vajpayee TTMC | Bengaluru Urban | Monument | category, geosearch, wikipedia |
+| Chandramauleshwara Temple, Unkal | Dharwad | Temple | category, geosearch, wikipedia |
+| Daly Memorial Hall | Bengaluru Urban | Monument | category, geosearch, wikipedia |
+| Dharmaraya Swamy Temple | Bengaluru Urban | Monument | category, geosearch, wikipedia |
+| Dwadasha Jyotirlinga Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
+| Gavi Gangadhareshwara Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
 | Hosdurg Fort | — | Fort | hiwiki, wikidata, wikipedia |
-| Kundavada Kere | — | Lake | category, wikidata, wikipedia |
-| Sankey tank | — | Lake | category, wikidata, wikipedia |
+| ISKCON Temple, Bengaluru | Bengaluru Urban | Monument | category, geosearch, wikipedia |
 
 ## Kerala
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Palace, Cave, Stepwell, Monument, Garden, Dargah, Desert
+**Categories missing entirely:** Cave, Stepwell, Garden, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
+| Edappally Juma Mosque | Ernakulam | Monument | category, geosearch, wikipedia |
+| Keralam - Museum of History and Heritage | Thiruvananthapuram | Museum | category, geosearch, wikipedia |
+| Muchundi Mosque | Kozhikode | Monument | category, geosearch, wikipedia |
+| Neendoor Subrahmanya Swami Temple | Kottayam | Temple | category, geosearch, wikipedia |
+| Nellikunnu Muhyaddin Juma Masjid | Kasaragod | Monument | category, geosearch, wikipedia |
+| Pazhassi Raja Archaeological Museum | Kozhikode | Monument | category, geosearch, wikipedia |
 | Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
 | Bhoothalingaswamy Temple | — | Temple | wikidata, wikipedia |
 | Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
 | Fort Maidan | Palakkad | Fort | geosearch, wikipedia |
 | Kodumbu Subramanya Swamy Temple | Palakkad | Temple | geosearch, wikipedia |
-| Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | geosearch, wikipedia |
-| Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | geosearch, wikipedia |
-| Sree Bhuvaneswary Temple, Valamchuzhy | Pathanamthitta | Temple | geosearch, wikipedia |
-| Thirupuraikkal Temple | Palakkad | Temple | geosearch, wikipedia |
-| Aripara Falls | — | Waterfall | category, wikipedia |
-| Banasura Hill Resort | — | Hill Station | category, wikipedia |
 
 ## Madhya Pradesh
 
