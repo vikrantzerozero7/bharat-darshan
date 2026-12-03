@@ -798,7 +798,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
 @media (max-width: 860px) {
   .modal-card { grid-template-columns: 1fr; max-height: 92vh; }
   .modal-media { height: 220px; }
-  .modal-media img { position: absolute; height: 100%; }
+  /* Sirf hero image absolute - gallery thumbnails static rahenge. */
+  .modal-media > #modalHeroImg { position: absolute; height: 100%; }
   .search-card { grid-template-columns: 1fr; }
   .search-stats { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 12px; }
   .toolbar-wrap { position: static; margin-top: 16px; }
@@ -855,4 +856,33 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .card { box-shadow: none; border: 1px solid #ddd; break-inside: avoid; }
   .modal { display: none !important; }
   a { color: inherit; text-decoration: none; }
+}
+
+
+/* ------------------------------------------------- mobile modal gallery */
+/* 860px block ka broad img rule gallery thumbnails ko absolute bana raha tha
+   (4 photos hero ke upar chadh jaati thi). Yahan hero 200px in-flow rakha,
+   gallery strip uske neeche alag row me - kuch bhi clip/overlap nahi hota. */
+@media (max-width: 600px) {
+  .modal-media {
+    height: auto; min-height: 0; align-self: stretch;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .modal-media > #modalHeroImg {
+    position: relative; inset: auto;
+    width: 100%; height: 200px; min-height: 0;
+    object-fit: cover; flex: none;
+  }
+  .modal-media .media-fallback { position: absolute; inset: 0; height: 200px; }
+  .modal-media .media-count { top: 170px; bottom: auto; left: 10px; }
+  .modal-media .gallery-strip {
+    position: relative; inset: auto; left: auto; right: auto; bottom: auto;
+    z-index: auto; flex: none;
+    background: var(--surface-2); border-top: 1px solid var(--line);
+    padding: 8px 10px; gap: 6px; overflow-x: auto;
+  }
+  .modal-media .gallery-strip button { width: 58px; height: 46px; flex: none; }
+  .modal-media .gallery-strip img {
+    position: static; width: 100%; height: 100%; min-height: 0; object-fit: cover;
+  }
 }
