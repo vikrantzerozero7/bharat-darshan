@@ -39,7 +39,7 @@ jobs:
           mkdir -p scripts/seed scripts/cache
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+          for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
             [ -f "state/$f" ] && cp "state/$f" "scripts/$f"
           done
 
@@ -73,7 +73,7 @@ jobs:
             mkdir -p state/seed state/cache
             cp -a scripts/seed/. state/seed/ 2>/dev/null || true
             cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-            for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
+            for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
               [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
             done
           fi
