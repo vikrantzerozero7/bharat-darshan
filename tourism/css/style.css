@@ -864,6 +864,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
    (4 photos hero ke upar chadh jaati thi). Yahan hero 200px in-flow rakha,
    gallery strip uske neeche alag row me - kuch bhi clip/overlap nahi hota. */
 @media (max-width: 600px) {
+  /* Media row auto, content row 1fr - warna media ko 0 height mil jaati thi. */
+  .modal-card { grid-template-rows: auto minmax(0, 1fr); }
   .modal-media {
     height: auto; min-height: 0; align-self: stretch;
     display: flex; flex-direction: column; overflow: hidden;
