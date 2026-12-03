@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T00:31:28",
+ "generatedAt": "2026-12-03T02:08:45",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -1848,9 +1848,9 @@
   "bihar": {
    "state": "Bihar",
    "slug": "bihar",
-   "places": 62,
-   "photos": 62,
-   "districtsCovered": 20,
+   "places": 63,
+   "photos": 63,
+   "districtsCovered": 21,
    "districtsReference": 34,
    "districts": {
     "Patna": 12,
@@ -1872,7 +1872,8 @@
     "Madhepura": 1,
     "Munger": 1,
     "Nawada": 1,
-    "Purnia": 1
+    "Purnia": 1,
+    "Supaul": 1
    },
    "missingDistricts": [
     "Araria",
@@ -1889,7 +1890,6 @@
     "Sheikhpura",
     "Sitamarhi",
     "Siwan",
-    "Supaul",
     "Vaishali"
    ],
    "extraDistricts": [
@@ -1897,8 +1897,8 @@
     "Bhojpur"
    ],
    "categories": {
+    "Temple": 23,
     "Monument": 23,
-    "Temple": 22,
     "Fort": 5,
     "Museum": 3,
     "Waterfall": 3,
@@ -1917,16 +1917,6 @@
     "Nature"
    ],
    "matrix": {
-    "Monument": {
-     "Patna": 8,
-     "Gaya": 4,
-     "Nalanda": 4,
-     "Madhubani": 2,
-     "Rohtas": 2,
-     "Bhagalpur": 1,
-     "Darbhanga": 1,
-     "West Champaran": 1
-    },
     "Temple": {
      "Madhubani": 4,
      "Darbhanga": 3,
@@ -1941,7 +1931,18 @@
      "Madhepura": 1,
      "Nalanda": 1,
      "Rohtas": 1,
-     "Saharsa": 1
+     "Saharsa": 1,
+     "Supaul": 1
+    },
+    "Monument": {
+     "Patna": 8,
+     "Gaya": 4,
+     "Nalanda": 4,
+     "Madhubani": 2,
+     "Rohtas": 2,
+     "Bhagalpur": 1,
+     "Darbhanga": 1,
+     "West Champaran": 1
     },
     "Fort": {
      "Buxar": 1,
@@ -1978,10 +1979,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 84,
-    "cellsWithPlaces": 25,
-    "cellsWithCandidates": 33
+    "cellsWithPlaces": 26,
+    "cellsWithCandidates": 35
    },
-   "reviewQueue": 51,
+   "reviewQueue": 66,
    "famousGaps": [
     {
      "name": "Mittheswarnath Shiv Temple",
@@ -2073,23 +2074,6 @@
      "lon": 85.39028
     },
     {
-     "name": "Bhimshankar Temple",
-     "district": "",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhimshankar_Temple",
-     "lat": 26.26254,
-     "lon": 86.83436
-    },
-    {
      "name": "Chandra Prabha Sanctuary",
      "district": "",
      "category": "Wildlife",
@@ -2175,6 +2159,23 @@
      "lon": 85.518
     },
     {
+     "name": "Punaura Dham",
+     "district": "Sitamarhi",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punaura_Dham",
+     "lat": 26.5865,
+     "lon": 85.4668
+    },
+    {
      "name": "Raiganj Wildlife Sanctuary",
      "district": "",
      "category": "Wildlife",
@@ -2190,6 +2191,40 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Raiganj_Wildlife_Sanctuary",
      "lat": 25.637,
      "lon": 88.121
+    },
+    {
+     "name": "Sita Kund",
+     "district": "Sitamarhi",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
+     "lat": 26.58645,
+     "lon": 85.46676
+    },
+    {
+     "name": "Urvija Kund",
+     "district": "Sitamarhi",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Urvija_Kund",
+     "lat": 26.5923,
+     "lon": 85.4839
     },
     {
      "name": "Baidyanath Dham",
@@ -2256,22 +2291,6 @@
      "lon": 86.7
     },
     {
-     "name": "Punaura Dham",
-     "district": "Sitamarhi",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Punaura_Dham",
-     "lat": 26.5865,
-     "lon": 85.4668
-    },
-    {
      "name": "Satsang Ashram",
      "district": "Purnia",
      "category": "Temple",
@@ -2288,22 +2307,6 @@
      "lon": 86.67
     },
     {
-     "name": "Sita Kund",
-     "district": "Sitamarhi",
-     "category": "Stepwell",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
-     "lat": 26.586453,
-     "lon": 85.466757
-    },
-    {
      "name": "Udaypur Wildlife Sanctuary",
      "district": "West Champaran",
      "category": "Wildlife",
@@ -2316,24 +2319,56 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Udaypur_Wildlife_Sanctuary",
-     "lat": 26.815789,
-     "lon": 84.4324626
+     "lat": 26.81579,
+     "lon": 84.43246
     },
     {
-     "name": "Urvija Kund",
+     "name": "Adbhutanath Mahadev Mandir",
      "district": "Sitamarhi",
-     "category": "Stepwell",
+     "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
-      "geosearch",
+      "category",
       "wikipedia"
      ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Urvija_Kund",
-     "lat": 26.5923,
-     "lon": 85.4839
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adbhutanath_Mahadev_Mandir",
+     "lat": 26.56922,
+     "lon": 85.42628
+    },
+    {
+     "name": "Amneswarnath Mahadev Mandir",
+     "district": "Sitamarhi",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amneswarnath_Mahadev_Mandir",
+     "lat": 26.5844,
+     "lon": 85.6767
+    },
+    {
+     "name": "Ancestral House of Rajendra Prasad",
+     "district": "Siwan",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ancestral_House_of_Rajendra_Prasad",
+     "lat": 26.19323,
+     "lon": 84.25463
     },
     {
      "name": "Baba Mukteshwar Dham",
@@ -2384,8 +2419,8 @@
      "lon": 87.26
     },
     {
-     "name": "Dakshineswar Nath Mahadev Mandir",
-     "district": "Madhubani",
+     "name": "Bhimshankar Temple",
+     "district": "Supaul",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -2395,13 +2430,13 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dakshineswar_Nath_Mahadev_Mandir",
-     "lat": 26.51345,
-     "lon": 85.84298
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhimshankar_Temple",
+     "lat": 26.26254,
+     "lon": 86.83436
     },
     {
-     "name": "Dhaneshwar Nath Mahadev Mandir",
-     "district": "Madhubani",
+     "name": "Bhola Baba Pahadi Mandir",
+     "district": "Sitamarhi",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -2411,45 +2446,13 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dhaneshwar_Nath_Mahadev_Mandir",
-     "lat": 26.2564,
-     "lon": 86.2909
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhola_Baba_Pahadi_Mandir",
+     "lat": 26.53993,
+     "lon": 85.79583
     },
     {
-     "name": "Eco Park, Patna",
-     "district": "Patna",
-     "category": "Garden",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Eco_Park,_Patna",
-     "lat": 25.3552,
-     "lon": 85.648
-    },
-    {
-     "name": "Gajana Dham",
-     "district": "Aurangabad",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gajana_Dham",
-     "lat": 24.50596,
-     "lon": 84.08954
-    },
-    {
-     "name": "Gangeshwar Asthan",
-     "district": "Darbhanga",
+     "name": "Charaut Math",
+     "district": "Sitamarhi",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -2459,14 +2462,14 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gangeshwar_Asthan",
-     "lat": 26.29099,
-     "lon": 85.7194
+     "wikiUrl": "https://en.wikipedia.org/wiki/Charaut_Math",
+     "lat": 26.531,
+     "lon": 85.7936
     },
     {
-     "name": "Garibnath Temple",
-     "district": "Muzaffarpur",
-     "category": "Monument",
+     "name": "Choraut Mandir, Sursand",
+     "district": "Sitamarhi",
+     "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
@@ -2475,40 +2478,41 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Garibnath_Temple",
-     "lat": 26.12444,
-     "lon": 85.39028
+     "wikiUrl": "https://en.wikipedia.org/wiki/Choraut_Mandir,_Sursand",
+     "lat": 26.64291,
+     "lon": 85.72604
     }
    ]
   },
   "chhattisgarh": {
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
-   "places": 51,
-   "photos": 46,
-   "districtsCovered": 20,
+   "places": 58,
+   "photos": 53,
+   "districtsCovered": 21,
    "districtsReference": 30,
    "districts": {
     "Bastar": 9,
+    "Durg": 6,
     "Bilaspur": 5,
-    "Durg": 5,
     "Raipur": 5,
+    "Dhamtari": 3,
     "Gariaband": 3,
     "Kabirdham": 3,
     "Koriya": 3,
+    "Raigarh": 3,
     "Baloda Bazar": 2,
     "Bijapur": 2,
-    "Dhamtari": 2,
     "Janjgir–Champa": 2,
+    "Korba": 2,
     "Rajnandgaon": 2,
+    "Surguja": 2,
     "Dantewada": 1,
     "Kanker": 1,
-    "Korba": 1,
     "Mahasamund": 1,
+    "Manendragarh-Chirmiri-Bharatpur": 1,
     "Narayanpur": 1,
-    "Raigarh": 1,
-    "Sakti": 1,
-    "Surguja": 1
+    "Sakti": 1
    },
    "missingDistricts": [
     "Balod",
@@ -2518,7 +2522,6 @@
     "Jashpur",
     "Khairagarh-Chhuikhadan-Gandai",
     "Kondagaon",
-    "Manendragarh-Chirmiri-Bharatpur",
     "Mohla-Manpur-Ambagarh Chowki",
     "Mungeli",
     "Sarangarh-Bilaigarh",
@@ -2531,11 +2534,11 @@
     "Bilaspur"
    ],
    "categories": {
-    "Temple": 18,
+    "Temple": 19,
     "Wildlife": 9,
+    "Fort": 9,
     "Monument": 6,
     "Waterfall": 4,
-    "Fort": 3,
     "Cave": 2,
     "Palace": 2,
     "Museum": 2,
@@ -2562,6 +2565,7 @@
      "Baloda Bazar": 1,
      "Bastar": 1,
      "Dantewada": 1,
+     "Dhamtari": 1,
      "Janjgir–Champa": 1,
      "Sakti": 1
     },
@@ -2575,6 +2579,15 @@
      "Raigarh": 1,
      "Raipur": 1
     },
+    "Fort": {
+     "Korba": 2,
+     "Raigarh": 2,
+     "Durg": 1,
+     "Janjgir–Champa": 1,
+     "Manendragarh-Chirmiri-Bharatpur": 1,
+     "Narayanpur": 1,
+     "Surguja": 1
+    },
     "Monument": {
      "Bastar": 2,
      "Durg": 2,
@@ -2584,11 +2597,6 @@
     "Waterfall": {
      "Bastar": 2,
      "Koriya": 2
-    },
-    "Fort": {
-     "Janjgir–Champa": 1,
-     "Korba": 1,
-     "Narayanpur": 1
     },
     "Cave": {
      "Bastar": 2
@@ -2619,10 +2627,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 126,
-    "cellsWithPlaces": 24,
-    "cellsWithCandidates": 40
+    "cellsWithPlaces": 27,
+    "cellsWithCandidates": 43
    },
-   "reviewQueue": 22,
+   "reviewQueue": 25,
    "famousGaps": [
     {
      "name": "Bambleshwari Temple",
@@ -2864,8 +2872,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Achanakmar-Amarkantak_Biosphere_Reserve",
-     "lat": 22.10861111,
-     "lon": 81.74805556
+     "lat": 22.10861,
+     "lon": 81.74806
     },
     {
      "name": "Biodiversity Park, Visakhapatnam",
@@ -2898,6 +2906,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Chhindari_Dam",
      "lat": 21.53,
      "lon": 80.98
+    },
+    {
+     "name": "Diocese of Raigarh",
+     "district": "Raigarh",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diocese_of_Raigarh",
+     "lat": 21.9033,
+     "lon": 83.3893
     },
     {
      "name": "Dokarichanchara",
@@ -2994,6 +3018,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Unchdih,_Chhattisgarh",
      "lat": 22.94,
      "lon": 84.225
+    },
+    {
+     "name": "Hemchand Yadav Vishwavidyalaya",
+     "district": "Durg",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hemchand_Yadav_Vishwavidyalaya",
+     "lat": 21.19561,
+     "lon": 81.29977
+    },
+    {
+     "name": "Inter-State Bus Terminal, Raipur",
+     "district": "Raipur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Inter-State_Bus_Terminal,_Raipur",
+     "lat": 21.22,
+     "lon": 81.63056
     }
    ]
   },
@@ -15219,10 +15275,10 @@
   }
  },
  "totals": {
-  "places": 1613,
-  "photos": 1593,
-  "reviewQueue": 822,
-  "districtsCovered": 494,
+  "places": 1621,
+  "photos": 1601,
+  "reviewQueue": 840,
+  "districtsCovered": 496,
   "districtsReference": 768
  }
 }
