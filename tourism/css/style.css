@@ -654,9 +654,13 @@ main { max-width: var(--max); margin: 0 auto; padding: 26px 20px 60px; }
 .nearby-item b, .nearby-item a {
   font-size: 13.5px; font-weight: 700; color: var(--ink);
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  min-width: 0;
 }
 .nearby-item a { text-decoration: underline; text-underline-offset: 2px; color: var(--brand); }
 .nearby-item .ni-meta { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+/* Naam pehle shrink ho, distance/tag chip nahi - warna chip se takra ke kat jaata hai. */
+.nearby-item .ni-main > :first-child { flex: 1 1 auto; min-width: 0; }
+.nearby-item .ni-tag, .nearby-item .ni-km, .nearby-item .ni-meta { flex: 0 0 auto; }
 .nearby-item .ni-tag {
   font-size: 10.5px; font-weight: 700; color: var(--muted);
   background: var(--surface); border: 1px solid var(--line);
