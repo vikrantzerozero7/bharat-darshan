@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:40:16",
+ "generatedAt": "2026-12-03T00:31:28",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -1245,16 +1245,16 @@
   "assam": {
    "state": "Assam",
    "slug": "assam",
-   "places": 49,
-   "photos": 49,
+   "places": 50,
+   "photos": 50,
    "districtsCovered": 17,
    "districtsReference": 35,
    "districts": {
     "Kamrup Metropolitan": 7,
     "Kamrup": 6,
     "Jorhat": 5,
+    "Sivasagar": 5,
     "Nagaon": 4,
-    "Sivasagar": 4,
     "Sonitpur": 4,
     "Golaghat": 3,
     "Tinsukia": 3,
@@ -1296,7 +1296,7 @@
     "Temple": 18,
     "Wildlife": 11,
     "Monument": 10,
-    "Lake": 7,
+    "Lake": 8,
     "Museum": 1,
     "Heritage Town": 1,
     "Fort": 1
@@ -1345,10 +1345,10 @@
     },
     "Lake": {
      "Kamrup": 2,
+     "Sivasagar": 2,
      "Jorhat": 1,
      "Kamrup Metropolitan": 1,
      "Nagaon": 1,
-     "Sivasagar": 1,
      "Tinsukia": 1
     },
     "Museum": {
@@ -1367,27 +1367,8 @@
     "cellsWithPlaces": 19,
     "cellsWithCandidates": 24
    },
-   "reviewQueue": 27,
+   "reviewQueue": 29,
    "famousGaps": [
-    {
-     "name": "Bhairabi Temple",
-     "district": "Sonitpur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhairabi_Temple",
-     "lat": 26.6185,
-     "lon": 92.819
-    },
     {
      "name": "Laokhowa Wildlife Sanctuary",
      "district": "Sonitpur",
@@ -1406,25 +1387,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Laokhowa_Wildlife_Sanctuary",
      "lat": 26.50667,
      "lon": 92.71056
-    },
-    {
-     "name": "Mahabhairav Temple",
-     "district": "Sonitpur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mahabhairav_Temple",
-     "lat": 26.63417,
-     "lon": 92.79639
     },
     {
      "name": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
@@ -1606,8 +1568,24 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Basudev_Devalaya",
-     "lat": 26.43408333,
-     "lon": 91.40830556
+     "lat": 26.43408,
+     "lon": 91.40831
+    },
+    {
+     "name": "Bhairabi Temple",
+     "district": "Sonitpur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhairabi_Temple",
+     "lat": 26.6185,
+     "lon": 92.819
     },
     {
      "name": "Bhangagarh",
@@ -1640,6 +1618,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
      "lat": 26.338,
      "lon": 90.329
+    },
+    {
+     "name": "Charul Kora, Sivasagar",
+     "district": "Sivasagar",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Charul_Kora,_Sivasagar",
+     "lat": 27.0488,
+     "lon": 94.641
+    },
+    {
+     "name": "Chaul Kora, Sivasagar",
+     "district": "Sivasagar",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chaul_Kora,_Sivasagar",
+     "lat": 26.9905,
+     "lon": 94.5945
     },
     {
      "name": "Dirgheshwari temple",
@@ -1702,8 +1712,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Garh_Doul",
-     "lat": 26.64611111,
-     "lon": 92.75527778
+     "lat": 26.64611,
+     "lon": 92.75528
     },
     {
      "name": "Haleswar Temple",
@@ -1720,6 +1730,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Haleswar_Temple",
      "lat": 26.70826,
      "lon": 92.76744
+    },
+    {
+     "name": "Mahabhairav Temple",
+     "district": "Sonitpur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahabhairav_Temple",
+     "lat": 26.63417,
+     "lon": 92.79639
     },
     {
      "name": "Navagraha Mandir, Guwahati",
@@ -1822,30 +1848,31 @@
   "bihar": {
    "state": "Bihar",
    "slug": "bihar",
-   "places": 39,
-   "photos": 39,
-   "districtsCovered": 19,
+   "places": 62,
+   "photos": 62,
+   "districtsCovered": 20,
    "districtsReference": 34,
    "districts": {
-    "Patna": 6,
-    "Nalanda": 5,
+    "Patna": 12,
+    "Madhubani": 7,
+    "Gaya": 6,
+    "Nalanda": 6,
+    "Darbhanga": 5,
     "Kaimur": 4,
-    "Darbhanga": 3,
-    "Gaya": 3,
-    "Rohtas": 3,
-    "Bhagalpur": 2,
+    "Rohtas": 4,
+    "Bhagalpur": 3,
+    "Begusarai": 2,
+    "Saharsa": 2,
     "West Champaran": 2,
     "Aurangabad": 1,
-    "Begusarai": 1,
     "Bhojpur": 1,
     "Buxar": 1,
     "Jehanabad": 1,
     "Lakhisarai": 1,
-    "Madhubani": 1,
+    "Madhepura": 1,
     "Munger": 1,
     "Nawada": 1,
-    "Purnia": 1,
-    "Saharsa": 1
+    "Purnia": 1
    },
    "missingDistricts": [
     "Araria",
@@ -1856,7 +1883,6 @@
     "Katihar",
     "Khagaria",
     "Kishanganj",
-    "Madhepura",
     "Muzaffarpur",
     "Samastipur",
     "Saran",
@@ -1871,11 +1897,11 @@
     "Bhojpur"
    ],
    "categories": {
-    "Temple": 12,
-    "Monument": 11,
+    "Monument": 23,
+    "Temple": 22,
     "Fort": 5,
+    "Museum": 3,
     "Waterfall": 3,
-    "Museum": 2,
     "Wildlife": 2,
     "Cave": 1,
     "Palace": 1,
@@ -1891,26 +1917,31 @@
     "Nature"
    ],
    "matrix": {
+    "Monument": {
+     "Patna": 8,
+     "Gaya": 4,
+     "Nalanda": 4,
+     "Madhubani": 2,
+     "Rohtas": 2,
+     "Bhagalpur": 1,
+     "Darbhanga": 1,
+     "West Champaran": 1
+    },
     "Temple": {
+     "Madhubani": 4,
+     "Darbhanga": 3,
+     "Bhagalpur": 2,
      "Gaya": 2,
      "Patna": 2,
      "Aurangabad": 1,
-     "Bhagalpur": 1,
+     "Begusarai": 1,
      "Bhojpur": 1,
-     "Darbhanga": 1,
      "Kaimur": 1,
      "Lakhisarai": 1,
+     "Madhepura": 1,
      "Nalanda": 1,
-     "Rohtas": 1
-    },
-    "Monument": {
-     "Nalanda": 3,
-     "Patna": 3,
-     "Bhagalpur": 1,
-     "Darbhanga": 1,
-     "Gaya": 1,
      "Rohtas": 1,
-     "West Champaran": 1
+     "Saharsa": 1
     },
     "Fort": {
      "Buxar": 1,
@@ -1919,13 +1950,13 @@
      "Purnia": 1,
      "Rohtas": 1
     },
+    "Museum": {
+     "Patna": 2,
+     "Begusarai": 1
+    },
     "Waterfall": {
      "Kaimur": 2,
      "Nawada": 1
-    },
-    "Museum": {
-     "Begusarai": 1,
-     "Patna": 1
     },
     "Wildlife": {
      "Kaimur": 1,
@@ -1947,10 +1978,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 84,
-    "cellsWithPlaces": 22,
-    "cellsWithCandidates": 30
+    "cellsWithPlaces": 25,
+    "cellsWithCandidates": 33
    },
-   "reviewQueue": 23,
+   "reviewQueue": 51,
    "famousGaps": [
     {
      "name": "Mittheswarnath Shiv Temple",
@@ -1969,24 +2000,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Mitheshwarnath_Shiva_Temple",
      "lat": 26.16967,
      "lon": 85.90906
-    },
-    {
-     "name": "Pant Wildlife Sanctuary",
-     "district": "Nalanda",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pant_Wildlife_Sanctuary",
-     "lat": 24.9928,
-     "lon": 85.4233
     },
     {
      "name": "Pataleshwar Mandir",
@@ -2211,9 +2224,9 @@
      "lon": 86.7
     },
     {
-     "name": "Naulakha Palace",
-     "district": "Madhubani",
-     "category": "Palace",
+     "name": "Jain temple, Kundalpur",
+     "district": "Nalanda",
+     "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
@@ -2222,9 +2235,9 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Naulakha_Palace",
-     "lat": 26.40277778,
-     "lon": 86.17055556
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temple,_Kundalpur_(Bihar)",
+     "lat": 25.148,
+     "lon": 85.44464
     },
     {
      "name": "Naulakha Temple, Deoghar",
@@ -2239,7 +2252,7 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Naulakha_Temple,_Deoghar",
-     "lat": 24.48305556,
+     "lat": 24.48306,
      "lon": 86.7
     },
     {
@@ -2291,22 +2304,6 @@
      "lon": 85.466757
     },
     {
-     "name": "Sujata Stupa",
-     "district": "Nawada",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sujata_Stupa",
-     "lat": 24.6976432,
-     "lon": 85.0044857
-    },
-    {
      "name": "Udaypur Wildlife Sanctuary",
      "district": "West Champaran",
      "category": "Wildlife",
@@ -2337,6 +2334,150 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Urvija_Kund",
      "lat": 26.5923,
      "lon": 85.4839
+    },
+    {
+     "name": "Baba Mukteshwar Dham",
+     "district": "Madhubani",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Mukteshwar_Dham",
+     "lat": 26.14896,
+     "lon": 85.91035
+    },
+    {
+     "name": "Basbaria Mahadev Mandir",
+     "district": "Madhubani",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Basbaria_Mahadev_Mandir",
+     "lat": 26.52135,
+     "lon": 85.86107
+    },
+    {
+     "name": "Bateshwar Sthan",
+     "district": "Bhagalpur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bateshwar_Sthan",
+     "lat": 25.328,
+     "lon": 87.26
+    },
+    {
+     "name": "Dakshineswar Nath Mahadev Mandir",
+     "district": "Madhubani",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dakshineswar_Nath_Mahadev_Mandir",
+     "lat": 26.51345,
+     "lon": 85.84298
+    },
+    {
+     "name": "Dhaneshwar Nath Mahadev Mandir",
+     "district": "Madhubani",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhaneshwar_Nath_Mahadev_Mandir",
+     "lat": 26.2564,
+     "lon": 86.2909
+    },
+    {
+     "name": "Eco Park, Patna",
+     "district": "Patna",
+     "category": "Garden",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eco_Park,_Patna",
+     "lat": 25.3552,
+     "lon": 85.648
+    },
+    {
+     "name": "Gajana Dham",
+     "district": "Aurangabad",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gajana_Dham",
+     "lat": 24.50596,
+     "lon": 84.08954
+    },
+    {
+     "name": "Gangeshwar Asthan",
+     "district": "Darbhanga",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gangeshwar_Asthan",
+     "lat": 26.29099,
+     "lon": 85.7194
+    },
+    {
+     "name": "Garibnath Temple",
+     "district": "Muzaffarpur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Garibnath_Temple",
+     "lat": 26.12444,
+     "lon": 85.39028
     }
    ]
   },
@@ -15078,10 +15219,10 @@
   }
  },
  "totals": {
-  "places": 1589,
-  "photos": 1569,
-  "reviewQueue": 792,
-  "districtsCovered": 493,
+  "places": 1613,
+  "photos": 1593,
+  "reviewQueue": 822,
+  "districtsCovered": 494,
   "districtsReference": 768
  }
 }
