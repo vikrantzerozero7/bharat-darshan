@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       rotate:
-        description: "Ek run me kitne districts (progress se agle)"
+        description: "Kitne aage tak districts (0 = 5h deadline tak jitne ho sakein)"
         default: "0"
         required: false
       district_limit:

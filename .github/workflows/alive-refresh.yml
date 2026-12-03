@@ -153,7 +153,7 @@ jobs:
           if [ "$NEXT" = "state-refresh.yml" ]; then
             gh workflow run state-refresh.yml -f discover_limit=6 -f gaps=false -f mode=direct
           else
-            gh workflow run district-refresh.yml -f rotate=40 -f district_limit=6 -f district_categories=true -f mode=direct
+            gh workflow run district-refresh.yml -f rotate=0 -f district_limit=6 -f district_categories=true -f mode=direct
           fi
 
           sleep 5
