@@ -684,12 +684,30 @@ function render() {
   syncUrl();
 }
 
+/* Card image retry: mobile par Wikimedia kabhi kabhi transient fail hota hai
+   (429 / network drop). Ek baar alternate host, phir cache-bust retry - tab hi hide. */
+function imgRetry(el) {
+  const tries = Number(el.dataset.retry || 0);
+  const src = el.getAttribute('src') || '';
+  if (tries < 1 && src.indexOf('://thumb.wikimedia.org/') !== -1) {
+    el.dataset.retry = '1';
+    el.src = src.replace('://thumb.wikimedia.org/', '://upload.wikimedia.org/');
+    return;
+  }
+  if (tries < 2) {
+    el.dataset.retry = '2';
+    el.src = src + (src.indexOf('?') === -1 ? '?' : '&') + 'bdretry=' + Date.now();
+    return;
+  }
+  el.style.display = 'none';
+}
+
 function cardHtml(place, index) {
   const meta = catMeta(place.category);
   const dist = app.userPos ? kmBetween(app.userPos, place) : null;
   const img = place.image
     ? `<img src="${esc(place.image)}" alt="${esc(tName(place))}" loading="${index < 4 ? 'eager' : 'lazy'}" decoding="async"
-         onerror="this.style.display='none'">`
+         onerror="imgRetry(this)">`
     : '';
   return `
     <article class="card" data-id="${esc(place.id)}">
@@ -850,7 +868,7 @@ function openModal(place, updateHash = true) {
 
   $('#modalMedia').innerHTML = `
     <div class="media-fallback" style="background:linear-gradient(140deg, ${meta.color}, #0a3d40)" aria-hidden="true">${meta.emoji}</div>
-    ${photos.length ? `<img id="modalHeroImg" src="${esc(photos[0].image)}" alt="${esc(tName(place))}" onerror="this.remove()">` : ''}
+    ${photos.length ? `<img id="modalHeroImg" src="${esc(photos[0].image)}" alt="${esc(tName(place))}" onerror="imgRetry(this)">` : ''}
     <button class="modal-close" type="button" data-close aria-label="${t('close')}">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
     </button>
@@ -1141,7 +1159,7 @@ function bindEvents() {
       if (!hero) {
         hero = document.createElement('img');
         hero.id = 'modalHeroImg';
-        hero.onerror = () => hero.remove();
+        hero.onerror = () => imgRetry(hero);
         media.insertBefore(hero, media.firstChild);
       }
       hero.alt = $('#modalTitle')?.textContent || '';
