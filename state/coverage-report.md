@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-03T04:09:12
+Generated: 2026-12-03T06:00:09
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -13,9 +13,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chhattisgarh | 58 | 53 | 21/30 | 13 | 25 | 27/126 |
 | Goa | 65 | 65 | 3/3 | 9 | 36 | 5/6 |
 | Gujarat | 100 | 99 | 29/33 | 11 | 83 | 45/130 |
-| Haryana | 27 | 27 | 16/23 | 10 | 17 | 14/56 |
-| Himachal Pradesh | 54 | 54 | 9/10 | 6 | 15 | 15/48 |
-| Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
+| Haryana | 39 | 39 | 16/23 | 11 | 63 | 16/56 |
+| Himachal Pradesh | 77 | 77 | 10/10 | 6 | 39 | 17/48 |
+| Jharkhand | 37 | 37 | 14/24 | 8 | 15 | 16/54 |
 | Karnataka | 62 | 61 | 26/29 | 9 | 54 | 30/150 |
 | Kerala | 86 | 86 | 14/14 | 9 | 12 | 16/60 |
 | Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
@@ -207,7 +207,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Bhiwani, Charkhi Dadri, Gurgaon, Hansi, Mahendragarh, Palwal, Sirsa, Sonipat
 
-**Categories missing entirely:** Waterfall, Cave, Stepwell, Dargah, Desert, Nature
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Desert, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -216,19 +216,19 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Asola Bhatti Wildlife Sanctuary | Faridabad | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
 | Baoli Ghaus Ali Shah | Gurugram | Monument | category, geosearch, wikidata, wikipedia |
 | Dehra Temple | Nuh | Temple | category, geosearch, wikidata, wikipedia |
-| Haryana Rural Antique Museum | Hisar | Museum | category, geosearch, wikidata, wikipedia |
-| Khwaja Khizr Tomb | Sonipat | Monument | category, geosearch, wikidata, wikipedia |
 | Lotus Temple | Faridabad | Temple | geosearch, hiwiki, wikidata, wikipedia |
-| Mata Mansa Devi Mandir | Panchkula | Temple | category, geosearch, wikidata, wikipedia |
-| Agroha Dham | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Asigarh Fort | — | Monument | category, hiwiki, wikidata, wikipedia |
+| Blue Bird Lake | Hisar | Monument | category, geosearch, wikipedia |
+| Haryana Rural Antique Museum | Hisar | Museum | category, geosearch, wikipedia |
 | Jhandewalan Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Khol Hi-Raitan Wildlife Sanctuary | Panchkula | Monument | category, geosearch, wikipedia |
 | Laxminarayan Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Mata Mansa Devi Mandir | Panchkula | Monument | category, geosearch, wikipedia |
 | Radha Damodar Temple, Vrindavan | — | Temple | hiwiki, wikidata, wikipedia |
+| Anangpur Dam | Faridabad | Lake | geosearch, wikipedia |
 
 ## Himachal Pradesh
 
-**Districts with zero published places:** Una
+**Districts with zero published places:** none 🎉
 
 **Categories missing entirely:** Fort, Palace, Waterfall, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
 
@@ -238,16 +238,16 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Dehnasar Lake | Kullu | Lake | category, geosearch, wikidata, wikipedia |
 | Kibber Wildlife Sanctuary | Kinnaur | Wildlife | category, geosearch, wikidata, wikipedia |
-| Pohlani Mata Temple | Chamba | Temple | category, geosearch, wikidata, wikipedia |
-| Pong Dam Lake Wildlife Sanctuary | Kangra | Wildlife | category, geosearch, wikidata, wikipedia |
 | Ghadhasaru Lake | — | Lake | category, hiwiki, wikidata, wikipedia |
 | Sissu Falls | — | Waterfall | category, hiwiki, wikidata, wikipedia |
 | Chandratal Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
 | Gauri Kund | — | Temple | hiwiki, wikidata, wikipedia |
-| Shri Raghunath Mandir | — | Monument | category, wikidata, wikipedia |
+| Pohlani Mata Temple | Chamba | Monument | category, geosearch, wikipedia |
 | Bajwara Fort | — | Fort | wikidata, wikipedia |
 | Bhima Devi Temple Complex | — | Temple | wikidata, wikipedia |
 | Chandigarh Bird Park | — | Nature | wikidata, wikipedia |
+| City Bird Sanctuary | — | Wildlife | wikidata, wikipedia |
+| Gurdwara Qila Anandgarh Sahib | — | Fort | wikidata, wikipedia |
 
 ## Jharkhand
 
@@ -260,7 +260,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Dimna Lake | Seraikela Kharsawan | Lake | category, geosearch, wikidata, wikipedia |
-| Raja Talab | Dhanbad | Lake | category, geosearch, wikidata, wikipedia |
 | Topchanchi Wildlife Sanctuary | Giridih | Wildlife | category, geosearch, wikidata, wikipedia |
 | Jama masid, Ramgargh | Ramgarh | Monument | geosearch, wikidata, wikipedia |
 | Lodh Falls | — | Waterfall | category, hiwiki, wikidata, wikipedia |
@@ -271,6 +270,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Bandh Dih | Bokaro | Lake | geosearch, wikipedia |
 | Bandhgora | Bokaro | Lake | geosearch, wikipedia |
 | Kadma, Hazaribagh | Hazaribagh | Garden | geosearch, wikipedia |
+| Mayurbhanj Palace | — | Palace | wikidata, wikipedia |
 
 ## Karnataka
 

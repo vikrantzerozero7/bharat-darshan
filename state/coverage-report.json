@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:09:12",
+ "generatedAt": "2026-12-03T06:00:09",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -4296,27 +4296,27 @@
   "haryana": {
    "state": "Haryana",
    "slug": "haryana",
-   "places": 27,
-   "photos": 27,
+   "places": 39,
+   "photos": 39,
    "districtsCovered": 16,
    "districtsReference": 23,
    "districts": {
-    "Kurukshetra": 5,
+    "Kurukshetra": 6,
+    "Panchkula": 6,
+    "Hisar": 5,
     "Faridabad": 3,
     "Gurugram": 3,
+    "Kaithal": 2,
     "Karnal": 2,
-    "Panchkula": 2,
+    "Nuh": 2,
     "Panipat": 2,
+    "Yamunanagar": 2,
     "Ambala": 1,
     "Fatehabad": 1,
-    "Hisar": 1,
     "Jhajjar": 1,
     "Jind": 1,
-    "Kaithal": 1,
-    "Nuh": 1,
     "Rewari": 1,
-    "Rohtak": 1,
-    "Yamunanagar": 1
+    "Rohtak": 1
    },
    "missingDistricts": [
     "Bhiwani",
@@ -4332,14 +4332,15 @@
     "Gurugram"
    ],
    "categories": {
-    "Temple": 8,
+    "Monument": 13,
+    "Temple": 10,
     "Lake": 5,
-    "Monument": 5,
     "Wildlife": 3,
-    "Fort": 1,
+    "Fort": 2,
     "Heritage Town": 1,
     "Museum": 1,
     "Palace": 1,
+    "Dargah": 1,
     "Hill Station": 1,
     "Garden": 1
    },
@@ -4347,17 +4348,27 @@
     "Waterfall",
     "Cave",
     "Stepwell",
-    "Dargah",
     "Desert",
     "Nature"
    ],
    "matrix": {
+    "Monument": {
+     "Hisar": 4,
+     "Panchkula": 3,
+     "Panipat": 2,
+     "Faridabad": 1,
+     "Fatehabad": 1,
+     "Karnal": 1,
+     "Kurukshetra": 1
+    },
     "Temple": {
      "Kurukshetra": 4,
      "Jind": 1,
      "Kaithal": 1,
      "Nuh": 1,
-     "Rewari": 1
+     "Panchkula": 1,
+     "Rewari": 1,
+     "Yamunanagar": 1
     },
     "Lake": {
      "Faridabad": 1,
@@ -4366,19 +4377,14 @@
      "Kurukshetra": 1,
      "Rohtak": 1
     },
-    "Monument": {
-     "Panipat": 2,
-     "Faridabad": 1,
-     "Fatehabad": 1,
-     "Karnal": 1
-    },
     "Wildlife": {
      "Gurugram": 1,
      "Jhajjar": 1,
      "Yamunanagar": 1
     },
     "Fort": {
-     "Ambala": 1
+     "Ambala": 1,
+     "Kaithal": 1
     },
     "Heritage Town": {
      "Faridabad": 1
@@ -4388,6 +4394,9 @@
     },
     "Palace": {
      "Hisar": 1
+    },
+    "Dargah": {
+     "Nuh": 1
     },
     "Hill Station": {
      "Panchkula": 1
@@ -4399,10 +4408,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 56,
-    "cellsWithPlaces": 14,
-    "cellsWithCandidates": 17
+    "cellsWithPlaces": 16,
+    "cellsWithCandidates": 20
    },
-   "reviewQueue": 17,
+   "reviewQueue": 63,
    "famousGaps": [
     {
      "name": "Asola Bhatti Wildlife Sanctuary",
@@ -4460,42 +4469,6 @@
      "lon": 76.91872
     },
     {
-     "name": "Haryana Rural Antique Museum",
-     "district": "Hisar",
-     "category": "Museum",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Haryana_Rural_Antique_Museum",
-     "lat": 29.15,
-     "lon": 75.7
-    },
-    {
-     "name": "Khwaja Khizr Tomb",
-     "district": "Sonipat",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Khwaja_Khizr_Tomb",
-     "lat": 29.00689,
-     "lon": 77.01401
-    },
-    {
      "name": "Lotus Temple",
      "district": "Faridabad",
      "category": "Temple",
@@ -4514,58 +4487,38 @@
      "lon": 77.2586
     },
     {
-     "name": "Mata Mansa Devi Mandir",
-     "district": "Panchkula",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
-     "lat": 30.76528,
-     "lon": 76.82694
-    },
-    {
-     "name": "Agroha Dham",
-     "district": "",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 7,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
-     "lat": 29.33167,
-     "lon": 75.62528
-    },
-    {
-     "name": "Asigarh Fort",
-     "district": "",
+     "name": "Blue Bird Lake",
+     "district": "Hisar",
      "category": "Monument",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
       "category",
-      "hiwiki",
-      "wikidata",
+      "geosearch",
       "wikipedia"
      ],
-     "score": 7,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Asigarh_Fort",
-     "lat": 29.10548,
-     "lon": 75.9632
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Blue_Bird_Lake",
+     "lat": 29.17944,
+     "lon": 75.71861
+    },
+    {
+     "name": "Haryana Rural Antique Museum",
+     "district": "Hisar",
+     "category": "Museum",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Haryana_Rural_Antique_Museum",
+     "lat": 29.15,
+     "lon": 75.7
     },
     {
      "name": "Jhandewalan Temple",
@@ -4585,6 +4538,23 @@
      "lon": 77.20415
     },
     {
+     "name": "Khol Hi-Raitan Wildlife Sanctuary",
+     "district": "Panchkula",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khol_Hi-Raitan_Wildlife_Sanctuary",
+     "lat": 30.76,
+     "lon": 76.9
+    },
+    {
      "name": "Laxminarayan Temple",
      "district": "",
      "category": "Temple",
@@ -4600,6 +4570,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Laxminarayan_Temple",
      "lat": 28.63278,
      "lon": 77.19889
+    },
+    {
+     "name": "Mata Mansa Devi Mandir",
+     "district": "Panchkula",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
+     "lat": 30.76528,
+     "lon": 76.82694
     },
     {
      "name": "Radha Damodar Temple, Vrindavan",
@@ -4619,6 +4606,22 @@
      "lon": 77.67775
     },
     {
+     "name": "Anangpur Dam",
+     "district": "Faridabad",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anangpur_Dam",
+     "lat": 28.47333,
+     "lon": 77.27611
+    },
+    {
      "name": "Bir Bara Ban Wildlife Sanctuary",
      "district": "Jind",
      "category": "Wildlife",
@@ -4631,13 +4634,13 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Bir_Bara_Ban_Wildlife_Sanctuary",
-     "lat": 29.29166667,
-     "lon": 76.28083333
+     "lat": 29.29167,
+     "lon": 76.28083
     },
     {
-     "name": "Blue Bird Lake",
-     "district": "Hisar",
-     "category": "Lake",
+     "name": "Burail Fort",
+     "district": "Panchkula",
+     "category": "Fort",
      "reasons": [
       "no reusable photo"
      ],
@@ -4646,13 +4649,173 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Blue_Bird_Lake",
-     "lat": 29.17944444,
-     "lon": 75.71861111
+     "wikiUrl": "https://en.wikipedia.org/wiki/Burail_Fort",
+     "lat": 30.7075,
+     "lon": 76.76111
     },
     {
-     "name": "Pranpir Badshah tomb",
-     "district": "Hisar",
+     "name": "Chandigarh Bird Park",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
+     "lat": 30.74861,
+     "lon": 76.81028
+    },
+    {
+     "name": "Chandigarh Capital Region",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Capital_Region",
+     "lat": 30.7198,
+     "lon": 76.7798
+    },
+    {
+     "name": "Chandigarh Capitol Complex",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+     "lat": 30.75917,
+     "lon": 76.80472
+    },
+    {
+     "name": "Chandigarh Golf Club",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Golf_Club",
+     "lat": 30.73611,
+     "lon": 76.81611
+    },
+    {
+     "name": "Chandigarh Metro",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Metro",
+     "lat": 30.709,
+     "lon": 76.801
+    },
+    {
+     "name": "Chandimandir Cantonment",
+     "district": "Panchkula",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandimandir_Cantonment",
+     "lat": 30.724,
+     "lon": 76.877
+    },
+    {
+     "name": "Garden of Silence",
+     "district": "Panchkula",
+     "category": "Garden",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Garden_of_Silence",
+     "lat": 30.7385,
+     "lon": 76.82967
+    },
+    {
+     "name": "Government Museum and Art Gallery, Chandigarh",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum_and_Art_Gallery,_Chandigarh",
+     "lat": 30.74889,
+     "lon": 76.7875
+    },
+    {
+     "name": "Indian Air Force Heritage Museum, Chandigarh",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indian_Air_Force_Heritage_Museum,_Chandigarh",
+     "lat": 30.75,
+     "lon": 76.78333
+    },
+    {
+     "name": "Japanese Garden, Chandigarh",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Japanese_Garden,_Chandigarh",
+     "lat": 30.70453,
+     "lon": 76.78206
+    },
+    {
+     "name": "Khwaja Khizr Tomb",
+     "district": "Sonipat",
      "category": "Monument",
      "reasons": [
       "no reusable photo"
@@ -4662,13 +4825,61 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pranpir_Badshah_tomb",
-     "lat": 29.1477,
-     "lon": 75.7165
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khwaja_Khizr_Tomb",
+     "lat": 29.00689,
+     "lon": 77.01401
     },
     {
-     "name": "Tomb of Ibrahim Lodi",
-     "district": "Panipat",
+     "name": "Leisure Valley, Chandigarh",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Leisure_Valley,_Chandigarh",
+     "lat": 30.75306,
+     "lon": 76.79194
+    },
+    {
+     "name": "Manimajra Fort",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manimajra_Fort",
+     "lat": 30.71444,
+     "lon": 76.83722
+    },
+    {
+     "name": "Mini Zoo & Black Buck Breeding Centre, Pipli",
+     "district": "Kurukshetra",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mini_Zoo_%26_Black_Buck_Breeding_Centre,_Pipli",
+     "lat": 29.98556,
+     "lon": 76.89361
+    },
+    {
+     "name": "Open Hand Monument",
+     "district": "Panchkula",
      "category": "Monument",
      "reasons": [
       "no reusable photo"
@@ -4678,14 +4889,14 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ibrahim_Lodi",
-     "lat": 29.39,
-     "lon": 76.97
+     "wikiUrl": "https://en.wikipedia.org/wiki/Open_Hand_Monument",
+     "lat": 30.75897,
+     "lon": 76.80735
     },
     {
-     "name": "Tomb of Sheikh Tayyab",
-     "district": "Kaithal",
-     "category": "Monument",
+     "name": "Pahladgarh",
+     "district": "Bhiwani",
+     "category": "Fort",
      "reasons": [
       "no reusable photo"
      ],
@@ -4694,41 +4905,40 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Sheikh_Tayyab",
-     "lat": 29.79104,
-     "lon": 76.39005
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pahladgarh",
+     "lat": 28.737,
+     "lon": 76.129
     }
    ]
   },
   "himachal-pradesh": {
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
-   "places": 54,
-   "photos": 54,
-   "districtsCovered": 9,
+   "places": 77,
+   "photos": 77,
+   "districtsCovered": 10,
    "districtsReference": 10,
    "districts": {
-    "Kangra": 11,
-    "Shimla": 10,
-    "Kullu": 9,
-    "Chamba": 8,
-    "Mandi": 7,
-    "Sirmaur": 3,
-    "Kinnaur": 2,
-    "Lahaul and Spiti": 2,
-    "Solan": 2
+    "Shimla": 16,
+    "Kangra": 14,
+    "Kullu": 11,
+    "Chamba": 9,
+    "Mandi": 8,
+    "Lahaul and Spiti": 7,
+    "Sirmaur": 5,
+    "Kinnaur": 3,
+    "Solan": 3,
+    "Una": 1
    },
-   "missingDistricts": [
-    "Una"
-   ],
+   "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 23,
+    "Temple": 24,
+    "Monument": 23,
     "Lake": 11,
     "Hill Station": 8,
     "Wildlife": 7,
-    "Museum": 3,
-    "Monument": 2
+    "Museum": 4
    },
    "missingCategories": [
     "Fort",
@@ -4744,13 +4954,25 @@
    ],
    "matrix": {
     "Temple": {
+     "Shimla": 7,
      "Kangra": 6,
-     "Shimla": 6,
      "Mandi": 4,
      "Chamba": 3,
      "Kullu": 2,
      "Sirmaur": 1,
      "Solan": 1
+    },
+    "Monument": {
+     "Shimla": 6,
+     "Lahaul and Spiti": 5,
+     "Kangra": 3,
+     "Kullu": 2,
+     "Sirmaur": 2,
+     "Chamba": 1,
+     "Kinnaur": 1,
+     "Mandi": 1,
+     "Solan": 1,
+     "Una": 1
     },
     "Lake": {
      "Chamba": 2,
@@ -4777,22 +4999,18 @@
      "Sirmaur": 1
     },
     "Museum": {
-     "Kangra": 1,
+     "Kangra": 2,
      "Shimla": 1,
      "Solan": 1
-    },
-    "Monument": {
-     "Kangra": 1,
-     "Shimla": 1
     }
    },
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 48,
-    "cellsWithPlaces": 15,
-    "cellsWithCandidates": 20
+    "cellsWithPlaces": 17,
+    "cellsWithCandidates": 23
    },
-   "reviewQueue": 15,
+   "reviewQueue": 39,
    "famousGaps": [
     {
      "name": "Dehnasar Lake",
@@ -4829,42 +5047,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kibber_Wildlife_Sanctuary",
      "lat": 32.2096,
      "lon": 78.0765
-    },
-    {
-     "name": "Pohlani Mata Temple",
-     "district": "Chamba",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pohlani_Mata_Temple",
-     "lat": 32.52021,
-     "lon": 76.03303
-    },
-    {
-     "name": "Pong Dam Lake Wildlife Sanctuary",
-     "district": "Kangra",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pong_Dam_Lake_Wildlife_Sanctuary",
-     "lat": 32.01667,
-     "lon": 76.08333
     },
     {
      "name": "Ghadhasaru Lake",
@@ -4937,21 +5119,21 @@
      "lon": 79.02611
     },
     {
-     "name": "Shri Raghunath Mandir",
-     "district": "",
+     "name": "Pohlani Mata Temple",
+     "district": "Chamba",
      "category": "Monument",
      "reasons": [
       "no reusable photo"
      ],
      "signals": [
       "category",
-      "wikidata",
+      "geosearch",
       "wikipedia"
      ],
      "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Raghunath_Mandir",
-     "lat": 31.96099,
-     "lon": 77.11383
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pohlani_Mata_Temple",
+     "lat": 32.52021,
+     "lon": 76.03303
     },
     {
      "name": "Bajwara Fort",
@@ -5034,9 +5216,9 @@
      "lon": 76.5054
     },
     {
-     "name": "Renuka Sanctuary",
-     "district": "Sirmaur",
-     "category": "Wildlife",
+     "name": "Parvati Valley",
+     "district": "Kullu",
+     "category": "Hill Station",
      "reasons": [
       "no reusable photo"
      ],
@@ -5045,23 +5227,295 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Renuka_Sanctuary",
-     "lat": 30.61,
-     "lon": 77.458
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parvati_Valley",
+     "lat": 31.99235,
+     "lon": 77.48177
+    },
+    {
+     "name": "Arki Fort",
+     "district": "Solan",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Arki_Fort",
+     "lat": 31.15254,
+     "lon": 76.96637
+    },
+    {
+     "name": "Chamera II Hydroelectric Plant",
+     "district": "Chamba",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chamera_II_Hydroelectric_Plant",
+     "lat": 32.473,
+     "lon": 76.253
+    },
+    {
+     "name": "Chapslee Estate",
+     "district": "Shimla",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chapslee_Estate",
+     "lat": 31.109,
+     "lon": 77.179
+    },
+    {
+     "name": "Dolanji",
+     "district": "Solan",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dolanji",
+     "lat": 30.84583,
+     "lon": 77.14833
+    },
+    {
+     "name": "Gopalpur Zoo",
+     "district": "Kangra",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gopalpur_Zoo",
+     "lat": 32.1389,
+     "lon": 76.449
+    },
+    {
+     "name": "Gurdwara Paonta Sahib",
+     "district": "Sirmaur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Paonta_Sahib",
+     "lat": 30.43531,
+     "lon": 77.62194
+    },
+    {
+     "name": "Kamlah Fort",
+     "district": "Mandi",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamlah_Fort",
+     "lat": 31.8081,
+     "lon": 76.6737
+    },
+    {
+     "name": "Kardang Monastery",
+     "district": "Lahaul and Spiti",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kardang_Monastery",
+     "lat": 32.563,
+     "lon": 77.022
+    },
+    {
+     "name": "Kasauli Brewery and Distillery",
+     "district": "Solan",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasauli_Brewery_and_Distillery",
+     "lat": 30.9032,
+     "lon": 76.9748
+    },
+    {
+     "name": "Koldam Dam",
+     "district": "Mandi",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koldam_Dam",
+     "lat": 31.38306,
+     "lon": 76.87111
+    },
+    {
+     "name": "Kungri Monastery",
+     "district": "Lahaul and Spiti",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kungri_Monastery",
+     "lat": 32.044,
+     "lon": 78.075
+    },
+    {
+     "name": "Kutlehar Fort",
+     "district": "Una",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kutlehar_Fort",
+     "lat": 31.627,
+     "lon": 76.375
+    },
+    {
+     "name": "Lhalung Monastery",
+     "district": "Lahaul and Spiti",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lhalung_Monastery",
+     "lat": 32.146,
+     "lon": 78.235
+    },
+    {
+     "name": "Maa Bhangayani Temple, Haripurdhar",
+     "district": "Sirmaur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maa_Bhangayani_Temple,_Haripurdhar",
+     "lat": 30.58,
+     "lon": 77.55
+    },
+    {
+     "name": "Maa Simsa Temple",
+     "district": "Mandi",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maa_Simsa_Temple",
+     "lat": 31.902,
+     "lon": 76.698
+    },
+    {
+     "name": "Maharana Pratap Sagar",
+     "district": "Kangra",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maharana_Pratap_Sagar",
+     "lat": 32.01667,
+     "lon": 76.08333
+    },
+    {
+     "name": "Nathpa Jhakri Dam",
+     "district": "Kinnaur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nathpa_Jhakri_Dam",
+     "lat": 31.56389,
+     "lon": 77.98028
     }
    ]
   },
   "jharkhand": {
    "state": "Jharkhand",
    "slug": "jharkhand",
-   "places": 36,
-   "photos": 36,
+   "places": 37,
+   "photos": 37,
    "districtsCovered": 14,
    "districtsReference": 24,
    "districts": {
     "Ranchi": 10,
+    "Deoghar": 5,
     "Giridih": 5,
-    "Deoghar": 4,
     "Hazaribagh": 4,
     "Khunti": 3,
     "Latehar": 2,
@@ -5088,7 +5542,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 14,
+    "Temple": 15,
     "Waterfall": 8,
     "Wildlife": 4,
     "Monument": 3,
@@ -5109,7 +5563,7 @@
    ],
    "matrix": {
     "Temple": {
-     "Deoghar": 4,
+     "Deoghar": 5,
      "Ranchi": 4,
      "Giridih": 3,
      "Bokaro": 1,
@@ -5155,7 +5609,7 @@
     "cellsWithPlaces": 16,
     "cellsWithCandidates": 19
    },
-   "reviewQueue": 14,
+   "reviewQueue": 15,
    "famousGaps": [
     {
      "name": "Dimna Lake",
@@ -5174,24 +5628,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Dimna_Lake",
      "lat": 22.86311,
      "lon": 86.26156
-    },
-    {
-     "name": "Raja Talab",
-     "district": "Dhanbad",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Raja_Talab",
-     "lat": 23.745,
-     "lon": 86.415
     },
     {
      "name": "Topchanchi Wildlife Sanctuary",
@@ -5328,8 +5764,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Bandh_Dih",
-     "lat": 23.665333,
-     "lon": 86.016244
+     "lat": 23.66533,
+     "lon": 86.01624
     },
     {
      "name": "Bandhgora",
@@ -5394,6 +5830,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Pondar_Kanali",
      "lat": 23.77,
      "lon": 86.34
+    },
+    {
+     "name": "Raja Talab",
+     "district": "Dhanbad",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raja_Talab",
+     "lat": 23.745,
+     "lon": 86.415
+    },
+    {
+     "name": "Karneshwar Dham",
+     "district": "Deoghar",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karneshwar_Dham",
+     "lat": 24.12722,
+     "lon": 86.74472
     }
    ]
   },
@@ -15671,10 +16139,10 @@
   }
  },
  "totals": {
-  "places": 1679,
-  "photos": 1658,
-  "reviewQueue": 923,
-  "districtsCovered": 500,
+  "places": 1715,
+  "photos": 1694,
+  "reviewQueue": 994,
+  "districtsCovered": 501,
   "districtsReference": 768
  }
 }
