@@ -1,0 +1,920 @@
+{
+ "at": "2026-12-03T00:34:33",
+ "sources": [
+  "category",
+  "geo",
+  "sparql"
+ ],
+ "target": {
+  "states": [
+   "bihar",
+   "chhattisgarh"
+  ],
+  "districts": [],
+  "districtCategories": true
+ },
+ "states": {
+  "bihar:Saran": {
+   "state": "bihar",
+   "district": "Saran",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "bihar:Sheikhpura": {
+   "state": "bihar",
+   "district": "Sheikhpura",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "bihar:Sitamarhi": {
+   "state": "bihar",
+   "district": "Sitamarhi",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 15,
+   "rejected": [
+    {
+     "title": "Bhola Baba Pahadi Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Charaut Math",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Choraut Mandir, Sursand",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Nageshwar Nath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Punaura Dham",
+     "reason": "no reusable photo",
+     "category": "Sita temples in Sitamarhi district"
+    },
+    {
+     "title": "Urvija Kund",
+     "reason": "no reusable photo",
+     "category": "Sita temples in Sitamarhi district"
+    },
+    {
+     "title": "Adbhutanath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Amneswarnath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Haleshwar Sthan",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Ishannath Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Lokeshwar Nath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Shukeshwar Nath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Sita Kund",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Swami Bodhayan Mandir",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Varameshwarnath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    }
+   ]
+  },
+  "bihar:Siwan": {
+   "state": "bihar",
+   "district": "Siwan",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ancestral House of Rajendra Prasad",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Siwan district"
+    },
+    {
+     "title": "Mahendra Nath Temple, Siwan",
+     "reason": "district mismatch (Saran)",
+     "category": "Tourist attractions in Siwan district"
+    }
+   ]
+  },
+  "bihar:Supaul": {
+   "state": "bihar",
+   "district": "Supaul",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 63,
+   "added": [
+    {
+     "name": "Vishnu Temple, Ganpatganj",
+     "district": "Supaul",
+     "category": "Temple",
+     "wikidata": "Q141474311",
+     "lat": 26.28389,
+     "lon": 86.82889,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Supaul district"
+    },
+    {
+     "title": "Tintoliya Durga Mandir",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Supaul district"
+    },
+    {
+     "title": "Kapileshwar Mahadev Mandir, Garhbaruari",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Supaul district"
+    }
+   ]
+  },
+  "bihar:Vaishali": {
+   "state": "bihar",
+   "district": "Vaishali",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "bihar:West Champaran": {
+   "state": "bihar",
+   "district": "West Champaran",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Udaypur Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Balod": {
+   "state": "chhattisgarh",
+   "district": "Balod",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Baloda Bazar": {
+   "state": "chhattisgarh",
+   "district": "Baloda Bazar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Baloda Bazar-Bhatapara": {
+   "state": "chhattisgarh",
+   "district": "Baloda Bazar-Bhatapara",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Bastar": {
+   "state": "chhattisgarh",
+   "district": "Bastar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Bemetara": {
+   "state": "chhattisgarh",
+   "district": "Bemetara",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Bijapur": {
+   "state": "chhattisgarh",
+   "district": "Bijapur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Bilaspur": {
+   "state": "chhattisgarh",
+   "district": "Bilaspur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Dantewada": {
+   "state": "chhattisgarh",
+   "district": "Dantewada",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Danteshwari Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Dhamtari": {
+   "state": "chhattisgarh",
+   "district": "Dhamtari",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 52,
+   "added": [
+    {
+     "name": "Dhamtari",
+     "district": "Dhamtari",
+     "category": "Temple",
+     "wikidata": "Q1264075",
+     "lat": 20.71,
+     "lon": 81.55,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gangrel Dam",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Durg": {
+   "state": "chhattisgarh",
+   "district": "Durg",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 53,
+   "added": [
+    {
+     "name": "Durg",
+     "district": "Durg",
+     "category": "Fort",
+     "wikidata": "Q956602",
+     "lat": 21.19,
+     "lon": 81.28,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Mahadev Temple, Deobaloda",
+     "reason": "duplicate",
+     "category": "Hindu temples in Durg district"
+    },
+    {
+     "title": "Jama Mosque, Bhilai",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Maitri Bagh",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hemchand Yadav Vishwavidyalaya",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Durg"
+    }
+   ]
+  },
+  "chhattisgarh:Gariaband": {
+   "state": "chhattisgarh",
+   "district": "Gariaband",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Gaurela-Pendra-Marwahi": {
+   "state": "chhattisgarh",
+   "district": "Gaurela-Pendra-Marwahi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Janjgir–Champa": {
+   "state": "chhattisgarh",
+   "district": "Janjgir–Champa",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Champa, Chhattisgarh",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Jashpur": {
+   "state": "chhattisgarh",
+   "district": "Jashpur",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Unchdih, Chhattisgarh",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Kabirdham": {
+   "state": "chhattisgarh",
+   "district": "Kabirdham",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Kanker": {
+   "state": "chhattisgarh",
+   "district": "Kanker",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kanker, Chhattisgarh",
+     "reason": "district mismatch (Uttar Bastar Kanker)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Khairagarh-Chhuikhadan-Gandai": {
+   "state": "chhattisgarh",
+   "district": "Khairagarh-Chhuikhadan-Gandai",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Chhindari Dam",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Kondagaon": {
+   "state": "chhattisgarh",
+   "district": "Kondagaon",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Korba": {
+   "state": "chhattisgarh",
+   "district": "Korba",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 54,
+   "added": [
+    {
+     "name": "Korba, Chhattisgarh",
+     "district": "Korba",
+     "category": "Fort",
+     "wikidata": "Q2008189",
+     "lat": 22.35,
+     "lon": 82.68,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Koriya": {
+   "state": "chhattisgarh",
+   "district": "Koriya",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chhattisgarh-ramdaha-falls",
+     "parentName": "Ramdaha Falls",
+     "name": "Baikunthpur, Chhattisgarh",
+     "lat": 23.25,
+     "lon": 82.55,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baikunthpur,_Chhattisgarh",
+     "wikidata": "Q623920",
+     "source": "Wikipedia geosearch",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baikunthpur, Chhattisgarh",
+     "reason": "merged into Ramdaha Falls",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Mahasamund": {
+   "state": "chhattisgarh",
+   "district": "Mahasamund",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Manendragarh-Chirmiri-Bharatpur": {
+   "state": "chhattisgarh",
+   "district": "Manendragarh-Chirmiri-Bharatpur",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 55,
+   "added": [
+    {
+     "name": "Manendragarh",
+     "district": "Manendragarh-Chirmiri-Bharatpur",
+     "category": "Fort",
+     "wikidata": "Q2625568",
+     "lat": 23.1922,
+     "lon": 82.2003,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Mohla-Manpur-Ambagarh Chowki": {
+   "state": "chhattisgarh",
+   "district": "Mohla-Manpur-Ambagarh Chowki",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Mungeli": {
+   "state": "chhattisgarh",
+   "district": "Mungeli",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achanakmar-Amarkantak Biosphere Reserve",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Narayanpur": {
+   "state": "chhattisgarh",
+   "district": "Narayanpur",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Narayanpur, Chhattisgarh",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Raigarh": {
+   "state": "chhattisgarh",
+   "district": "Raigarh",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 57,
+   "added": [
+    {
+     "name": "Raigarh",
+     "district": "Raigarh",
+     "category": "Fort",
+     "wikidata": "Q1922254",
+     "lat": 21.89739,
+     "lon": 83.395,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Raigarh State",
+     "district": "Raigarh",
+     "category": "Fort",
+     "wikidata": "Q932393",
+     "lat": 21.9,
+     "lon": 83.4,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Diocese of Raigarh",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Raipur": {
+   "state": "chhattisgarh",
+   "district": "Raipur",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chhattisgarh-mahant-ghasidas-memorial-museum",
+     "parentName": "Mahant Ghasidas Memorial Museum",
+     "name": "Mahant Ghasidas Memorial Museum, Raipur",
+     "lat": 21.243,
+     "lon": 81.645,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahant_Ghasidas_Memorial_Museum,_Raipur",
+     "wikidata": "Q29865985",
+     "source": "Buildings and structures in Raipur",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "chhattisgarh-mahant-ghasidas-memorial-museum",
+     "parentName": "Mahant Ghasidas Memorial Museum",
+     "name": "Ghadi Chowk, Raipur",
+     "lat": 21.24485,
+     "lon": 81.64279,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghadi_Chowk,_Raipur",
+     "wikidata": "Q115152349",
+     "source": "Buildings and structures in Raipur",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "chhattisgarh-mahant-ghasidas-memorial-museum",
+     "parentName": "Mahant Ghasidas Memorial Museum",
+     "name": "Lok Bhavan, Raipur",
+     "lat": 21.24231,
+     "lon": 81.64521,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lok_Bhavan,_Raipur",
+     "wikidata": "Q14153392",
+     "source": "Buildings and structures in Raipur",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Mahant Ghasidas Memorial Museum, Raipur",
+     "reason": "merged into Mahant Ghasidas Memorial Museum",
+     "category": "Buildings and structures in Raipur"
+    },
+    {
+     "title": "Ghadi Chowk, Raipur",
+     "reason": "merged into Mahant Ghasidas Memorial Museum",
+     "category": "Buildings and structures in Raipur"
+    },
+    {
+     "title": "Inter-State Bus Terminal, Raipur",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Raipur"
+    },
+    {
+     "title": "Lok Bhavan, Raipur",
+     "reason": "merged into Mahant Ghasidas Memorial Museum",
+     "category": "Buildings and structures in Raipur"
+    },
+    {
+     "title": "Chhattisgarh Division",
+     "reason": "district mismatch (Gariaband)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Rajnandgaon": {
+   "state": "chhattisgarh",
+   "district": "Rajnandgaon",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Barfani Dham",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "chhattisgarh:Sakti": {
+   "state": "chhattisgarh",
+   "district": "Sakti",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Sarangarh-Bilaigarh": {
+   "state": "chhattisgarh",
+   "district": "Sarangarh-Bilaigarh",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Sukma": {
+   "state": "chhattisgarh",
+   "district": "Sukma",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Surajpur": {
+   "state": "chhattisgarh",
+   "district": "Surajpur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 51,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "chhattisgarh:Surguja": {
+   "state": "chhattisgarh",
+   "district": "Surguja",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 58,
+   "added": [
+    {
+     "name": "Ambikapur, Chhattisgarh",
+     "district": "Surguja",
+     "category": "Fort",
+     "wikidata": "Q2088480",
+     "lat": 23.12,
+     "lon": 83.2,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  }
+ },
+ "written": 8,
+ "merged": 4,
+ "review": 844
+}
