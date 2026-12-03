@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-03T14:44:58
+Generated: 2026-12-03T20:21:20
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -17,9 +17,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himachal Pradesh | 77 | 77 | 10/10 | 6 | 39 | 17/48 |
 | Jharkhand | 45 | 45 | 14/24 | 8 | 17 | 16/54 |
 | Karnataka | 166 | 165 | 31/29 | 10 | 231 | 47/150 |
-| Kerala | 157 | 157 | 14/14 | 11 | 110 | 18/60 |
-| Madhya Pradesh | 103 | 100 | 38/56 | 12 | 17 | 49/247 |
-| Maharashtra | 89 | 88 | 24/35 | 6 | 52 | 42/221 |
+| Kerala | 169 | 169 | 14/14 | 11 | 111 | 18/60 |
+| Madhya Pradesh | 180 | 177 | 43/56 | 13 | 45 | 64/247 |
+| Maharashtra | 102 | 101 | 26/35 | 7 | 101 | 50/221 |
 | Manipur | 19 | 19 | 9/16 | 8 | 34 | 5/35 |
 | Meghalaya | 21 | 21 | 7/12 | 8 | 34 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
@@ -320,32 +320,32 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Madhya Pradesh
 
-**Districts with zero published places:** Alirajpur, Balaghat, Barwani, Chachaura, Dewas, Dindori, Harda, Hoshangabad, Jhabua, Maihar, Mauganj, Nagda, Narsinghpur, Neemuch, Pandhurna, Rajgarh, Ratlam, Shajapur, Sidhi, Tikamgarh
+**Districts with zero published places:** Alirajpur, Balaghat, Barwani, Chachaura, Dindori, Harda, Hoshangabad, Mauganj, Nagda, Narsinghpur, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
 
-**Categories missing entirely:** Stepwell, Garden, Dargah, Desert
+**Categories missing entirely:** Stepwell, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Bageshwar Dham Balaji Temple | Chhatarpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Bijasan Mata Temple, Salkanpur | Hoshangabad | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Brahma Temple, Khajuraho | Chhatarpur | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Ghantai temple | Chhatarpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Parshvanatha temple, Khajuraho | Chhatarpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Adinatha temple, Khajuraho | Chhatarpur | Temple | category, geosearch, wikidata, wikipedia |
 | Bawangaja | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Aharji | — | Temple | category, wikidata, wikipedia |
 | Avari Mata temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Bhadbhada Dam | Bhopal | Monument | category, geosearch, wikipedia |
+| Bijasan Mata Temple, Indore | Indore | Temple | category, geosearch, wikipedia |
 | Garh Ganesh Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Baba Baijnath Temple, Agar | Agar Malwa | Temple | geosearch, wikipedia |
-| Bajrangarh Fort | Guna | Fort | geosearch, wikipedia |
+| Gatha Falls | Panna | Monument | category, geosearch, wikipedia |
+| Adhartal | Jabalpur | Lake | geosearch, wikipedia |
 
 ## Maharashtra
 
-**Districts with zero published places:** Ahmednagar, Amravati, Bhandara, Gadchiroli, Gondia, Hingoli, Jalgaon, Jalna, Nandurbar, Osmanabad, Parbhani, Sangli, Wardha, Washim, Yavatmal
+**Districts with zero published places:** Ahmednagar, Bhandara, Gondia, Hingoli, Jalgaon, Jalna, Nandurbar, Osmanabad, Parbhani, Sangli, Wardha, Washim, Yavatmal
 
-**Categories missing entirely:** Palace, Lake, Waterfall, Museum, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Palace, Waterfall, Museum, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
