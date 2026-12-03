@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-02T22:40:16
+Generated: 2026-12-03T00:31:28
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -8,8 +8,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---:|---:|---:|---:|---:|---:|
 | Andhra Pradesh | 92 | 92 | 23/28 | 11 | 91 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
-| Assam | 49 | 49 | 17/35 | 7 | 27 | 19/153 |
-| Bihar | 39 | 39 | 19/34 | 10 | 23 | 22/84 |
+| Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
+| Bihar | 62 | 62 | 20/34 | 10 | 51 | 25/84 |
 | Chhattisgarh | 51 | 46 | 20/30 | 13 | 22 | 24/126 |
 | Goa | 53 | 53 | 3/3 | 9 | 23 | 5/6 |
 | Gujarat | 55 | 55 | 26/33 | 10 | 13 | 36/130 |
@@ -98,9 +98,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Bhairabi Temple | Sonitpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Laokhowa Wildlife Sanctuary | Sonitpur | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
-| Mahabhairav Temple | Sonitpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Bherjan-Borajan-Padumoni Wildlife Sanctuary | Tinsukia | Wildlife | category, geosearch, wikidata, wikipedia |
 | Aokora Mosjid | — | Monument | hiwiki, wikidata, wikipedia |
 | Boro Kali Bari Temple | — | Temple | hiwiki, wikidata, wikipedia |
@@ -110,10 +108,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Assam State Zoo cum Botanical Garden | Kamrup Metropolitan | Wildlife | geosearch, wikipedia |
 | Atal Udyan | Kamrup Metropolitan | Lake | geosearch, wikipedia |
 | Baghdoba | Kamrup | Garden | geosearch, wikipedia |
+| Bagheswari Temple, Bongaigaon | Kamrup | Temple | geosearch, wikipedia |
+| Basudev Devalaya | Nalbari | Temple | geosearch, wikipedia |
 
 ## Bihar
 
-**Districts with zero published places:** Araria, Arwal, Banka, East Champaran, Jamui, Katihar, Khagaria, Kishanganj, Madhepura, Muzaffarpur, Samastipur, Saran, Sheikhpura, Sitamarhi, Siwan, Supaul, Vaishali
+**Districts with zero published places:** Araria, Arwal, Banka, East Champaran, Jamui, Katihar, Khagaria, Kishanganj, Muzaffarpur, Samastipur, Saran, Sheikhpura, Sitamarhi, Siwan, Supaul, Vaishali
 
 **Categories missing entirely:** Stepwell, Garden, Hill Station, Dargah, Desert, Nature
 
@@ -122,7 +122,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Mittheswarnath Shiv Temple | Darbhanga | Temple | geosearch, hiwiki, wikidata, wikipedia |
-| Pant Wildlife Sanctuary | Nalanda | Monument | category, geosearch, wikidata, wikipedia |
 | Pataleshwar Mandir | Patna | Temple | geosearch, hiwiki, wikidata, wikipedia |
 | Dhua Kund | — | Waterfall | category, hiwiki, wikidata, wikipedia |
 | Kanwar Lake Bird Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
@@ -133,6 +132,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Nagi Bird Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Nakti Dam Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
 | Odantapuri | — | Temple | hiwiki, wikidata, wikipedia |
+| Raiganj Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 
 ## Chhattisgarh
 
