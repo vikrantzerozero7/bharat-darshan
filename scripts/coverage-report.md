@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-03T02:08:45
+Generated: 2026-12-03T04:09:12
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -11,9 +11,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
 | Bihar | 63 | 63 | 21/34 | 10 | 66 | 26/84 |
 | Chhattisgarh | 58 | 53 | 21/30 | 13 | 25 | 27/126 |
-| Goa | 53 | 53 | 3/3 | 9 | 23 | 5/6 |
-| Gujarat | 55 | 55 | 26/33 | 10 | 13 | 36/130 |
-| Haryana | 26 | 26 | 15/23 | 9 | 17 | 14/56 |
+| Goa | 65 | 65 | 3/3 | 9 | 36 | 5/6 |
+| Gujarat | 100 | 99 | 29/33 | 11 | 83 | 45/130 |
+| Haryana | 27 | 27 | 16/23 | 10 | 17 | 14/56 |
 | Himachal Pradesh | 54 | 54 | 9/10 | 6 | 15 | 15/48 |
 | Jharkhand | 36 | 36 | 14/24 | 8 | 14 | 16/54 |
 | Karnataka | 62 | 61 | 26/29 | 9 | 54 | 30/150 |
@@ -167,47 +167,47 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Salim Ali Bird Sanctuary | North Goa | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
-| Vimleshwar Temple | Kushavati | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Alorna Fort | North Goa | Fort | category, geosearch, wikidata, wikipedia |
 | Fort Santo Estevão | North Goa | Fort | category, geosearch, wikidata, wikipedia |
 | Fortaleza de São Sebastião | North Goa | Fort | category, geosearch, wikidata, wikipedia |
-| Madhav Govind Rameshwar Temple | South Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Mandodari Temple, Betki | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Navdurga Temple, Kundaim | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Navdurga Temple, Madkai | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Rachol Fort | South Goa | Fort | category, geosearch, wikidata, wikipedia |
-| Sharvani Devasthan | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Ashvek Vintage World | — | Museum | category, wikidata, wikipedia |
+| Brahma Temple, Bramha Karmali | North Goa | Temple | category, geosearch, wikipedia |
+| Fort Naroa | — | Fort | category, wikidata, wikipedia |
+| Gandaulim Fort | — | Fort | category, wikidata, wikipedia |
+| Goa Chitra Museum | South Goa | Monument | category, geosearch, wikipedia |
+| Mormugão fort | North Goa | Fort | category, geosearch, wikipedia |
+| Naval Aviation Museum | South Goa | Museum | category, geosearch, wikipedia |
+| Salim Ali Bird Sanctuary | North Goa | Monument | category, geosearch, wikipedia |
+| Vajrapoha Falls | — | Waterfall | hiwiki, wikidata, wikipedia |
+| Anshi National Park | — | Wildlife | wikidata, wikipedia |
+| Bhimgad Fort | — | Fort | wikidata, wikipedia |
 
 ## Gujarat
 
-**Districts with zero published places:** Aravalli, Chhota Udaipur, Kheda, Kutch, Morbi, Narmada, Navsari, Tapi, Valsad, Vav-Tharad
+**Districts with zero published places:** Aravalli, Chhota Udaipur, Kutch, Morbi, Navsari, Tapi, Vav-Tharad
 
-**Categories missing entirely:** Waterfall, Garden, Hill Station, Dargah, Heritage Town, Nature
+**Categories missing entirely:** Waterfall, Garden, Hill Station, Dargah, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Vastrapur Lake | Ahmedabad | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
-| EME Temple | Vadodara | Temple | category, geosearch, wikidata, wikipedia |
+| Ahmad Shah's Tomb | Ahmedabad | Monument | category, geosearch, wikipedia |
+| Amdavad ni Gufa | Ahmedabad | Monument | category, geosearch, wikipedia |
 | Avari Mata temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Azam and Muazzam Khan's Tomb | Ahmedabad | Monument | category, geosearch, wikipedia |
+| Chandola Lake | Ahmedabad | Monument | category, geosearch, wikipedia |
+| Crystal Mall Rajkot | Rajkot | Monument | category, geosearch, wikipedia |
+| EME Temple | Vadodara | Monument | category, geosearch, wikipedia |
 | Gangeshwar Mahadev Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Kaba Gandhi No Delo | — | Museum | category, wikidata, wikipedia |
-| Crystal Mall Rajkot | Rajkot | Lake | geosearch, wikipedia |
-| Kutch Desert Wildlife Sanctuary | Kutch | Wildlife | geosearch, wikipedia |
-| Mithi Vav | Banaskantha | Stepwell | geosearch, wikipedia |
-| Nayka Dam | Surendranagar | Lake | geosearch, wikipedia |
-| Panchasara Parshvanath Temple | Patan | Temple | geosearch, wikipedia |
-| Porbandar Bird Sanctuary | Porbandar | Wildlife | geosearch, wikipedia |
-| Ranjit Vilas Palace | Rajkot | Palace | geosearch, wikipedia |
+| Jethabhai's Stepwell | Ahmedabad | Monument | category, geosearch, wikipedia |
+| Kutch Desert Wildlife Sanctuary | Kutch | Monument | category, geosearch, wikipedia |
+| Malik Alam's Mosque | Ahmedabad | Monument | category, geosearch, wikipedia |
 
 ## Haryana
 
-**Districts with zero published places:** Ambala, Bhiwani, Charkhi Dadri, Gurgaon, Hansi, Mahendragarh, Palwal, Sirsa, Sonipat
+**Districts with zero published places:** Bhiwani, Charkhi Dadri, Gurgaon, Hansi, Mahendragarh, Palwal, Sirsa, Sonipat
 
-**Categories missing entirely:** Fort, Waterfall, Cave, Stepwell, Dargah, Desert, Nature
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Dargah, Desert, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
