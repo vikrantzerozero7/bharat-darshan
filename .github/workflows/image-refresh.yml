@@ -1,0 +1,164 @@
+name: Image audit refresh
+
+on:
+  workflow_dispatch:
+    inputs:
+      repair_limit:
+        description: "Max broken photos to repair in this run (0 = sab)"
+        default: "200"
+        required: false
+      workers:
+        description: "Parallel image URL checks (Wikimedia polite: 4)"
+        default: "4"
+        required: false
+      state:
+        description: "Sirf is state ka audit (slug, comma separated). Blank = poora India"
+        default: ""
+        required: false
+      dry_run:
+        description: "Sirf report banao, kuch write/repair mat karo"
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bd-refresh
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json district-cursor.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+          echo "seeds: $(find scripts/seed -maxdepth 1 -name '*.json' | wc -l) public, $(find scripts/district-seed -maxdepth 1 -name '*.json' | wc -l) district"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Audit and repair images
+        env:
+          PYTHONIOENCODING: utf-8
+          BD_IMAGE_WORKERS: ${{ github.event.inputs.workers || '4' }}
+          BD_IMAGE_REPAIR_LIMIT: ${{ github.event.inputs.repair_limit || '200' }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.state || '' }}" ]; then
+            ARGS="$ARGS --state ${{ github.event.inputs.state }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          echo "python scripts/image_audit.py --repair $ARGS"
+          python scripts/image_audit.py --repair $ARGS
+
+      - name: Rebuild indexes + state pages after repairs
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          # Sirf tab jab audit ne koi data file badli ho - warna weekly
+          # timestamp-only commit na bane.
+          if git diff --quiet -- tourism/data; then
+            echo "koi image change nahi - indexes/pages skip"
+          else
+            python scripts/rebuild_indexes.py
+            python scripts/build_state_pages.py
+            echo "indexes + state pages rebuilt"
+          fi
+
+      - name: Record image run
+        if: ${{ always() }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/record_run.py image || true
+
+      - name: Persist audit state to public repo
+        if: ${{ always() }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          if [ -f scripts/district-cursor.json ]; then cp scripts/district-cursor.json state/district-cursor.json; fi
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json district-cursor.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+
+      - name: Remove runtime scripts data from index
+        if: ${{ always() }}
+        run: |
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+
+      - name: Commit image audit changes
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi - commit skip"
+            exit 0
+          fi
+          SUMMARY=$(python -c "import json; t=json.load(open('state/image-audit.json'))['totals']; print(f\"{t['checkedUrls']} urls, {t['repaired']} repaired, {t['unresolved']} unresolved, {t['transient']} transient\")" 2>/dev/null || echo "image audit")
+          git commit -m "data: weekly image audit - $SUMMARY"
+          pushed=0
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 1
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict - push skip"
+              break
+            fi
+            if git push origin HEAD:main; then pushed=1; break; fi
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Push retry bhi fail hua"
+            exit 1
+          fi
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml
+          echo "cloudflare-pages-deploy dispatched"
+
+      - name: Signal alive-refresh (chain next run)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "image-refresh khatam (${{ job.status }}) — alive-refresh ko signal"
+          gh workflow run alive-refresh.yml \
+            -f reason="finished" \
+            -f run_id="${{ github.run_id }}" || echo "alive-refresh signal skip (expected if already queued)"
+          echo "signal step done"

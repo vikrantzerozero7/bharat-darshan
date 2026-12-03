@@ -45,7 +45,7 @@ jobs:
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
           cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json; do
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json district-cursor.json; do
             if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
 
@@ -61,7 +61,7 @@ jobs:
           mkdir -p state/seed state/cache
           cp -a scripts/seed/. state/seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json run-schedule.json district-cursor.json run-schedule.json district-cursor.json; do
+          for f in discovery-progress.json photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json district-cursor.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
           done
           mkdir -p state/district-seed 2>/dev/null || true
@@ -100,7 +100,7 @@ jobs:
           sig = os.environ.get("SIGNAL_RUN", "")
           repo = os.environ["REPO"]
           n, now = 0, time.time()
-          for wf in ("state-refresh.yml", "district-refresh.yml", "tourism-refresh.yml"):
+          for wf in ("state-refresh.yml", "district-refresh.yml", "tourism-refresh.yml", "image-refresh.yml"):
               try:
                   data = json.loads(subprocess.run(
                       ["gh", "api", f"repos/{repo}/actions/workflows/{wf}/runs?per_page=10"],
@@ -129,22 +129,33 @@ jobs:
             exit 0
           fi
 
-          # State 48 ghante se nahi chala? -> state-refresh. Warna district.
+          # State 48h se purana -> state. Image 7 din se purana -> weekly audit.
+          # Warna district discovery.
           NEXT=$(python - <<'PY'
-          import json, time
+          import json, sys, time
           from datetime import datetime
           try:
               data = json.load(open("scripts/run-schedule.json", encoding="utf-8"))
           except Exception:
               data = {}
-          last = data.get("lastStateRun") or ""
-          try:
-              ts = datetime.fromisoformat(last.replace("Z", "+00:00")).timestamp()
-          except Exception:
-              ts = 0
-          gap = (time.time() - ts) / 3600 if ts else 1e9
-          print("state-refresh.yml" if gap >= 48 else "district-refresh.yml")
-          print(f"# lastStateRun={last or 'never'} gap={gap:.1f}h", file=__import__("sys").stderr)
+
+          def gap_hours(key):
+              value = data.get(key) or ""
+              try:
+                  ts = datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp()
+              except Exception:
+                  ts = 0
+              return (time.time() - ts) / 3600 if ts else 1e9
+
+          state_gap = gap_hours("lastStateRun")
+          image_gap = gap_hours("lastImageRun")
+          if state_gap >= 48:
+              print("state-refresh.yml")
+          elif image_gap >= 168:
+              print("image-refresh.yml")
+          else:
+              print("district-refresh.yml")
+          print(f"# lastStateRun={state_gap:.1f}h lastImageRun={image_gap:.1f}h", file=sys.stderr)
           PY
           )
           NEXT=$(echo "$NEXT" | head -1)
@@ -152,6 +163,8 @@ jobs:
 
           if [ "$NEXT" = "state-refresh.yml" ]; then
             gh workflow run state-refresh.yml -f discover_limit=6 -f gaps=false -f mode=direct
+          elif [ "$NEXT" = "image-refresh.yml" ]; then
+            gh workflow run image-refresh.yml -f repair_limit=200 -f workers=4
           else
             gh workflow run district-refresh.yml -f rotate=0 -f district_limit=6 -f district_categories=true -f mode=direct
           fi
