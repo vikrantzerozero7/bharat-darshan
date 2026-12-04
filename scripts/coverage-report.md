@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-04T13:25:31
+Generated: 2026-12-04T19:03:29
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -28,10 +28,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Punjab | 51 | 51 | 14/14 | 7 | 17 | 14/49 |
 | Rajasthan | 201 | 198 | 34/49 | 15 | 37 | 63/285 |
 | Sikkim | 24 | 24 | 5/6 | 8 | 23 | 7/6 |
-| Tamil Nadu | 163 | 163 | 31/38 | 9 | 41 | 46/99 |
-| Telangana | 63 | 63 | 22/31 | 10 | 12 | 23/81 |
+| Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
+| Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
-| Uttar Pradesh | 50 | 49 | 24/70 | 9 | 13 | 28/224 |
+| Uttar Pradesh | 68 | 67 | 28/70 | 11 | 15 | 34/224 |
 | Uttarakhand | 50 | 50 | 11/13 | 7 | 14 | 16/56 |
 | West Bengal | 75 | 74 | 20/22 | 9 | 21 | 28/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
@@ -550,7 +550,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Tamil Nadu
 
-**Districts with zero published places:** Tiruchirappalli, Tiruvallur, Tiruvannamalai, Tiruvarur, Vellore, Viluppuram, Virudhunagar
+**Districts with zero published places:** none 🎉
 
 **Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
@@ -565,17 +565,17 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mallikarjunar Temple, Dharmapuri | Dharmapuri | Temple | category, geosearch, wikipedia |
 | Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
 | Thrippara Shiva Kshetram | — | Temple | hiwiki, wikidata, wikipedia |
+| Valisvarar Temple, Sevur | Tiruppur | Temple | category, geosearch, wikipedia |
 | Walajapet Kasiviswanathar Temple | Ranipet | Temple | category, geosearch, wikipedia |
 | Adithyapuram Sun Temple | — | Temple | wikidata, wikipedia |
 | Amaramkavu | — | Temple | wikidata, wikipedia |
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
-| Avanangattilkalari Vishnumaya Temple | — | Temple | wikidata, wikipedia |
 
 ## Telangana
 
-**Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Karimnagar, Mahabubabad, Mahabubnagar, Medchal-Malkajgiri, Narayanpet, Peddapalli, Rajanna Sircilla
+**Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Mahabubabad, Mahabubnagar, Medchal-Malkajgiri, Narayanpet, Rajanna Sircilla
 
-**Categories missing entirely:** Cave, Garden, Hill Station, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Cave, Hill Station, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -583,8 +583,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Kasu Brahmananda Reddy National Park | Hyderabad | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Mrugavani National Park | Hyderabad | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
-| Akkanna Madanna Temple | Hyderabad | Temple | category, geosearch, wikidata, wikipedia |
-| Chilkoor Balaji Temple | Ranga Reddy | Monument | category, geosearch, wikidata, wikipedia |
 | Katta Maisamma Temple | Yadadri Bhuvanagiri | Temple | category, geosearch, wikidata, wikipedia |
 | Sanghi Temple | Ranga Reddy | Temple | category, geosearch, wikidata, wikipedia |
 | Eturnagaram Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
@@ -593,6 +591,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Ranganathaswamy Temple, Jiyaguda | — | Temple | category, wikidata, wikipedia |
 | Saroornagar Lake | — | Lake | category, wikidata, wikipedia |
 | Shamirpet Lake | — | Lake | category, wikidata, wikipedia |
+| Neelakantheswara Temple, Nizamabad | Nizamabad | Temple | geosearch, wikipedia |
+| Thimmapur (Haveli), Warangal | Hanamkonda | Palace | geosearch, wikipedia |
 
 ## Tripura
 
@@ -606,10 +606,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Trishna Wildlife Sanctuary | West Tripura | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
 | Bijoy Sagar | Gomati | Lake | category, geosearch, wikidata, wikipedia |
-| Clouded Leopard National Park | Sipahijala | Wildlife | category, geosearch, wikidata, wikipedia |
 | Kasbeswari Kali Mata | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Rajbari National Park | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | Chaturdasha Temple | — | Temple | category, wikidata, wikipedia |
+| Clouded Leopard National Park | Sipahijala | Wildlife | geosearch, wikipedia |
 | Comilla Zoo and Botanical Garden | — | Garden | wikidata, wikipedia |
 | Goyghor Mosque | — | Monument | wikidata, wikipedia |
 | Kharampur Mazar Sharif | West Tripura | Dargah | geosearch, wikipedia |
@@ -619,9 +619,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Uttar Pradesh
 
-**Districts with zero published places:** Ambedkar Nagar, Amethi, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Bareilly, Basti, Bhadohi, Bijnor, Budaun, Bulandshahr, Chitrakoot, Deoria, Etawah, Farrukhabad, Fatehpur, Firozabad, Gautam Buddha Nagar, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kanpur Nagar, Kasganj, Kaushambi, Kushinagar, Maharajganj, Mahoba, Mainpuri, Mau, Moradabad, Muzaffarnagar, Pilibhit, Raebareli, Sambhal, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
+**Districts with zero published places:** Ambedkar Nagar, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Etawah, Farrukhabad, Fatehpur, Firozabad, Gautam Buddha Nagar, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kanpur Nagar, Kasganj, Kaushambi, Kushinagar, Maharajganj, Mahoba, Mainpuri, Mau, Moradabad, Muzaffarnagar, Pilibhit, Raebareli, Sambhal, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
 
-**Categories missing entirely:** Waterfall, Cave, Stepwell, Hill Station, Dargah, Desert, Nature
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Hill Station, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
