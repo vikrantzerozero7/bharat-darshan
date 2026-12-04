@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T14:48:39",
+ "at": "2026-12-03T20:25:17",
  "sources": [
   "category",
   "geo",
@@ -47,2819 +47,394 @@
   "districtCategories": true
  },
  "states": {
-  "kerala:Thrissur": {
-   "state": "kerala",
-   "district": "Thrissur",
-   "candidates": 154,
-   "considered": 80,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 164,
-   "added": [
-    {
-     "name": "Archaeological Museum, Thrissur",
-     "district": "Thrissur",
-     "category": "Museum",
-     "wikidata": "Q4785376",
-     "lat": 10.5303,
-     "lon": 76.2228,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Archeparchy of Trichur",
-     "district": "Thrissur",
-     "category": "Monument",
-     "wikidata": "Q1365738",
-     "lat": 10.5229,
-     "lon": 76.2277,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ariyannur Umbrellas",
-     "district": "Thrissur",
-     "category": "Monument",
-     "wikidata": "Q17004426",
-     "lat": 10.604,
-     "lon": 76.0813,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Asurankundu Dam",
-     "district": "Thrissur",
-     "category": "Lake",
-     "wikidata": "Q85743466",
-     "lat": 10.68523,
-     "lon": 76.29553,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Avittathur Mahadeva Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "wikidata": "Q16135601",
-     "lat": 10.33489,
-     "lon": 76.24535,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Azhikode Lighthouse",
-     "district": "Thrissur",
-     "category": "Monument",
-     "wikidata": "Q18169253",
-     "lat": 10.2034,
-     "lon": 76.15771,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "kerala-vadakkunnathan-temple-thrissur",
-     "parentName": "Vadakkunnathan Temple, Thrissur",
-     "name": "Basilica of Our Lady of Dolours, Thrissur",
-     "lat": 10.521,
-     "lon": 76.218,
-     "category": "Monument",
-     "distanceKm": 0.54,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Dolours,_Thrissur",
-     "wikidata": "Q3595219",
-     "source": "Tourist attractions in Thrissur",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Adat Shiva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur"
-    },
-    {
-     "title": "Annamanada Mahadeva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Arattupuzha Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Ashtamangalam Siva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Avanangattilkalari Vishnumaya Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Basilica of Our Lady of Dolours, Thrissur",
-     "reason": "merged into Vadakkunnathan Temple, Thrissur",
-     "category": "Tourist attractions in Thrissur"
-    },
-    {
-     "title": "Chemmanthatta Mahadeva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Cheruvathur Mahadeva Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Thrissur district"
-    },
-    {
-     "title": "Athirappilly Falls",
-     "reason": "district mismatch (Ernakulam)",
-     "category": "Waterfalls of Thrissur district"
-    }
-   ]
-  },
-  "kerala:Wayanad": {
-   "state": "kerala",
-   "district": "Wayanad",
-   "candidates": 29,
-   "considered": 29,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 170,
-   "added": [
-    {
-     "name": "Anantnath Swami Temple",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q4751495",
-     "lat": 11.64076,
-     "lon": 76.08698,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Banasura Sagar Dam",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q3532983",
-     "lat": 11.67,
-     "lon": 75.95778,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Edakkal caves",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q2372682",
-     "lat": 11.62467,
-     "lon": 76.2358,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jain Temple, Kidanganad",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q13113602",
-     "lat": 11.66017,
-     "lon": 76.25069,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kambalakkad Juma Mosque",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q18126530",
-     "lat": 11.6751,
-     "lon": 76.0758,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Karapuzha Dam",
-     "district": "Wayanad",
-     "category": "Monument",
-     "wikidata": "Q12060960",
-     "lat": 11.61754,
-     "lon": 76.17204,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Banasura Hill Resort",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Wayanad district"
-    },
-    {
-     "title": "Mazhuvannur Maha Siva Kshethram",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Wayanad district"
-    },
-    {
-     "title": "Nilgiri Biosphere Reserve",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Tourist attractions in Wayanad district"
-    }
-   ]
-  },
-  "madhya-pradesh:Agar Malwa": {
-   "state": "madhya-pradesh",
-   "district": "Agar Malwa",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 104,
-   "added": [
-    {
-     "name": "Baba Baijnath Temple, Agar",
-     "district": "Agar Malwa",
-     "category": "Temple",
-     "wikidata": "Q134978687",
-     "lat": 23.73,
-     "lon": 76.04,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Alirajpur": {
-   "state": "madhya-pradesh",
-   "district": "Alirajpur",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Anuppur": {
-   "state": "madhya-pradesh",
-   "district": "Anuppur",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Ashoknagar": {
-   "state": "madhya-pradesh",
-   "district": "Ashoknagar",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Balaghat": {
-   "state": "madhya-pradesh",
-   "district": "Balaghat",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Barwani": {
-   "state": "madhya-pradesh",
-   "district": "Barwani",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Betul": {
-   "state": "madhya-pradesh",
-   "district": "Betul",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Bhind": {
-   "state": "madhya-pradesh",
-   "district": "Bhind",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 105,
-   "added": [
-    {
-     "name": "Vankhandeshwar Mahadev Temple",
-     "district": "Bhind",
-     "category": "Temple",
-     "wikidata": "Q124830267",
-     "lat": 26.5598,
-     "lon": 78.79194,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Bhopal": {
-   "state": "madhya-pradesh",
-   "district": "Bhopal",
-   "candidates": 25,
-   "considered": 25,
-   "accepted": 7,
-   "picked": 6,
-   "seedTotal": 111,
-   "added": [
-    {
-     "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
-     "district": "Bhopal",
-     "category": "Museum",
-     "wikidata": "Q6025006",
-     "lat": 23.23228,
-     "lon": 77.37761,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Lower Lake",
-     "district": "Bhopal",
-     "category": "Monument",
-     "wikidata": "Q6693559",
-     "lat": 23.26667,
-     "lon": 77.41667,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Regional Museum of Natural History, Bhopal",
-     "district": "Bhopal",
-     "category": "Museum",
-     "wikidata": "Q29966796",
-     "lat": 23.21374,
-     "lon": 77.42615,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Regional Science Centre, Bhopal",
-     "district": "Bhopal",
-     "category": "Museum",
-     "wikidata": "Q7309144",
-     "lat": 23.25993,
-     "lon": 77.41262,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Shaurya Smarak",
-     "district": "Bhopal",
-     "category": "Monument",
-     "wikidata": "Q27330381",
-     "lat": 23.23163,
-     "lon": 77.4282,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tribal Museum Bhopal",
-     "district": "Bhopal",
-     "category": "Monument",
-     "wikidata": "Q115804588",
-     "lat": 23.2344,
-     "lon": 77.3848,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-upper-lake-bhopal",
-     "parentName": "Upper Lake, Bhopal",
-     "name": "Bhoj Wetland",
-     "lat": 23.25,
-     "lon": 77.34,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhoj_Wetland",
-     "wikidata": "Q4901892",
-     "source": "Tourist attractions in Bhopal",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-taj-ul-masajid",
-     "parentName": "Taj-ul-Masajid",
-     "name": "Golghar Museum",
-     "lat": 23.26809,
-     "lon": 77.39019,
-     "category": "Museum",
-     "distanceKm": 0.63,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Golghar_Museum",
-     "wikidata": "Q28154135",
-     "source": "Museums in Bhopal",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-gohar-mahal",
-     "parentName": "Gohar Mahal",
-     "name": "Kamlapati Palace",
-     "lat": 23.25094,
-     "lon": 77.39792,
-     "category": "Monument",
-     "distanceKm": 0.5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kamlapati_Palace",
-     "wikidata": "Q27963272",
-     "source": "Tourist attractions in Bhopal"
-    },
-    {
-     "parent": "madhya-pradesh-gohar-mahal",
-     "parentName": "Gohar Mahal",
-     "name": "Moti Masjid, Bhopal",
-     "lat": 23.25568,
-     "lon": 77.39891,
-     "category": "Monument",
-     "distanceKm": 0.15,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Masjid,_Bhopal",
-     "wikidata": "Q123685130",
-     "source": "Buildings and structures in Bhopal",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-bharat-bhavan",
-     "parentName": "Bharat Bhavan",
-     "name": "State Museum, Bhopal",
-     "lat": 23.247,
-     "lon": 77.3923,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/State_Museum,_Bhopal",
-     "wikidata": "Q111569741",
-     "source": "Tourist attractions in Bhopal",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-taj-ul-masajid",
-     "parentName": "Taj-ul-Masajid",
-     "name": "Taj Mahal",
-     "lat": 23.26703,
-     "lon": 77.39237,
-     "category": "Monument",
-     "distanceKm": 0.45,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Mahal_(palace)",
-     "wikidata": "Q7676724",
-     "source": "Tourist attractions in Bhopal"
-    },
-    {
-     "parent": "madhya-pradesh-lakshmi-narayan-temple",
-     "parentName": "Lakshmi Narayan Temple",
-     "name": "Lok Bhavan, Bhopal",
-     "lat": 23.24065,
-     "lon": 77.40325,
-     "category": "Monument",
-     "distanceKm": 0.61,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lok_Bhavan,_Bhopal",
-     "wikidata": "Q7285263",
-     "source": "Buildings and structures in Bhopal",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 4,
-   "rejected": [
-    {
-     "title": "Bharat Bhavan",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Bhimbetka rock shelters",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Bhoj Wetland",
-     "reason": "merged into Upper Lake, Bhopal",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Bhojtal",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Chaman Mahal",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal district"
-    },
-    {
-     "title": "Golghar Museum",
-     "reason": "merged into Taj-ul-Masajid",
-     "category": "Museums in Bhopal"
-    },
-    {
-     "title": "Kamlapati Palace",
-     "reason": "merged into Gohar Mahal",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Moti Masjid, Bhopal",
-     "reason": "merged into Gohar Mahal",
-     "category": "Buildings and structures in Bhopal"
-    },
-    {
-     "title": "State Museum, Bhopal",
-     "reason": "merged into Bharat Bhavan",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Taj Mahal",
-     "reason": "merged into Taj-ul-Masajid",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Taj-ul-Masajid",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Van Vihar National Park",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Lakshmi Narayan Temple, Bhopal",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Bhadbhada Dam",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Bhopal"
-    },
-    {
-     "title": "Kerwa Dam",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Bhopal district"
-    },
-    {
-     "title": "Lok Bhavan, Bhopal",
-     "reason": "merged into Lakshmi Narayan Temple",
-     "category": "Buildings and structures in Bhopal"
-    },
-    {
-     "title": "Remember Bhopal Museum",
-     "reason": "no reusable photo",
-     "category": "Museums in Bhopal"
-    },
-    {
-     "title": "Ghat Khedi, Bhopal",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "madhya-pradesh:Burhanpur": {
-   "state": "madhya-pradesh",
-   "district": "Burhanpur",
-   "candidates": 3,
-   "considered": 3,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 114,
-   "added": [
-    {
-     "name": "Bibi Ki Masjid",
-     "district": "Burhanpur",
-     "category": "Monument",
-     "wikidata": "Q123253365",
-     "lat": 21.31583,
-     "lon": 76.23694,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jama Masjid, Burhanpur",
-     "district": "Burhanpur",
-     "category": "Monument",
-     "wikidata": "Q123477952",
-     "lat": 21.3163,
-     "lon": 76.2323,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tomb of Shah Nawaz Khan",
-     "district": "Burhanpur",
-     "category": "Monument",
-     "wikidata": "Q97946799",
-     "lat": 21.32833,
-     "lon": 76.24318,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Chachaura": {
-   "state": "madhya-pradesh",
-   "district": "Chachaura",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Champavati Fort",
-     "reason": "duplicate",
-     "category": "fort in Chachaura"
-    }
-   ]
-  },
-  "madhya-pradesh:Chhatarpur": {
-   "state": "madhya-pradesh",
-   "district": "Chhatarpur",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 115,
-   "added": [
-    {
-     "name": "Bageshwar Dham Balaji Temple",
-     "district": "Chhatarpur",
-     "category": "Temple",
-     "wikidata": "Q125186256",
-     "lat": 24.93055,
-     "lon": 79.59583,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Chhindwara": {
-   "state": "madhya-pradesh",
-   "district": "Chhindwara",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Damoh": {
-   "state": "madhya-pradesh",
-   "district": "Damoh",
-   "candidates": 20,
-   "considered": 20,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 121,
-   "added": [
-    {
-     "name": "Bandakpur",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q4854336",
-     "lat": 23.85,
-     "lon": 79.56667,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Batiyagarh",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q124785207",
-     "lat": 24.11,
-     "lon": 79.34,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Damoh",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q1192231",
-     "lat": 23.84,
-     "lon": 79.45,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Hindoria",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q1706686",
-     "lat": 23.9,
-     "lon": 79.57,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jabera",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q125292559",
-     "lat": 23.55,
-     "lon": 79.67,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Narsinghgarh State",
-     "district": "Damoh",
-     "category": "Lake",
-     "wikidata": "Q976913",
-     "lat": 23.99,
-     "lon": 79.39,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-bade-baba-temple",
-     "parentName": "Bade Baba Temple",
-     "name": "Kundalpur, Madhya Pradesh",
-     "lat": 23.98494,
-     "lon": 79.71996,
-     "category": "Lake",
-     "distanceKm": 0.7,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kundalpur,_Madhya_Pradesh",
-     "wikidata": "Q6444283",
-     "source": "Damoh district",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Bade Baba Temple",
-     "reason": "duplicate",
-     "category": "Damoh district"
-    },
-    {
-     "title": "Kundalpur, Madhya Pradesh",
-     "reason": "merged into Bade Baba Temple",
-     "category": "Damoh district"
-    },
-    {
-     "title": "Aslana",
-     "reason": "no reusable photo",
-     "category": "Damoh"
-    },
-    {
-     "title": "Bansatar Kheda",
-     "reason": "no reusable photo",
-     "category": "Damoh"
-    }
-   ]
-  },
-  "madhya-pradesh:Datia": {
-   "state": "madhya-pradesh",
-   "district": "Datia",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Datia Palace",
-     "reason": "duplicate",
-     "category": "palace in Datia"
-    }
-   ]
-  },
-  "madhya-pradesh:Dewas": {
-   "state": "madhya-pradesh",
-   "district": "Dewas",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 122,
-   "added": [
-    {
-     "name": "Shree Siddhi Vinayak Ganesh Temple, Nagda",
-     "district": "Dewas",
-     "category": "Temple",
-     "wikidata": "Q125635592",
-     "lat": 22.907,
-     "lon": 76.05119,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Dhar": {
-   "state": "madhya-pradesh",
-   "district": "Dhar",
-   "candidates": 7,
-   "considered": 7,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 124,
-   "added": [
-    {
-     "name": "Bhojshala",
-     "district": "Dhar",
-     "category": "Monument",
-     "wikidata": "Q122699648",
-     "lat": 22.5905,
-     "lon": 75.295,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Lat Mosque",
-     "district": "Dhar",
-     "category": "Monument",
-     "wikidata": "Q24952175",
-     "lat": 22.584,
-     "lon": 75.298,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-jahaz-mahal",
-     "parentName": "Jahaz Mahal",
-     "name": "Hindola Mahal",
-     "lat": 22.3568,
-     "lon": 75.39293,
-     "category": "Monument",
-     "distanceKm": 0.09,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Hindola_Mahal",
-     "wikidata": "Q5766147",
-     "source": "Tourist attractions in Dhar district"
-    },
-    {
-     "parent": "madhya-pradesh-mandu",
-     "parentName": "Mandu",
-     "name": "Mandav",
-     "lat": 22.33639,
-     "lon": 75.41556,
-     "category": "Monument",
-     "distanceKm": 0.13,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mandav",
-     "wikidata": "Q2552214",
-     "source": "Tourist attractions in Dhar district",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Bagh Caves",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Dhar district"
-    },
-    {
-     "title": "Hindola Mahal",
-     "reason": "merged into Jahaz Mahal",
-     "category": "Tourist attractions in Dhar district"
-    },
-    {
-     "title": "Mandav",
-     "reason": "merged into Mandu",
-     "category": "Tourist attractions in Dhar district"
-    },
-    {
-     "title": "Mandu, Madhya Pradesh",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Dhar district"
-    },
-    {
-     "title": "Mohankheda",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Dhar district"
-    }
-   ]
-  },
-  "madhya-pradesh:Dindori": {
-   "state": "madhya-pradesh",
-   "district": "Dindori",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Guna": {
-   "state": "madhya-pradesh",
-   "district": "Guna",
-   "candidates": 2,
-   "considered": 2,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 126,
-   "added": [
-    {
-     "name": "Bajrangarh Fort",
-     "district": "Guna",
-     "category": "Fort",
-     "wikidata": "Q17002671",
-     "lat": 24.58583,
-     "lon": 77.29278,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bajranggarh",
-     "district": "Guna",
-     "category": "Fort",
-     "wikidata": "Q134885755",
-     "lat": 24.57,
-     "lon": 77.28,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Gwalior": {
-   "state": "madhya-pradesh",
-   "district": "Gwalior",
-   "candidates": 13,
-   "considered": 13,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 128,
-   "added": [
-    {
-     "name": "Tigra Dam",
-     "district": "Gwalior",
-     "category": "Monument",
-     "wikidata": "Q2432953",
-     "lat": 26.22142,
-     "lon": 78.00181,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Gwalior inscription of Mihirakula",
-     "district": "Gwalior",
-     "category": "Monument",
-     "wikidata": "Q5623269",
-     "lat": 26.22152,
-     "lon": 78.17802,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-gwalior-fort",
-     "parentName": "Gwalior Fort",
-     "name": "Chaturbhuj Temple, Gwalior",
-     "lat": 26.23078,
-     "lon": 78.17003,
-     "category": "Monument",
-     "distanceKm": 0.12,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior",
-     "wikidata": "Q44545847",
-     "source": "Tourist attractions in Gwalior"
-    },
-    {
-     "parent": "madhya-pradesh-teli-ka-mandir",
-     "parentName": "Teli ka Mandir",
-     "name": "Gopachal rock-cut Jain monuments",
-     "lat": 26.21531,
-     "lon": 78.16747,
-     "category": "Monument",
-     "distanceKm": 0.67,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gopachal_rock-cut_Jain_monuments",
-     "wikidata": "Q12424488",
-     "source": "Tourist attractions in Gwalior",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-gujari-mahal",
-     "parentName": "Gujari Mahal",
-     "name": "Gujari Mahal Archaeological Museum",
-     "lat": 26.234,
-     "lon": 78.17,
-     "category": "Monument",
-     "distanceKm": 0.06,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gujari_Mahal_Archaeological_Museum",
-     "wikidata": "Q40888544",
-     "source": "Tourist attractions in Gwalior",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-teli-ka-mandir",
-     "parentName": "Teli ka Mandir",
-     "name": "Siddhachal Caves",
-     "lat": 26.22397,
-     "lon": 78.16517,
-     "category": "Monument",
-     "distanceKm": 0.34,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Siddhachal_Caves",
-     "wikidata": "Q48730548",
-     "source": "Tourist attractions in Gwalior",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-jai-vilas-palace",
-     "parentName": "Jai Vilas Palace",
-     "name": "Usha Kiran Palace",
-     "lat": 26.204,
-     "lon": 78.166,
-     "category": "Monument",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Usha_Kiran_Palace",
-     "wikidata": "Q17141350",
-     "source": "Tourist attractions in Gwalior",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-sas-bahu-temple-gwalior",
-     "parentName": "Sas-Bahu Temple, Gwalior",
-     "name": "Mahadji Scindia Sports Complex",
-     "lat": 26.20111,
-     "lon": 78.19472,
-     "category": "Monument",
-     "distanceKm": 0.52,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mahadji_Scindia_Sports_Complex",
-     "wikidata": "Q24747998",
-     "source": "Buildings and structures in Gwalior",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Chaturbhuj Temple, Gwalior",
-     "reason": "merged into Gwalior Fort",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Gopachal rock-cut Jain monuments",
-     "reason": "merged into Teli ka Mandir",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Gujari Mahal Archaeological Museum",
-     "reason": "merged into Gujari Mahal",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Gwalior Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Jai Vilas Mahal",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Sasbahu Temple, Gwalior",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Siddhachal Caves",
-     "reason": "merged into Teli ka Mandir",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Teli ka Mandir",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Usha Kiran Palace",
-     "reason": "merged into Jai Vilas Palace",
-     "category": "Tourist attractions in Gwalior"
-    },
-    {
-     "title": "Mahadji Scindia Sports Complex",
-     "reason": "merged into Sas-Bahu Temple, Gwalior",
-     "category": "Buildings and structures in Gwalior"
-    },
-    {
-     "title": "Rail Spring Karkhana",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Gwalior"
-    }
-   ]
-  },
-  "madhya-pradesh:Harda": {
-   "state": "madhya-pradesh",
-   "district": "Harda",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Hoshangabad": {
-   "state": "madhya-pradesh",
-   "district": "Hoshangabad",
-   "candidates": 9,
-   "considered": 9,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-jata-shankar",
-     "parentName": "Jata Shankar",
-     "name": "Jatashankar",
-     "lat": 22.482,
-     "lon": 78.439,
-     "category": "Monument",
-     "distanceKm": 0.29,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jatashankar",
-     "wikidata": "Q6164506",
-     "source": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "parent": "madhya-pradesh-pachmarhi",
-     "parentName": "Pachmarhi",
-     "name": "Pachmarhi Biosphere Reserve",
-     "lat": 22.47,
-     "lon": 78.41,
-     "category": "Monument",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pachmarhi_Biosphere_Reserve",
-     "wikidata": "Q7122045",
-     "source": "Tourist attractions in Hoshangabad district",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Jatashankar",
-     "reason": "merged into Jata Shankar",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Pachmarhi Biosphere Reserve",
-     "reason": "merged into Pachmarhi",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Satpura Tiger Reserve",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Bori Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Tawa Reservoir",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Rajat Prapat",
-     "reason": "district mismatch (Narmadapuram)",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Sethani Ghat",
-     "reason": "district mismatch (Narmadapuram)",
-     "category": "Tourist attractions in Hoshangabad district"
-    },
-    {
-     "title": "Bijasan Mata Temple, Salkanpur",
-     "reason": "district mismatch (Sehore)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Adamgarh Hills",
-     "reason": "district mismatch (Narmadapuram)",
-     "category": "Tourist attractions in Hoshangabad district"
-    }
-   ]
-  },
-  "madhya-pradesh:Indore": {
-   "state": "madhya-pradesh",
-   "district": "Indore",
-   "candidates": 21,
-   "considered": 21,
-   "accepted": 5,
-   "picked": 5,
-   "seedTotal": 133,
-   "added": [
-    {
-     "name": "Atal Bihari Vajpayee Regional Park",
-     "district": "Indore",
-     "category": "Garden",
-     "wikidata": "Q24942300",
-     "lat": 22.677,
-     "lon": 75.856,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ralamandal Wildlife Sanctuary",
-     "district": "Indore",
-     "category": "Monument",
-     "wikidata": "Q65041648",
-     "lat": 22.6495,
-     "lon": 75.91801,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tincha Waterfall",
-     "district": "Indore",
-     "category": "Monument",
-     "wikidata": "Q109536175",
-     "lat": 22.5758,
-     "lon": 75.9771,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Yeshwant Club",
-     "district": "Indore",
-     "category": "Monument",
-     "wikidata": "Q21008583",
-     "lat": 22.724,
-     "lon": 75.877,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Indore Museum",
-     "district": "Indore",
-     "category": "Monument",
-     "wikidata": "Q6026580",
-     "lat": 22.70535,
-     "lon": 75.8793,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-rajwada-palace",
-     "parentName": "Rajwada Palace",
-     "name": "Krishnapura Chhatri",
-     "lat": 22.71864,
-     "lon": 75.858,
-     "category": "Monument",
-     "distanceKm": 0.29,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Krishnapura_Chhatri",
-     "wikidata": "Q60751126",
-     "source": "Tourist attractions in Indore",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-lal-bagh-palace",
-     "parentName": "Lal Bagh Palace",
-     "name": "Lalbagh Palace",
-     "lat": 22.7001,
-     "lon": 75.8471,
-     "category": "Monument",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lalbagh_Palace",
-     "wikidata": "Q95985705",
-     "source": "Tourist attractions in Indore"
-    },
-    {
-     "parent": "madhya-pradesh-rajwada-palace",
-     "parentName": "Rajwada Palace",
-     "name": "Sarafa Bazaar",
-     "lat": 22.71805,
-     "lon": 75.85196,
-     "category": "Monument",
-     "distanceKm": 0.33,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sarafa_Bazaar",
-     "wikidata": "Q28154826",
-     "source": "Tourist attractions in Indore",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 10,
-   "rejected": [
-    {
-     "title": "Kanch Mandir",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Krishnapura Chhatri",
-     "reason": "merged into Rajwada Palace",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Lalbagh Palace",
-     "reason": "merged into Lal Bagh Palace",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Patalpani Waterfall",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Indore district"
-    },
-    {
-     "title": "Rajwada",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Bijasan Mata Temple, Indore",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Indore"
-    },
-    {
-     "title": "CHL Indore",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Indore"
-    },
-    {
-     "title": "Gajanan Maharaj Temple, Indore",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Indore"
-    },
-    {
-     "title": "Gulawat Lotus valley",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Indore district"
-    },
-    {
-     "title": "Kamla Nehru Prani Sangrahalay",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Manik Bagh",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Narmada Kothi",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Indore"
-    },
-    {
-     "title": "Ravindra Natya Grah",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Indore"
-    },
-    {
-     "title": "Sarafa Bazaar",
-     "reason": "merged into Rajwada Palace",
-     "category": "Tourist attractions in Indore"
-    },
-    {
-     "title": "Yashwant Sagar",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Indore district"
-    },
-    {
-     "title": "Bilawali Lake",
-     "reason": "no reusable photo",
-     "category": "lake in Indore"
-    }
-   ]
-  },
-  "madhya-pradesh:Jabalpur": {
-   "state": "madhya-pradesh",
-   "district": "Jabalpur",
+  "maharashtra:Gondia": {
+   "state": "maharashtra",
+   "district": "Gondia",
    "candidates": 11,
    "considered": 11,
    "accepted": 3,
    "picked": 3,
-   "seedTotal": 136,
+   "seedTotal": 105,
    "added": [
     {
-     "name": "Bargi Dam",
-     "district": "Jabalpur",
-     "category": "Monument",
-     "wikidata": "Q2271770",
-     "lat": 22.94167,
-     "lon": 79.925,
+     "name": "Itiadoh Dam",
+     "district": "Gondia",
+     "category": "Lake",
+     "wikidata": "Q6094688",
+     "lat": 20.82249,
+     "lon": 80.20844,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Dumna Nature Reserve Park",
-     "district": "Jabalpur",
-     "category": "Monument",
-     "wikidata": "Q17052151",
-     "lat": 23.28333,
-     "lon": 80.26667,
+     "name": "Nawegaonbandh Dam",
+     "district": "Gondia",
+     "category": "Lake",
+     "wikidata": "Q6982906",
+     "lat": 20.91104,
+     "lon": 80.12741,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Paat Baba Mandir",
-     "district": "Jabalpur",
-     "category": "Monument",
-     "wikidata": "Q126126572",
-     "lat": 23.17255,
-     "lon": 79.97825,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-rani-durgavati-museum",
-     "parentName": "Rani Durgavati Museum",
-     "name": "Hanumantal Bada Jain Mandir",
-     "lat": 23.16667,
-     "lon": 79.93333,
-     "category": "Monument",
-     "distanceKm": 0.41,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Hanumantal_Bada_Jain_Mandir",
-     "wikidata": "Q16892069",
-     "source": "Tourist attractions in Jabalpur"
-    },
-    {
-     "parent": "madhya-pradesh-rani-durgavati-museum",
-     "parentName": "Rani Durgavati Museum",
-     "name": "Rani Durgawati Museum",
-     "lat": 23.163,
-     "lon": 79.934,
-     "category": "Monument",
-     "distanceKm": 0.03,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Durgawati_Museum",
-     "wikidata": "Q7292968",
-     "source": "Tourist attractions in Jabalpur",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Bhedaghat",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jabalpur district"
-    },
-    {
-     "title": "Chausath Yogini Temple, Bhedaghat",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Jabalpur"
-    },
-    {
-     "title": "Dhuandhar Falls",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jabalpur district"
-    },
-    {
-     "title": "Hanumantal Bada Jain Mandir",
-     "reason": "merged into Rani Durgavati Museum",
-     "category": "Tourist attractions in Jabalpur"
-    },
-    {
-     "title": "Madan Mahal, Jabalpur",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jabalpur"
-    },
-    {
-     "title": "Marble Rocks",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jabalpur"
-    },
-    {
-     "title": "Rani Durgawati Museum",
-     "reason": "merged into Rani Durgavati Museum",
-     "category": "Tourist attractions in Jabalpur"
-    },
-    {
-     "title": "Adhartal",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "madhya-pradesh:Jhabua": {
-   "state": "madhya-pradesh",
-   "district": "Jhabua",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 137,
-   "added": [
-    {
-     "name": "Gopal Mandir Jhabua",
-     "district": "Jhabua",
-     "category": "Temple",
-     "wikidata": "Q31345903",
-     "lat": 22.7628,
-     "lon": 74.5967,
-     "sources": [
-      "article",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Katni": {
-   "state": "madhya-pradesh",
-   "district": "Katni",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Khandwa": {
-   "state": "madhya-pradesh",
-   "district": "Khandwa",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 138,
-   "added": [
-    {
-     "name": "Hanuwantiya",
-     "district": "Khandwa",
-     "category": "Monument",
-     "wikidata": "Q28528260",
-     "lat": 22.14443,
-     "lon": 76.58759,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Omkareshwar Dam",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Khandwa district"
-    },
-    {
-     "title": "Omkareshwar Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Khandwa district"
-    },
-    {
-     "title": "Narmada Nagar",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Khandwa district"
-    }
-   ]
-  },
-  "madhya-pradesh:Khargone": {
-   "state": "madhya-pradesh",
-   "district": "Khargone",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 141,
-   "added": [
-    {
-     "name": "Barwaha",
-     "district": "Khargone",
-     "category": "Monument",
-     "wikidata": "Q708880",
-     "lat": 22.25,
-     "lon": 76.05,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sanawad",
-     "district": "Khargone",
-     "category": "Monument",
-     "wikidata": "Q2465668",
-     "lat": 22.18333,
-     "lon": 76.0667,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mandleshwar",
-     "district": "Khargone",
-     "category": "Monument",
-     "wikidata": "Q2326728",
-     "lat": 22.18,
-     "lon": 75.67,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Maheshwar",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Khargone district"
-    },
-    {
-     "title": "Narmada Kothi",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Khargone district"
-    }
-   ]
-  },
-  "madhya-pradesh:Maihar": {
-   "state": "madhya-pradesh",
-   "district": "Maihar",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 142,
-   "added": [
-    {
-     "name": "Maa Sharda Mandir, Maihar",
-     "district": "Maihar",
-     "category": "Temple",
-     "wikidata": "Q127110007",
-     "lat": 24.2612,
-     "lon": 80.72316,
-     "sources": [
-      "article",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Mandla": {
-   "state": "madhya-pradesh",
-   "district": "Mandla",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Mandsaur": {
-   "state": "madhya-pradesh",
-   "district": "Mandsaur",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 148,
-   "added": [
-    {
-     "name": "Dhamnar Caves",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q16924509",
-     "lat": 24.19306,
-     "lon": 75.49806,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Dharmrajeshwar",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q5269382",
-     "lat": 24.19395,
-     "lon": 75.49901,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Gandhi Sagar Sanctuary",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q5520717",
-     "lat": 24.583,
-     "lon": 75.712,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mandsaur Fort",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q6748212",
-     "lat": 24.06296,
-     "lon": 75.07664,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mandsaur Pillar inscriptions of Yashodharman",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q48724504",
-     "lat": 24.0413,
-     "lon": 75.0918,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhanpura",
-     "district": "Mandsaur",
-     "category": "Monument",
-     "wikidata": "Q674268",
-     "lat": 24.52,
-     "lon": 75.73,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Pashupatinath Temple, Mandsaur",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Mandsaur district"
-    },
-    {
-     "title": "Hinglajgarh",
-     "reason": "district mismatch (Neemuch)",
-     "category": "Tourist attractions in Mandsaur district"
-    }
-   ]
-  },
-  "madhya-pradesh:Mauganj": {
-   "state": "madhya-pradesh",
-   "district": "Mauganj",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Morena": {
-   "state": "madhya-pradesh",
-   "district": "Morena",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 150,
-   "added": [
-    {
-     "name": "Bateshwar Hindu temples, Madhya Pradesh",
-     "district": "Morena",
-     "category": "Monument",
-     "wikidata": "Q4868834",
-     "lat": 26.42706,
-     "lon": 78.19683,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sihoniya",
-     "district": "Morena",
-     "category": "Monument",
-     "wikidata": "Q116762395",
-     "lat": 26.57333,
-     "lon": 78.26528,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Chausath Yogini Temple, Mitaoli",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Morena district"
-    },
-    {
-     "title": "Kakanmath",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Morena district"
-    },
-    {
-     "title": "Pahargarh Caves",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Morena district"
-    }
-   ]
-  },
-  "madhya-pradesh:Nagda": {
-   "state": "madhya-pradesh",
-   "district": "Nagda",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Narmadapuram": {
-   "state": "madhya-pradesh",
-   "district": "Narmadapuram",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Narsinghpur": {
-   "state": "madhya-pradesh",
-   "district": "Narsinghpur",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Singorgarh fort",
-     "reason": "no reusable photo",
-     "category": "fort in Narsinghpur"
-    }
-   ]
-  },
-  "madhya-pradesh:Neemuch": {
-   "state": "madhya-pradesh",
-   "district": "Neemuch",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Niwari": {
-   "state": "madhya-pradesh",
-   "district": "Niwari",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-orchha-fort-complex",
-     "parentName": "Orchha Fort Complex",
-     "name": "Jahangir Mahal, Orchha",
-     "lat": 25.3507,
-     "lon": 78.64422,
-     "category": "Palace",
-     "distanceKm": 0.09,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangir_Mahal,_Orchha",
-     "wikidata": "Q6123161",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-chaturbhuj-temple-orchha",
-     "parentName": "Chaturbhuj Temple, Orchha",
-     "name": "Orchha Wildlife Sanctuary",
-     "lat": 25.35,
-     "lon": 78.64,
+     "name": "Nagzira",
+     "district": "Gondia",
      "category": "Wildlife",
-     "distanceKm": 0.02,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Orchha_Wildlife_Sanctuary",
-     "wikidata": "Q132068974",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-03"
-    },
-    {
-     "parent": "madhya-pradesh-orchha-fort-complex",
-     "parentName": "Orchha Fort Complex",
-     "name": "Pravin Rai Mahal",
-     "lat": 25.35167,
-     "lon": 78.64472,
-     "category": "Palace",
-     "distanceKm": 0.2,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pravin_Rai_Mahal",
-     "wikidata": "Q85794292",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-03"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Jahangir Mahal, Orchha",
-     "reason": "merged into Orchha Fort Complex",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Orchha Wildlife Sanctuary",
-     "reason": "merged into Chaturbhuj Temple, Orchha",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Pravin Rai Mahal",
-     "reason": "merged into Orchha Fort Complex",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ram Raja Temple",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Barua Sagar",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "madhya-pradesh:Pandhurna": {
-   "state": "madhya-pradesh",
-   "district": "Pandhurna",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Panna": {
-   "state": "madhya-pradesh",
-   "district": "Panna",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 152,
-   "added": [
-    {
-     "name": "Ajaigarh",
-     "district": "Panna",
-     "category": "Monument",
-     "wikidata": "Q583090",
-     "lat": 24.54,
-     "lon": 80.16,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Pandav Falls",
-     "district": "Panna",
-     "category": "Monument",
-     "wikidata": "Q38046",
-     "lat": 24.731,
-     "lon": 80.067,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Gatha Falls",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Panna district"
-    },
-    {
-     "title": "Brihaspati Kund",
-     "reason": "district mismatch (Satna)",
-     "category": "Tourist attractions in Panna district"
-    }
-   ]
-  },
-  "madhya-pradesh:Raisen": {
-   "state": "madhya-pradesh",
-   "district": "Raisen",
-   "candidates": 10,
-   "considered": 10,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 156,
-   "added": [
-    {
-     "name": "Bhojpur, Madhya Pradesh",
-     "district": "Raisen",
-     "category": "Monument",
-     "wikidata": "Q3373052",
-     "lat": 23.115,
-     "lon": 77.59528,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sonari Stupas",
-     "district": "Raisen",
-     "category": "Monument",
-     "wikidata": "Q55785440",
-     "lat": 23.43222,
-     "lon": 77.66417,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Barna Dam",
-     "district": "Raisen",
-     "category": "Monument",
-     "wikidata": "Q15196790",
-     "lat": 23.05136,
-     "lon": 78.06254,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ratapani Tiger Reserve",
-     "district": "Raisen",
-     "category": "Monument",
-     "wikidata": "Q7295480",
-     "lat": 22.918,
-     "lon": 77.722,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Bhimbetka rock shelters",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Raisen district"
-    },
-    {
-     "title": "Bhojeshwar Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Raisen district"
-    },
-    {
-     "title": "Ginnorgarh",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Raisen district"
-    },
-    {
-     "title": "Sanchi Stupa",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Raisen district"
-    },
-    {
-     "title": "Sanchi Stupa No. 2",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Raisen district"
-    },
-    {
-     "title": "Halali Reservoir",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Raisen district"
-    }
-   ]
-  },
-  "madhya-pradesh:Rajgarh": {
-   "state": "madhya-pradesh",
-   "district": "Rajgarh",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Malhargarh",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "madhya-pradesh:Ratlam": {
-   "state": "madhya-pradesh",
-   "district": "Ratlam",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 157,
-   "added": [
-    {
-     "name": "Ranjit Vilas Palace",
-     "district": "Ratlam",
-     "category": "Palace",
-     "wikidata": "Q114257959",
-     "lat": 23.32417,
-     "lon": 75.04111,
+     "wikidata": "Q6959133",
+     "lat": 21.24394,
+     "lon": 79.98596,
      "sources": [
       "article",
-      "geosearch",
       "wikipedia"
      ]
     }
    ],
    "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Rewa": {
-   "state": "madhya-pradesh",
-   "district": "Rewa",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 161,
-   "added": [
-    {
-     "name": "Chachai Falls",
-     "district": "Rewa",
-     "category": "Monument",
-     "wikidata": "Q38048",
-     "lat": 24.79186,
-     "lon": 81.30276,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Deur Kothar",
-     "district": "Rewa",
-     "category": "Monument",
-     "wikidata": "Q3630530",
-     "lat": 24.93239,
-     "lon": 81.66304,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Govindgarh Palace",
-     "district": "Rewa",
-     "category": "Monument",
-     "wikidata": "Q96419127",
-     "lat": 24.37111,
-     "lon": 81.29396,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Keoti Falls",
-     "district": "Rewa",
-     "category": "Monument",
-     "wikidata": "Q37265",
-     "lat": 24.816,
-     "lon": 81.453,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
+   "review": 8,
    "rejected": [
     {
-     "title": "Purwa Falls",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Rewa district"
-    },
-    {
-     "title": "Bahuti Falls",
-     "reason": "district mismatch (Mauganj)",
-     "category": "Tourist attractions in Rewa district"
-    }
-   ]
-  },
-  "madhya-pradesh:Sagar": {
-   "state": "madhya-pradesh",
-   "district": "Sagar",
-   "candidates": 18,
-   "considered": 18,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 167,
-   "added": [
-    {
-     "name": "Aabchand Caves",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q131437772",
-     "lat": 23.78,
-     "lon": 79,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Beenaji",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q131753592",
-     "lat": 23.36,
-     "lon": 79.07,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Dhamoni",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q5268870",
-     "lat": 24.19,
-     "lon": 78.76,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Eran",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q1347967",
-     "lat": 24.09385,
-     "lon": 78.1727,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Garhakota",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q1655893",
-     "lat": 23.77,
-     "lon": 79.15,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Garhpehra",
-     "district": "Sagar",
-     "category": "Monument",
-     "wikidata": "Q125293155",
-     "lat": 23.91528,
-     "lon": 78.73056,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Nauradehi Wildlife Sanctuary",
-     "reason": "district mismatch (Narsinghpur)",
-     "category": "Tourist attractions in Sagar district"
-    }
-   ]
-  },
-  "madhya-pradesh:Satna": {
-   "state": "madhya-pradesh",
-   "district": "Satna",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Sehore": {
-   "state": "madhya-pradesh",
-   "district": "Sehore",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Seoni": {
-   "state": "madhya-pradesh",
-   "district": "Seoni",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Shahdol": {
-   "state": "madhya-pradesh",
-   "district": "Shahdol",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Virateshwar temple",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "madhya-pradesh:Shajapur": {
-   "state": "madhya-pradesh",
-   "district": "Shajapur",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Sheopur": {
-   "state": "madhya-pradesh",
-   "district": "Sheopur",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Shivpuri": {
-   "state": "madhya-pradesh",
-   "district": "Shivpuri",
-   "candidates": 3,
-   "considered": 3,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Madhav National Park",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Shivpuri district"
-    },
-    {
-     "title": "Narwar Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Shivpuri district"
-    },
-    {
-     "title": "Karera Wildlife Sanctuary",
+     "title": "Bodalkasa Dam",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Shivpuri district"
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Chorkhamara Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Chulbandh Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Kalisarar Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Katangi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Khairbandha Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Pujaritola Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Sirpur Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
     }
    ]
   },
-  "madhya-pradesh:Sidhi": {
-   "state": "madhya-pradesh",
-   "district": "Sidhi",
-   "candidates": 0,
-   "considered": 0,
+  "maharashtra:Hingoli": {
+   "state": "maharashtra",
+   "district": "Hingoli",
+   "candidates": 2,
+   "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 103,
+   "seedTotal": 102,
    "added": [],
    "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Singrauli": {
-   "state": "madhya-pradesh",
-   "district": "Singrauli",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 103,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "madhya-pradesh:Tikamgarh": {
-   "state": "madhya-pradesh",
-   "district": "Tikamgarh",
-   "candidates": 13,
-   "considered": 13,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 173,
-   "added": [
-    {
-     "name": "Aharji",
-     "district": "Tikamgarh",
-     "category": "Monument",
-     "wikidata": "Q4694978",
-     "lat": 24.75,
-     "lon": 79.14,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Aharji Jain Teerth",
-     "district": "Tikamgarh",
-     "category": "Monument",
-     "wikidata": "Q29025339",
-     "lat": 24.73939,
-     "lon": 78.99069,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Badagaon",
-     "district": "Tikamgarh",
-     "category": "Monument",
-     "wikidata": "Q2446953",
-     "lat": 24.56833,
-     "lon": 79.01806,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Baldeogarh",
-     "district": "Tikamgarh",
-     "category": "Monument",
-     "wikidata": "Q637094",
-     "lat": 24.75,
-     "lon": 79.07,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kundeshwar",
-     "district": "Tikamgarh",
-     "category": "Monument",
-     "wikidata": "Q6444322",
-     "lat": 24.69111,
-     "lon": 78.79694,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tikamgarh",
-     "district": "Tikamgarh",
-     "category": "Fort",
-     "wikidata": "Q2287213",
-     "lat": 24.74722,
-     "lon": 78.85,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "madhya-pradesh-orchha-fort-complex",
-     "parentName": "Orchha Fort Complex",
-     "name": "Jahangir Mahal, Orchha",
-     "lat": 25.3507,
-     "lon": 78.64422,
-     "category": "Monument",
-     "distanceKm": 0.09,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangir_Mahal,_Orchha",
-     "wikidata": "Q6123161",
-     "source": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "parent": "madhya-pradesh-orchha-fort-complex",
-     "parentName": "Orchha Fort Complex",
-     "name": "Pravin Rai Mahal",
-     "lat": 25.35167,
-     "lon": 78.64472,
-     "category": "Monument",
-     "distanceKm": 0.2,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pravin_Rai_Mahal",
-     "wikidata": "Q85794292",
-     "source": "Tourist attractions in Tikamgarh district"
-    }
-   ],
    "review": 2,
    "rejected": [
     {
-     "title": "Chaturbhuj Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "title": "Jahangir Mahal, Orchha",
-     "reason": "merged into Orchha Fort Complex",
-     "category": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "title": "Orchha Fort complex",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "title": "Pravin Rai Mahal",
-     "reason": "merged into Orchha Fort Complex",
-     "category": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "title": "Ram Raja Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tikamgarh district"
-    },
-    {
-     "title": "Bandhaji",
+     "title": "Narsi, Hingoli",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Tikamgarh district"
+     "category": "Tourist attractions in Hingoli district"
     },
     {
-     "title": "Paporaji",
+     "title": "Siddheshwar Dam",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Tikamgarh district"
+     "category": "Dams in Hingoli district"
     }
    ]
   },
-  "madhya-pradesh:Ujjain": {
-   "state": "madhya-pradesh",
-   "district": "Ujjain",
-   "candidates": 12,
-   "considered": 12,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 175,
+  "maharashtra:Jalgaon": {
+   "state": "maharashtra",
+   "district": "Jalgaon",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 111,
    "added": [
     {
-     "name": "Jantar Mantar, Ujjain",
-     "district": "Ujjain",
-     "category": "Monument",
-     "wikidata": "Q24939895",
-     "lat": 23.1713,
-     "lon": 75.7665,
+     "name": "Hatnur Dam",
+     "district": "Jalgaon",
+     "category": "Lake",
+     "wikidata": "Q5681701",
+     "lat": 21.0728,
+     "lon": 75.9457,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Shri Mahakal Mahalok",
-     "district": "Ujjain",
+     "name": "Hivra Dam",
+     "district": "Jalgaon",
+     "category": "Lake",
+     "wikidata": "Q18809257",
+     "lat": 20.59831,
+     "lon": 75.35561,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Manyad Dam",
+     "district": "Jalgaon",
+     "category": "Lake",
+     "wikidata": "Q6753384",
+     "lat": 20.47964,
+     "lon": 74.79225,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mudhai Devi Temple",
+     "district": "Jalgaon",
      "category": "Monument",
-     "wikidata": "Q123493591",
-     "lat": 23.17649,
-     "lon": 75.77049,
+     "wikidata": "Q85786888",
+     "lat": 20.50239,
+     "lon": 75.09473,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Patnadevi",
+     "district": "Jalgaon",
+     "category": "Monument",
+     "wikidata": "Q13118648",
+     "lat": 20.33003,
+     "lon": 74.96742,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Waghur Dam",
+     "district": "Jalgaon",
+     "category": "Lake",
+     "wikidata": "Q7959567",
+     "lat": 20.92657,
+     "lon": 75.70977,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 10,
+   "rejected": [
+    {
+     "title": "Padmalaya",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    },
+    {
+     "title": "Satpuda Manudevi Temple, Adgaon",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    },
+    {
+     "title": "Bahula Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalgaon district"
+    },
+    {
+     "title": "Gandhi Teerth",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    },
+    {
+     "title": "Garbaldi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalgaon district"
+    },
+    {
+     "title": "Lower Tapi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalgaon district"
+    },
+    {
+     "title": "Parola, Maharashtra",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    },
+    {
+     "title": "Shirsada Hanuman Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    },
+    {
+     "title": "Waki Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalgaon district"
+    },
+    {
+     "title": "Yawal Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalgaon district"
+    }
+   ]
+  },
+  "maharashtra:Jalna": {
+   "state": "maharashtra",
+   "district": "Jalna",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 102,
+   "added": [],
+   "merged": [],
+   "review": 9,
+   "rejected": [
+    {
+     "title": "Dhamna Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Galhati Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Ghanewadi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Kalyan Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Kalyangirija Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Upper Dudhana Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "2004 Jalna Mosque bomb attack",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jalna Fort",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kali Masjid, Jalna",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "maharashtra:Kolhapur": {
+   "state": "maharashtra",
+   "district": "Kolhapur",
+   "candidates": 22,
+   "considered": 22,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 117,
+   "added": [
+    {
+     "name": "Bhavani Mandap",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q4901525",
+     "lat": 16.69487,
+     "lon": 74.22419,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "New Palace, Kolhapur",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q7503478",
+     "lat": 16.71873,
+     "lon": 74.23334,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Panhala Fort",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q7131008",
+     "lat": 16.80889,
+     "lon": 74.10917,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Rankala Lake",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q7293225",
+     "lat": 16.68859,
+     "lon": 74.21102,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Shalini Palace",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q7487233",
+     "lat": 16.69212,
+     "lon": 74.20706,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Vishalgad",
+     "district": "Kolhapur",
+     "category": "Monument",
+     "wikidata": "Q11954902",
+     "lat": 16.8667,
+     "lon": 73.8333,
      "sources": [
       "category",
       "wikipedia"
@@ -2868,152 +443,319 @@
    ],
    "merged": [
     {
-     "parent": "madhya-pradesh-mahakaleshwar-jyotirlinga",
-     "parentName": "Mahakaleshwar Jyotirlinga",
-     "name": "Vikramaditya Statue",
-     "lat": 23.1825,
-     "lon": 75.76556,
+     "parent": "maharashtra-mahalakshmi-temple-kolhapur",
+     "parentName": "Mahalakshmi Temple, Kolhapur",
+     "name": "Chhatrapati Shahu Maharaj Terminus",
+     "lat": 16.7027,
+     "lon": 74.2377,
      "category": "Monument",
-     "distanceKm": 0.28,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Vikramaditya_Statue",
-     "wikidata": "Q22330298",
-     "source": "Tourist attractions in Ujjain",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shahu_Maharaj_Terminus",
+     "wikidata": "Q15209228",
+     "source": "Buildings and structures in Kolhapur",
      "addedAt": "2026-12-03"
     }
    ],
-   "review": 6,
+   "review": 11,
    "rejected": [
     {
-     "title": "Kal Bhairav Temple, Ujjain",
+     "title": "Jyotiba Temple",
      "reason": "duplicate",
-     "category": "Hindu temples in Ujjain"
+     "category": "Tourist attractions in Kolhapur district"
     },
     {
-     "title": "Mahakaleshwar Jyotirlinga",
+     "title": "Kopeshwar Temple",
      "reason": "duplicate",
-     "category": "Hindu temples in Ujjain"
+     "category": "Tourist attractions in Kolhapur district"
     },
     {
-     "title": "Siddhwat Temple",
+     "title": "Mahalakshmi Temple, Kolhapur",
      "reason": "duplicate",
-     "category": "Hindu temples in Ujjain"
+     "category": "Buildings and structures in Kolhapur"
     },
     {
-     "title": "Vikramaditya Statue",
-     "reason": "merged into Mahakaleshwar Jyotirlinga",
-     "category": "Tourist attractions in Ujjain"
+     "title": "Chhatrapati Shahu Maharaj Terminus",
+     "reason": "merged into Mahalakshmi Temple, Kolhapur",
+     "category": "Buildings and structures in Kolhapur"
     },
     {
-     "title": "Ancient monuments in Ujjain",
+     "title": "Chitri Dam",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Ujjain"
+     "category": "Dams in Kolhapur district"
     },
     {
-     "title": "Chintaman Ganesh Temple, Ujjain",
+     "title": "Gagangad",
      "reason": "no reusable photo",
-     "category": "Hindu temples in Ujjain"
+     "category": "Forts in Kolhapur district"
     },
     {
-     "title": "Kaliadeh Palace",
+     "title": "Kalammawadi Dam",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Ujjain"
+     "category": "Dams in Kolhapur district"
     },
     {
-     "title": "MIT Ground",
+     "title": "Kudnur Dam",
      "reason": "no reusable photo",
-     "category": "Buildings and structures in Ujjain"
+     "category": "Dams in Kolhapur district"
     },
     {
-     "title": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+     "title": "Mahipalgad",
      "reason": "no reusable photo",
-     "category": "Buildings and structures in Ujjain"
+     "category": "Forts in Kolhapur district"
     },
     {
-     "title": "Ujjain Airstrip",
+     "title": "Narsobawadi",
      "reason": "no reusable photo",
-     "category": "Buildings and structures in Ujjain"
+     "category": "Tourist attractions in Kolhapur district"
+    },
+    {
+     "title": "Pargad",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kolhapur district"
+    },
+    {
+     "title": "Radhanagari Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Kolhapur district"
+    },
+    {
+     "title": "Radhanagari Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kolhapur district"
+    },
+    {
+     "title": "Samangad",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kolhapur district"
+    },
+    {
+     "title": "Tillari (Forebay) Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Kolhapur district"
+    },
+    {
+     "title": "Shivgad",
+     "reason": "district mismatch (Sindhudurg)",
+     "category": "Forts in Kolhapur district"
     }
    ]
   },
-  "madhya-pradesh:Umaria": {
-   "state": "madhya-pradesh",
-   "district": "Umaria",
-   "candidates": 0,
-   "considered": 0,
+  "maharashtra:Latur": {
+   "state": "maharashtra",
+   "district": "Latur",
+   "candidates": 8,
+   "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 103,
+   "seedTotal": 102,
    "added": [],
    "merged": [],
-   "review": 0,
-   "rejected": []
+   "review": 7,
+   "rejected": [
+    {
+     "title": "Devargan Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Gharni Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Masalga Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Sakol Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Siddheshwar & Ratneshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Latur district"
+    },
+    {
+     "title": "Tawarja Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Tiru Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Latur district"
+    },
+    {
+     "title": "Udgir Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Latur district"
+    }
+   ]
   },
-  "madhya-pradesh:Vidisha": {
-   "state": "madhya-pradesh",
-   "district": "Vidisha",
-   "candidates": 13,
-   "considered": 13,
-   "accepted": 5,
-   "picked": 5,
-   "seedTotal": 180,
+  "maharashtra:Mumbai": {
+   "state": "maharashtra",
+   "district": "Mumbai",
+   "candidates": 231,
+   "considered": 80,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 102,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-babulnath",
+     "parentName": "Babulnath",
+     "name": "Antilia",
+     "lat": 18.9681,
+     "lon": 72.8095,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Antilia_(building)",
+     "wikidata": "Q576952",
+     "source": "Buildings and structures in Mumbai",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
+     "parentName": "Chhatrapati Shivaji Maharaj Terminus",
+     "name": "Bomanjee Hormarjee Wadia Clock Tower",
+     "lat": 18.93431,
+     "lon": 72.83585,
+     "category": "Monument",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bomanjee_Hormarjee_Wadia_Clock_Tower",
+     "wikidata": "Q97188937",
+     "source": "Monuments and memorials in Mumbai",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Antilia",
+     "reason": "merged into Babulnath",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Babulnath Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Mumbai"
+    },
+    {
+     "title": "Belapur Fort",
+     "reason": "duplicate",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Bomanjee Hormarjee Wadia Clock Tower",
+     "reason": "merged into Chhatrapati Shivaji Maharaj Terminus",
+     "category": "Monuments and memorials in Mumbai"
+    },
+    {
+     "title": "Afghan Church",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Churches in Mumbai"
+    },
+    {
+     "title": "Aksa Beach",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Beaches of Mumbai"
+    },
+    {
+     "title": "Al Sa'adah Towers",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "All Saints' Church, Malabar Hill",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Churches in Mumbai"
+    },
+    {
+     "title": "Asiatic Society of Mumbai Town Hall",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Tourist attractions in Mumbai"
+    },
+    {
+     "title": "Ballard Bunder Gatehouse",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Banaji Limji Agiary",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Religious buildings and structures in Mumbai"
+    },
+    {
+     "title": "Bandra Talao",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Lakes of Mumbai"
+    },
+    {
+     "title": "Banganga Tank",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Religious buildings and structures in Mumbai"
+    },
+    {
+     "title": "Bhendi Bazaar",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Retail markets in Mumbai"
+    },
+    {
+     "title": "Bombay Castle",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Bombay High Court",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Victorian Gothic and Art Deco Ensembles of Mumbai"
+    }
+   ]
+  },
+  "maharashtra:Mumbai City": {
+   "state": "maharashtra",
+   "district": "Mumbai City",
+   "candidates": 39,
+   "considered": 39,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 120,
    "added": [
     {
-     "name": "Gyaraspur",
-     "district": "Vidisha",
-     "category": "Monument",
-     "wikidata": "Q1557963",
-     "lat": 23.66667,
-     "lon": 78.1,
+     "name": "Butcher Island",
+     "district": "Mumbai City",
+     "category": "Hill Station",
+     "wikidata": "Q5002452",
+     "lat": 18.96,
+     "lon": 72.9,
      "sources": [
-      "category",
+      "geosearch",
       "wikipedia"
      ]
     },
     {
-     "name": "Mangala Devi Temple, Kagpur, Vidisha",
-     "district": "Vidisha",
-     "category": "Monument",
-     "wikidata": "Q6748650",
-     "lat": 23.74,
-     "lon": 77.8,
+     "name": "Haji Ali Dargah",
+     "district": "Mumbai City",
+     "category": "Dargah",
+     "wikidata": "Q542756",
+     "lat": 18.985,
+     "lon": 72.81,
      "sources": [
-      "category",
+      "geosearch",
       "wikipedia"
      ]
     },
     {
-     "name": "Nīlakaṇṭheśvara temple",
-     "district": "Vidisha",
-     "category": "Monument",
-     "wikidata": "Q124504894",
-     "lat": 23.9007,
-     "lon": 78.0572,
+     "name": "Mahalaxmi Racecourse",
+     "district": "Mumbai City",
+     "category": "Palace",
+     "wikidata": "Q5455373",
+     "lat": 18.984,
+     "lon": 72.82,
      "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Shahi Mahal and Mosque",
-     "district": "Vidisha",
-     "category": "Monument",
-     "wikidata": "Q124434553",
-     "lat": 23.90042,
-     "lon": 78.05969,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Vidisha Museum",
-     "district": "Vidisha",
-     "category": "Monument",
-     "wikidata": "Q55637109",
-     "lat": 23.51974,
-     "lon": 77.8165,
-     "sources": [
-      "category",
       "geosearch",
       "wikipedia"
      ]
@@ -3021,200 +763,373 @@
    ],
    "merged": [
     {
-     "parent": "madhya-pradesh-bajramath-temple",
-     "parentName": "Bajramath Temple",
-     "name": "Jain temples, Vidisha",
-     "lat": 23.65892,
-     "lon": 78.11364,
-     "category": "Monument",
-     "distanceKm": 0.45,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples,_Vidisha",
-     "wikidata": "Q65965686",
-     "source": "Tourist attractions in Vidisha district"
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Cusrow Baug",
+     "lat": 18.9204,
+     "lon": 72.8291,
+     "category": "Garden",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cusrow_Baug",
+     "wikidata": "Q117463745",
+     "source": "Wikipedia geosearch",
+     "addedAt": "2026-12-03"
     },
     {
-     "parent": "madhya-pradesh-sanchi-stupa",
-     "parentName": "Sanchi Stupa",
-     "name": "Sanchi Archaeological Museum",
-     "lat": 23.47941,
-     "lon": 77.73962,
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Dhanraj Mahal",
+     "lat": 18.9242,
+     "lon": 72.8336,
+     "category": "Palace",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhanraj_Mahal",
+     "wikidata": "Q30694440",
+     "source": "Wikipedia geosearch",
+     "addedAt": "2026-12-03"
+    },
+    {
+     "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
+     "parentName": "Chhatrapati Shivaji Maharaj Terminus",
+     "name": "Fort",
+     "lat": 18.935,
+     "lon": 72.8359,
+     "category": "Fort",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_(Mumbai_precinct)",
+     "wikidata": "Q5470698",
+     "source": "Wikipedia geosearch"
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Jehangir Art Gallery",
+     "lat": 18.92746,
+     "lon": 72.8317,
      "category": "Museum",
-     "distanceKm": 0.02,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sanchi_Archaeological_Museum",
-     "wikidata": "Q30625457",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jehangir_Art_Gallery",
+     "wikidata": "Q6176452",
      "source": "Wikipedia geosearch",
      "addedAt": "2026-12-03"
     }
    ],
-   "review": 0,
+   "review": 3,
    "rejected": [
     {
-     "title": "Gadarmal Devi Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Vidisha district"
-    },
-    {
-     "title": "Heliodorus pillar",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Vidisha district"
-    },
-    {
-     "title": "Jain temples, Vidisha",
-     "reason": "merged into Bajramath Temple",
-     "category": "Tourist attractions in Vidisha district"
-    },
-    {
-     "title": "Udayagiri Caves",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Vidisha district"
-    },
-    {
-     "title": "Sanchi Archaeological Museum",
-     "reason": "merged into Sanchi Stupa",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sanchi Stupa",
+     "title": "Babulnath Temple",
      "reason": "duplicate",
      "category": "Wikipedia geosearch"
     },
     {
-     "title": "Sanchi Stupa No. 2",
+     "title": "Cusrow Baug",
+     "reason": "merged into Gateway of India",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dhanraj Mahal",
+     "reason": "merged into Gateway of India",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Fort",
+     "reason": "merged into Chhatrapati Shivaji Maharaj Terminus",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hanging Gardens of Mumbai",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jama Mosque, Mumbai",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jehangir Art Gallery",
+     "reason": "merged into Gateway of India",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalakshmi Temple, Mumbai",
      "reason": "duplicate",
      "category": "Wikipedia geosearch"
     },
     {
-     "title": "Tughluq Shāhī Mosque",
-     "reason": "district mismatch (Dhar)",
-     "category": "Tourist attractions in Vidisha district"
-    }
-   ]
-  },
-  "maharashtra:Ahilyanagar": {
-   "state": "maharashtra",
-   "district": "Ahilyanagar",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "maharashtra:Ahmednagar": {
-   "state": "maharashtra",
-   "district": "Ahmednagar",
-   "candidates": 29,
-   "considered": 29,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ahmednagar Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Harishchandragad",
-     "reason": "duplicate",
-     "category": "Forts in Ahmednagar district"
-    },
-    {
-     "title": "Amruteshwar Temple",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Bahadur Fort",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Forts in Ahmednagar district"
-    },
-    {
-     "title": "Bhandardara",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Cavalry Tank Museum, Ahmednagar",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Ghatghar Dam",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Dams in Ahmednagar district"
-    },
-    {
-     "title": "Kalsubai",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Mandohol Dam",
-     "reason": "district mismatch (Pune)",
-     "category": "Dams in Ahmednagar district"
-    },
-    {
-     "title": "Nilwande Dam",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Dams in Ahmednagar district"
-    },
-    {
-     "title": "Siddhivinayak Temple, Siddhatek",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Tomb of Salabat Khan II",
-     "reason": "district mismatch (Ahilyanagar)",
-     "category": "Tourist attractions in Ahmednagar district"
-    },
-    {
-     "title": "Damri Masjid",
-     "reason": "district mismatch (Ahilyanagar)",
+     "title": "Mahalaxmi, Mumbai",
+     "reason": "no reusable photo",
      "category": "Wikipedia geosearch"
     },
     {
-     "title": "Farah Bagh",
-     "reason": "district mismatch (Ahilyanagar)",
+     "title": "Aga Khan's Maqbara",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chaitya Bhoomi",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Cross Island, Mumbai",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dhobi Ghat",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Experimental Theatre",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Horniman Circle Gardens",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kadeshwari Devi Temple",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalaxmi metro station",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Maheshwari Udyan, Mumbai",
+     "reason": "district mismatch (Mumbai Suburban)",
      "category": "Wikipedia geosearch"
     }
    ]
   },
-  "maharashtra:Akola": {
+  "maharashtra:Mumbai Suburban": {
    "state": "maharashtra",
-   "district": "Akola",
-   "candidates": 9,
-   "considered": 9,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 91,
+   "district": "Mumbai Suburban",
+   "candidates": 19,
+   "considered": 19,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 126,
    "added": [
     {
-     "name": "Wan Hydroelectric Project",
-     "district": "Akola",
-     "category": "Lake",
-     "wikidata": "Q48727658",
-     "lat": 21.18361,
-     "lon": 76.80405,
+     "name": "Aga Khan's Maqbara",
+     "district": "Mumbai Suburban",
+     "category": "Dargah",
+     "wikidata": "Q60768827",
+     "lat": 18.97338,
+     "lon": 72.83938,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chaitya Bhoomi",
+     "district": "Mumbai Suburban",
+     "category": "Temple",
+     "wikidata": "Q17001591",
+     "lat": 19.025,
+     "lon": 72.83389,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "district": "Mumbai Suburban",
+     "category": "Temple",
+     "wikidata": "Q7061910",
+     "lat": 19.04611,
+     "lon": 72.86389,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dhobi Ghat",
+     "district": "Mumbai Suburban",
+     "category": "Nature",
+     "wikidata": "Q5269642",
+     "lat": 18.98292,
+     "lon": 72.82541,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kadeshwari Devi Temple",
+     "district": "Mumbai Suburban",
+     "category": "Temple",
+     "wikidata": "Q6345392",
+     "lat": 19.04244,
+     "lon": 72.81982,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mahalaxmi metro station",
+     "district": "Mumbai Suburban",
+     "category": "Palace",
+     "wikidata": "Q130461629",
+     "lat": 18.97947,
+     "lon": 72.8254,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-siddhivinayak-temple-mumbai",
+     "parentName": "Siddhivinayak Temple, Mumbai",
+     "name": "Prabhadevi Temple",
+     "lat": 19.01451,
+     "lon": 72.82753,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prabhadevi_Temple",
+     "wikidata": "Q55861842",
+     "source": "Wikipedia geosearch",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Haji Ali Dargah",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalakshmi Temple, Mumbai",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalaxmi, Mumbai",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Prabhadevi Temple",
+     "reason": "merged into Siddhivinayak Temple, Mumbai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Siddhivinayak Temple, Mumbai",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Antarang Museum",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Balgandharva Rangmandir",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ghanteshwar Temple Mumbai",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalaxmi Racecourse",
+     "reason": "district mismatch (Mumbai City)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "maharashtra:Nagpur": {
+   "state": "maharashtra",
+   "district": "Nagpur",
+   "candidates": 35,
+   "considered": 35,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 132,
+   "added": [
+    {
+     "name": "Ambazari Lake",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q13115315",
+     "lat": 21.12898,
+     "lon": 79.04277,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Wan Dam, Akola",
-     "district": "Akola",
-     "category": "Lake",
-     "wikidata": "Q7966994",
-     "lat": 21.18361,
-     "lon": 76.80405,
+     "name": "Deekshabhoomi",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q1182325",
+     "lat": 21.12806,
+     "lon": 79.06694,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Futala Lake",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q15221214",
+     "lat": 21.154,
+     "lon": 79.042,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ganesh Peth, Nagpur",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q107377412",
+     "lat": 21.1403,
+     "lon": 79.0959,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Gharib Nawaz Masjid",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q6783345",
+     "lat": 21.0927,
+     "lon": 79.0542,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Gorewada Lake",
+     "district": "Nagpur",
+     "category": "Monument",
+     "wikidata": "Q5586188",
+     "lat": 21.19722,
+     "lon": 79.0375,
      "sources": [
       "category",
       "wikipedia"
@@ -3222,73 +1137,60 @@
     }
    ],
    "merged": [],
-   "review": 6,
+   "review": 0,
    "rejected": [
     {
-     "title": "Akola Fort",
+     "title": "Dragon Palace Temple",
      "reason": "duplicate",
-     "category": "fort in Akola"
+     "category": "Tourist attractions in Nagpur"
     },
     {
-     "title": "Januna Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
-    },
-    {
-     "title": "Katepurna Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
-    },
-    {
-     "title": "Nirguna Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
-    },
-    {
-     "title": "Popatkhed Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
-    },
-    {
-     "title": "Uma Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
-    },
-    {
-     "title": "Vishwamitri Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Akola district"
+     "title": "Gose Khurd Dam",
+     "reason": "district mismatch (Bhandara)",
+     "category": "Dams in Nagpur district"
     }
    ]
   },
-  "maharashtra:Amravati": {
+  "maharashtra:Nanded": {
    "state": "maharashtra",
-   "district": "Amravati",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 93,
+   "district": "Nanded",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 135,
    "added": [
     {
-     "name": "Shahanoor Dam",
-     "district": "Amravati",
-     "category": "Lake",
-     "wikidata": "Q7461442",
-     "lat": 21.25807,
-     "lon": 77.32297,
+     "name": "Hazur Sahib",
+     "district": "Nanded",
+     "category": "Monument",
+     "wikidata": "Q3694968",
+     "lat": 19.15278,
+     "lon": 77.31861,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Upper Wardha Dam",
-     "district": "Amravati",
-     "category": "Lake",
-     "wikidata": "Q7898997",
-     "lat": 21.27639,
-     "lon": 78.05722,
+     "name": "Mahur Fort",
+     "district": "Nanded",
+     "category": "Monument",
+     "wikidata": "Q96391538",
+     "lat": 19.83597,
+     "lon": 77.92569,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mahur, Maharashtra",
+     "district": "Nanded",
+     "category": "Monument",
+     "wikidata": "Q3823613",
+     "lat": 19.84778,
+     "lon": 77.92389,
      "sources": [
       "category",
       "wikipedia"
@@ -3296,92 +1198,95 @@
     }
    ],
    "merged": [],
-   "review": 6,
+   "review": 7,
    "rejected": [
     {
-     "title": "Chandrabhaga Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Amravati district"
+     "title": "Kandhar Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
     },
     {
-     "title": "Chargad Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Amravati district"
+     "title": "Sahasrakund Waterfall",
+     "reason": "outside state (Telangana)",
+     "category": "Tourist attractions in Nanded district"
     },
     {
-     "title": "Lower Wardha Dam",
+     "title": "Isapur Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Amravati district"
+     "category": "Dams in Nanded district"
     },
     {
-     "title": "Malkhed Dam",
+     "title": "Jamkhed Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Amravati district"
+     "category": "Dams in Nanded district"
     },
     {
-     "title": "Purna Dam",
+     "title": "Karadkhed Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Amravati district"
+     "category": "Dams in Nanded district"
     },
     {
-     "title": "Wan Wildlife Sanctuary",
+     "title": "Kundrala Dam",
      "reason": "no reusable photo",
-     "category": "wildlife sanctuary in Amravati"
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Manar Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Nanded Fort",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Pethwadaj Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Nanded district"
     }
    ]
   },
-  "maharashtra:Beed": {
+  "maharashtra:Nandurbar": {
    "state": "maharashtra",
-   "district": "Beed",
+   "district": "Nandurbar",
    "candidates": 9,
    "considered": 9,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 97,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 138,
    "added": [
     {
-     "name": "Majalgaon Dam",
-     "district": "Beed",
-     "category": "Lake",
-     "wikidata": "Q13119860",
-     "lat": 19.15046,
-     "lon": 76.18162,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Shivleni Caves",
-     "district": "Beed",
+     "name": "Pandavleni",
+     "district": "Nandurbar",
      "category": "Monument",
-     "wikidata": "Q19898343",
-     "lat": 18.73917,
-     "lon": 76.3863,
+     "wikidata": "Q7130534",
+     "lat": 21.586,
+     "lon": 74.495,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Shri Vaijnath Temple",
-     "district": "Beed",
-     "category": "Monument",
-     "wikidata": "Q60617890",
-     "lat": 18.84277,
-     "lon": 76.53539,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Wan Dam, Ambejogai",
-     "district": "Beed",
+     "name": "Susri Dam",
+     "district": "Nandurbar",
      "category": "Lake",
-     "wikidata": "Q7966993",
-     "lat": 18.87559,
-     "lon": 76.4542,
+     "wikidata": "Q7649376",
+     "lat": 21.59666,
+     "lon": 74.49666,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Unapdev",
+     "district": "Nandurbar",
+     "category": "Monument",
+     "wikidata": "Q3595502",
+     "lat": 21.73,
+     "lon": 74.4414,
      "sources": [
       "category",
       "wikipedia"
@@ -3392,133 +1297,1037 @@
    "review": 5,
    "rejected": [
     {
-     "title": "Borna Dam",
+     "title": "Kordi Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Beed district"
+     "category": "Dams in Nandurbar district"
     },
     {
-     "title": "Kundlika Dam",
+     "title": "Nagan Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Beed district"
+     "category": "Dams in Nandurbar district"
     },
     {
-     "title": "Mehakari Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Beed district"
+     "title": "Prakasha",
+     "reason": "outside state (Gujarat)",
+     "category": "Tourist attractions in Nandurbar district"
     },
     {
-     "title": "Pargaon Ghatshil Dam",
+     "title": "Rangawali Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Beed district"
+     "category": "Dams in Nandurbar district"
     },
     {
-     "title": "Sindphana Dam",
+     "title": "Toranmal",
      "reason": "no reusable photo",
-     "category": "Dams in Beed district"
+     "category": "Tourist attractions in Nandurbar district"
+    },
+    {
+     "title": "Wadishewadi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Nandurbar district"
     }
    ]
   },
-  "maharashtra:Bhandara": {
+  "maharashtra:Nashik": {
    "state": "maharashtra",
-   "district": "Bhandara",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Chandpur Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Bhandara district"
-    }
-   ]
-  },
-  "maharashtra:Buldhana": {
-   "state": "maharashtra",
-   "district": "Buldhana",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 8,
-   "rejected": [
-    {
-     "title": "Dnyanganga Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Koradi Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Mas Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Mun Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Nalganga Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Pentakali Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Utawali Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Buldhana district"
-    },
-    {
-     "title": "Dnyanganga Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "wildlife sanctuary in Buldhana"
-    }
-   ]
-  },
-  "maharashtra:Chandrapur": {
-   "state": "maharashtra",
-   "district": "Chandrapur",
-   "candidates": 11,
-   "considered": 11,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 99,
+   "district": "Nashik",
+   "candidates": 81,
+   "considered": 80,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 144,
    "added": [
     {
-     "name": "Chargaon Dam",
-     "district": "Chandrapur",
-     "category": "Lake",
-     "wikidata": "Q5074233",
-     "lat": 20.39445,
-     "lon": 79.17572,
+     "name": "Anjaneri",
+     "district": "Nashik",
+     "category": "Monument",
+     "wikidata": "Q4765772",
+     "lat": 19.92,
+     "lon": 73.57,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Ghodazari Dam",
-     "district": "Chandrapur",
+     "name": "Avandha Fort",
+     "district": "Nashik",
+     "category": "Fort",
+     "wikidata": "Q55604541",
+     "lat": 19.74633,
+     "lon": 73.83717,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chandwad fort",
+     "district": "Nashik",
+     "category": "Fort",
+     "wikidata": "Q38251023",
+     "lat": 20.33683,
+     "lon": 74.25917,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chankapur Dam",
+     "district": "Nashik",
      "category": "Lake",
-     "wikidata": "Q5556942",
-     "lat": 20.53984,
-     "lon": 79.6344,
+     "wikidata": "Q5072197",
+     "lat": 20.49886,
+     "lon": 73.88344,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chatrapati Shivaji Maharaj Uddanpul",
+     "district": "Nashik",
+     "category": "Monument",
+     "wikidata": "Q14629188",
+     "lat": 19.99401,
+     "lon": 73.79715,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Gajpanth",
+     "district": "Nashik",
+     "category": "Monument",
+     "wikidata": "Q24939830",
+     "lat": 20.06608,
+     "lon": 73.79298,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Alang Fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Ankai Fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Bhaskargad",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Chauler Fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Harihar fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Kalaram Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nashik"
+    }
+   ]
+  },
+  "maharashtra:Osmanabad": {
+   "state": "maharashtra",
+   "district": "Osmanabad",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 102,
+   "added": [],
+   "merged": [],
+   "review": 12,
+   "rejected": [
+    {
+     "title": "Tulja Bhavani Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Osmanabad district"
+    },
+    {
+     "title": "Naldurg Fort",
+     "reason": "duplicate",
+     "category": "fort in Osmanabad"
+    },
+    {
+     "title": "Benitura Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Chandani Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Harni Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Jakapur Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Khandeshar Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Khasapur Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Kurnur Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Manjara Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Raigavan Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Sakat Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Sina Kolegaon Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Terna Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Osmanabad district"
+    },
+    {
+     "title": "Dharashiv Caves",
+     "reason": "district mismatch (Dharashiv)",
+     "category": "Tourist attractions in Osmanabad district"
+    }
+   ]
+  },
+  "maharashtra:Palghar": {
+   "state": "maharashtra",
+   "district": "Palghar",
+   "candidates": 18,
+   "considered": 18,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 150,
+   "added": [
+    {
+     "name": "Bhavangad Fort",
+     "district": "Palghar",
+     "category": "Fort",
+     "wikidata": "Q13119581",
+     "lat": 19.58428,
+     "lon": 72.74664,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jivdani Mata",
+     "district": "Palghar",
+     "category": "Monument",
+     "wikidata": "Q6203463",
+     "lat": 19.46651,
+     "lon": 72.82769,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kelwa Beach",
+     "district": "Palghar",
+     "category": "Monument",
+     "wikidata": "Q6386791",
+     "lat": 19.61278,
+     "lon": 72.73083,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kohoj",
+     "district": "Palghar",
+     "category": "Fort",
+     "wikidata": "Q13116668",
+     "lat": 19.67003,
+     "lon": 72.98751,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Shirgaon Fort",
+     "district": "Palghar",
+     "category": "Fort",
+     "wikidata": "Q6493909",
+     "lat": 19.69617,
+     "lon": 72.7135,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Takmak fort",
+     "district": "Palghar",
+     "category": "Fort",
+     "wikidata": "Q19807300",
+     "lat": 19.56408,
+     "lon": 72.94348,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Arnala fort",
+     "reason": "duplicate",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Asheri fort",
+     "reason": "duplicate",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Fort Vasai",
+     "reason": "duplicate",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Bhupatgad Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Kaldurg Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Kelve Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Kurje Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Palghar district"
+    },
+    {
+     "title": "Tarapur fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Wandri Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Palghar district"
+    }
+   ]
+  },
+  "maharashtra:Parbhani": {
+   "state": "maharashtra",
+   "district": "Parbhani",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 151,
+   "added": [
+    {
+     "name": "Turabul Haq Dargah",
+     "district": "Parbhani",
+     "category": "Monument",
+     "wikidata": "Q19891702",
+     "lat": 19.27,
+     "lon": 76.78,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Karpara Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Parbhani district"
+    },
+    {
+     "title": "Masoli Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Parbhani district"
+    },
+    {
+     "title": "Nemgiri",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Parbhani district"
+    },
+    {
+     "title": "Sri Sai Janmasthan Temple, Pathri",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Parbhani district"
+    },
+    {
+     "title": "Vasantrao Naik Marathwada Krishi Vidyapeeth",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Parbhani district"
+    },
+    {
+     "title": "Yeldari Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Parbhani district"
+    }
+   ]
+  },
+  "maharashtra:Pune": {
+   "state": "maharashtra",
+   "district": "Pune",
+   "candidates": 148,
+   "considered": 80,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 157,
+   "added": [
+    {
+     "name": "Aga Khan Palace",
+     "district": "Pune",
+     "category": "Monument",
+     "wikidata": "Q2344976",
+     "lat": 18.5523,
+     "lon": 73.9015,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Alandi",
+     "district": "Pune",
+     "category": "Monument",
+     "wikidata": "Q589653",
+     "lat": 18.677,
+     "lon": 73.897,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bal Gandharva Ranga Mandir",
+     "district": "Pune",
+     "category": "Monument",
+     "wikidata": "Q4849632",
+     "lat": 18.52241,
+     "lon": 73.84859,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Baner-Pashan Biodiversity Park",
+     "district": "Pune",
+     "category": "Garden",
+     "wikidata": "Q4854831",
+     "lat": 18.54778,
+     "lon": 73.78333,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bedse Caves",
+     "district": "Pune",
+     "category": "Monument",
+     "wikidata": "Q4879428",
+     "lat": 18.74771,
+     "lon": 73.53264,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bhatghar Dam",
+     "district": "Pune",
+     "category": "Lake",
+     "wikidata": "Q4901399",
+     "lat": 18.17716,
+     "lon": 73.83986,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baneshwar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bhimashankar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bhuleshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Anjanvel Fort",
+     "reason": "district mismatch (Ratnagiri)",
+     "category": "Tourist attractions in Pune district"
+    }
+   ]
+  },
+  "maharashtra:Raigad": {
+   "state": "maharashtra",
+   "district": "Raigad",
+   "candidates": 55,
+   "considered": 55,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 163,
+   "added": [
+    {
+     "name": "Birwadi fort",
+     "district": "Raigad",
+     "category": "Fort",
+     "wikidata": "Q24943477",
+     "lat": 18.4241,
+     "lon": 73.0413,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Diveagar",
+     "district": "Raigad",
+     "category": "Monument",
+     "wikidata": "Q5283881",
+     "lat": 18.17333,
+     "lon": 72.99167,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dronagiri Fort",
+     "district": "Raigad",
+     "category": "Fort",
+     "wikidata": "Q24950049",
+     "lat": 18.86696,
+     "lon": 72.93588,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Elephanta Caves",
+     "district": "Raigad",
+     "category": "Monument",
+     "wikidata": "Q649384",
+     "lat": 18.96333,
+     "lon": 72.93139,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Elephanta Island",
+     "district": "Raigad",
+     "category": "Monument",
+     "wikidata": "Q175304",
+     "lat": 18.96,
+     "lon": 72.935,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Harihareshwar",
+     "district": "Raigad",
+     "category": "Monument",
+     "wikidata": "Q5657411",
+     "lat": 17.995,
+     "lon": 73.025,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avchitgad",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
+    },
+    {
+     "title": "Ballaleshwar Pali",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raigad district"
+    },
+    {
+     "title": "Irshalgad",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
+    },
+    {
+     "title": "Karnala Bird Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raigad district"
+    },
+    {
+     "title": "Karnala Fort",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
+    },
+    {
+     "title": "Khanderi",
+     "reason": "duplicate",
+     "category": "Forts in Raigad district"
+    }
+   ]
+  },
+  "maharashtra:Ratnagiri": {
+   "state": "maharashtra",
+   "district": "Ratnagiri",
+   "candidates": 30,
+   "considered": 30,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 169,
+   "added": [
+    {
+     "name": "Anjanvel Fort",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "wikidata": "Q38251240",
+     "lat": 17.57147,
+     "lon": 73.15181,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ganpatipule",
+     "district": "Ratnagiri",
+     "category": "Monument",
+     "wikidata": "Q5521478",
+     "lat": 17.1448,
+     "lon": 73.2666,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jaigad Fort",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "wikidata": "Q6123540",
+     "lat": 17.30212,
+     "lon": 73.2209,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Khed Caves",
+     "district": "Ratnagiri",
+     "category": "Monument",
+     "wikidata": "Q59296567",
+     "lat": 17.72154,
+     "lon": 73.3984,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kolkewadi Dam",
+     "district": "Ratnagiri",
+     "category": "Lake",
+     "wikidata": "Q6427328",
+     "lat": 17.473,
+     "lon": 73.6438,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mahipatgad",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "wikidata": "Q24950045",
+     "lat": 17.83892,
+     "lon": 73.49872,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bankot fort",
+     "reason": "duplicate",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Bhawani Waghjai Temple, Terav",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    },
+    {
+     "title": "Durga Devi Temple, Guhagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    },
+    {
+     "title": "Pohale Caves",
+     "reason": "district mismatch (Kolhapur)",
+     "category": "Tourist attractions in Ratnagiri district"
+    }
+   ]
+  },
+  "maharashtra:Sangli": {
+   "state": "maharashtra",
+   "district": "Sangli",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 102,
+   "added": [],
+   "merged": [],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Bhivargi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Sangli district"
+    },
+    {
+     "title": "Ganpati Temple, Tasgaon",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sangli district"
+    },
+    {
+     "title": "Machindragad",
+     "reason": "no reusable photo",
+     "category": "Forts in Sangli district"
+    },
+    {
+     "title": "Morna Dam, Shirala",
+     "reason": "no reusable photo",
+     "category": "Dams in Sangli district"
+    },
+    {
+     "title": "Yashwantrao Chavan Sagareshwar Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sangli district"
+    },
+    {
+     "title": "Yelavi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Sangli district"
+    }
+   ]
+  },
+  "maharashtra:Satara": {
+   "state": "maharashtra",
+   "district": "Satara",
+   "candidates": 36,
+   "considered": 36,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 175,
+   "added": [
+    {
+     "name": "Bhairavgad",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q19810009",
+     "lat": 17.54581,
+     "lon": 73.95803,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chandan Fort",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q24951772",
+     "lat": 17.84742,
+     "lon": 74.04481,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dhom Dam",
+     "district": "Satara",
+     "category": "Lake",
+     "wikidata": "Q5269723",
+     "lat": 17.9815,
+     "lon": 73.79544,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kamalgad",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q6355699",
+     "lat": 17.96728,
+     "lon": 73.74519,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kanher Dam",
+     "district": "Satara",
+     "category": "Lake",
+     "wikidata": "Q6362997",
+     "lat": 17.73556,
+     "lon": 73.91528,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kas Plateau Reserved Forest",
+     "district": "Satara",
+     "category": "Monument",
+     "wikidata": "Q6343582",
+     "lat": 17.72,
+     "lon": 73.82278,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ajinkyatara",
+     "reason": "duplicate",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Bhushangad",
+     "reason": "duplicate",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Sajjangad",
+     "reason": "duplicate",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Jangali Jayagad",
+     "reason": "district mismatch (Ratnagiri)",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Kenjalgad",
+     "reason": "district mismatch (Raigad)",
+     "category": "Forts in Satara district"
+    }
+   ]
+  },
+  "maharashtra:Sindhudurg": {
+   "state": "maharashtra",
+   "district": "Sindhudurg",
+   "candidates": 19,
+   "considered": 19,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 181,
+   "added": [
+    {
+     "name": "Amboli, Sindhudurg",
+     "district": "Sindhudurg",
+     "category": "Monument",
+     "wikidata": "Q4716000",
+     "lat": 15.9625,
+     "lon": 73.99778,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Devgad Fort",
+     "district": "Sindhudurg",
+     "category": "Fort",
+     "wikidata": "Q85756615",
+     "lat": 16.38714,
+     "lon": 73.37225,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kunkeshwar",
+     "district": "Sindhudurg",
+     "category": "Temple",
+     "wikidata": "Q878566",
+     "lat": 16.33359,
+     "lon": 73.389,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Rameshwar Wadi",
+     "district": "Sindhudurg",
+     "category": "Monument",
+     "wikidata": "Q18393384",
+     "lat": 16.5607,
+     "lon": 73.3334,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Shiroda",
+     "district": "Sindhudurg",
+     "category": "Monument",
+     "wikidata": "Q7498904",
+     "lat": 15.7756,
+     "lon": 73.6626,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Shree Kaleshwara Temple",
+     "district": "Sindhudurg",
+     "category": "Temple",
+     "wikidata": "Q7503796",
+     "lat": 16.00306,
+     "lon": 73.63694,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "maharashtra:Solapur": {
+   "state": "maharashtra",
+   "district": "Solapur",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 183,
+   "added": [
+    {
+     "name": "Great Indian Bustard Sanctuary",
+     "district": "Solapur",
+     "category": "Monument",
+     "wikidata": "Q5599356",
+     "lat": 17.82672,
+     "lon": 75.86969,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Solapur Bhuikot Killa",
+     "district": "Solapur",
+     "category": "Monument",
+     "wikidata": "Q4902107",
+     "lat": 17.67447,
+     "lon": 75.90213,
      "sources": [
       "category",
       "wikipedia"
@@ -3529,106 +2338,300 @@
    "review": 9,
    "rejected": [
     {
-     "title": "Amalocalalla Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "title": "Vithoba Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Solapur district"
     },
     {
-     "title": "Asolamendha Dam",
+     "title": "Ashti Dam, Mohol",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Chandai Dam",
+     "title": "Babhulgaon Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Dongargaon Dam",
+     "title": "Bhudihal Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Human Dam",
+     "title": "Ekrukh Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Irai Dam",
+     "title": "Hingani Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Pakadiguddam Dam",
+     "title": "Mangi Dam, India",
      "reason": "no reusable photo",
-     "category": "Dams in Chandrapur district"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Kanhargaon Wildlife Sanctuary",
+     "title": "Pathari Dam",
      "reason": "no reusable photo",
-     "category": "wildlife sanctuary in Chandrapur"
+     "category": "Dams in Solapur district"
     },
     {
-     "title": "Muktai Waterfall",
+     "title": "Tisangi Dam",
      "reason": "no reusable photo",
-     "category": "waterfall in Chandrapur"
+     "category": "Dams in Solapur district"
+    },
+    {
+     "title": "Akluj Fort",
+     "reason": "no reusable photo",
+     "category": "fort in Solapur"
     }
    ]
   },
-  "maharashtra:Chhatrapati Sambhajinagar": {
+  "maharashtra:Thane": {
    "state": "maharashtra",
-   "district": "Chhatrapati Sambhajinagar",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "maharashtra:Dharashiv": {
-   "state": "maharashtra",
-   "district": "Dharashiv",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 89,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "maharashtra:Dhule": {
-   "state": "maharashtra",
-   "district": "Dhule",
-   "candidates": 15,
-   "considered": 15,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 101,
+   "district": "Thane",
+   "candidates": 31,
+   "considered": 31,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 189,
    "added": [
     {
-     "name": "Songir",
-     "district": "Dhule",
-     "category": "Monument",
-     "wikidata": "Q7561272",
-     "lat": 21.08333,
-     "lon": 74.78333,
+     "name": "Barvi Dam",
+     "district": "Thane",
+     "category": "Lake",
+     "wikidata": "Q4865934",
+     "lat": 19.19272,
+     "lon": 73.33966,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Thalner",
-     "district": "Dhule",
+     "name": "Bhatsa Dam",
+     "district": "Thane",
+     "category": "Lake",
+     "wikidata": "Q4901429",
+     "lat": 19.51308,
+     "lon": 73.41737,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Birla Mandir, Shahad",
+     "district": "Thane",
      "category": "Monument",
-     "wikidata": "Q7709740",
-     "lat": 21.25,
-     "lon": 74.9667,
+     "wikidata": "Q4916533",
+     "lat": 19.24407,
+     "lon": 73.16637,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Durgadi Fort",
+     "district": "Thane",
+     "category": "Monument",
+     "wikidata": "Q112741341",
+     "lat": 19.2454,
+     "lon": 73.1186,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Upvan Lake",
+     "district": "Thane",
+     "category": "Lake",
+     "wikidata": "Q7363375",
+     "lat": 19.22156,
+     "lon": 72.95601,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sanjay Gandhi National Park",
+     "district": "Thane",
+     "category": "Wildlife",
+     "wikidata": "Q648907",
+     "lat": 19.25,
+     "lon": 72.91667,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-kopineshwar-mandir-thane",
+     "parentName": "Kopineshwar Mandir, Thane",
+     "name": "Masunda Lake",
+     "lat": 19.193,
+     "lon": 72.974,
+     "category": "Lake",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Masunda_Lake",
+     "wikidata": "Q60754378",
+     "source": "Lakes of Thane",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 13,
+   "rejected": [
+    {
+     "title": "Ghodbunder Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Gorakhgad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Kopineshwar Mandir, Thane",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Thane"
+    },
+    {
+     "title": "Masunda Lake",
+     "reason": "merged into Kopineshwar Mandir, Thane",
+     "category": "Lakes of Thane"
+    },
+    {
+     "title": "Siddhivinayak Mahaganapati Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Vajreshwari Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Mumbra Devi Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "2013 Thane building collapse",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Thane"
+    },
+    {
+     "title": "Dhamni Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Thane district"
+    },
+    {
+     "title": "Gajanan Maharaj Temple, Kanhor",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Thane district"
+    },
+    {
+     "title": "Gurudev Siddha Peeth",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Thane district"
+    },
+    {
+     "title": "Kalamb Beach",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Middle Vaitarna Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Thane district"
+    },
+    {
+     "title": "Panchpakhadi",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Thane"
+    },
+    {
+     "title": "Railadevi Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Thane"
+    },
+    {
+     "title": "Tansa Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Thane district"
+    },
+    {
+     "title": "Tikuji-Ni-Wadi",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Lake Shore Mall",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tulshi Dam",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vihar Dam",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pandavkada Falls",
+     "reason": "district mismatch (Raigad)",
+     "category": "Tourist attractions in Navi Mumbai"
+    },
+    {
+     "title": "Kanheri Caves",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Salsette Island",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tulsi Lake",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vihar Lake",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "maharashtra:Wardha": {
+   "state": "maharashtra",
+   "district": "Wardha",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 190,
+   "added": [
+    {
+     "name": "Bor Dam",
+     "district": "Wardha",
+     "category": "Lake",
+     "wikidata": "Q4944237",
+     "lat": 20.97298,
+     "lon": 78.69919,
      "sources": [
       "category",
       "wikipedia"
@@ -3636,93 +2639,72 @@
     }
    ],
    "merged": [],
-   "review": 11,
+   "review": 4,
    "rejected": [
     {
-     "title": "Aner Dam",
+     "title": "Dham Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
+     "category": "Dams in Wardha district"
     },
     {
-     "title": "Bhamer Dhule",
+     "title": "Kar Dam",
      "reason": "no reusable photo",
-     "category": "Tourist attractions in Dhule district"
+     "category": "Dams in Wardha district"
     },
     {
-     "title": "Burai Dam",
+     "title": "Madan Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
+     "category": "Dams in Wardha district"
     },
     {
-     "title": "Jamkhedi Dam",
+     "title": "Pothara Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Karwand Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Lower Panzara Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Malangaon Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Panzara Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Purmepeda Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Sonwad Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Sulwade Barrage Dam",
-     "reason": "no reusable photo",
-     "category": "Dams in Dhule district"
-    },
-    {
-     "title": "Galna Fort",
-     "reason": "district mismatch (Nashik)",
-     "category": "Tourist attractions in Dhule district"
-    },
-    {
-     "title": "Laling fort",
-     "reason": "district mismatch (Nashik)",
-     "category": "Forts in Dhule district"
+     "category": "Dams in Wardha district"
     }
    ]
   },
-  "maharashtra:Gadchiroli": {
+  "maharashtra:Washim": {
    "state": "maharashtra",
-   "district": "Gadchiroli",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 102,
+   "district": "Washim",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 193,
    "added": [
     {
-     "name": "Dina Dam",
-     "district": "Gadchiroli",
+     "name": "Adan Dam",
+     "district": "Washim",
      "category": "Lake",
-     "wikidata": "Q5277836",
-     "lat": 19.75423,
-     "lon": 80.12823,
+     "wikidata": "Q4680593",
+     "lat": 20.42154,
+     "lon": 77.56307,
      "sources": [
       "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Banjara Virasat Museum",
+     "district": "Washim",
+     "category": "Museum",
+     "wikidata": "Q130749256",
+     "lat": 20.1187,
+     "lon": 77.6277,
+     "sources": [
+      "article",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Poharadevi Jagdamba Mata Temple",
+     "district": "Washim",
+     "category": "Temple",
+     "wikidata": "Q130601880",
+     "lat": 20.1078,
+     "lon": 77.6301,
+     "sources": [
+      "article",
       "wikipedia"
      ]
     }
@@ -3731,24 +2713,1248 @@
    "review": 3,
    "rejected": [
     {
-     "title": "Karwappa Dam",
+     "title": "Adol Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Gadchiroli district"
+     "category": "Dams in Washim district"
     },
     {
-     "title": "Tultuli Dam",
+     "title": "Ekburji Dam",
      "reason": "no reusable photo",
-     "category": "Dams in Gadchiroli district"
+     "category": "Dams in Washim district"
     },
     {
-     "title": "Pranhita Wildlife Sanctuary",
+     "title": "Sonal Dam",
      "reason": "no reusable photo",
-     "category": "wildlife sanctuary in Gadchiroli"
+     "category": "Dams in Washim district"
+    }
+   ]
+  },
+  "maharashtra:Yavatmal": {
+   "state": "maharashtra",
+   "district": "Yavatmal",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 195,
+   "added": [
+    {
+     "name": "Arunawati Dam",
+     "district": "Yavatmal",
+     "category": "Lake",
+     "wikidata": "Q4802215",
+     "lat": 20.13132,
+     "lon": 77.74931,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Borgaon Dam",
+     "district": "Yavatmal",
+     "category": "Lake",
+     "wikidata": "Q4945013",
+     "lat": 20.44632,
+     "lon": 78.1897,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Goki Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Yavatmal district"
+    },
+    {
+     "title": "Lower Pus Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Yavatmal district"
+    },
+    {
+     "title": "Saikheda Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Yavatmal district"
+    },
+    {
+     "title": "Upper Pus Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Yavatmal district"
+    },
+    {
+     "title": "Waghadi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Yavatmal district"
+    }
+   ]
+  },
+  "manipur:Bishnupur": {
+   "state": "manipur",
+   "district": "Bishnupur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Chandel": {
+   "state": "manipur",
+   "district": "Chandel",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Churachandpur": {
+   "state": "manipur",
+   "district": "Churachandpur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Imphal": {
+   "state": "manipur",
+   "district": "Imphal",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Monument",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Monuments and memorials in Imphal"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manung Kangjeibung",
+     "lat": 24.8061,
+     "lon": 93.9427,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manung_Kangjeibung",
+     "wikidata": "Q107668546",
+     "source": "Monuments and memorials in Imphal"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Monuments and memorials in Imphal"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Statue of Meidingu Nara Singh",
+     "lat": 24.8075,
+     "lon": 93.9387,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Statue_of_Meidingu_Nara_Singh",
+     "wikidata": "Q114194219",
+     "source": "Monuments and memorials in Imphal"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Lok Bhavan, Imphal",
+     "lat": 24.80325,
+     "lon": 93.93677,
+     "category": "Monument",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lok_Bhavan,_Imphal",
+     "wikidata": "Q7285265",
+     "source": "Buildings and structures in Imphal",
+     "addedAt": "2026-12-03"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kangla Fort",
+     "reason": "duplicate",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Lainingthou Sanamahi Kiyong",
+     "reason": "duplicate",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Manung Kangjeibung",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Marjing Polo Statue",
+     "reason": "duplicate",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Shree Govindajee Temple",
+     "reason": "duplicate",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Statue of Meidingu Nara Singh",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Manipur Zoological Garden",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lok Bhavan, Imphal",
+     "reason": "merged into Kangla Fort",
+     "category": "Buildings and structures in Imphal"
+    },
+    {
+     "title": "St. Joseph's Cathedral, Imphal",
+     "reason": "district mismatch (Imphal East)",
+     "category": "Buildings and structures in Imphal"
+    }
+   ]
+  },
+  "manipur:Imphal East": {
+   "state": "manipur",
+   "district": "Imphal East",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 20,
+   "added": [
+    {
+     "name": "Sekta Archaeological Living Museum",
+     "district": "Imphal East",
+     "category": "Museum",
+     "wikidata": "Q24950717",
+     "lat": 24.8956,
+     "lon": 94.03806,
+     "sources": [
+      "article",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Wikipedia geosearch"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Wikipedia geosearch"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kangla Fort",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manipur Zoological Garden",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shree Govindajee Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "manipur:Imphal West": {
+   "state": "manipur",
+   "district": "Imphal West",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Wikipedia geosearch"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Wikipedia geosearch"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kangla Fort",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manipur Zoological Garden",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shree Govindajee Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "manipur:Jiribam": {
+   "state": "manipur",
+   "district": "Jiribam",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Kakching": {
+   "state": "manipur",
+   "district": "Kakching",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Kamjong": {
+   "state": "manipur",
+   "district": "Kamjong",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Kangpokpi": {
+   "state": "manipur",
+   "district": "Kangpokpi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Noney": {
+   "state": "manipur",
+   "district": "Noney",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Pherzawl": {
+   "state": "manipur",
+   "district": "Pherzawl",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Senapati": {
+   "state": "manipur",
+   "district": "Senapati",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Tamenglong": {
+   "state": "manipur",
+   "district": "Tamenglong",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Tengnoupal": {
+   "state": "manipur",
+   "district": "Tengnoupal",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "manipur:Thoubal": {
+   "state": "manipur",
+   "district": "Thoubal",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Menjor Multipurpose Research Centre and Unity Park",
+     "reason": "duplicate",
+     "category": "Monuments and memorials in Thoubal"
+    }
+   ]
+  },
+  "manipur:Ukhrul": {
+   "state": "manipur",
+   "district": "Ukhrul",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:East Garo Hills": {
+   "state": "meghalaya",
+   "district": "East Garo Hills",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:East Jaintia Hills": {
+   "state": "meghalaya",
+   "district": "East Jaintia Hills",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:East Khasi Hills": {
+   "state": "meghalaya",
+   "district": "East Khasi Hills",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 23,
+   "added": [
+    {
+     "name": "Elephant Falls",
+     "district": "East Khasi Hills",
+     "category": "Waterfall",
+     "wikidata": "Q85758968",
+     "lat": 25.53786,
+     "lon": 91.82205,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ward's Lake",
+     "district": "East Khasi Hills",
+     "category": "Lake",
+     "wikidata": "Q104833932",
+     "lat": 25.575,
+     "lon": 91.887,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Umiam Lake",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bishop Falls",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Madina Mosque, Shillong",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sweet Falls",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "meghalaya:Eastern West Khasi Hills": {
+   "state": "meghalaya",
+   "district": "Eastern West Khasi Hills",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Langshiang Falls",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "meghalaya:North Garo Hills": {
+   "state": "meghalaya",
+   "district": "North Garo Hills",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:Ri-Bhoi": {
+   "state": "meghalaya",
+   "district": "Ri-Bhoi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:South Garo Hills": {
+   "state": "meghalaya",
+   "district": "South Garo Hills",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baghmara, Meghalaya",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "meghalaya:South West Garo Hills": {
+   "state": "meghalaya",
+   "district": "South West Garo Hills",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:South West Khasi Hills": {
+   "state": "meghalaya",
+   "district": "South West Khasi Hills",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Langshiang Falls",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "meghalaya:West Garo Hills": {
+   "state": "meghalaya",
+   "district": "West Garo Hills",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:West Jaintia Hills": {
+   "state": "meghalaya",
+   "district": "West Jaintia Hills",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 24,
+   "added": [
+    {
+     "name": "Thadlaskein Lake",
+     "district": "West Jaintia Hills",
+     "category": "Lake",
+     "wikidata": "Q72385391",
+     "lat": 25.497,
+     "lon": 92.173,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "meghalaya:West Khasi Hills": {
+   "state": "meghalaya",
+   "district": "West Khasi Hills",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Langshiang Falls",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "mizoram:Aizawl": {
+   "state": "mizoram",
+   "district": "Aizawl",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Champhai": {
+   "state": "mizoram",
+   "district": "Champhai",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Chhimtuipui": {
+   "state": "mizoram",
+   "district": "Chhimtuipui",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Hnahthial": {
+   "state": "mizoram",
+   "district": "Hnahthial",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Khawzawl": {
+   "state": "mizoram",
+   "district": "Khawzawl",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Kolasib": {
+   "state": "mizoram",
+   "district": "Kolasib",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Lawngtlai": {
+   "state": "mizoram",
+   "district": "Lawngtlai",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ngengpui Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "wildlife sanctuary in Lawngtlai"
+    }
+   ]
+  },
+  "mizoram:Lunglei": {
+   "state": "mizoram",
+   "district": "Lunglei",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Mamit": {
+   "state": "mizoram",
+   "district": "Mamit",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Saitual": {
+   "state": "mizoram",
+   "district": "Saitual",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Serchhip": {
+   "state": "mizoram",
+   "district": "Serchhip",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "mizoram:Siaha": {
+   "state": "mizoram",
+   "district": "Siaha",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 19,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "nagaland:Chümoukedima": {
+   "state": "nagaland",
+   "district": "Chümoukedima",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Chathe Valley",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "nagaland:Dimapur": {
+   "state": "nagaland",
+   "district": "Dimapur",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 16,
+   "added": [
+    {
+     "name": "Dimapur Jain Temple",
+     "district": "Dimapur",
+     "category": "Temple",
+     "wikidata": "Q22907819",
+     "lat": 25.92,
+     "lon": 93.73,
+     "sources": [
+      "article",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "nagaland-kachari-ruins",
+     "parentName": "Kachari Ruins",
+     "name": "Ruins of Kachari Rajbari",
+     "lat": 25.90361,
+     "lon": 93.74028,
+     "category": "Palace",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ruins_of_Kachari_Rajbari",
+     "wikidata": "Q7743925",
+     "source": "monument in Dimapur"
+    },
+    {
+     "parent": "nagaland-nagaland-zoological-park",
+     "parentName": "Nagaland Zoological Park",
+     "name": "Rangapahar Wildlife Sanctuary",
+     "lat": 25.8571,
+     "lon": 93.7194,
+     "category": "Wildlife",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rangapahar_Wildlife_Sanctuary",
+     "wikidata": "Q137591486",
+     "source": "Wikipedia geosearch"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ruins of Kachari Rajbari",
+     "reason": "merged into Kachari Ruins",
+     "category": "monument in Dimapur"
+    },
+    {
+     "title": "Rangapahar Wildlife Sanctuary",
+     "reason": "merged into Nagaland Zoological Park",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "nagaland:Kiphire": {
+   "state": "nagaland",
+   "district": "Kiphire",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "nagaland:Kohima": {
+   "state": "nagaland",
+   "district": "Kohima",
+   "candidates": 14,
+   "considered": 14,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 19,
+   "added": [
+    {
+     "name": "Kisama Heritage Village",
+     "district": "Kohima",
+     "category": "Monument",
+     "wikidata": "Q112190712",
+     "lat": 25.61618,
+     "lon": 94.11463,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kohima Jain temple",
+     "district": "Kohima",
+     "category": "Monument",
+     "wikidata": "Q107410293",
+     "lat": 25.67639,
+     "lon": 94.10917,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mary Help of Christians Cathedral, Kohima",
+     "district": "Kohima",
+     "category": "Monument",
+     "wikidata": "Q6779761",
+     "lat": 25.6525,
+     "lon": 94.1048,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "nagaland-kohima",
+     "parentName": "Kohima",
+     "name": "Kohima Ao Baptist Church",
+     "lat": 25.66894,
+     "lon": 94.10639,
+     "category": "Monument",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Ao_Baptist_Church",
+     "wikidata": "Q97278054",
+     "source": "Buildings and structures in Kohima"
+    },
+    {
+     "parent": "nagaland-kohima",
+     "parentName": "Kohima",
+     "name": "Kohima War Cemetery",
+     "lat": 25.66761,
+     "lon": 94.10294,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_War_Cemetery",
+     "wikidata": "Q19841008",
+     "source": "Tourist attractions in Kohima",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "nagaland-kohima-capital-cultural-center",
+     "parentName": "Kohima Capital Cultural Center",
+     "name": "Kohima Lotha Baptist Church",
+     "lat": 25.66226,
+     "lon": 94.10558,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Lotha_Baptist_Church",
+     "wikidata": "Q97179596",
+     "source": "Buildings and structures in Kohima",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "nagaland-kohima-capital-cultural-center",
+     "parentName": "Kohima Capital Cultural Center",
+     "name": "Kohima Mizo Presbyterian Church",
+     "lat": 25.66102,
+     "lon": 94.09997,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Mizo_Presbyterian_Church",
+     "wikidata": "Q140680999",
+     "source": "Buildings and structures in Kohima",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "nagaland-kohima-capital-cultural-center",
+     "parentName": "Kohima Capital Cultural Center",
+     "name": "Nagaland State Library",
+     "lat": 25.65777,
+     "lon": 94.09819,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagaland_State_Library",
+     "wikidata": "Q111588167",
+     "source": "Buildings and structures in Kohima",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Kohima Ao Baptist Church",
+     "reason": "merged into Kohima",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima Capital Cultural Center",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima War Cemetery",
+     "reason": "merged into Kohima",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Nagaland State Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Kohima Botanical Garden",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Kohima Lotha Baptist Church",
+     "reason": "merged into Kohima Capital Cultural Center",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima Mizo Presbyterian Church",
+     "reason": "merged into Kohima Capital Cultural Center",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima North Police Station",
+     "reason": "no reusable photo",
+     "category": "Kohima North Police Station"
+    },
+    {
+     "title": "Nagaland State Library",
+     "reason": "merged into Kohima Capital Cultural Center",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Regional Centre of Excellence for Music & Performing Arts",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Sakhrie Park",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kohima"
+    }
+   ]
+  },
+  "nagaland:Longleng": {
+   "state": "nagaland",
+   "district": "Longleng",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "nagaland:Meluri": {
+   "state": "nagaland",
+   "district": "Meluri",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Lake Shilloi",
+     "reason": "duplicate",
+     "category": "lake in Meluri"
     }
    ]
   }
  },
- "written": 102,
- "merged": 32,
- "review": 1351
+ "written": 101,
+ "merged": 25,
+ "review": 1453
 }
