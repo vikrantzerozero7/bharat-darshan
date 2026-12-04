@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T07:51:58",
+ "at": "2026-12-04T13:29:24",
  "sources": [
   "category",
   "geo",
@@ -47,2103 +47,85 @@
   "districtCategories": true
  },
  "states": {
-  "rajasthan:Jaipur Gramin": {
-   "state": "rajasthan",
-   "district": "Jaipur Gramin",
-   "candidates": 28,
-   "considered": 28,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [
-    {
-     "parent": "rajasthan-city-palace-jaipur",
-     "parentName": "City Palace, Jaipur",
-     "name": "Govind Dev Ji Temple",
-     "lat": 26.92883,
-     "lon": 75.82395,
-     "category": "Temple",
-     "distanceKm": 0.35,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
-     "wikidata": "Q5589834",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "rajasthan-anokhi-museum-of-hand-printing",
-     "parentName": "Anokhi Museum of Hand Printing",
-     "name": "Jagat Shiromani Temple, Amer",
-     "lat": 26.99127,
-     "lon": 75.85083,
-     "category": "Temple",
-     "distanceKm": 0.16,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jagat_Shiromani_Temple,_Amer",
-     "wikidata": "Q21503605",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-amber-fort",
-     "parentName": "Amber Fort",
-     "name": "Jaigarh Fort",
-     "lat": 26.9859,
-     "lon": 75.8507,
-     "category": "Fort",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jaigarh_Fort",
-     "wikidata": "Q2722759",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "rajasthan-hawa-mahal",
-     "parentName": "Hawa Mahal",
-     "name": "Kalki Mandir",
-     "lat": 26.92628,
-     "lon": 75.82687,
-     "category": "Temple",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kalki_Mandir",
-     "wikidata": "Q55615608",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "rajasthan-jal-mahal",
-     "parentName": "Jal Mahal",
-     "name": "Man Sagar Lake",
-     "lat": 26.956,
-     "lon": 75.85,
-     "category": "Lake",
-     "distanceKm": 0.45,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Man_Sagar_Lake",
-     "wikidata": "Q19893629",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-amber-fort",
-     "parentName": "Amber Fort",
-     "name": "Maota Lake",
-     "lat": 26.98333,
-     "lon": 75.8525,
-     "category": "Lake",
-     "distanceKm": 0.34,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Maota_Lake",
-     "wikidata": "Q24930625",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "rajasthan-central-park-jaipur",
-     "parentName": "Central Park, Jaipur",
-     "name": "Rambagh Palace, Jaipur",
-     "lat": 26.8981,
-     "lon": 75.8081,
-     "category": "Palace",
-     "distanceKm": 0.66,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
-     "wikidata": "Q7289168",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-jantar-mantar-jaipur",
-     "parentName": "Jantar Mantar, Jaipur",
-     "name": "Tarkeshwar Nath Temple",
-     "lat": 26.92296,
-     "lon": 75.82259,
-     "category": "Temple",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tarkeshwar_Nath_Temple",
-     "wikidata": "Q65122612",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "rajasthan-albert-hall-museum",
-     "parentName": "Albert Hall Museum",
-     "name": "Jaipur Zoo",
-     "lat": 26.91224,
-     "lon": 75.82144,
-     "category": "Wildlife",
-     "distanceKm": 0.2,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jaipur_Zoo",
-     "wikidata": "Q15229182",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-albert-hall-museum",
-     "parentName": "Albert Hall Museum",
-     "name": "Ram Niwas Garden",
-     "lat": 26.91528,
-     "lon": 75.81869,
-     "category": "Garden",
-     "distanceKm": 0.4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Niwas_Garden",
-     "wikidata": "Q2770471",
-     "source": "Wikipedia geosearch",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Albert Hall Museum",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Amber Fort",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Amrapali Museum",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Anokhi Museum of Hand Printing",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Birla Mandir, Jaipur",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Bissau Palace Hotel, Jaipur",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "City Palace, Jaipur",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Garh Ganesh Temple",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Govind Dev Ji Temple",
-     "reason": "merged into City Palace, Jaipur",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Hawa Mahal",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jagat Shiromani Temple, Amer",
-     "reason": "merged into Anokhi Museum of Hand Printing",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jaigarh Fort",
-     "reason": "merged into Amber Fort",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jal Mahal",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Kalki Mandir",
-     "reason": "merged into Hawa Mahal",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Man Sagar Lake",
-     "reason": "merged into Jal Mahal",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Maota Lake",
-     "reason": "merged into Amber Fort",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Nahargarh Fort",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Rambagh Palace, Jaipur",
-     "reason": "merged into Central Park, Jaipur",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sisodiya Rani Bagh",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Tarkeshwar Nath Temple",
-     "reason": "merged into Jantar Mantar, Jaipur",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Diggi Palace",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jaipur Zoo",
-     "reason": "merged into Albert Hall Museum",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ram Niwas Garden",
-     "reason": "merged into Albert Hall Museum",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "The Raj Palace",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jhalana Amagarh leopard conservation reserve",
-     "reason": "district mismatch (Jaipur)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Khole Ke Hanuman Ji Temple",
-     "reason": "district mismatch (Jaipur)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Mansarovar",
-     "reason": "district mismatch (Jaipur)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Raj Mandir Cinema",
-     "reason": "district mismatch (Jaipur)",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "rajasthan:Jaisalmer": {
-   "state": "rajasthan",
-   "district": "Jaisalmer",
-   "candidates": 11,
-   "considered": 11,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 170,
-   "added": [
-    {
-     "name": "Jaisalmer War Museum",
-     "district": "Jaisalmer",
-     "category": "Monument",
-     "wikidata": "Q21190715",
-     "lat": 26.94143,
-     "lon": 71.02471,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jaisalmer Wind Park",
-     "district": "Jaisalmer",
-     "category": "Monument",
-     "wikidata": "Q6124268",
-     "lat": 26.92,
-     "lon": 70.9,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Lodhruva",
-     "district": "Jaisalmer",
-     "category": "Monument",
-     "wikidata": "Q6666376",
-     "lat": 26.98611,
-     "lon": 70.80306,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-jaisalmer-fort",
-     "parentName": "Jaisalmer Fort",
-     "name": "Jaisalmer Fort Jain temples",
-     "lat": 26.91222,
-     "lon": 70.91222,
-     "category": "Monument",
-     "distanceKm": 0.07,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jaisalmer_Fort_Jain_temples",
-     "wikidata": "Q107632364",
-     "source": "Buildings and structures in Jaisalmer",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Amar Sagar Jain temple",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Jaisalmer district"
-    },
-    {
-     "title": "Bada Bagh",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Jaisalmer"
-    },
-    {
-     "title": "Desert National Park",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jaisalmer district"
-    },
-    {
-     "title": "Gadisar Lake",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Jaisalmer"
-    },
-    {
-     "title": "Jaisalmer Fort",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Jaisalmer"
-    },
-    {
-     "title": "Jaisalmer Fort Jain temples",
-     "reason": "merged into Jaisalmer Fort",
-     "category": "Buildings and structures in Jaisalmer"
-    },
-    {
-     "title": "Tanot Mata Temple",
-     "reason": "duplicate",
-     "category": "temple in Jaisalmer"
-    },
-    {
-     "title": "Akal Wood Fossil Park",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Jaisalmer district"
-    }
-   ]
-  },
-  "rajasthan:Jalore": {
-   "state": "rajasthan",
-   "district": "Jalore",
-   "candidates": 10,
-   "considered": 10,
-   "accepted": 7,
-   "picked": 6,
-   "seedTotal": 176,
-   "added": [
-    {
-     "name": "Bhadrajun",
-     "district": "Jalore",
-     "category": "Monument",
-     "wikidata": "Q4900543",
-     "lat": 25.6,
-     "lon": 72.867,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhandavapur",
-     "district": "Jalore",
-     "category": "Monument",
-     "wikidata": "Q4900982",
-     "lat": 25.00689,
-     "lon": 72.26766,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bijrol Kheda",
-     "district": "Jalore",
-     "category": "Monument",
-     "wikidata": "Q125871970",
-     "lat": 24.86174,
-     "lon": 71.76077,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jahaj Mandir",
-     "district": "Jalore",
-     "category": "Temple",
-     "wikidata": "Q6123017",
-     "lat": 25.42942,
-     "lon": 72.52339,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jalore Fort",
-     "district": "Jalore",
-     "category": "Monument",
-     "wikidata": "Q6126951",
-     "lat": 25.3373,
-     "lon": 72.6144,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kaniwara",
-     "district": "Jalore",
-     "category": "Monument",
-     "wikidata": "Q139829618",
-     "lat": 25.56357,
-     "lon": 72.65628,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Sundha Mata Temple",
-     "reason": "duplicate",
-     "category": "Temples of Jalore district"
-    },
-    {
-     "title": "Kshemkari Mata Temple",
-     "reason": "no reusable photo",
-     "category": "Temples of Jalore district"
-    },
-    {
-     "title": "Pathmeda",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Jalore district"
-    }
-   ]
-  },
-  "rajasthan:Jhalawar": {
-   "state": "rajasthan",
-   "district": "Jhalawar",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 5,
-   "picked": 5,
-   "seedTotal": 181,
-   "added": [
-    {
-     "name": "Binnayaga Buddhist Caves",
-     "district": "Jhalawar",
-     "category": "Monument",
-     "wikidata": "Q59308071",
-     "lat": 24.06266,
-     "lon": 75.89257,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Hathiagor Buddhist Caves",
-     "district": "Jhalawar",
-     "category": "Monument",
-     "wikidata": "Q16924572",
-     "lat": 24.11056,
-     "lon": 75.86444,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kolvi Caves",
-     "district": "Jhalawar",
-     "category": "Monument",
-     "wikidata": "Q16924791",
-     "lat": 24.01181,
-     "lon": 75.84806,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Garh Palace, Jhalawar",
-     "district": "Jhalawar",
-     "category": "Fort",
-     "wikidata": "Q130857616",
-     "lat": 24.5962,
-     "lon": 76.1651,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sitaleshwar Temple",
-     "district": "Jhalawar",
-     "category": "Temple",
-     "wikidata": "Q131703696",
-     "lat": 24.5294,
-     "lon": 76.1778,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Gagron Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jhalawar district"
-    }
-   ]
-  },
-  "rajasthan:Jhunjhunu": {
-   "state": "rajasthan",
-   "district": "Jhunjhunu",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 183,
-   "added": [
-    {
-     "name": "Sarju Sagar Dam",
-     "district": "Jhunjhunu",
-     "category": "Monument",
-     "wikidata": "Q60742990",
-     "lat": 27.65056,
-     "lon": 75.41944,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Nawalgarh, Rajasthan",
-     "district": "Jhunjhunu",
-     "category": "Monument",
-     "wikidata": "Q2233964",
-     "lat": 27.84576,
-     "lon": 75.26802,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Dhosi Hill",
-     "reason": "outside state (Haryana)",
-     "category": "Tourist attractions in Jhunjhunu district"
-    },
-    {
-     "title": "Rani Sati Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jhunjhunu district"
-    }
-   ]
-  },
-  "rajasthan:Jodhpur": {
-   "state": "rajasthan",
-   "district": "Jodhpur",
-   "candidates": 14,
-   "considered": 14,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 187,
-   "added": [
-    {
-     "name": "Khejarli",
-     "district": "Jodhpur",
-     "category": "Monument",
-     "wikidata": "Q6401217",
-     "lat": 26.15,
-     "lon": 73.15,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Osian, Rajasthan",
-     "district": "Jodhpur",
-     "category": "Monument",
-     "wikidata": "Q7106673",
-     "lat": 26.7167,
-     "lon": 72.9167,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Barli Inscription",
-     "district": "Jodhpur",
-     "category": "Monument",
-     "wikidata": "Q56281067",
-     "lat": 26.31342,
-     "lon": 72.931,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sardar Government Museum",
-     "district": "Jodhpur",
-     "category": "Museum",
-     "wikidata": "Q39053935",
-     "lat": 26.2918,
-     "lon": 73.0323,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-umaid-bhawan-palace",
-     "parentName": "Umaid Bhawan Palace",
-     "name": "Birkha Bawari",
-     "lat": 26.28004,
-     "lon": 73.05186,
-     "category": "Monument",
-     "distanceKm": 0.5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Birkha_Bawari",
-     "wikidata": "Q48734925",
-     "source": "Buildings and structures in Jodhpur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-mehrangarh-fort",
-     "parentName": "Mehrangarh Fort",
-     "name": "Ghanta Ghar",
-     "lat": 26.29512,
-     "lon": 73.02404,
-     "category": "Monument",
-     "distanceKm": 0.61,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ghanta_Ghar_(Jodhpur)",
-     "wikidata": "Q5555624",
-     "source": "Tourist attractions in Jodhpur",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Birkha Bawari",
-     "reason": "merged into Umaid Bhawan Palace",
-     "category": "Buildings and structures in Jodhpur"
-    },
-    {
-     "title": "Ghanta Ghar",
-     "reason": "merged into Mehrangarh Fort",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Jaswant Thada",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Kaylana Lake",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Mandore",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Mehrangarh",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Sachiya Mata Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur district"
-    },
-    {
-     "title": "Umaid Bhawan Palace",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Balsamand Lake",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Jodhpur"
-    },
-    {
-     "title": "Khichan",
-     "reason": "district mismatch (Phalodi)",
-     "category": "Tourist attractions in Jodhpur district"
-    }
-   ]
-  },
-  "rajasthan:Jodhpur Gramin": {
-   "state": "rajasthan",
-   "district": "Jodhpur Gramin",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Kaylana Lake",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Mehrangarh",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Umaid Bhawan Palace",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Balsamand Lake",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Barli Inscription",
-     "reason": "district mismatch (Jodhpur)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sardar Government Museum",
-     "reason": "district mismatch (Jodhpur)",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "rajasthan:Karauli": {
-   "state": "rajasthan",
-   "district": "Karauli",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 190,
-   "added": [
-    {
-     "name": "Shri Mahaveer Ji temple",
-     "district": "Karauli",
-     "category": "Monument",
-     "wikidata": "Q7503822",
-     "lat": 26.69547,
-     "lon": 76.93022,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Hindaun Fort",
-     "district": "Karauli",
-     "category": "Fort",
-     "wikidata": "Q48731280",
-     "lat": 26.7303,
-     "lon": 77.0391,
-     "sources": [
-      "article",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mandrayal",
-     "district": "Karauli",
-     "category": "Monument",
-     "wikidata": "Q1889067",
-     "lat": 26.3,
-     "lon": 77.23,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Kaila Devi Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Karauli district"
-    },
-    {
-     "title": "Mehandipur Balaji Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Karauli district"
-    },
-    {
-     "title": "Shri Raghunath Ji Temple",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Karauli district"
-    },
-    {
-     "title": "Timangarh",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Karauli district"
-    },
-    {
-     "title": "Ma Ambika Mandir, Musen Mata",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Karauli district"
-    }
-   ]
-  },
-  "rajasthan:Kekri": {
-   "state": "rajasthan",
-   "district": "Kekri",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Khairthal-Tijara": {
-   "state": "rajasthan",
-   "district": "Khairthal-Tijara",
-   "candidates": 2,
-   "considered": 2,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 191,
-   "added": [
-    {
-     "name": "Tijara Jain temple",
-     "district": "Khairthal-Tijara",
-     "category": "Temple",
-     "wikidata": "Q7801817",
-     "lat": 27.93,
-     "lon": 76.85,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Lal Masjid, Tijara",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "rajasthan:Kota": {
-   "state": "rajasthan",
-   "district": "Kota",
-   "candidates": 7,
-   "considered": 7,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 195,
-   "added": [
-    {
-     "name": "Chambal Garden",
-     "district": "Kota",
-     "category": "Monument",
-     "wikidata": "Q5069490",
-     "lat": 25.1628,
-     "lon": 75.82255,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Geparnath Mahadev Temple",
-     "district": "Kota",
-     "category": "Monument",
-     "wikidata": "Q126616507",
-     "lat": 25.06826,
-     "lon": 75.71438,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Seven Wonders Park",
-     "district": "Kota",
-     "category": "Monument",
-     "wikidata": "Q95977669",
-     "lat": 25.1792,
-     "lon": 75.8516,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kota Barrage",
-     "district": "Kota",
-     "category": "Monument",
-     "wikidata": "Q6433784",
-     "lat": 25.17575,
-     "lon": 75.82734,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Jawahar Sagar Dam",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Kota, Rajasthan"
-    },
-    {
-     "title": "Jawahar Sagar Wildlife Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Kota district"
-    },
-    {
-     "title": "Rana Pratap Sagar Dam",
-     "reason": "district mismatch (Chittorgarh)",
-     "category": "Tourist attractions in Kota, Rajasthan"
-    }
-   ]
-  },
-  "rajasthan:Kotputli-Behror": {
-   "state": "rajasthan",
-   "district": "Kotputli-Behror",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Nagaur": {
-   "state": "rajasthan",
-   "district": "Nagaur",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 197,
-   "added": [
-    {
-     "name": "Khimsar Fort",
-     "district": "Nagaur",
-     "category": "Monument",
-     "wikidata": "Q12422350",
-     "lat": 26.9769,
-     "lon": 73.4008,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Merta City",
-     "district": "Nagaur",
-     "category": "Monument",
-     "wikidata": "Q2544240",
-     "lat": 26.65,
-     "lon": 74.0333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Atishaya Kshetra Lunwa Jain Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Nagaur district"
-    },
-    {
-     "title": "Kuchaman City",
-     "reason": "district mismatch (Didwana-Kuchaman)",
-     "category": "Tourist attractions in Nagaur district"
-    }
-   ]
-  },
-  "rajasthan:Neem Ka Thana": {
-   "state": "rajasthan",
-   "district": "Neem Ka Thana",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Pali": {
-   "state": "rajasthan",
-   "district": "Pali",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 198,
-   "added": [
-    {
-     "name": "Jawai Dam",
-     "district": "Pali",
-     "category": "Monument",
-     "wikidata": "Q6166012",
-     "lat": 25.07051,
-     "lon": 73.15659,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Muchhal Mahavir Temple",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Pali district"
-    },
-    {
-     "title": "Ranakpur Jain temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pali district"
-    },
-    {
-     "title": "Parshuram Mahadev Temple",
-     "reason": "district mismatch (Rajsamand)",
-     "category": "Tourist attractions in Pali district"
-    }
-   ]
-  },
-  "rajasthan:Phalodi": {
-   "state": "rajasthan",
-   "district": "Phalodi",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Rajsamand": {
-   "state": "rajasthan",
-   "district": "Rajsamand",
-   "candidates": 10,
-   "considered": 10,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 202,
-   "added": [
-    {
-     "name": "Chetak Smarak",
-     "district": "Rajsamand",
-     "category": "Monument",
-     "wikidata": "Q5094144",
-     "lat": 24.88674,
-     "lon": 73.69127,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Rajsamand Lake",
-     "district": "Rajsamand",
-     "category": "Monument",
-     "wikidata": "Q7286419",
-     "lat": 25.07,
-     "lon": 73.88,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Statue of Belief",
-     "district": "Rajsamand",
-     "category": "Monument",
-     "wikidata": "Q113070852",
-     "lat": 24.919,
-     "lon": 73.8178,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Charbhuja",
-     "district": "Rajsamand",
-     "category": "Monument",
-     "wikidata": "Q5074149",
-     "lat": 25.2667,
-     "lon": 73.6833,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-shrinathji-temple",
-     "parentName": "Shrinathji Temple",
-     "name": "Nathdwara",
-     "lat": 24.93,
-     "lon": 73.82,
-     "category": "Monument",
-     "distanceKm": 0.51,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nathdwara",
-     "wikidata": "Q2281634",
-     "source": "Tourist attractions in Rajsamand district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Haldighati",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Rajsamand district"
-    },
-    {
-     "title": "Kumbhalgarh",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Rajsamand district"
-    },
-    {
-     "title": "Kumbhalgarh Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Rajsamand district"
-    },
-    {
-     "title": "Nathdwara",
-     "reason": "merged into Shrinathji Temple",
-     "category": "Tourist attractions in Rajsamand district"
-    },
-    {
-     "title": "Shrinathji Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Rajsamand district"
-    },
-    {
-     "title": "Deogarh, Rajasthan",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Rajsamand district"
-    }
-   ]
-  },
-  "rajasthan:Salumbar": {
-   "state": "rajasthan",
-   "district": "Salumbar",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Sanchore": {
-   "state": "rajasthan",
-   "district": "Sanchore",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Sawai Madhopur": {
-   "state": "rajasthan",
-   "district": "Sawai Madhopur",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 204,
-   "added": [
-    {
-     "name": "Chauth Mata Temple",
-     "district": "Sawai Madhopur",
-     "category": "Monument",
-     "wikidata": "Q110758863",
-     "lat": 26.05109,
-     "lon": 76.13613,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ghushmeshwar Temple",
-     "district": "Sawai Madhopur",
-     "category": "Temple",
-     "wikidata": "Q110517122",
-     "lat": 26.197,
-     "lon": 76.02276,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-ranthambore-national-park",
-     "parentName": "Ranthambore National Park",
-     "name": "Shilpgram, Sawai Madhopur",
-     "lat": 26.01733,
-     "lon": 76.50257,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shilpgram,_Sawai_Madhopur",
-     "wikidata": "Q15961490",
-     "source": "Tourist attractions in Sawai Madhopur district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Ranthambore Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Sawai Madhopur district"
-    },
-    {
-     "title": "Ranthambore National Park",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Sawai Madhopur district"
-    },
-    {
-     "title": "Shilpgram, Sawai Madhopur",
-     "reason": "merged into Ranthambore National Park",
-     "category": "Tourist attractions in Sawai Madhopur district"
-    },
-    {
-     "title": "Khandar Fort",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Sawai Madhopur district"
-    }
-   ]
-  },
-  "rajasthan:Shahpura": {
-   "state": "rajasthan",
-   "district": "Shahpura",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "rajasthan:Sikar": {
-   "state": "rajasthan",
-   "district": "Sikar",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 207,
-   "added": [
-    {
-     "name": "Harshnath Temple",
-     "district": "Sikar",
-     "category": "Monument",
-     "wikidata": "Q5673931",
-     "lat": 27.49991,
-     "lon": 75.17244,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jeenmata",
-     "district": "Sikar",
-     "category": "Monument",
-     "wikidata": "Q6172898",
-     "lat": 27.44415,
-     "lon": 75.19446,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Khatu Shyam Temple",
-     "district": "Sikar",
-     "category": "Monument",
-     "wikidata": "Q3634500",
-     "lat": 27.3645,
-     "lon": 75.4033,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Laxmangarh Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Sikar district"
-    }
-   ]
-  },
-  "rajasthan:Sirohi": {
-   "state": "rajasthan",
-   "district": "Sirohi",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 209,
-   "added": [
-    {
-     "name": "Mirpur Jain Temple",
-     "district": "Sirohi",
-     "category": "Monument",
-     "wikidata": "Q16895212",
-     "lat": 24.78297,
-     "lon": 72.78641,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Shree Pavapuri Tirth Dham",
-     "district": "Sirohi",
-     "category": "Monument",
-     "wikidata": "Q7503509",
-     "lat": 24.75032,
-     "lon": 72.70982,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-mount-abu",
-     "parentName": "Mount Abu",
-     "name": "Brahma Kumaris International Headquarters",
-     "lat": 24.5925,
-     "lon": 72.7083,
-     "category": "Monument",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Kumaris_International_Headquarters",
-     "wikidata": "Q140478076",
-     "source": "Tourist attractions in Sirohi district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Abu Raj",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Sirohi district"
-    },
-    {
-     "title": "Brahma Kumaris International Headquarters",
-     "reason": "merged into Mount Abu",
-     "category": "Tourist attractions in Sirohi district"
-    },
-    {
-     "title": "Jirawala Tirth",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Sirohi district"
-    },
-    {
-     "title": "Chandravati",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Sirohi district"
-    }
-   ]
-  },
-  "rajasthan:Sri Ganganagar": {
-   "state": "rajasthan",
-   "district": "Sri Ganganagar",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 152,
-   "added": [],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Gurudwara Buddha Johad",
-     "reason": "no reusable photo",
-     "category": "Tourist attractions in Sri Ganganagar district"
-    }
-   ]
-  },
-  "rajasthan:Tonk": {
-   "state": "rajasthan",
-   "district": "Tonk",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 211,
-   "added": [
-    {
-     "name": "Dev Dham Jodhpuriya",
-     "district": "Tonk",
-     "category": "Temple",
-     "wikidata": "Q5266385",
-     "lat": 26.43307,
-     "lon": 75.77025,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Hadi Rani Ki Baori",
-     "district": "Tonk",
-     "category": "Monument",
-     "wikidata": "Q24936874",
-     "lat": 26.02055,
-     "lon": 75.47845,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-bisaldeo-temple",
-     "parentName": "Bisaldeo temple",
-     "name": "Bisalpur Dam",
-     "lat": 25.92444,
-     "lon": 75.45556,
-     "category": "Monument",
-     "distanceKm": 0.33,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bisalpur_Dam",
-     "wikidata": "Q4917185",
-     "source": "Tourist attractions in Tonk district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Bisaldeo temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tonk district"
-    },
-    {
-     "title": "Bisalpur Dam",
-     "reason": "merged into Bisaldeo temple",
-     "category": "Tourist attractions in Tonk district"
-    },
-    {
-     "title": "Shri Kalyan Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Tonk district"
-    }
-   ]
-  },
-  "rajasthan:Udaipur": {
-   "state": "rajasthan",
-   "district": "Udaipur",
-   "candidates": 49,
-   "considered": 49,
+  "tamil-nadu:Tiruchirappalli": {
+   "state": "tamil-nadu",
+   "district": "Tiruchirappalli",
+   "candidates": 55,
+   "considered": 55,
    "accepted": 11,
    "picked": 6,
-   "seedTotal": 217,
+   "seedTotal": 169,
    "added": [
     {
-     "name": "Gulab Bagh and Zoo",
-     "district": "Udaipur",
-     "category": "Garden",
-     "wikidata": "Q5617187",
-     "lat": 24.57139,
-     "lon": 73.69278,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Gupteshwar Mahadev, Udaipur",
-     "district": "Udaipur",
-     "category": "Monument",
-     "wikidata": "Q38251576",
-     "lat": 24.54189,
-     "lon": 73.7395,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Lake Badi",
-     "district": "Udaipur",
-     "category": "Lake",
-     "wikidata": "Q24930650",
-     "lat": 24.61611,
-     "lon": 73.62213,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Phulwari Ki Nal Wildlife Sanctuary",
-     "district": "Udaipur",
-     "category": "Monument",
-     "wikidata": "Q30593531",
-     "lat": 24.21502,
-     "lon": 73.24535,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Pratap Park",
-     "district": "Udaipur",
-     "category": "Garden",
-     "wikidata": "Q39060608",
-     "lat": 24.57042,
-     "lon": 73.6599,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sahasra Bahu Temples",
-     "district": "Udaipur",
-     "category": "Monument",
-     "wikidata": "Q15274355",
-     "lat": 24.73611,
-     "lon": 73.72083,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "rajasthan-doodh-talai-lake",
-     "parentName": "Doodh Talai Lake",
-     "name": "Karni Mata, Udaipur",
-     "lat": 24.56586,
-     "lon": 73.6883,
+     "name": "Anbil Sathyavaheesvarar Temple",
+     "district": "Tiruchirappalli",
      "category": "Temple",
-     "distanceKm": 0.46,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Karni_Mata,_Udaipur",
-     "wikidata": "Q24948316",
-     "source": "Hindu temples in Udaipur"
-    },
-    {
-     "parent": "rajasthan-city-palace-udaipur",
-     "parentName": "City Palace, Udaipur",
-     "name": "Lake Palace",
-     "lat": 24.57507,
-     "lon": 73.68022,
-     "category": "Monument",
-     "distanceKm": 0.3,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lake_Palace",
-     "wikidata": "Q2187746",
-     "source": "Hotels in Udaipur"
-    },
-    {
-     "parent": "rajasthan-saheliyon-ki-bari",
-     "parentName": "Saheliyon ki Bari",
-     "name": "Moti Magri",
-     "lat": 24.59833,
-     "lon": 73.68306,
-     "category": "Monument",
-     "distanceKm": 0.54,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Magri",
-     "wikidata": "Q6917655",
-     "source": "Tourist attractions in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-bagore-ki-haveli",
-     "parentName": "Bagore ki Haveli",
-     "name": "Nexus Celebration Mall",
-     "lat": 24.58,
-     "lon": 73.68,
-     "category": "Monument",
-     "distanceKm": 0.04,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nexus_Celebration_Mall",
-     "wikidata": "Q60769322",
-     "source": "Buildings and structures in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-doodh-talai-lake",
-     "parentName": "Doodh Talai Lake",
-     "name": "Pala Ganesh Temple",
-     "lat": 24.57235,
-     "lon": 73.68745,
-     "category": "Temple",
-     "distanceKm": 0.51,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pala_Ganesh_Temple",
-     "wikidata": "Q26258398",
-     "source": "Hindu temples in Udaipur"
-    },
-    {
-     "parent": "rajasthan-sajjangarh-monsoon-palace",
-     "parentName": "Sajjangarh Monsoon Palace",
-     "name": "Sajjangarh Wildlife Sanctuary",
-     "lat": 24.59685,
-     "lon": 73.64042,
-     "category": "Monument",
-     "distanceKm": 0.42,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sajjangarh_Wildlife_Sanctuary",
-     "wikidata": "Q65068086",
-     "source": "Tourist attractions in Udaipur district",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-city-palace-udaipur",
-     "parentName": "City Palace, Udaipur",
-     "name": "Shiv Niwas Palace",
-     "lat": 24.57433,
-     "lon": 73.68169,
-     "category": "Monument",
-     "distanceKm": 0.23,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shiv_Niwas_Palace",
-     "wikidata": "Q7499209",
-     "source": "Hotels in Udaipur"
-    },
-    {
-     "parent": "rajasthan-saheliyon-ki-bari",
-     "parentName": "Saheliyon ki Bari",
-     "name": "Sukhadia Circle",
-     "lat": 24.60124,
-     "lon": 73.69085,
-     "category": "Monument",
-     "distanceKm": 0.59,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sukhadia_Circle",
-     "wikidata": "Q21484371",
-     "source": "Tourist attractions in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-fateh-sagar-lake",
-     "parentName": "Fateh Sagar Lake",
-     "name": "Udaipur Solar Observatory",
-     "lat": 24.60459,
-     "lon": 73.67419,
-     "category": "Monument",
-     "distanceKm": 0.66,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Udaipur_Solar_Observatory",
-     "wikidata": "Q2472987",
-     "source": "Buildings and structures in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-bagore-ki-haveli",
-     "parentName": "Bagore ki Haveli",
-     "name": "Ambamata Temple",
-     "lat": 24.58528,
-     "lon": 73.67806,
-     "category": "Temple",
-     "distanceKm": 0.66,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ambamata_Temple",
-     "wikidata": "Q24931106",
-     "source": "Hindu temples in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-bagore-ki-haveli",
-     "parentName": "Bagore ki Haveli",
-     "name": "Ambrai Ghat",
-     "lat": 24.57751,
-     "lon": 73.67788,
-     "category": "Monument",
-     "distanceKm": 0.32,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ambrai_Ghat",
-     "wikidata": "Q29467437",
-     "source": "Tourist attractions in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-bagore-ki-haveli",
-     "parentName": "Bagore ki Haveli",
-     "name": "Gangaur Ghat",
-     "lat": 24.57995,
-     "lon": 73.68174,
-     "category": "Monument",
-     "distanceKm": 0.17,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gangaur_Ghat",
-     "wikidata": "Q28154058",
-     "source": "Tourist attractions in Udaipur",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "rajasthan-bagore-ki-haveli",
-     "parentName": "Bagore ki Haveli",
-     "name": "Rang Sagar Lake",
-     "lat": 24.584,
-     "lon": 73.681,
-     "category": "Lake",
-     "distanceKm": 0.49,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Rang_Sagar_Lake",
-     "wikidata": "Q65122610",
-     "source": "Lakes of Udaipur",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 6,
-   "rejected": [
-    {
-     "title": "Ahar Cenotaphs",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Ambika Mata Temple",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Udaipur district"
-    },
-    {
-     "title": "Bagore Ki Haveli",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "City Palace, Udaipur",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Doodh Talai Lake",
-     "reason": "duplicate",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Eklingji",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Udaipur district"
-    },
-    {
-     "title": "Fateh Sagar Lake",
-     "reason": "duplicate",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Jag Mandir Palace",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Jagdish Temple, Udaipur",
-     "reason": "duplicate",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Karni Mata, Udaipur",
-     "reason": "merged into Doodh Talai Lake",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Lake Palace",
-     "reason": "merged into City Palace, Udaipur",
-     "category": "Hotels in Udaipur"
-    },
-    {
-     "title": "Lake Pichola",
-     "reason": "duplicate",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Monsoon Palace",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Moti Magri",
-     "reason": "merged into Saheliyon ki Bari",
-     "category": "Tourist attractions in Udaipur"
-    },
-    {
-     "title": "Nexus Celebration Mall",
-     "reason": "merged into Bagore ki Haveli",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Pala Ganesh Temple",
-     "reason": "merged into Doodh Talai Lake",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Saheliyon-ki-Bari",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Udaipur"
-    },
-    {
-     "title": "Sajjangarh Wildlife Sanctuary",
-     "reason": "merged into Sajjangarh Monsoon Palace",
-     "category": "Tourist attractions in Udaipur district"
-    },
-    {
-     "title": "Shiv Niwas Palace",
-     "reason": "merged into City Palace, Udaipur",
-     "category": "Hotels in Udaipur"
-    },
-    {
-     "title": "Sukhadia Circle",
-     "reason": "merged into Saheliyon ki Bari",
-     "category": "Tourist attractions in Udaipur"
-    },
-    {
-     "title": "Udaipur Solar Observatory",
-     "reason": "merged into Fateh Sagar Lake",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Ambamata Temple",
-     "reason": "merged into Bagore ki Haveli",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Ambrai Ghat",
-     "reason": "merged into Bagore ki Haveli",
-     "category": "Tourist attractions in Udaipur"
-    },
-    {
-     "title": "Bohra Ganesh Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Devigarh",
-     "reason": "no reusable photo",
-     "category": "Hotels in Udaipur"
-    },
-    {
-     "title": "Gangaur Ghat",
-     "reason": "merged into Bagore ki Haveli",
-     "category": "Tourist attractions in Udaipur"
-    },
-    {
-     "title": "Goverdhan Sagar Lake",
-     "reason": "no reusable photo",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Maharana Pratap Khel Gaon",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Udaipur"
-    },
-    {
-     "title": "Purohito Ka Talab",
-     "reason": "no reusable photo",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Rang Sagar Lake",
-     "reason": "merged into Bagore ki Haveli",
-     "category": "Lakes of Udaipur"
-    },
-    {
-     "title": "Rathasena Mata Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Udaipur"
-    },
-    {
-     "title": "Dhebar Lake",
-     "reason": "district mismatch (Salumbar)",
-     "category": "Tourist attractions in Udaipur district"
-    }
-   ]
-  },
-  "sikkim:Gangtok": {
-   "state": "sikkim",
-   "district": "Gangtok",
-   "candidates": 7,
-   "considered": 7,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 22,
-   "added": [
-    {
-     "name": "Fambong Lho Wildlife Sanctuary",
-     "district": "Gangtok",
-     "category": "Wildlife",
-     "wikidata": "Q3471769",
-     "lat": 27.3113,
-     "lon": 88.53367,
+     "wikidata": "Q4752507",
+     "lat": 10.85,
+     "lon": 78.86667,
      "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Anna Science Centre, Tiruchirappalli",
+     "district": "Tiruchirappalli",
+     "category": "Monument",
+     "wikidata": "Q4767463",
+     "lat": 10.76886,
+     "lon": 78.70314,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Azhagiya Manavala Perumal Temple",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q7585807",
+     "lat": 10.8269,
+     "lon": 78.6734,
+     "sources": [
+      "category",
       "geosearch",
       "wikipedia"
      ]
     },
     {
-     "name": "Paruhang Sapten Mangkhim",
-     "district": "Gangtok",
-     "category": "Monument",
-     "wikidata": "Q141430635",
-     "lat": 27.33417,
-     "lon": 88.58944,
+     "name": "Brahmapureeswarar Temple",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q28196534",
+     "lat": 11.0382,
+     "lon": 78.7723,
      "sources": [
       "category",
       "wikipedia"
      ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "sikkim-do-drul-chorten",
-     "parentName": "Do-drul Chorten",
-     "name": "Thakurbari Temple, Gangtok",
-     "lat": 27.3301,
-     "lon": 88.6132,
-     "category": "Temple",
-     "distanceKm": 0.51,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok",
-     "wikidata": "Q7709430",
-     "source": "Wikipedia geosearch"
     },
     {
-     "parent": "sikkim-do-drul-chorten",
-     "parentName": "Do-drul Chorten",
-     "name": "Tsuklakhang Palace",
-     "lat": 27.326,
-     "lon": 88.615,
-     "category": "Palace",
-     "distanceKm": 0.41,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tsuklakhang_Palace",
-     "wikidata": "Q7850089",
-     "source": "Wikipedia geosearch"
-    },
-    {
-     "parent": "sikkim-tashi-namgyal-academy",
-     "parentName": "Tashi Namgyal Academy",
-     "name": "Lok Bhavan, Gangtok",
-     "lat": 27.3411,
-     "lon": 88.6155,
+     "name": "Chokkanatha Nayak Palace",
+     "district": "Tiruchirappalli",
      "category": "Monument",
-     "distanceKm": 0.46,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lok_Bhavan,_Gangtok",
-     "wikidata": "Q7285275",
-     "source": "Buildings and structures in Gangtok",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Banjhakri Falls and Energy Park",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Saramsa Garden",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Thakurbari Temple, Gangtok",
-     "reason": "merged into Do-drul Chorten",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Tsuklakhang Palace",
-     "reason": "merged into Do-drul Chorten",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Lok Bhavan, Gangtok",
-     "reason": "merged into Tashi Namgyal Academy",
-     "category": "Buildings and structures in Gangtok"
-    }
-   ]
-  },
-  "sikkim:Gyalshing": {
-   "state": "sikkim",
-   "district": "Gyalshing",
-   "candidates": 2,
-   "considered": 2,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 23,
-   "added": [
-    {
-     "name": "Rangit Dam",
-     "district": "Gyalshing",
-     "category": "Lake",
-     "wikidata": "Q7292850",
-     "lat": 27.29472,
-     "lon": 88.29222,
+     "wikidata": "Q5104236",
+     "lat": 10.825,
+     "lon": 78.6959,
      "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Erumbeeswarar Temple",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q5395965",
+     "lat": 10.79278,
+     "lon": 78.7675,
+     "sources": [
+      "category",
       "geosearch",
       "wikipedia"
      ]
@@ -2153,543 +135,40 @@
    "review": 0,
    "rejected": [
     {
-     "title": "Khecheopalri Lake",
-     "reason": "duplicate",
-     "category": "Wikipedia geosearch"
+     "title": "Kallanai Dam",
+     "reason": "district mismatch (Thanjavur)",
+     "category": "Tourist attractions in Tiruchirappalli"
     }
    ]
   },
-  "sikkim:Mangan": {
-   "state": "sikkim",
-   "district": "Mangan",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 20,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "sikkim:Namchi": {
-   "state": "sikkim",
-   "district": "Namchi",
-   "candidates": 2,
-   "considered": 2,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 20,
-   "added": [],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Kitam Bird Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Singla Tea Garden",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "sikkim:Pakyong": {
-   "state": "sikkim",
-   "district": "Pakyong",
-   "candidates": 0,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 20,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "sikkim:Soreng": {
-   "state": "sikkim",
-   "district": "Soreng",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 24,
-   "added": [
-    {
-     "name": "Varsey Rhododendron Sanctuary",
-     "district": "Soreng",
-     "category": "Wildlife",
-     "wikidata": "Q16902550",
-     "lat": 27.19417,
-     "lon": 88.11833,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "tamil-nadu:Ariyalur": {
+  "tamil-nadu:Tirunelveli": {
    "state": "tamil-nadu",
-   "district": "Ariyalur",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 34,
-   "added": [
-    {
-     "name": "Brihadisvara Temple, Gangaikonda Cholapuram",
-     "district": "Ariyalur",
-     "category": "Temple",
-     "wikidata": "Q5521034",
-     "lat": 11.20623,
-     "lon": 79.44889,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ganga Jadadisvarar Temple",
-     "district": "Ariyalur",
-     "category": "Temple",
-     "wikidata": "Q5520983",
-     "lat": 11.0305,
-     "lon": 79.29773,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Karkodeswarar Temple, Kamarasavalli",
-     "district": "Ariyalur",
-     "category": "Temple",
-     "wikidata": "Q31368623",
-     "lat": 10.983,
-     "lon": 79.1973,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Thirumazhapadi Vaidyanathaswami Temple",
-     "district": "Ariyalur",
-     "category": "Temple",
-     "wikidata": "Q16938239",
-     "lat": 10.89944,
-     "lon": 79.05833,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Alanduraiyar Temple",
-     "reason": "no reusable photo",
-     "category": "Shiva temples in Ariyalur district"
-    },
-    {
-     "title": "Kaliyuga Varadaraja Perumal Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Ariyalur district"
-    }
-   ]
-  },
-  "tamil-nadu:Chengalpattu": {
-   "state": "tamil-nadu",
-   "district": "Chengalpattu",
-   "candidates": 9,
-   "considered": 9,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 40,
-   "added": [
-    {
-     "name": "Dhenupureeswarar Temple",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q16308593",
-     "lat": 12.89861,
-     "lon": 80.16,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Eri-Katha Ramar Temple",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q5385895",
-     "lat": 12.48639,
-     "lon": 79.89111,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kanthaswamy temple, Cheyyur",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q40193527",
-     "lat": 12.3525,
-     "lon": 80.03944,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Thiruneermalai",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q19807724",
-     "lat": 12.96368,
-     "lon": 80.11469,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Thiruporur Kandaswamy temple",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q24937179",
-     "lat": 12.72528,
-     "lon": 80.18889,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Tirusoolanathar Temple",
-     "district": "Chengalpattu",
-     "category": "Temple",
-     "wikidata": "Q7809427",
-     "lat": 12.9735,
-     "lon": 80.1661,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 3,
-   "rejected": [
-    {
-     "title": "Malik ibn Dinar Mosque",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Chengalpattu district"
-    },
-    {
-     "title": "Masjid-e-Anwari",
-     "reason": "no reusable photo",
-     "category": "Buildings and structures in Chengalpattu district"
-    },
-    {
-     "title": "Rudrakodisvarar Temple, Tirukalukundram",
-     "reason": "no reusable photo",
-     "category": "Shiva temples in Chengalpattu district"
-    }
-   ]
-  },
-  "tamil-nadu:Chennai": {
-   "state": "tamil-nadu",
-   "district": "Chennai",
-   "candidates": 280,
-   "considered": 80,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 46,
-   "added": [
-    {
-     "name": "Accord Metropolitan Hotel, Chennai",
-     "district": "Chennai",
-     "category": "Monument",
-     "wikidata": "Q4672714",
-     "lat": 13.04607,
-     "lon": 80.24258,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Adikesava Perumal temple, Mylapore",
-     "district": "Chennai",
-     "category": "Temple",
-     "wikidata": "Q24928068",
-     "lat": 13.03056,
-     "lon": 80.27056,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Amir Mahal",
-     "district": "Chennai",
-     "category": "Monument",
-     "wikidata": "Q4746591",
-     "lat": 13.05655,
-     "lon": 80.26853,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Anderson Church, Chennai",
-     "district": "Chennai",
-     "category": "Monument",
-     "wikidata": "Q24939057",
-     "lat": 13.08861,
-     "lon": 80.28833,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Anjaneya Temple, Nanganallur",
-     "district": "Chennai",
-     "category": "Temple",
-     "wikidata": "Q4765773",
-     "lat": 12.98628,
-     "lon": 80.19431,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Anna Centenary Library",
-     "district": "Chennai",
-     "category": "Monument",
-     "wikidata": "Q4766909",
-     "lat": 13.0175,
-     "lon": 80.2391,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ambattur Lake",
-     "reason": "district mismatch (Tiruvallur)",
-     "category": "Lakes of Chennai"
-    }
-   ]
-  },
-  "tamil-nadu:Coimbatore": {
-   "state": "tamil-nadu",
-   "district": "Coimbatore",
-   "candidates": 36,
-   "considered": 36,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 52,
-   "added": [
-    {
-     "name": "Adiyogi Shiva bust",
-     "district": "Coimbatore",
-     "category": "Monument",
-     "wikidata": "Q29026064",
-     "lat": 10.97242,
-     "lon": 76.7406,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Arulmigu Koniamman Temple",
-     "district": "Coimbatore",
-     "category": "Temple",
-     "wikidata": "Q19806101",
-     "lat": 10.99021,
-     "lon": 76.96287,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Arulmigu Munthi Vinayagar Temple",
-     "district": "Coimbatore",
-     "category": "Temple",
-     "wikidata": "Q107862480",
-     "lat": 11.00422,
-     "lon": 76.993,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Athar Jamad Mosque",
-     "district": "Coimbatore",
-     "category": "Monument",
-     "wikidata": "Q15075590",
-     "lat": 10.99369,
-     "lon": 76.96033,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Eachanari Vinayagar Temple",
-     "district": "Coimbatore",
-     "category": "Temple",
-     "wikidata": "Q19891391",
-     "lat": 10.91667,
-     "lon": 76.98333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Gass Forest Museum",
-     "district": "Coimbatore",
-     "category": "Museum",
-     "wikidata": "Q5526641",
-     "lat": 11.01361,
-     "lon": 76.94583,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "tamil-nadu-loga-nayaga-shaniswara-temple",
-     "parentName": "Loga Nayaga Shaniswara Temple",
-     "name": "Ashtamsa Varadha Anjaneyar Temple",
-     "lat": 11.02111,
-     "lon": 76.99694,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ashtamsa_Varadha_Anjaneyar_Temple",
-     "wikidata": "Q19882128",
-     "source": "Hindu temples in Coimbatore district",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "tamil-nadu-perur-pateeswarar-temple",
-     "parentName": "Perur Pateeswarar Temple",
-     "name": "Theneeswarar Temple",
-     "lat": 10.97583,
-     "lon": 76.91472,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Theneeswarar_Temple",
-     "wikidata": "Q7781361",
-     "source": "Hindu temples in Coimbatore district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ashtamsa Varadha Anjaneyar Temple",
-     "reason": "merged into Loga Nayaga Shaniswara Temple",
-     "category": "Hindu temples in Coimbatore district"
-    },
-    {
-     "title": "Ayyappan Temple, Coimbatore",
-     "reason": "duplicate",
-     "category": "Hindu temples in Coimbatore district"
-    },
-    {
-     "title": "Loga Nayaga Shaniswara Temple",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Coimbatore"
-    },
-    {
-     "title": "Maruthamalai Marudhachalamurthy Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Coimbatore district"
-    },
-    {
-     "title": "Perur Pateeswarar Temple, Coimbatore",
-     "reason": "duplicate",
-     "category": "Hindu temples in Coimbatore district"
-    },
-    {
-     "title": "Solaiyar Dam",
-     "reason": "outside state (Kerala)",
-     "category": "Buildings and structures in Coimbatore district"
-    },
-    {
-     "title": "Theneeswarar Temple",
-     "reason": "merged into Perur Pateeswarar Temple",
-     "category": "Hindu temples in Coimbatore district"
-    },
-    {
-     "title": "Amaravathi Dam",
-     "reason": "district mismatch (Tiruppur)",
-     "category": "Buildings and structures in Coimbatore district"
-    }
-   ]
-  },
-  "tamil-nadu:Cuddalore": {
-   "state": "tamil-nadu",
-   "district": "Cuddalore",
-   "candidates": 30,
-   "considered": 30,
+   "district": "Tirunelveli",
+   "candidates": 20,
+   "considered": 20,
    "accepted": 12,
    "picked": 6,
-   "seedTotal": 58,
+   "seedTotal": 175,
    "added": [
     {
-     "name": "Bhu Varaha Swamy temple",
-     "district": "Cuddalore",
+     "name": "Krishnapuram Venkatachalapathy temple",
+     "district": "Tirunelveli",
      "category": "Temple",
-     "wikidata": "Q18357903",
-     "lat": 11.40194,
-     "lon": 79.40528,
+     "wikidata": "Q24936668",
+     "lat": 8.689,
+     "lon": 77.804,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Devanathaswamy temple, Thiruvanthipuram",
-     "district": "Cuddalore",
+     "name": "Papanasanathar Temple",
+     "district": "Tirunelveli",
      "category": "Temple",
-     "wikidata": "Q7785520",
-     "lat": 11.74481,
-     "lon": 79.70899,
+     "wikidata": "Q24938228",
+     "lat": 8.71333,
+     "lon": 77.40583,
      "sources": [
       "category",
       "geosearch",
@@ -2697,1730 +176,11 @@
      ]
     },
     {
-     "name": "Govindaraja Perumal Temple",
-     "district": "Cuddalore",
-     "category": "Temple",
-     "wikidata": "Q15221964",
-     "lat": 11.39944,
-     "lon": 79.69333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kolanjiappar temple",
-     "district": "Cuddalore",
-     "category": "Temple",
-     "wikidata": "Q16314595",
-     "lat": 11.52194,
-     "lon": 79.29972,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mela Kadambur Amirthakadeswarar Temple",
-     "district": "Cuddalore",
-     "category": "Temple",
-     "wikidata": "Q12988157",
-     "lat": 11.23674,
-     "lon": 79.52706,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Narthana Vallabeswarar temple",
-     "district": "Cuddalore",
-     "category": "Temple",
-     "wikidata": "Q48727233",
-     "lat": 11.41583,
-     "lon": 79.47722,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "tamil-nadu:Dharmapuri": {
-   "state": "tamil-nadu",
-   "district": "Dharmapuri",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 59,
-   "added": [
-    {
-     "name": "Chenraya Perumal Temple",
-     "district": "Dharmapuri",
-     "category": "Temple",
-     "wikidata": "Q5091549",
-     "lat": 12.07477,
-     "lon": 78.11929,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Adi Srinivasa Perumal Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Dharmapuri district"
-    },
-    {
-     "title": "Mallikarjunar Temple, Dharmapuri",
-     "reason": "no reusable photo",
-     "category": "Shiva temples in Dharmapuri district"
-    },
-    {
-     "title": "Ramakkal Lake",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "tamil-nadu:Dindigul": {
-   "state": "tamil-nadu",
-   "district": "Dindigul",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 63,
-   "added": [
-    {
-     "name": "Dhandayuthapani Swamy Temple",
-     "district": "Dindigul",
-     "category": "Temple",
-     "wikidata": "Q3533841",
-     "lat": 10.43881,
-     "lon": 77.52026,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kottai Mariamman Temple, Dindigul",
-     "district": "Dindigul",
-     "category": "Temple",
-     "wikidata": "Q134061961",
-     "lat": 10.3605,
-     "lon": 77.9676,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Soundararajaperumal temple, Thadikombu",
-     "district": "Dindigul",
-     "category": "Temple",
-     "wikidata": "Q24934468",
-     "lat": 10.43972,
-     "lon": 77.95389,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Begumpur Mosque, Dindigul",
-     "district": "Dindigul",
-     "category": "Monument",
-     "wikidata": "Q23128230",
-     "lat": 10.35671,
-     "lon": 77.96546,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Kunnuvarankottai Kasi Visalakshi-Viswanathar Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Dindigul district"
-    },
-    {
-     "title": "Kuzhanthai Velappar temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Dindigul district"
-    }
-   ]
-  },
-  "tamil-nadu:Erode": {
-   "state": "tamil-nadu",
-   "district": "Erode",
-   "candidates": 24,
-   "considered": 24,
-   "accepted": 10,
-   "picked": 6,
-   "seedTotal": 69,
-   "added": [
-    {
-     "name": "Bhavani Sangameswarar Temple",
-     "district": "Erode",
-     "category": "Temple",
-     "wikidata": "Q7417808",
-     "lat": 11.43489,
-     "lon": 77.68281,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Bhavanisagar Dam",
-     "district": "Erode",
-     "category": "Monument",
-     "wikidata": "Q4901532",
-     "lat": 11.47083,
-     "lon": 77.11389,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Brough Memorial Church",
-     "district": "Erode",
-     "category": "Monument",
-     "wikidata": "Q123817661",
-     "lat": 11.3387,
-     "lon": 77.72612,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kodiveri Dam",
-     "district": "Erode",
-     "category": "Monument",
-     "wikidata": "Q6425352",
-     "lat": 11.47306,
-     "lon": 77.29639,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kodumudi Magudeswarar Temple",
-     "district": "Erode",
-     "category": "Temple",
-     "wikidata": "Q12977517",
-     "lat": 11.0762,
-     "lon": 77.8889,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Pachaimalai Subramanya Swamy Temple",
-     "district": "Erode",
-     "category": "Temple",
-     "wikidata": "Q16896333",
-     "lat": 11.44889,
-     "lon": 77.44556,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Bannari Mariamman Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Erode district"
-    },
-    {
-     "title": "Sri Gurunatha Swamy temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Erode district"
-    },
-    {
-     "title": "Kooduthurai",
-     "reason": "district mismatch (Namakkal)",
-     "category": "Tourist attractions around Erode"
-    },
-    {
-     "title": "Sangagiri Fort",
-     "reason": "district mismatch (Salem)",
-     "category": "Tourist attractions around Erode"
-    }
-   ]
-  },
-  "tamil-nadu:Kallakurichi": {
-   "state": "tamil-nadu",
-   "district": "Kallakurichi",
-   "candidates": 2,
-   "considered": 2,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 71,
-   "added": [
-    {
-     "name": "Ulagalantha Perumal Temple, Tirukoyilur",
-     "district": "Kallakurichi",
-     "category": "Temple",
-     "wikidata": "Q7878689",
-     "lat": 11.96694,
-     "lon": 79.20194,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Veerateeswarar Temple, Thirukovilur",
-     "district": "Kallakurichi",
-     "category": "Temple",
-     "wikidata": "Q16313523",
-     "lat": 11.97139,
-     "lon": 79.21056,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "tamil-nadu:Kanchipuram": {
-   "state": "tamil-nadu",
-   "district": "Kanchipuram",
-   "candidates": 61,
-   "considered": 61,
-   "accepted": 9,
-   "picked": 6,
-   "seedTotal": 77,
-   "added": [
-    {
-     "name": "Adikesava Perumal temple, Sriperumpudur",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q24937414",
-     "lat": 12.96833,
-     "lon": 79.94861,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Anekadhangavadeswarar temple",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q24938246",
-     "lat": 12.84194,
-     "lon": 79.69111,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ashtabujakaram",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q4805926",
-     "lat": 12.8225,
-     "lon": 79.71083,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chitragupta temple, Kanchipuram",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q12426498",
-     "lat": 12.83667,
-     "lon": 79.70472,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Ekambareswarar Temple",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q3522369",
-     "lat": 12.8475,
-     "lon": 79.7,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Jurahareswarar temple, Kanchipuram",
-     "district": "Kanchipuram",
-     "category": "Temple",
-     "wikidata": "Q97479642",
-     "lat": 12.84222,
-     "lon": 79.69861,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Alamparai Fort",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Kanchipuram district"
-    },
-    {
-     "title": "Adhiparasakthi Siddhar Peetam",
-     "reason": "district mismatch (Chengalpattu)",
-     "category": "Hindu temples in Kanchipuram district"
-    },
-    {
-     "title": "Aksheeswaraswamy Temple, Acharapakkam",
-     "reason": "district mismatch (Chengalpattu)",
-     "category": "Hindu temples in Kanchipuram district"
-    },
-    {
-     "title": "Kamakshi Amman Temple, Mangadu",
-     "reason": "district mismatch (Tiruvallur)",
-     "category": "Hindu temples in Kanchipuram district"
-    }
-   ]
-  },
-  "tamil-nadu:Kanyakumari": {
-   "state": "tamil-nadu",
-   "district": "Kanyakumari",
-   "candidates": 40,
-   "considered": 40,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 83,
-   "added": [
-    {
-     "name": "Bhoothalingaswamy Temple",
-     "district": "Kanyakumari",
-     "category": "Temple",
-     "wikidata": "Q4901986",
-     "lat": 8.2631,
-     "lon": 77.44902,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "CSI Home Church, Nagercoil",
-     "district": "Kanyakumari",
-     "category": "Monument",
-     "wikidata": "Q15206615",
-     "lat": 8.17,
-     "lon": 77.43,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Chitharal Jain Monuments and Bhagavati Temple",
-     "district": "Kanyakumari",
-     "category": "Temple",
-     "wikidata": "Q12681046",
-     "lat": 8.33253,
-     "lon": 77.23839,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Eraniel Palace",
-     "district": "Kanyakumari",
-     "category": "Monument",
-     "wikidata": "Q31379660",
-     "lat": 8.20785,
-     "lon": 77.3178,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mondaicaud Amman Temple",
-     "district": "Kanyakumari",
-     "category": "Temple",
-     "wikidata": "Q6898595",
-     "lat": 8.1633,
-     "lon": 77.2799,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mukkadal Dam",
-     "district": "Kanyakumari",
-     "category": "Monument",
-     "wikidata": "Q12987839",
-     "lat": 8.28055,
-     "lon": 77.41363,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "tamil-nadu-ithiyapuram-kaavu",
-     "parentName": "Ithiyapuram kaavu",
-     "name": "Marthandam CSI Church",
-     "lat": 8.30717,
-     "lon": 77.22301,
-     "category": "Monument",
-     "distanceKm": 0.14,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Marthandam_CSI_Church",
-     "wikidata": "Q6774642",
-     "source": "Churches in Kanyakumari district",
-     "addedAt": "2026-12-04"
-    },
-    {
-     "parent": "tamil-nadu-adikesava-perumal-temple",
-     "parentName": "Adikesava Perumal Temple",
-     "name": "Nizhal Thangal, Attoor",
-     "lat": 8.32778,
-     "lon": 77.26101,
-     "category": "Temple",
-     "distanceKm": 0.57,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nizhal_Thangal,_Attoor",
-     "wikidata": "Q12064191",
-     "source": "Hindu temples in Kanyakumari district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Adikesava Perumal Temple, Thiruvattar",
-     "reason": "duplicate",
-     "category": "Hindu temples in Kanyakumari district"
-    },
-    {
-     "title": "Alappancode Easwara Kala Bhoothathan Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Kanyakumari district"
-    },
-    {
-     "title": "Ithiyapuram Kaavu",
-     "reason": "duplicate",
-     "category": "Hindu temples in Kanyakumari district"
-    },
-    {
-     "title": "Marthandam CSI Church",
-     "reason": "merged into Ithiyapuram kaavu",
-     "category": "Churches in Kanyakumari district"
-    },
-    {
-     "title": "Nizhal Thangal, Attoor",
-     "reason": "merged into Adikesava Perumal Temple",
-     "category": "Hindu temples in Kanyakumari district"
-    }
-   ]
-  },
-  "tamil-nadu:Karur": {
-   "state": "tamil-nadu",
-   "district": "Karur",
-   "candidates": 9,
-   "considered": 9,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 89,
-   "added": [
-    {
-     "name": "Agatheeswarar Temple, Karur",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q107418148",
-     "lat": 10.96281,
-     "lon": 78.17864,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Balasubramaniyaswamy Temple",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q31380138",
-     "lat": 10.99167,
-     "lon": 78.07333,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kulittalai Kadambavaneswarar Temple",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q12980389",
-     "lat": 10.94306,
-     "lon": 78.41778,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Pasupateeswarar Temple, Karur",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q12976494",
-     "lat": 10.9606,
-     "lon": 78.0785,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Vaatpokki Ratnagirswarar Temple",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q20065379",
-     "lat": 10.87829,
-     "lon": 78.38239,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Venjamakoodal",
-     "district": "Karur",
-     "category": "Temple",
-     "wikidata": "Q16312932",
-     "lat": 10.81528,
-     "lon": 77.99556,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Govindhampalayam",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Avinasilingeshwarar Temple",
-     "reason": "district mismatch (Tiruppur)",
-     "category": "Hindu temples in Karur district"
-    },
-    {
-     "title": "Paraithurainathar temple",
-     "reason": "district mismatch (Tiruchirappalli)",
-     "category": "Shiva temples in Karur district"
-    }
-   ]
-  },
-  "tamil-nadu:Krishnagiri": {
-   "state": "tamil-nadu",
-   "district": "Krishnagiri",
-   "candidates": 7,
-   "considered": 7,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 93,
-   "added": [
-    {
-     "name": "Chandra Choodeswarar Temple",
-     "district": "Krishnagiri",
-     "category": "Temple",
-     "wikidata": "Q28402744",
-     "lat": 12.72579,
-     "lon": 77.83638,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Maa Pratyangira Kalika Alayam",
-     "district": "Krishnagiri",
-     "category": "Temple",
-     "wikidata": "Q19895411",
-     "lat": 12.727,
-     "lon": 77.8699,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Krishnagiri Dam",
-     "district": "Krishnagiri",
-     "category": "Lake",
-     "wikidata": "Q6437518",
-     "lat": 12.49373,
-     "lon": 78.1782,
-     "sources": [
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Penneswaraar Temple",
-     "district": "Krishnagiri",
-     "category": "Temple",
-     "wikidata": "Q31368972",
-     "lat": 12.39344,
-     "lon": 78.2457,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 3,
-   "rejected": [
-    {
-     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Krishnagiri district"
-    },
-    {
-     "title": "Betrayaswamy temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Krishnagiri district"
-    },
-    {
-     "title": "Varadaraja Perumal Temple, Shoolagiri",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Krishnagiri district"
-    }
-   ]
-  },
-  "tamil-nadu:Madurai": {
-   "state": "tamil-nadu",
-   "district": "Madurai",
-   "candidates": 37,
-   "considered": 37,
-   "accepted": 10,
-   "picked": 6,
-   "seedTotal": 99,
-   "added": [
-    {
-     "name": "Athisayam",
-     "district": "Madurai",
-     "category": "Monument",
-     "wikidata": "Q4813688",
-     "lat": 9.96936,
-     "lon": 78.04054,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Badri Narayanan temple",
-     "district": "Madurai",
-     "category": "Temple",
-     "wikidata": "Q4840895",
-     "lat": 10.06196,
-     "lon": 78.21191,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Gandhi Memorial Museum, Madurai",
-     "district": "Madurai",
-     "category": "Monument",
-     "wikidata": "Q5520712",
-     "lat": 9.92992,
-     "lon": 78.13859,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Goripalayam Mosque",
-     "district": "Madurai",
-     "category": "Monument",
-     "wikidata": "Q5586525",
-     "lat": 9.92976,
-     "lon": 78.12913,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kallalagar Temple",
-     "district": "Madurai",
-     "category": "Temple",
-     "wikidata": "Q28154197",
-     "lat": 10.07414,
-     "lon": 78.21436,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Karseri",
-     "district": "Madurai",
-     "category": "Monument",
-     "wikidata": "Q6373404",
-     "lat": 9.8735,
-     "lon": 78.21667,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Edaganathar temple",
-     "reason": "district mismatch (Virudhunagar)",
-     "category": "Hindu temples in Madurai"
-    },
-    {
-     "title": "Kalaiyar Kovil",
-     "reason": "district mismatch (Sivaganga)",
-     "category": "Tourist attractions in Madurai"
-    }
-   ]
-  },
-  "tamil-nadu:Mayiladuthurai": {
-   "state": "tamil-nadu",
-   "district": "Mayiladuthurai",
-   "candidates": 76,
-   "considered": 76,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 105,
-   "added": [
-    {
-     "name": "Amritaghateswarar-Abirami Temple",
-     "district": "Mayiladuthurai",
-     "category": "Temple",
-     "wikidata": "Q4748687",
-     "lat": 11.0775,
-     "lon": 79.81833,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Anniyur Abathsahayeswarar Temple",
-     "district": "Mayiladuthurai",
-     "category": "Temple",
-     "wikidata": "Q12984016",
-     "lat": 11.1225,
-     "lon": 79.6064,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Azhagiyasingar Temple, Thiruvali",
-     "district": "Mayiladuthurai",
-     "category": "Temple",
-     "wikidata": "Q24937916",
-     "lat": 11.20361,
-     "lon": 79.77444,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Danish Governor Bungalow",
-     "district": "Mayiladuthurai",
-     "category": "Monument",
-     "wikidata": "Q4997613",
-     "lat": 11.02587,
-     "lon": 79.85533,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Devaadi Raja Perumal temple",
-     "district": "Mayiladuthurai",
-     "category": "Temple",
-     "wikidata": "Q7585814",
-     "lat": 11.04639,
-     "lon": 79.57944,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Fort Dansborg",
-     "district": "Mayiladuthurai",
-     "category": "Museum",
-     "wikidata": "Q11964733",
-     "lat": 11.0246,
-     "lon": 79.8558,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "tamil-nadu:Nagapattinam": {
-   "state": "tamil-nadu",
-   "district": "Nagapattinam",
-   "candidates": 25,
-   "considered": 25,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 111,
-   "added": [
-    {
-     "name": "Agastheeswarar Temple",
-     "district": "Nagapattinam",
-     "category": "Temple",
-     "wikidata": "Q12973265",
-     "lat": 10.35778,
-     "lon": 79.84667,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Agnipureeswarar Temple, Thirupugalur",
-     "district": "Nagapattinam",
-     "category": "Temple",
-     "wikidata": "Q24518074",
-     "lat": 10.88472,
-     "lon": 79.70306,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Basilica of Our Lady of Good Health, Velankanni",
-     "district": "Nagapattinam",
-     "category": "Monument",
-     "wikidata": "Q3038877",
-     "lat": 10.68,
-     "lon": 79.84972,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Fort Vijf Sinnen",
-     "district": "Nagapattinam",
-     "category": "Monument",
-     "wikidata": "Q22090708",
-     "lat": 10.75,
-     "lon": 79.8333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kayarohanaswami Temple, Nagapattinam",
-     "district": "Nagapattinam",
-     "category": "Temple",
-     "wikidata": "Q6380474",
-     "lat": 10.77028,
-     "lon": 79.84056,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kodi Kuzhagar Temple",
-     "district": "Nagapattinam",
-     "category": "Temple",
-     "wikidata": "Q12980506",
-     "lat": 10.30361,
-     "lon": 79.82861,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Kannayariamudayar Temple, Thirukkarayil",
-     "reason": "district mismatch (Tiruvarur)",
-     "category": "Shiva temples in Nagapattinam district"
-    }
-   ]
-  },
-  "tamil-nadu:Namakkal": {
-   "state": "tamil-nadu",
-   "district": "Namakkal",
-   "candidates": 7,
-   "considered": 7,
-   "accepted": 5,
-   "picked": 5,
-   "seedTotal": 116,
-   "added": [
-    {
-     "name": "Ardhanareeswarar Temple",
-     "district": "Namakkal",
-     "category": "Temple",
-     "wikidata": "Q12980473",
-     "lat": 11.25,
-     "lon": 77.93333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Namakkal Anjaneyar Temple",
-     "district": "Namakkal",
-     "category": "Temple",
-     "wikidata": "Q24939672",
-     "lat": 11.22222,
-     "lon": 78.1625,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Narasimhaswamy Temple, Namakkal",
-     "district": "Namakkal",
-     "category": "Temple",
-     "wikidata": "Q12985081",
-     "lat": 11.22222,
-     "lon": 78.16417,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Navaladi Karuppuswami Temple",
-     "district": "Namakkal",
-     "category": "Temple",
-     "wikidata": "Q7586171",
-     "lat": 11.05311,
-     "lon": 78.14542,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sri Ranganatha Perumal Temple, Namakkal",
-     "district": "Namakkal",
-     "category": "Temple",
-     "wikidata": "Q124785470",
-     "lat": 11.22222,
-     "lon": 78.16417,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "tamil-nadu-agaya-gangai",
-     "parentName": "Agaya Gangai",
-     "name": "Arapaleeswarar Temple, Kolli Hills",
-     "lat": 11.2647,
-     "lon": 78.3897,
-     "category": "Temple",
-     "distanceKm": 0.52,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Arapaleeswarar_Temple,_Kolli_Hills",
-     "wikidata": "Q19806070",
-     "source": "Hindu temples in Namakkal district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Arapaleeswarar Temple, Kolli Hills",
-     "reason": "merged into Agaya Gangai",
-     "category": "Hindu temples in Namakkal district"
-    },
-    {
-     "title": "Asaladeebesvarar Temple, Mohanur",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Namakkal district"
-    }
-   ]
-  },
-  "tamil-nadu:Nilgiris": {
-   "state": "tamil-nadu",
-   "district": "Nilgiris",
-   "candidates": 32,
-   "considered": 32,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 122,
-   "added": [
-    {
-     "name": "Catherine Falls",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q5052661",
-     "lat": 11.384,
-     "lon": 76.855,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Coonoor",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q278964",
-     "lat": 11.345,
-     "lon": 76.795,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Doddabetta",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q336749",
-     "lat": 11.40242,
-     "lon": 76.73672,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Dolphin's Nose, Coonoor",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q17051964",
-     "lat": 11.369,
-     "lon": 76.859,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Emerald Lake",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q5370458",
-     "lat": 11.328,
-     "lon": 76.619,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Frog Hill View Point",
-     "district": "Nilgiris",
-     "category": "Monument",
-     "wikidata": "Q5505185",
-     "lat": 11.49917,
-     "lon": 76.51877,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "tamil-nadu-ooty",
-     "parentName": "Ooty",
-     "name": "Holy Trinity Church, Ooty",
-     "lat": 11.41344,
-     "lon": 76.70206,
-     "category": "Monument",
-     "distanceKm": 0.44,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
-     "wikidata": "Q5886565",
-     "source": "Churches in Nilgiris district",
-     "addedAt": "2026-12-04"
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Holy Trinity Church, Ooty",
-     "reason": "merged into Ooty",
-     "category": "Churches in Nilgiris district"
-    }
-   ]
-  },
-  "tamil-nadu:Perambalur": {
-   "state": "tamil-nadu",
-   "district": "Perambalur",
-   "candidates": 3,
-   "considered": 3,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 124,
-   "added": [
-    {
-     "name": "Ekambareswarar Temple, Chettikulam",
-     "district": "Perambalur",
-     "category": "Temple",
-     "wikidata": "Q5350289",
-     "lat": 11.13486,
-     "lon": 78.77182,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Esanai",
-     "district": "Perambalur",
-     "category": "Temple",
-     "wikidata": "Q5396724",
-     "lat": 11.31667,
-     "lon": 78.83306,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Thandayuthapani Temples, Chettikulam",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Perambalur district"
-    }
-   ]
-  },
-  "tamil-nadu:Pudukkottai": {
-   "state": "tamil-nadu",
-   "district": "Pudukkottai",
-   "candidates": 29,
-   "considered": 29,
-   "accepted": 12,
-   "picked": 6,
-   "seedTotal": 130,
-   "added": [
-    {
-     "name": "Adikesava Perumal Temple, Paramandur",
-     "district": "Pudukkottai",
-     "category": "Temple",
-     "wikidata": "Q112153679",
-     "lat": 10.10412,
-     "lon": 79.01826,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Arangulanathar Temple",
-     "district": "Pudukkottai",
-     "category": "Temple",
-     "wikidata": "Q31368547",
-     "lat": 10.3562,
-     "lon": 78.8737,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Government Museum, Pudukkottai",
-     "district": "Pudukkottai",
-     "category": "Monument",
-     "wikidata": "Q16939127",
-     "lat": 10.38901,
-     "lon": 78.79967,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kokarneswarar Temple, Thirukokarnam",
-     "district": "Pudukkottai",
-     "category": "Temple",
-     "wikidata": "Q16308574",
-     "lat": 10.39151,
-     "lon": 78.80063,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kunnandarkoil Cave Temple",
-     "district": "Pudukkottai",
-     "category": "Temple",
-     "wikidata": "Q24939725",
-     "lat": 10.58222,
-     "lon": 78.89722,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Moovar Koil",
-     "district": "Pudukkottai",
-     "category": "Temple",
-     "wikidata": "Q12062031",
-     "lat": 10.54167,
-     "lon": 78.51917,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 0,
-   "rejected": []
-  },
-  "tamil-nadu:Ramanathapuram": {
-   "state": "tamil-nadu",
-   "district": "Ramanathapuram",
-   "candidates": 9,
-   "considered": 9,
-   "accepted": 5,
-   "picked": 5,
-   "seedTotal": 135,
-   "added": [
-    {
-     "name": "Adhi Ratneswarar Temple",
-     "district": "Ramanathapuram",
-     "category": "Temple",
-     "wikidata": "Q16308346",
-     "lat": 9.78333,
-     "lon": 78.91944,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Adi Jagannatha Perumal Temple",
-     "district": "Ramanathapuram",
-     "category": "Temple",
-     "wikidata": "Q7785436",
-     "lat": 9.28275,
-     "lon": 78.82444,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kothandaramaswamy Temple",
-     "district": "Ramanathapuram",
-     "category": "Temple",
-     "wikidata": "Q15239986",
-     "lat": 9.2333,
-     "lon": 79.348,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Navapashanam temple",
-     "district": "Ramanathapuram",
-     "category": "Temple",
-     "wikidata": "Q24937518",
-     "lat": 9.48139,
-     "lon": 78.89861,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Uthirakosamangai",
-     "district": "Ramanathapuram",
-     "category": "Temple",
-     "wikidata": "Q7902714",
-     "lat": 9.31667,
-     "lon": 78.73333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 3,
-   "rejected": [
-    {
-     "title": "Ramanathaswamy Temple",
-     "reason": "duplicate",
-     "category": "Hindu temples in Ramanathapuram district"
-    },
-    {
-     "title": "Ekambaranathar Temple, Tiruvekambathur",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Ramanathapuram district"
-    },
-    {
-     "title": "Rajendracholiswarar Temple, Ilaiyankudi",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Ramanathapuram district"
-    },
-    {
-     "title": "Therthangal Bird Sanctuary",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "tamil-nadu:Ranipet": {
-   "state": "tamil-nadu",
-   "district": "Ranipet",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 137,
-   "added": [
-    {
-     "name": "Arulmigu Prasanna Venkatesa Perumal Temple",
-     "district": "Ranipet",
-     "category": "Temple",
-     "wikidata": "Q31374542",
-     "lat": 12.90028,
-     "lon": 79.45139,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Delhi Gate, Arcot",
-     "district": "Ranipet",
-     "category": "Monument",
-     "wikidata": "Q97481253",
-     "lat": 12.9075,
-     "lon": 79.3378,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Walajapet Kasiviswanathar Temple",
-     "reason": "no reusable photo",
-     "category": "Shiva temples in Ranipet district"
-    },
-    {
-     "title": "Vilwanatheswarar temple",
-     "reason": "district mismatch (Vellore)",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "tamil-nadu:Salem": {
-   "state": "tamil-nadu",
-   "district": "Salem",
-   "candidates": 14,
-   "considered": 14,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 143,
-   "added": [
-    {
-     "name": "Government Museum, Salem",
-     "district": "Salem",
-     "category": "Museum",
-     "wikidata": "Q130395289",
-     "lat": 11.67647,
-     "lon": 78.16228,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kiliyur Falls",
-     "district": "Salem",
-     "category": "Monument",
-     "wikidata": "Q37301",
-     "lat": 11.76667,
-     "lon": 78.23333,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kurumbapatti Zoological Park",
-     "district": "Salem",
-     "category": "Monument",
-     "wikidata": "Q48724223",
-     "lat": 11.74415,
-     "lon": 78.17094,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mettur Dam",
-     "district": "Salem",
-     "category": "Monument",
-     "wikidata": "Q14772349",
-     "lat": 11.8,
-     "lon": 77.8,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mookaneri Lake",
-     "district": "Salem",
-     "category": "Monument",
-     "wikidata": "Q48734522",
-     "lat": 11.68639,
-     "lon": 78.17917,
-     "sources": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Sangagiri Fort",
-     "district": "Salem",
-     "category": "Monument",
-     "wikidata": "Q471838",
-     "lat": 11.77,
-     "lon": 78.203,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Attur Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Salem district"
-    },
-    {
-     "title": "Karapuranathar Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Salem district"
-    },
-    {
-     "title": "Kodandaramaswamy Temple, Ayodhyapatinam",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Salem district"
-    }
-   ]
-  },
-  "tamil-nadu:Sivaganga": {
-   "state": "tamil-nadu",
-   "district": "Sivaganga",
-   "candidates": 12,
-   "considered": 12,
-   "accepted": 10,
-   "picked": 6,
-   "seedTotal": 149,
-   "added": [
-    {
-     "name": "Eriyur",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q5389622",
-     "lat": 10.03896,
-     "lon": 78.51255,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Karpaka Vinayakar Temple",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q12986255",
-     "lat": 10.1193,
-     "lon": 78.6678,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Mampatti",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q19893618",
-     "lat": 10.05341,
-     "lon": 78.49341,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Piranmalai Kodunkundreeswar Temple",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q7197753",
-     "lat": 10.23861,
-     "lon": 78.43694,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Pushpavaneswarar temple",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q60617894",
-     "lat": 9.82694,
-     "lon": 78.25667,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Shanmughanathar Temple, Kunnakudi",
-     "district": "Sivaganga",
-     "category": "Temple",
-     "wikidata": "Q24698202",
-     "lat": 10.115,
-     "lon": 78.69917,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 2,
-   "rejected": [
-    {
-     "title": "Shree Kailasha Nathar Temple",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Sivaganga district"
-    },
-    {
-     "title": "Vanmeekanathar Temple, Tiruvetriyur",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Sivaganga district"
-    }
-   ]
-  },
-  "tamil-nadu:Tenkasi": {
-   "state": "tamil-nadu",
-   "district": "Tenkasi",
-   "candidates": 6,
-   "considered": 6,
-   "accepted": 2,
-   "picked": 2,
-   "seedTotal": 151,
-   "added": [
-    {
-     "name": "Sankara Narayanasamy Temple",
-     "district": "Tenkasi",
-     "category": "Temple",
-     "wikidata": "Q111943950",
-     "lat": 9.16,
+     "name": "Sathya Vageeswarar Temple, Kalakkad",
+     "district": "Tirunelveli",
+     "category": "Temple",
+     "wikidata": "Q24937642",
+     "lat": 8.51639,
      "lon": 77.55,
      "sources": [
       "category",
@@ -4428,12 +188,80 @@
      ]
     },
     {
-     "name": "Thirukutralam",
-     "district": "Tenkasi",
+     "name": "Suyambulingaswamy Temple, Uvari",
+     "district": "Tirunelveli",
      "category": "Temple",
-     "wikidata": "Q7785305",
-     "lat": 8.92917,
-     "lon": 77.26917,
+     "wikidata": "Q12975347",
+     "lat": 8.2863,
+     "lon": 77.8994,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Uchchhishta Ganapathy Temple",
+     "district": "Tirunelveli",
+     "category": "Temple",
+     "wikidata": "Q113946170",
+     "lat": 8.7431,
+     "lon": 77.7193,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Vaishnava Nambi and Thirukurungudivalli Nachiar temple",
+     "district": "Tirunelveli",
+     "category": "Temple",
+     "wikidata": "Q16056580",
+     "lat": 8.43583,
+     "lon": 77.56611,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nellaiappar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tirunelveli district"
+    }
+   ]
+  },
+  "tamil-nadu:Tirupathur": {
+   "state": "tamil-nadu",
+   "district": "Tirupathur",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 177,
+   "added": [
+    {
+     "name": "Vainu Bappu Observatory",
+     "district": "Tirupathur",
+     "category": "Monument",
+     "wikidata": "Q252274",
+     "lat": 12.5748,
+     "lon": 78.82049,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Yelagiri",
+     "district": "Tirupathur",
+     "category": "Monument",
+     "wikidata": "Q1098939",
+     "lat": 12.5781,
+     "lon": 78.6407,
      "sources": [
       "category",
       "wikipedia"
@@ -4444,105 +272,1675 @@
    "review": 1,
    "rejected": [
     {
-     "title": "Kasi Viswanathar Temple, Tenkasi",
-     "reason": "duplicate",
-     "category": "Shiva temples in Tenkasi district"
-    },
-    {
-     "title": "Vaithya lingam temple",
+     "title": "Athitheeswarar Temple",
      "reason": "no reusable photo",
-     "category": "Shiva temples in Tenkasi district"
-    },
-    {
-     "title": "Sivasailam Temple",
-     "reason": "district mismatch (Tirunelveli)",
-     "category": "Shiva temples in Tenkasi district"
-    },
-    {
-     "title": "Thirumalai Kovil",
-     "reason": "district mismatch (Virudhunagar)",
-     "category": "Hindu temples in Tenkasi district"
+     "category": "Hindu temples in Tirupathur district"
     }
    ]
   },
-  "tamil-nadu:Thanjavur": {
+  "tamil-nadu:Tiruppur": {
    "state": "tamil-nadu",
-   "district": "Thanjavur",
-   "candidates": 117,
-   "considered": 80,
-   "accepted": 12,
+   "district": "Tiruppur",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 7,
    "picked": 6,
-   "seedTotal": 157,
+   "seedTotal": 183,
    "added": [
     {
-     "name": "Abimukeswarar Temple",
-     "district": "Thanjavur",
+     "name": "Arjuneswarar",
+     "district": "Tiruppur",
      "category": "Temple",
-     "wikidata": "Q24931367",
-     "lat": 10.95513,
-     "lon": 79.3828,
+     "wikidata": "Q40195602",
+     "lat": 10.62056,
+     "lon": 77.39889,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Adi Kumbeswarar Temple, Kumbakonam",
-     "district": "Thanjavur",
+     "name": "Bhagavan Kovil",
+     "district": "Tiruppur",
      "category": "Temple",
-     "wikidata": "Q4682610",
-     "lat": 10.95833,
-     "lon": 79.37111,
+     "wikidata": "Q40193468",
+     "lat": 10.715,
+     "lon": 77.6425,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Agniswarar Temple, Kanjanur",
-     "district": "Thanjavur",
+     "name": "Sri Venkatesa Perumal Temple",
+     "district": "Tiruppur",
      "category": "Temple",
-     "wikidata": "Q4693267",
-     "lat": 11.06583,
-     "lon": 79.49583,
+     "wikidata": "Q7586313",
+     "lat": 11.29424,
+     "lon": 77.1647,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Airavatesvara Temple",
-     "district": "Thanjavur",
+     "name": "Sukreesvarar Temple, Kurakkuthali",
+     "district": "Tiruppur",
      "category": "Temple",
-     "wikidata": "Q3437182",
-     "lat": 10.94841,
-     "lon": 79.35671,
+     "wikidata": "Q61066095",
+     "lat": 11.13361,
+     "lon": 77.39889,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Aiyarappar Temple",
-     "district": "Thanjavur",
+     "name": "Thirumuruganatheeswar Temple",
+     "district": "Tiruppur",
      "category": "Temple",
-     "wikidata": "Q4699396",
-     "lat": 10.88,
-     "lon": 79.1,
+     "wikidata": "Q12984240",
+     "lat": 11.165,
+     "lon": 77.31139,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Uthanda Velayudhaswamy temple, Uthiyur",
+     "district": "Tiruppur",
+     "category": "Temple",
+     "wikidata": "Q113508537",
+     "lat": 10.89194,
+     "lon": 77.52444,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Choleesvarar Temple, Mulanur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Valisvarar Temple, Sevur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruppur district"
+    }
+   ]
+  },
+  "tamil-nadu:Tiruvallur": {
+   "state": "tamil-nadu",
+   "district": "Tiruvallur",
+   "candidates": 25,
+   "considered": 25,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 189,
+   "added": [
+    {
+     "name": "Bhaktavatsala Perumal Temple, Thirunindravur",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q4900870",
+     "lat": 13.1125,
+     "lon": 80.02611,
      "sources": [
       "category",
       "wikipedia"
      ]
     },
     {
-     "name": "Alandurainathar Temple, Pullamangai",
-     "district": "Thanjavur",
+     "name": "Hridayaleeswarar Temple",
+     "district": "Tiruvallur",
      "category": "Temple",
-     "wikidata": "Q7809419",
-     "lat": 10.8907,
-     "lon": 79.1751,
+     "wikidata": "Q17055439",
+     "lat": 13.11167,
+     "lon": 80.02806,
      "sources": [
       "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jagannatha Perumal temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q24937423",
+     "lat": 13.05222,
+     "lon": 80.06111,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Mappedu Singeeswarar Temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q130381509",
+     "lat": 13.0303,
+     "lon": 79.8584,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Masilamaniswara Temple, Thirumullaivoyal",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q12988685",
+     "lat": 13.13642,
+     "lon": 80.1324,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Oondreswarar Temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q12984303",
+     "lat": 13.20806,
+     "lon": 79.87861,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Thoovanayanar Thoovainathar Temple",
+     "reason": "district mismatch (Tiruvarur)",
+     "category": "Hindu temples in Tiruvallur district"
+    }
+   ]
+  },
+  "tamil-nadu:Tiruvannamalai": {
+   "state": "tamil-nadu",
+   "district": "Tiruvannamalai",
+   "candidates": 14,
+   "considered": 14,
+   "accepted": 8,
+   "picked": 6,
+   "seedTotal": 195,
+   "added": [
+    {
+     "name": "Adi Annamalai",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q4682585",
+     "lat": 12.2,
+     "lon": 79.06,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q31441145",
+     "lat": 12.25207,
+     "lon": 79.04038,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Arunachala",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q2008024",
+     "lat": 12.24111,
+     "lon": 79.05722,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Arunachalesvara Temple",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q3523924",
+     "lat": 12.2316,
+     "lon": 79.0672,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Avanibhajana Pallaveshwaram Temple",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q24938434",
+     "lat": 12.43111,
+     "lon": 79.46639,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Karaikandeswarar Temple, Kanji",
+     "district": "Tiruvannamalai",
+     "category": "Temple",
+     "wikidata": "Q30623336",
+     "lat": 12.38903,
+     "lon": 78.96733,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Agastheesvarar Temple, Purisai",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Tiruvannamalai district"
+    },
+    {
+     "title": "Nallur Sundara Varadharaja Perumal Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruvannamalai district"
+    },
+    {
+     "title": "Patcheeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruvannamalai district"
+    },
+    {
+     "title": "Rishabesvarar Temple, Sengam",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruvannamalai district"
+    },
+    {
+     "title": "Adhirangam Ranganathaswamy temple",
+     "reason": "district mismatch (Kallakurichi)",
+     "category": "Hindu temples in Tiruvannamalai district"
+    },
+    {
+     "title": "Vedapureeswarar Temple, Cheyyar",
+     "reason": "district mismatch (Viluppuram)",
+     "category": "Hindu temples in Tiruvannamalai district"
+    }
+   ]
+  },
+  "tamil-nadu:Tiruvarur": {
+   "state": "tamil-nadu",
+   "district": "Tiruvarur",
+   "candidates": 65,
+   "considered": 65,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 201,
+   "added": [
+    {
+     "name": "Anniyur Agnipureeswarar Temple",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q12973518",
+     "lat": 10.9647,
+     "lon": 79.5594,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Apatsahayesvarar Temple, Alangudi",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q4779245",
+     "lat": 10.83,
+     "lon": 79.41028,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Araneri Achaleswarar Temple",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q12974124",
+     "lat": 10.7761,
+     "lon": 79.6335,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Aridwaramangalam Padaleswarar Temple",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q12973679",
+     "lat": 10.83175,
+     "lon": 79.3507,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Avalivanallur Satchinathar Temple",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q12973886",
+     "lat": 10.83188,
+     "lon": 79.32742,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bhaktavatsala Perumal temple, Tirukannamangai",
+     "district": "Tiruvarur",
+     "category": "Temple",
+     "wikidata": "Q2974529",
+     "lat": 10.79944,
+     "lon": 79.58694,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "district mismatch (Nagapattinam)",
+     "category": "Shiva temples in Tiruvarur district"
+    },
+    {
+     "title": "Andarkoil Swarnapureewarar Temple",
+     "reason": "district mismatch (Thanjavur)",
+     "category": "Shiva temples in Tiruvarur district"
+    },
+    {
+     "title": "Deva Pureeswarar Temple",
+     "reason": "district mismatch (Nagapattinam)",
+     "category": "Shiva temples in Tiruvarur district"
+    }
+   ]
+  },
+  "tamil-nadu:Vellore": {
+   "state": "tamil-nadu",
+   "district": "Vellore",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 207,
+   "added": [
+    {
+     "name": "Amirthi Zoological Park",
+     "district": "Vellore",
+     "category": "Monument",
+     "wikidata": "Q4746784",
+     "lat": 12.73236,
+     "lon": 79.05667,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jalakandeswarar Temple, Vellore",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q15701733",
+     "lat": 12.92065,
+     "lon": 79.12792,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Jalantheeswarar Temple",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q48727444",
+     "lat": 13.01583,
+     "lon": 79.73694,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Lakshmi Narasimhar Temple, Narasinghapuram",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q6479894",
+     "lat": 13.02528,
+     "lon": 79.80667,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sri Lakshmi Narayani Golden Temple",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q3739592",
+     "lat": 12.87327,
+     "lon": 79.08842,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Vellore Fort",
+     "district": "Vellore",
+     "category": "Monument",
+     "wikidata": "Q3390913",
+     "lat": 12.92083,
+     "lon": 79.12833,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Ratnagiri Murugan Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Shenbakkam Raghavendra Swamy Mutt",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Somanatha Pashana Lingeswarar Temple, Timiri",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Vellore district"
+    },
+    {
+     "title": "Thirukkadigai",
+     "reason": "district mismatch (Ranipet)",
+     "category": "Hindu temples in Vellore district"
+    }
+   ]
+  },
+  "tamil-nadu:Viluppuram": {
+   "state": "tamil-nadu",
+   "district": "Viluppuram",
+   "candidates": 17,
+   "considered": 17,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 213,
+   "added": [
+    {
+     "name": "Abirameswarar Temple",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q31374466",
+     "lat": 11.96764,
+     "lon": 79.46569,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Arasaleeswarar temple",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q60594501",
+     "lat": 12.0525,
+     "lon": 79.77278,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Atulya Nadheswarar Temple",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q24949616",
+     "lat": 11.97444,
+     "lon": 79.22028,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Chandramouleeswar Temple, Thiruvakkarai",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q12984242",
+     "lat": 12.02778,
+     "lon": 79.65222,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dalavanur",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q24945887",
+     "lat": 12.16657,
+     "lon": 79.46874,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Gingee Venkataramana Temple",
+     "district": "Viluppuram",
+     "category": "Temple",
+     "wikidata": "Q29467430",
+     "lat": 12.24722,
+     "lon": 79.40333,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhaktajaneswarar Temple",
+     "reason": "district mismatch (Kallakurichi)",
+     "category": "Shiva temples in Viluppuram district"
+    }
+   ]
+  },
+  "tamil-nadu:Virudhunagar": {
+   "state": "tamil-nadu",
+   "district": "Virudhunagar",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 219,
+   "added": [
+    {
+     "name": "Badrakali Amman temple, Sivakasi",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q24936837",
+     "lat": 9.45639,
+     "lon": 77.79778,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Karunellinathar temple",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q24934237",
+     "lat": 9.48083,
+     "lon": 77.81083,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kasi Viswanathar Temple, Sivakasi",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q24936834",
+     "lat": 9.45028,
+     "lon": 77.79556,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Madavar Vilagam Vaidyanathar temple",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q12987008",
+     "lat": 9.50139,
+     "lon": 77.62639,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ninra Narayana Perumal temple",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q19807709",
+     "lat": 9.48186,
+     "lon": 77.81158,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Singamadai Ayyanar Temple, Nalli",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q16310412",
+     "lat": 9.22722,
+     "lon": 77.90306,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Mariamman Temple, Irukkankudi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Thirumeninathar temple",
+     "reason": "district mismatch (Sivaganga)",
+     "category": "Hindu temples in Virudhunagar district"
+    }
+   ]
+  },
+  "telangana:Adilabad": {
+   "state": "telangana",
+   "district": "Adilabad",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Gnana Saraswati Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Adilabad district"
+    },
+    {
+     "title": "Gayatri Waterfalls",
+     "reason": "no reusable photo",
+     "category": "waterfall in Adilabad"
+    }
+   ]
+  },
+  "telangana:Bhadradri Kothagudem": {
+   "state": "telangana",
+   "district": "Bhadradri Kothagudem",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Hanamkonda": {
+   "state": "telangana",
+   "district": "Hanamkonda",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 65,
+   "added": [
+    {
+     "name": "Kakatiya Zoological Park",
+     "district": "Hanamkonda",
+     "category": "Monument",
+     "wikidata": "Q16999992",
+     "lat": 17.99278,
+     "lon": 79.55889,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dharmasagar, India",
+     "district": "Hanamkonda",
+     "category": "Lake",
+     "wikidata": "Q5269322",
+     "lat": 17.99333,
+     "lon": 79.44278,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-warangal-fort",
+     "parentName": "Warangal Fort",
+     "name": "Kakatiya Kala Thoranam",
+     "lat": 17.95629,
+     "lon": 79.61605,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+     "wikidata": "Q17151930",
+     "source": "Tourist attractions in Warangal",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "telangana-warangal-museum",
+     "parentName": "Warangal Museum",
+     "name": "Kakatiya Musical Garden",
+     "lat": 17.9909,
+     "lon": 79.5886,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+     "wikidata": "Q48727737",
+     "source": "Tourist attractions in Warangal",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Bhadrakali Temple, Warangal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Kakatiya Kala Thoranam",
+     "reason": "merged into Warangal Fort",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kota Gullu",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Padmakshi Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thousand Pillar Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Musical Garden",
+     "reason": "merged into Warangal Museum",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Pandavula Gutta",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Public Garden, Hanamkonda",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thimmapur (Haveli), Warangal",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "district mismatch (Mulugu)",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Govindarajula Gutta",
+     "reason": "district mismatch (Warangal)",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Kakatiya Trikutalayam Mutharam",
+     "reason": "district mismatch (Jangaon)",
+     "category": "Hindu temples in Hanamkonda district"
+    }
+   ]
+  },
+  "telangana:Hyderabad": {
+   "state": "telangana",
+   "district": "Hyderabad",
+   "candidates": 182,
+   "considered": 80,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 71,
+   "added": [
+    {
+     "name": "Akkanna Madanna Temple",
+     "district": "Hyderabad",
+     "category": "Temple",
+     "wikidata": "Q4701321",
+     "lat": 17.3753,
+     "lon": 78.4744,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Alwal Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q4738356",
+     "lat": 17.50778,
+     "lon": 78.51139,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Asman Garh Palace",
+     "district": "Hyderabad",
+     "category": "Palace",
+     "wikidata": "Q4807409",
+     "lat": 17.36809,
+     "lon": 78.51566,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Banjara Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q4855813",
+     "lat": 17.41099,
+     "lon": 78.44872,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bella Vista, Hyderabad",
+     "district": "Hyderabad",
+     "category": "Palace",
+     "wikidata": "Q4883377",
+     "lat": 17.41412,
+     "lon": 78.45963,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Biodiversity park, Hyderabad",
+     "district": "Hyderabad",
+     "category": "Garden",
+     "wikidata": "Q24906616",
+     "lat": 17.4286,
+     "lon": 78.3752,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-salar-jung-museum",
+     "parentName": "Salar Jung Museum",
+     "name": "Aza Khane Zehra",
+     "lat": 17.37275,
+     "lon": 78.48254,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aza_Khane_Zehra",
+     "wikidata": "Q4831995",
+     "source": "Tourist attractions in Hyderabad, India",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "telangana-salar-jung-museum",
+     "parentName": "Salar Jung Museum",
+     "name": "Badshahi Ashurkhana",
+     "lat": 17.36909,
+     "lon": 78.47573,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Badshahi_Ashurkhana",
+     "wikidata": "Q4841150",
+     "source": "Tourist attractions in Hyderabad, India",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "telangana-charminar",
+     "parentName": "Charminar",
+     "name": "Bhagyalakshmi Temple",
+     "lat": 17.36139,
+     "lon": 78.47444,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhagyalakshmi_Temple",
+     "wikidata": "Q4900712",
+     "source": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "parent": "telangana-birla-science-museum",
+     "parentName": "Birla Science Museum",
+     "name": "Birla Mandir, Hyderabad",
+     "lat": 17.40619,
+     "lon": 78.46906,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
+     "wikidata": "Q4916532",
+     "source": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "parent": "telangana-charminar",
+     "parentName": "Charminar",
+     "name": "Char Kaman",
+     "lat": 17.36222,
+     "lon": 78.47472,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Char_Kaman",
+     "wikidata": "Q5073641",
+     "source": "Heritage structures in Hyderabad, India",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "telangana-afzal-gunj-masjid",
+     "parentName": "Afzal Gunj Masjid",
+     "name": "Chiraan Fort Palace",
+     "lat": 17.43937,
+     "lon": 78.4751,
+     "category": "Palace",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chiraan_Fort_Palace",
+     "wikidata": "Q113450273",
+     "source": "Palaces in Hyderabad, India",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "telangana-afzal-gunj-masjid",
+     "parentName": "Afzal Gunj Masjid",
+     "name": "Chowk Ke Masjid",
+     "lat": 17.44381,
+     "lon": 78.47262,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chowk_Ke_Masjid",
+     "wikidata": "Q112316924",
+     "source": "Mosques in Hyderabad, India",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Afzal Gunj Masjid",
+     "reason": "duplicate",
+     "category": "Mosques in Hyderabad, India"
+    },
+    {
+     "title": "Ashtalakshmi Temple, Hyderabad",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Aza Khane Zehra",
+     "reason": "merged into Salar Jung Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Badshahi Ashurkhana",
+     "reason": "merged into Salar Jung Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Balkampet Yellamma Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Bansilalpet Stepwell",
+     "reason": "duplicate",
+     "category": "Stepwells in Hyderabad"
+    },
+    {
+     "title": "Basheer Bagh Palace",
+     "reason": "duplicate",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Bhagyalakshmi Temple",
+     "reason": "merged into Charminar",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Birla Mandir, Hyderabad",
+     "reason": "merged into Birla Science Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Birla Science Museum, Hyderabad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Char Kaman",
+     "reason": "merged into Charminar",
+     "category": "Heritage structures in Hyderabad, India"
+    },
+    {
+     "title": "Charminar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Chilkoor Balaji Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Chiraan Fort Palace",
+     "reason": "merged into Afzal Gunj Masjid",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Chowk Ke Masjid",
+     "reason": "merged into Afzal Gunj Masjid",
+     "category": "Mosques in Hyderabad, India"
+    },
+    {
+     "title": "Chowmahalla Palace",
+     "reason": "duplicate",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Ameenpur Lake",
+     "reason": "district mismatch (Sangareddy)",
+     "category": "Lakes of Hyderabad, India"
+    },
+    {
+     "title": "Armenian cemetery in Hyderabad",
+     "reason": "district mismatch (Ranga Reddy)",
+     "category": "Tourist attractions in Hyderabad, India"
+    }
+   ]
+  },
+  "telangana:Jagtial": {
+   "state": "telangana",
+   "district": "Jagtial",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Jangaon": {
+   "state": "telangana",
+   "district": "Jangaon",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Jayashankar Bhupalpally": {
+   "state": "telangana",
+   "district": "Jayashankar Bhupalpally",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Jogulamba Gadwal": {
+   "state": "telangana",
+   "district": "Jogulamba Gadwal",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Kamareddy": {
+   "state": "telangana",
+   "district": "Kamareddy",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Karimnagar": {
+   "state": "telangana",
+   "district": "Karimnagar",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 74,
+   "added": [
+    {
+     "name": "Lower Manair Dam",
+     "district": "Karimnagar",
+     "category": "Monument",
+     "wikidata": "Q18127543",
+     "lat": 18.39972,
+     "lon": 79.13111,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Elgandal Fort",
+     "district": "Karimnagar",
+     "category": "Fort",
+     "wikidata": "Q5359956",
+     "lat": 18.42075,
+     "lon": 79.0426,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kothapalli",
+     "district": "Karimnagar",
+     "category": "Palace",
+     "wikidata": "Q12994384",
+     "lat": 18.49639,
+     "lon": 79.09333,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Dubba Rajeswara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Raja Rajeswara Temple, Vemulawada",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Kaleshwara Mukteswara Swamy Temple",
+     "reason": "district mismatch (Jayashankar Bhupalpally)",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Kondagattu Anjaneya Swamy Temple",
+     "reason": "district mismatch (Rajanna Sircilla)",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Lakshmi Narasimha Temple, Dharmapuri",
+     "reason": "district mismatch (Jagtial)",
+     "category": "Hindu temples in Karimnagar district"
+    }
+   ]
+  },
+  "telangana:Khammam": {
+   "state": "telangana",
+   "district": "Khammam",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 78,
+   "added": [
+    {
+     "name": "Nelakondapalli",
+     "district": "Khammam",
+     "category": "Monument",
+     "wikidata": "Q3430011",
+     "lat": 17.1,
+     "lon": 80.0506,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Khammam Fort",
+     "district": "Khammam",
+     "category": "Monument",
+     "wikidata": "Q6399985",
+     "lat": 17.24501,
+     "lon": 80.14674,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Kusumanchi",
+     "district": "Khammam",
+     "category": "Monument",
+     "wikidata": "Q3420749",
+     "lat": 17.22631,
+     "lon": 79.96685,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Wyra Reservoir",
+     "district": "Khammam",
+     "category": "Monument",
+     "wikidata": "Q18395589",
+     "lat": 17.2,
+     "lon": 80.375,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Khammam district"
+    },
+    {
+     "title": "Lakaram lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Palair Lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Khammam district"
+    }
+   ]
+  },
+  "telangana:Komaram Bheem Asifabad": {
+   "state": "telangana",
+   "district": "Komaram Bheem Asifabad",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Mahabubabad": {
+   "state": "telangana",
+   "district": "Mahabubabad",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Mahabubnagar": {
+   "state": "telangana",
+   "district": "Mahabubnagar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Mancherial": {
+   "state": "telangana",
+   "district": "Mancherial",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Medak": {
+   "state": "telangana",
+   "district": "Medak",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Saraswathi Kshetramu, Ananthasagar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Medak district"
+    },
+    {
+     "title": "Wargal Saraswati Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Medak district"
+    },
+    {
+     "title": "Kuchadri Venkateshwara Swamy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Medak district"
+    }
+   ]
+  },
+  "telangana:Medchal-Malkajgiri": {
+   "state": "telangana",
+   "district": "Medchal-Malkajgiri",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Mulugu": {
+   "state": "telangana",
+   "district": "Mulugu",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ramappa Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "telangana:Nagarkurnool": {
+   "state": "telangana",
+   "district": "Nagarkurnool",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mallela Theertham",
+     "reason": "duplicate",
+     "category": "waterfall in Nagarkurnool"
+    }
+   ]
+  },
+  "telangana:Nalgonda": {
+   "state": "telangana",
+   "district": "Nalgonda",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 79,
+   "added": [
+    {
+     "name": "Nagarjuna Sagar Dam",
+     "district": "Nalgonda",
+     "category": "Monument",
+     "wikidata": "Q1112896",
+     "lat": 16.57556,
+     "lon": 79.31167,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhuvanagiri Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Chaya Someswara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Nalgonda district"
+    },
+    {
+     "title": "Pachala Someswara Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Sri Lakshmi Narasimha Swamy Temple, Yadagirigutta",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Panagal Museum",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Peddamunigal",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Kulpakji",
+     "reason": "district mismatch (Yadadri Bhuvanagiri)",
+     "category": "Tourist attractions in Nalgonda district"
+    }
+   ]
+  },
+  "telangana:Narayanpet": {
+   "state": "telangana",
+   "district": "Narayanpet",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Nirmal": {
+   "state": "telangana",
+   "district": "Nirmal",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Nizamabad": {
+   "state": "telangana",
+   "district": "Nizamabad",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 81,
+   "added": [
+    {
+     "name": "Deval Masjid",
+     "district": "Nizamabad",
+     "category": "Temple",
+     "wikidata": "Q131850422",
+     "lat": 18.6635,
+     "lon": 77.8854,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dichpally Ramalayam",
+     "district": "Nizamabad",
+     "category": "Temple",
+     "wikidata": "Q5272541",
+     "lat": 18.58688,
+     "lon": 78.20629,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Nizamabad Fort",
+     "reason": "duplicate",
+     "category": "fort in Nizamabad"
+    },
+    {
+     "title": "Neelakantheswara Temple, Nizamabad",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "telangana:Peddapalli": {
+   "state": "telangana",
+   "district": "Peddapalli",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 82,
+   "added": [
+    {
+     "name": "Ramagiri Fort",
+     "district": "Peddapalli",
+     "category": "Fort",
+     "wikidata": "Q20890437",
+     "lat": 18.583,
+     "lon": 79.533,
+     "sources": [
+      "article",
       "wikipedia"
      ]
     }
@@ -4551,111 +1949,663 @@
    "review": 0,
    "rejected": []
   },
-  "tamil-nadu:Theni": {
-   "state": "tamil-nadu",
-   "district": "Theni",
+  "telangana:Rajanna Sircilla": {
+   "state": "telangana",
+   "district": "Rajanna Sircilla",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Ranga Reddy": {
+   "state": "telangana",
+   "district": "Ranga Reddy",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Sangareddy": {
+   "state": "telangana",
+   "district": "Sangareddy",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Siddipet": {
+   "state": "telangana",
+   "district": "Siddipet",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Suryapet": {
+   "state": "telangana",
+   "district": "Suryapet",
    "candidates": 3,
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 30,
+   "seedTotal": 63,
    "added": [],
-   "merged": [],
-   "review": 2,
+   "merged": [
+    {
+     "parent": "telangana-erakeswara-temple-pillalamarri",
+     "parentName": "Erakeswara Temple, Pillalamarri",
+     "name": "Nameswara Temple, Pillalamarri",
+     "lat": 17.16916,
+     "lon": 79.58476,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nameswara_Temple,_Pillalamarri",
+     "wikidata": "Q104867203",
+     "source": "Hindu temples in Suryapet district",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 1,
    "rejected": [
     {
-     "title": "Mangala Devi Kannagi Temple",
+     "title": "Erakeswara Temple, Pillalamarri",
      "reason": "duplicate",
-     "category": "Hindu temples in Theni district"
+     "category": "Hindu temples in Suryapet district"
     },
     {
-     "title": "Kalahastiswamy Temple, Uthamapalayam",
-     "reason": "no reusable photo",
-     "category": "Hindu temples in Theni district"
+     "title": "Nameswara Temple, Pillalamarri",
+     "reason": "merged into Erakeswara Temple, Pillalamarri",
+     "category": "Hindu temples in Suryapet district"
     },
     {
-     "title": "Mavoothu Vellappar Temple",
+     "title": "Yogananda Lakshmi Narasimha Swamy Temple",
      "reason": "no reusable photo",
-     "category": "Hindu temples in Theni district"
+     "category": "Hindu temples in Suryapet district"
     }
    ]
   },
-  "tamil-nadu:Thoothukudi": {
-   "state": "tamil-nadu",
-   "district": "Thoothukudi",
-   "candidates": 19,
-   "considered": 19,
-   "accepted": 11,
-   "picked": 6,
-   "seedTotal": 163,
+  "telangana:Vikarabad": {
+   "state": "telangana",
+   "district": "Vikarabad",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ananthagiri Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Vikarabad district"
+    }
+   ]
+  },
+  "telangana:Wanaparthy": {
+   "state": "telangana",
+   "district": "Wanaparthy",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "telangana:Warangal": {
+   "state": "telangana",
+   "district": "Warangal",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 83,
    "added": [
     {
-     "name": "Basilica of Our Lady of Snows, Thoothukudi",
-     "district": "Thoothukudi",
+     "name": "Govindarajula Gutta",
+     "district": "Warangal",
      "category": "Monument",
-     "wikidata": "Q7110967",
-     "lat": 8.79944,
-     "lon": 78.15639,
+     "wikidata": "Q5589875",
+     "lat": 17.9758,
+     "lon": 79.6044,
      "sources": [
       "category",
       "wikipedia"
      ]
-    },
+    }
+   ],
+   "merged": [
     {
-     "name": "Irattai Thiruppathy",
-     "district": "Thoothukudi",
-     "category": "Temple",
-     "wikidata": "Q6068308",
-     "lat": 8.61111,
-     "lon": 77.97222,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kailasanathar Temple, Srivaikuntam",
-     "district": "Thoothukudi",
-     "category": "Temple",
-     "wikidata": "Q23815233",
-     "lat": 8.63583,
-     "lon": 77.915,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Kalugasalamoorthy temple",
-     "district": "Thoothukudi",
-     "category": "Temple",
-     "wikidata": "Q24936997",
-     "lat": 9.14944,
-     "lon": 77.70306,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Karkuvel Ayyanar Temple",
-     "district": "Thoothukudi",
-     "category": "Temple",
-     "wikidata": "Q17037508",
-     "lat": 8.51556,
-     "lon": 78.01028,
-     "sources": [
-      "category",
-      "wikipedia"
-     ]
-    },
-    {
-     "name": "Khutba Periya Palli, Kayalpattinam",
-     "district": "Thoothukudi",
+     "parent": "telangana-warangal-fort",
+     "parentName": "Warangal Fort",
+     "name": "Kakatiya Kala Thoranam",
+     "lat": 17.95629,
+     "lon": 79.61605,
      "category": "Monument",
-     "wikidata": "Q107469484",
-     "lat": 8.56739,
-     "lon": 78.1271,
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+     "wikidata": "Q17151930",
+     "source": "Tourist attractions in Warangal"
+    },
+    {
+     "parent": "telangana-warangal-museum",
+     "parentName": "Warangal Museum",
+     "name": "Kakatiya Musical Garden",
+     "lat": 17.9909,
+     "lon": 79.5886,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+     "wikidata": "Q48727737",
+     "source": "Tourist attractions in Warangal"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhadrakali Temple, Warangal",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Kala Thoranam",
+     "reason": "merged into Warangal Fort",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kota Gullu",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Padmakshi Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thousand Pillar Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Musical Garden",
+     "reason": "merged into Warangal Museum",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Pandavula Gutta",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Public Garden, Hanamkonda",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "district mismatch (Mulugu)",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Zoological Park",
+     "reason": "district mismatch (Hanamkonda)",
+     "category": "Tourist attractions in Warangal"
+    }
+   ]
+  },
+  "telangana:Yadadri Bhuvanagiri": {
+   "state": "telangana",
+   "district": "Yadadri Bhuvanagiri",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:Dhalai": {
+   "state": "tripura",
+   "district": "Dhalai",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:Gomati": {
+   "state": "tripura",
+   "district": "Gomati",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:Khowai": {
+   "state": "tripura",
+   "district": "Khowai",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:North Tripura": {
+   "state": "tripura",
+   "district": "North Tripura",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:Sipahijala": {
+   "state": "tripura",
+   "district": "Sipahijala",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tripura-sepahijala-wildlife-sanctuary",
+     "parentName": "Sepahijala Wildlife Sanctuary",
+     "name": "Gumti Wildlife Sanctuary",
+     "lat": 23.66444,
+     "lon": 91.31167,
+     "category": "Wildlife",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gumti_Wildlife_Sanctuary",
+     "wikidata": "Q5618257",
+     "source": "Wikipedia geosearch"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Sepahijala Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Clouded Leopard National Park",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gumti Wildlife Sanctuary",
+     "reason": "merged into Sepahijala Wildlife Sanctuary",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "tripura:South Tripura": {
+   "state": "tripura",
+   "district": "South Tripura",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhubaneswari Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bijoy Sagar",
+     "reason": "district mismatch (Gomati)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "tripura:Unakoti": {
+   "state": "tripura",
+   "district": "Unakoti",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "tripura:West Tripura": {
+   "state": "tripura",
+   "district": "West Tripura",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Agra": {
+   "state": "uttar-pradesh",
+   "district": "Agra",
+   "candidates": 50,
+   "considered": 50,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 56,
+   "added": [
+    {
+     "name": "Agra Bear Rescue Facility",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q101311408",
+     "lat": 27.23583,
+     "lon": 77.85194,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Akbar's Church",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q3585487",
+     "lat": 27.19734,
+     "lon": 78.0104,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Akbar's tomb",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q416646",
+     "lat": 27.22044,
+     "lon": 77.95031,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Anup Talao",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q123746427",
+     "lat": 27.09694,
+     "lon": 77.66611,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bateshwar, Uttar Pradesh",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q4868836",
+     "lat": 26.936,
+     "lon": 78.542,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Birbal Mahal",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q140001402",
+     "lat": 27.09691,
+     "lon": 77.66434,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Akbari Mahal",
+     "lat": 27.177,
+     "lon": 78.0233,
+     "category": "Fort",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akbari_Mahal",
+     "wikidata": "Q97881897",
+     "source": "Agra Fort"
+    },
+    {
+     "parent": "uttar-pradesh-aram-bagh-agra",
+     "parentName": "Aram Bagh, Agra",
+     "name": "Battis Khamba",
+     "lat": 27.2095,
+     "lon": 78.038,
+     "category": "Monument",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Battis_Khamba",
+     "wikidata": "Q132528738",
+     "source": "Buildings and structures in Agra",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-fatehpur-sikri",
+     "parentName": "Fatehpur Sikri",
+     "name": "Buland Darwaza",
+     "lat": 27.09444,
+     "lon": 77.66278,
+     "category": "Monument",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+     "wikidata": "Q3535264",
+     "source": "Buildings and structures in Agra district",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-aram-bagh-agra",
+     "parentName": "Aram Bagh, Agra",
+     "name": "Chini Ka Rauza",
+     "lat": 27.20083,
+     "lon": 78.03417,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chini_Ka_Rauza",
+     "wikidata": "Q5101062",
+     "source": "Buildings and structures in Agra",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-fatehpur-sikri",
+     "parentName": "Fatehpur Sikri",
+     "name": "Ibadat Khana",
+     "lat": 27.09563,
+     "lon": 77.66408,
+     "category": "Monument",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ibadat_Khana",
+     "wikidata": "Q4021737",
+     "source": "Buildings and structures in Agra district",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jahangiri Mahal",
+     "lat": 27.17789,
+     "lon": 78.023,
+     "category": "Fort",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangiri_Mahal",
+     "wikidata": "Q3612475",
+     "source": "Agra Fort"
+    },
+    {
+     "parent": "uttar-pradesh-fatehpur-sikri",
+     "parentName": "Fatehpur Sikri",
+     "name": "Jama Masjid, Fatehpur Sikri",
+     "lat": 27.095,
+     "lon": 77.66278,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Fatehpur_Sikri",
+     "wikidata": "Q6127154",
+     "source": "Buildings and structures in Agra district",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jama Mosque, Agra",
+     "lat": 27.18206,
+     "lon": 78.01619,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Agra",
+     "wikidata": "Q6127147",
+     "source": "Tourist attractions in Agra",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agra Fort",
+     "reason": "duplicate",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Akbari Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Aram Bagh, Agra",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Battis Khamba",
+     "reason": "merged into Aram Bagh, Agra",
+     "category": "Buildings and structures in Agra"
+    },
+    {
+     "title": "Buland Darwaza",
+     "reason": "merged into Fatehpur Sikri",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Chini Ka Rauza",
+     "reason": "merged into Aram Bagh, Agra",
+     "category": "Buildings and structures in Agra"
+    },
+    {
+     "title": "Fatehpur Sikri",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Ibadat Khana",
+     "reason": "merged into Fatehpur Sikri",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Jahangiri Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Jama Masjid, Fatehpur Sikri",
+     "reason": "merged into Fatehpur Sikri",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Jama Mosque, Agra",
+     "reason": "merged into Agra Fort",
+     "category": "Tourist attractions in Agra"
+    }
+   ]
+  },
+  "uttar-pradesh:Aligarh": {
+   "state": "uttar-pradesh",
+   "district": "Aligarh",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 57,
+   "added": [
+    {
+     "name": "Sir Syed Mosque",
+     "district": "Aligarh",
+     "category": "Monument",
+     "wikidata": "Q7529003",
+     "lat": 27.91011,
+     "lon": 78.0813,
      "sources": [
       "category",
       "wikipedia"
@@ -4666,19 +2616,498 @@
    "review": 0,
    "rejected": [
     {
-     "title": "Adinatha Perumal Temple",
+     "title": "Aligarh Clock Tower",
      "reason": "duplicate",
-     "category": "Hindu temples in Thoothukudi district"
+     "category": "Buildings and structures in Aligarh"
     },
     {
-     "title": "St. Joseph Shrine, Panagudi",
-     "reason": "district mismatch (Tirunelveli)",
-     "category": "Churches in Thoothukudi district"
+     "title": "Aligarh Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Aligarh"
     }
    ]
+  },
+  "uttar-pradesh:Ambedkar Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Ambedkar Nagar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Amethi": {
+   "state": "uttar-pradesh",
+   "district": "Amethi",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 58,
+   "added": [
+    {
+     "name": "Bakhshgarh",
+     "district": "Amethi",
+     "category": "Fort",
+     "wikidata": "Q110269356",
+     "lat": 26.30422,
+     "lon": 81.63486,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Amroha": {
+   "state": "uttar-pradesh",
+   "district": "Amroha",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Auraiya": {
+   "state": "uttar-pradesh",
+   "district": "Auraiya",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Ayodhya": {
+   "state": "uttar-pradesh",
+   "district": "Ayodhya",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 62,
+   "added": [
+    {
+     "name": "Gulab Bari",
+     "district": "Ayodhya",
+     "category": "Monument",
+     "wikidata": "Q5617189",
+     "lat": 26.77972,
+     "lon": 82.15722,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Ram Ki Paidi",
+     "district": "Ayodhya",
+     "category": "Monument",
+     "wikidata": "Q97704153",
+     "lat": 26.80937,
+     "lon": 82.20559,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Statue of Rama",
+     "district": "Ayodhya",
+     "category": "Monument",
+     "wikidata": "Q60755394",
+     "lat": 26.81092,
+     "lon": 82.21849,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Bahu Begum ka Maqbara",
+     "district": "Ayodhya",
+     "category": "Dargah",
+     "wikidata": "Q4842908",
+     "lat": 26.76611,
+     "lon": 82.14444,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-hanuman-garhi-temple",
+     "parentName": "Hanuman Garhi Temple",
+     "name": "Ayodhya",
+     "lat": 26.79917,
+     "lon": 82.20444,
+     "category": "Monument",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ayodhya",
+     "wikidata": "Q186040",
+     "source": "Ayodhya",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Babri Masjid",
+     "lat": 26.7956,
+     "lon": 82.1945,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Babri_Masjid",
+     "wikidata": "Q656765",
+     "source": "Ayodhya",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Janmabhoomi",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Janmabhoomi",
+     "wikidata": "Q1939912",
+     "source": "Ayodhya",
+     "addedAt": "2026-12-04"
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Mandir Dhwajarohan",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Mandir_Dhwajarohan",
+     "wikidata": "Q137145225",
+     "source": "Ayodhya",
+     "addedAt": "2026-12-04"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ayodhya",
+     "reason": "merged into Hanuman Garhi Temple",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Babri Masjid",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Hanuman Garhi Temple",
+     "reason": "duplicate",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Janmabhoomi",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Mandir",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Ayodhya"
+    },
+    {
+     "title": "Ram Mandir Dhwajarohan",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Deokali",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Ayodhya district"
+    },
+    {
+     "title": "Makhauda Dham",
+     "reason": "district mismatch (Basti)",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ramrekha Temple",
+     "reason": "district mismatch (Basti)",
+     "category": "Ayodhya"
+    }
+   ]
+  },
+  "uttar-pradesh:Azamgarh": {
+   "state": "uttar-pradesh",
+   "district": "Azamgarh",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bagpat": {
+   "state": "uttar-pradesh",
+   "district": "Bagpat",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 63,
+   "added": [
+    {
+     "name": "Baghpat",
+     "district": "Bagpat",
+     "category": "Garden",
+     "wikidata": "Q624402",
+     "lat": 28.95,
+     "lon": 77.22,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bahraich": {
+   "state": "uttar-pradesh",
+   "district": "Bahraich",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Ballia": {
+   "state": "uttar-pradesh",
+   "district": "Ballia",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Barabanki": {
+   "state": "uttar-pradesh",
+   "district": "Barabanki",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bareilly": {
+   "state": "uttar-pradesh",
+   "district": "Bareilly",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 65,
+   "added": [
+    {
+     "name": "Bareilly Dargah",
+     "district": "Bareilly",
+     "category": "Dargah",
+     "wikidata": "Q22712275",
+     "lat": 28.36185,
+     "lon": 79.40857,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Dargah Tajush Shariah",
+     "district": "Bareilly",
+     "category": "Dargah",
+     "wikidata": "Q111677508",
+     "lat": 28.36185,
+     "lon": 79.40857,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Noumahla Masjid",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "uttar-pradesh:Basti": {
+   "state": "uttar-pradesh",
+   "district": "Basti",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bhadohi": {
+   "state": "uttar-pradesh",
+   "district": "Bhadohi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bijnor": {
+   "state": "uttar-pradesh",
+   "district": "Bijnor",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Budaun": {
+   "state": "uttar-pradesh",
+   "district": "Budaun",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Bulandshahr": {
+   "state": "uttar-pradesh",
+   "district": "Bulandshahr",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 67,
+   "added": [
+    {
+     "name": "Bathing Ghat, Bulandshahr",
+     "district": "Bulandshahr",
+     "category": "Nature",
+     "wikidata": "Q116938978",
+     "lat": 28.40861,
+     "lon": 77.8625,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Garden Gate, Bulandshahr",
+     "district": "Bulandshahr",
+     "category": "Garden",
+     "wikidata": "Q112169040",
+     "lat": 28.40744,
+     "lon": 77.85436,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Chandauli": {
+   "state": "uttar-pradesh",
+   "district": "Chandauli",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 50,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "uttar-pradesh:Chitrakoot": {
+   "state": "uttar-pradesh",
+   "district": "Chitrakoot",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 68,
+   "added": [
+    {
+     "name": "Chitrakoot Dham",
+     "district": "Chitrakoot",
+     "category": "Temple",
+     "wikidata": "Q2341590",
+     "lat": 25.21398,
+     "lon": 80.91775,
+     "sources": [
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
   }
  },
- "written": 187,
- "merged": 39,
- "review": 1532
+ "written": 94,
+ "merged": 25,
+ "review": 1558
 }
