@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:21:20",
+ "generatedAt": "2026-12-04T01:59:04",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -7980,52 +7980,52 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 102,
-   "photos": 101,
-   "districtsCovered": 26,
+   "places": 194,
+   "photos": 193,
+   "districtsCovered": 33,
    "districtsReference": 35,
    "districts": {
-    "Pune": 16,
-    "Nashik": 9,
-    "Thane": 9,
-    "Raigad": 8,
-    "Satara": 6,
+    "Pune": 22,
+    "Nashik": 15,
+    "Thane": 15,
+    "Raigad": 14,
+    "Ratnagiri": 11,
+    "Satara": 11,
+    "Palghar": 10,
+    "Kolhapur": 9,
+    "Mumbai Suburban": 9,
+    "Nagpur": 7,
+    "Sindhudurg": 7,
+    "Jalgaon": 6,
     "Ahilyanagar": 5,
     "Beed": 5,
-    "Ratnagiri": 5,
+    "Mumbai City": 5,
     "Chhatrapati Sambhajinagar": 4,
-    "Palghar": 4,
+    "Nanded": 4,
     "Akola": 3,
     "Chandrapur": 3,
     "Dharashiv": 3,
     "Dhule": 3,
-    "Kolhapur": 3,
-    "Mumbai Suburban": 3,
+    "Gondia": 3,
+    "Nandurbar": 3,
+    "Solapur": 3,
+    "Washim": 3,
     "Amravati": 2,
     "Mumbai": 2,
-    "Mumbai City": 2,
+    "Yavatmal": 2,
     "Buldhana": 1,
     "Gadchiroli": 1,
     "Latur": 1,
-    "Nagpur": 1,
-    "Nanded": 1,
-    "Sindhudurg": 1,
-    "Solapur": 1
+    "Parbhani": 1,
+    "Wardha": 1
    },
    "missingDistricts": [
     "Ahmednagar",
     "Bhandara",
-    "Gondia",
     "Hingoli",
-    "Jalgaon",
     "Jalna",
-    "Nandurbar",
     "Osmanabad",
-    "Parbhani",
-    "Sangli",
-    "Wardha",
-    "Washim",
-    "Yavatmal"
+    "Sangli"
    ],
    "extraDistricts": [
     "Ahilyanagar",
@@ -8034,49 +8034,71 @@
     "Mumbai"
    ],
    "categories": {
-    "Fort": 46,
-    "Temple": 35,
-    "Lake": 9,
-    "Monument": 7,
+    "Fort": 60,
+    "Monument": 50,
+    "Temple": 41,
+    "Lake": 28,
+    "Wildlife": 3,
+    "Hill Station": 3,
     "Cave": 2,
-    "Hill Station": 2,
-    "Wildlife": 1
+    "Dargah": 2,
+    "Palace": 2,
+    "Nature": 1,
+    "Garden": 1,
+    "Museum": 1
    },
    "missingCategories": [
-    "Palace",
     "Waterfall",
-    "Museum",
     "Stepwell",
-    "Garden",
-    "Dargah",
     "Desert",
-    "Heritage Town",
-    "Nature"
+    "Heritage Town"
    ],
    "matrix": {
     "Fort": {
      "Pune": 9,
-     "Raigad": 7,
-     "Nashik": 6,
+     "Raigad": 9,
+     "Nashik": 8,
+     "Palghar": 7,
+     "Satara": 6,
+     "Ratnagiri": 5,
      "Thane": 5,
      "Ahilyanagar": 4,
-     "Satara": 4,
-     "Palghar": 3,
      "Dharashiv": 2,
-     "Ratnagiri": 2,
      "Akola": 1,
      "Latur": 1,
      "Mumbai Suburban": 1,
-     "Nanded": 1
+     "Nanded": 1,
+     "Sindhudurg": 1
+    },
+    "Monument": {
+     "Kolhapur": 6,
+     "Nagpur": 6,
+     "Nashik": 4,
+     "Pune": 4,
+     "Raigad": 4,
+     "Nanded": 3,
+     "Sindhudurg": 3,
+     "Beed": 2,
+     "Dhule": 2,
+     "Jalgaon": 2,
+     "Mumbai": 2,
+     "Nandurbar": 2,
+     "Palghar": 2,
+     "Ratnagiri": 2,
+     "Solapur": 2,
+     "Thane": 2,
+     "Parbhani": 1,
+     "Satara": 1
     },
     "Temple": {
      "Pune": 6,
+     "Mumbai Suburban": 5,
      "Thane": 4,
      "Kolhapur": 3,
      "Ratnagiri": 3,
+     "Sindhudurg": 3,
      "Chhatrapati Sambhajinagar": 2,
      "Mumbai City": 2,
-     "Mumbai Suburban": 2,
      "Nashik": 2,
      "Ahilyanagar": 1,
      "Beed": 1,
@@ -8087,40 +8109,65 @@
      "Palghar": 1,
      "Raigad": 1,
      "Satara": 1,
-     "Sindhudurg": 1,
-     "Solapur": 1
+     "Solapur": 1,
+     "Washim": 1
     },
     "Lake": {
+     "Jalgaon": 4,
+     "Thane": 3,
      "Akola": 2,
      "Amravati": 2,
      "Beed": 2,
      "Chandrapur": 2,
-     "Gadchiroli": 1
+     "Gondia": 2,
+     "Satara": 2,
+     "Yavatmal": 2,
+     "Gadchiroli": 1,
+     "Nandurbar": 1,
+     "Nashik": 1,
+     "Pune": 1,
+     "Ratnagiri": 1,
+     "Wardha": 1,
+     "Washim": 1
     },
-    "Monument": {
-     "Beed": 2,
-     "Dhule": 2,
-     "Mumbai": 2,
-     "Nashik": 1
+    "Wildlife": {
+     "Chandrapur": 1,
+     "Gondia": 1,
+     "Thane": 1
+    },
+    "Hill Station": {
+     "Mumbai City": 1,
+     "Pune": 1,
+     "Satara": 1
     },
     "Cave": {
      "Chhatrapati Sambhajinagar": 2
     },
-    "Hill Station": {
-     "Pune": 1,
-     "Satara": 1
+    "Dargah": {
+     "Mumbai City": 1,
+     "Mumbai Suburban": 1
     },
-    "Wildlife": {
-     "Chandrapur": 1
+    "Palace": {
+     "Mumbai City": 1,
+     "Mumbai Suburban": 1
+    },
+    "Nature": {
+     "Mumbai Suburban": 1
+    },
+    "Garden": {
+     "Pune": 1
+    },
+    "Museum": {
+     "Washim": 1
     }
    },
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 221,
-    "cellsWithPlaces": 50,
-    "cellsWithCandidates": 70
+    "cellsWithPlaces": 68,
+    "cellsWithCandidates": 104
    },
-   "reviewQueue": 101,
+   "reviewQueue": 203,
    "famousGaps": [
     {
      "name": "Mumba Devi Temple",
@@ -8179,24 +8226,6 @@
      "lon": 73.72298
     },
     {
-     "name": "Anjanvel Fort",
-     "district": "Ratnagiri",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Anjanvel_Fort",
-     "lat": 17.57147,
-     "lon": 73.15181
-    },
-    {
      "name": "Riwa Fort",
      "district": "",
      "category": "Fort",
@@ -8233,6 +8262,23 @@
      "lon": 73.66861
     },
     {
+     "name": "Ashti Dam, Mohol",
+     "district": "Solapur",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ashti_Dam,_Mohol",
+     "lat": 17.80027,
+     "lon": 75.42753
+    },
+    {
      "name": "Bahadur Fort",
      "district": "",
      "category": "Fort",
@@ -8248,40 +8294,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Bahadur_Fort",
      "lat": 18.50795,
      "lon": 74.70413
-    },
-    {
-     "name": "Bhavangad Fort",
-     "district": "",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhavangad_Fort",
-     "lat": 19.58428,
-     "lon": 72.74664
-    },
-    {
-     "name": "Birla Mandir, Shahad",
-     "district": "",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir,_Shahad",
-     "lat": 19.24407,
-     "lon": 73.16637
     },
     {
      "name": "Changdeva Temple",
@@ -8301,6 +8313,23 @@
      "lon": 76.00611
     },
     {
+     "name": "Ekburji Dam",
+     "district": "Washim",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ekburji_Dam",
+     "lat": 20.04477,
+     "lon": 77.10111
+    },
+    {
      "name": "Gambhirgad",
      "district": "",
      "category": "Fort",
@@ -8316,6 +8345,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gambhirgad",
      "lat": 20.05508,
      "lon": 73.05042
+    },
+    {
+     "name": "Ghanewadi Dam",
+     "district": "Jalna",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghanewadi_Dam",
+     "lat": 19.90877,
+     "lon": 75.8538
     },
     {
      "name": "Hargad Fort",
@@ -8352,6 +8398,23 @@
      "lon": 80.5198
     },
     {
+     "name": "Kaldurg Fort",
+     "district": "Palghar",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaldurg_Fort",
+     "lat": 19.6913,
+     "lon": 72.817
+    },
+    {
      "name": "Katepurna Dam",
      "district": "Akola",
      "category": "Lake",
@@ -8367,6 +8430,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Katepurna_Dam",
      "lat": 20.48018,
      "lon": 77.15681
+    },
+    {
+     "name": "Railadevi Lake",
+     "district": "Thane",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Railadevi_Lake",
+     "lat": 19.1893,
+     "lon": 72.9571
     },
     {
      "name": "2004 Jalna Mosque bomb attack",
@@ -8385,22 +8465,6 @@
      "lon": 75.889
     },
     {
-     "name": "Aga Khan's Maqbara",
-     "district": "Mumbai Suburban",
-     "category": "Dargah",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Aga_Khan%27s_Maqbara",
-     "lat": 18.97338,
-     "lon": 72.83938
-    },
-    {
      "name": "Antarang Museum",
      "district": "Mumbai Suburban",
      "category": "Museum",
@@ -8413,8 +8477,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Antarang_Museum",
-     "lat": 18.9674278,
-     "lon": 72.8243587
+     "lat": 18.96743,
+     "lon": 72.82436
     },
     {
      "name": "Balgandharva Rangmandir",
@@ -8429,8 +8493,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Balgandharva_Rangmandir",
-     "lat": 19.06408333,
-     "lon": 72.83383333
+     "lat": 19.06408,
+     "lon": 72.83383
     },
     {
      "name": "Cavel",
@@ -8449,38 +8513,6 @@
      "lon": 72.8272
     },
     {
-     "name": "Chaitya Bhoomi",
-     "district": "Mumbai Suburban",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chaitya_Bhoomi",
-     "lat": 19.025,
-     "lon": 72.83388889
-    },
-    {
-     "name": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
-     "district": "Mumbai Suburban",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Good_Counsel_%26_Shrine_of_St._Anthony,_Sion",
-     "lat": 19.04611111,
-     "lon": 72.86388889
-    },
-    {
      "name": "Church of Our Lady of Health, Cavel",
      "district": "Mumbai City",
      "category": "Cave",
@@ -8495,22 +8527,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Health,_Cavel",
      "lat": 18.949126,
      "lon": 72.840557
-    },
-    {
-     "name": "Dhobi Ghat",
-     "district": "Mumbai Suburban",
-     "category": "Nature",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dhobi_Ghat_(Mumbai)",
-     "lat": 18.98292222,
-     "lon": 72.82540833
     },
     {
      "name": "F. D. Alpaiwalla Museum",
@@ -8529,22 +8545,6 @@
      "lon": 72.795
     },
     {
-     "name": "Ghanewadi Dam",
-     "district": "Jalna",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ghanewadi_Dam",
-     "lat": 19.9087736,
-     "lon": 75.853796
-    },
-    {
      "name": "Ghanteshwar Temple Mumbai",
      "district": "Mumbai Suburban",
      "category": "Temple",
@@ -8561,22 +8561,6 @@
      "lon": 72.83606
     },
     {
-     "name": "Haji Ali Dargah",
-     "district": "Mumbai Suburban",
-     "category": "Dargah",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Haji_Ali_Dargah",
-     "lat": 18.985,
-     "lon": 72.81
-    },
-    {
      "name": "Hanging Gardens of Mumbai",
      "district": "Mumbai City",
      "category": "Garden",
@@ -8589,8 +8573,8 @@
      ],
      "score": 5,
      "wikiUrl": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Mumbai",
-     "lat": 18.956724,
-     "lon": 72.804937
+     "lat": 18.95672,
+     "lon": 72.80494
     },
     {
      "name": "Horniman Circle Gardens",
@@ -8623,20 +8607,84 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Jalna_Fort",
      "lat": 19.8433,
      "lon": 75.8919
+    },
+    {
+     "name": "Jama Mosque, Mumbai",
+     "district": "Mumbai City",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Mumbai",
+     "lat": 18.9491,
+     "lon": 72.8322
+    },
+    {
+     "name": "Kali Masjid, Jalna",
+     "district": "Jalna",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Masjid,_Jalna",
+     "lat": 19.8403,
+     "lon": 75.8764
+    },
+    {
+     "name": "Kanheri Caves",
+     "district": "Thane",
+     "category": "Cave",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kanheri_Caves",
+     "lat": 19.20833333,
+     "lon": 72.90638889
+    },
+    {
+     "name": "Lake Shore Mall",
+     "district": "Thane",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lake_Shore_Mall_(Thane)",
+     "lat": 19.2086,
+     "lon": 72.9717
     }
    ]
   },
   "manipur": {
    "state": "Manipur",
    "slug": "manipur",
-   "places": 19,
-   "photos": 19,
+   "places": 20,
+   "photos": 20,
    "districtsCovered": 9,
    "districtsReference": 16,
    "districts": {
     "Bishnupur": 6,
     "Imphal West": 4,
-    "Imphal East": 2,
+    "Imphal East": 3,
     "Kakching": 2,
     "Senapati": 1,
     "Tamenglong": 1,
@@ -8660,11 +8708,11 @@
    "categories": {
     "Temple": 5,
     "Monument": 4,
+    "Museum": 2,
     "Wildlife": 2,
     "Lake": 2,
     "Fort": 2,
     "Hill Station": 2,
-    "Museum": 1,
     "Garden": 1
    },
    "missingCategories": [
@@ -8689,6 +8737,10 @@
      "Bishnupur": 1,
      "Thoubal": 1
     },
+    "Museum": {
+     "Bishnupur": 1,
+     "Imphal East": 1
+    },
     "Wildlife": {
      "Bishnupur": 1,
      "Tengnoupal": 1
@@ -8704,9 +8756,6 @@
      "Tamenglong": 1,
      "Ukhrul": 1
     },
-    "Museum": {
-     "Bishnupur": 1
-    },
     "Garden": {
      "Imphal West": 1
     }
@@ -8717,7 +8766,7 @@
     "cellsWithPlaces": 5,
     "cellsWithCandidates": 19
    },
-   "reviewQueue": 34,
+   "reviewQueue": 33,
    "famousGaps": [
     {
      "name": "Shirui National Park",
@@ -8755,24 +8804,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Loktak_Folklore_Museum",
      "lat": 24.51767,
      "lon": 93.81375
-    },
-    {
-     "name": "Sekta Archaeological Living Museum",
-     "district": "Imphal East",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sekta_Archaeological_Living_Museum",
-     "lat": 24.8956,
-     "lon": 94.03806
     },
     {
      "name": "Ikop Pat",
@@ -9208,19 +9239,34 @@
      "wikiUrl": "",
      "lat": 26.65974,
      "lon": 93.17203
+    },
+    {
+     "name": "Dah Parvatiya",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata"
+     ],
+     "score": 2,
+     "wikiUrl": "",
+     "lat": 26.63,
+     "lon": 92.8
     }
    ]
   },
   "meghalaya": {
    "state": "Meghalaya",
    "slug": "meghalaya",
-   "places": 21,
-   "photos": 21,
+   "places": 24,
+   "photos": 24,
    "districtsCovered": 7,
    "districtsReference": 12,
    "districts": {
-    "East Khasi Hills": 10,
-    "West Jaintia Hills": 3,
+    "East Khasi Hills": 12,
+    "West Jaintia Hills": 4,
     "South Garo Hills": 2,
     "West Garo Hills": 2,
     "West Khasi Hills": 2,
@@ -9236,19 +9282,19 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Waterfall": 5,
+    "Waterfall": 6,
     "Nature": 3,
     "Monument": 3,
     "Hill Station": 3,
     "Wildlife": 3,
     "Cave": 2,
+    "Lake": 2,
     "Garden": 1,
     "Temple": 1
    },
    "missingCategories": [
     "Fort",
     "Palace",
-    "Lake",
     "Museum",
     "Stepwell",
     "Dargah",
@@ -9257,7 +9303,7 @@
    ],
    "matrix": {
     "Waterfall": {
-     "East Khasi Hills": 3,
+     "East Khasi Hills": 4,
      "West Garo Hills": 1,
      "West Khasi Hills": 1
     },
@@ -9282,6 +9328,10 @@
     "Cave": {
      "East Khasi Hills": 2
     },
+    "Lake": {
+     "East Khasi Hills": 1,
+     "West Jaintia Hills": 1
+    },
     "Garden": {
      "South Garo Hills": 1
     },
@@ -9295,83 +9345,8 @@
     "cellsWithPlaces": 8,
     "cellsWithCandidates": 18
    },
-   "reviewQueue": 34,
+   "reviewQueue": 31,
    "famousGaps": [
-    {
-     "name": "Bishop Falls",
-     "district": "East Khasi Hills",
-     "category": "Waterfall",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bishop_Falls_(India)",
-     "lat": 25.584,
-     "lon": 91.864
-    },
-    {
-     "name": "Sweet Falls",
-     "district": "East Khasi Hills",
-     "category": "Waterfall",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sweet_Falls",
-     "lat": 25.56098,
-     "lon": 91.95868
-    },
-    {
-     "name": "Thadlaskein Lake",
-     "district": "West Jaintia Hills",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Thadlaskein_Lake",
-     "lat": 25.497,
-     "lon": 92.173
-    },
-    {
-     "name": "Elephant Falls",
-     "district": "East Khasi Hills",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Elephant_Falls",
-     "lat": 25.53786,
-     "lon": 91.82205
-    },
     {
      "name": "Wah Kaba Falls",
      "district": "East Khasi Hills",
@@ -9407,23 +9382,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Wei_Sawdong_Falls",
      "lat": 25.29123,
      "lon": 91.67835
-    },
-    {
-     "name": "Madina Mosque, Shillong",
-     "district": "East Khasi Hills",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 7,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Madina_Mosque,_Shillong",
-     "lat": 25.56708,
-     "lon": 91.87792
     },
     {
      "name": "Nongkhyllem Wildlife Sanctuary",
@@ -9648,23 +9606,6 @@
      "lon": 91.7538
     },
     {
-     "name": "Ward's Lake",
-     "district": "East Khasi Hills",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ward%27s_Lake_(Shillong)",
-     "lat": 25.575,
-     "lon": 91.887
-    },
-    {
      "name": "Amchang Wildlife Sanctuary",
      "district": "",
      "category": "Wildlife",
@@ -9711,6 +9652,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Billeswar_Devalaya",
      "lat": 26.38183,
      "lon": 91.35261
+    },
+    {
+     "name": "Bishop Falls",
+     "district": "East Khasi Hills",
+     "category": "Waterfall",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bishop_Falls_(India)",
+     "lat": 25.584,
+     "lon": 91.864
     },
     {
      "name": "Chakrashila Wildlife Sanctuary",
@@ -9761,6 +9718,22 @@
      "lon": 91.45886
     },
     {
+     "name": "Madina Mosque, Shillong",
+     "district": "East Khasi Hills",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madina_Mosque,_Shillong",
+     "lat": 25.567,
+     "lon": 91.878
+    },
+    {
      "name": "Navagraha Mandir, Guwahati",
      "district": "",
      "category": "Temple",
@@ -9807,6 +9780,70 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Kedar_Temple",
      "lat": 26.24178,
      "lon": 91.54397
+    },
+    {
+     "name": "Silsako Lake",
+     "district": "",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Silsako_Lake",
+     "lat": 26.15675,
+     "lon": 91.82172
+    },
+    {
+     "name": "Sweet Falls",
+     "district": "East Khasi Hills",
+     "category": "Waterfall",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sweet_Falls",
+     "lat": 25.56098,
+     "lon": 91.95868
+    },
+    {
+     "name": "Thetha Gohain Than",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thetha_Gohain_Than",
+     "lat": 26.33242,
+     "lon": 91.49022
+    },
+    {
+     "name": "Tukreswari Temple",
+     "district": "",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tukreswari_Temple",
+     "lat": 26.04956,
+     "lon": 90.63219
     }
    ]
   },
@@ -9999,22 +10036,6 @@
      "lon": 93.59462
     },
     {
-     "name": "Ngengpui Wildlife Sanctuary",
-     "district": "",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ngengpui_Wildlife_Sanctuary",
-     "lat": 22.4309,
-     "lon": 92.7748
-    },
-    {
      "name": "Rijuk Waterfall",
      "district": "",
      "category": "Waterfall",
@@ -10159,6 +10180,22 @@
      "lon": 92.853
     },
     {
+     "name": "Ngengpui Wildlife Sanctuary",
+     "district": "Lawngtlai",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "article",
+      "wikipedia"
+     ],
+     "score": 3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ngengpui_Wildlife_Sanctuary",
+     "lat": 22.4309,
+     "lon": 92.7748
+    },
+    {
      "name": "Bacha Shah Jame Masjid",
      "district": "",
      "category": "Monument",
@@ -10298,13 +10335,13 @@
   "nagaland": {
    "state": "Nagaland",
    "slug": "nagaland",
-   "places": 15,
-   "photos": 14,
+   "places": 19,
+   "photos": 18,
    "districtsCovered": 6,
    "districtsReference": 17,
    "districts": {
-    "Kohima": 8,
-    "Dimapur": 2,
+    "Kohima": 11,
+    "Dimapur": 3,
     "Phek": 2,
     "Chümoukedima": 1,
     "Meluri": 1,
@@ -10325,18 +10362,18 @@
    ],
    "extraDistricts": [],
    "categories": {
+    "Monument": 6,
     "Hill Station": 4,
-    "Monument": 3,
     "Heritage Town": 2,
     "Wildlife": 2,
     "Lake": 2,
+    "Temple": 1,
     "Nature": 1,
     "Museum": 1
    },
    "missingCategories": [
     "Fort",
     "Palace",
-    "Temple",
     "Waterfall",
     "Cave",
     "Stepwell",
@@ -10345,15 +10382,15 @@
     "Desert"
    ],
    "matrix": {
+    "Monument": {
+     "Kohima": 4,
+     "Chümoukedima": 1,
+     "Dimapur": 1
+    },
     "Hill Station": {
      "Phek": 2,
      "Kohima": 1,
      "Mokokchung": 1
-    },
-    "Monument": {
-     "Chümoukedima": 1,
-     "Dimapur": 1,
-     "Kohima": 1
     },
     "Heritage Town": {
      "Dimapur": 1,
@@ -10365,6 +10402,9 @@
     "Lake": {
      "Kohima": 1,
      "Meluri": 1
+    },
+    "Temple": {
+     "Dimapur": 1
     },
     "Nature": {
      "Kohima": 1
@@ -10379,7 +10419,7 @@
     "cellsWithPlaces": 6,
     "cellsWithCandidates": 12
    },
-   "reviewQueue": 24,
+   "reviewQueue": 27,
    "famousGaps": [
     {
      "name": "Sanctuary Falls",
@@ -10400,23 +10440,6 @@
      "lon": 94.01327
     },
     {
-     "name": "Kohima Botanical Garden",
-     "district": "Kohima",
-     "category": "Garden",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 7,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Botanical_Garden",
-     "lat": 25.64935,
-     "lon": 94.09922
-    },
-    {
      "name": "Loho Lake",
      "district": "",
      "category": "Lake",
@@ -10433,6 +10456,23 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Loho_Lake",
      "lat": 25.49684,
      "lon": 94.22918
+    },
+    {
+     "name": "Kohima Botanical Garden",
+     "district": "Kohima",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_Botanical_Garden",
+     "lat": 25.64935,
+     "lon": 94.09922
     },
     {
      "name": "Nambor Wildlife Sanctuary",
@@ -10596,6 +10636,54 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Talle_Valley_Wildlife_Sanctuary",
      "lat": 27.54768,
      "lon": 93.89755
+    },
+    {
+     "name": "Kohima North Police Station",
+     "district": "Kohima",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_North_Police_Station",
+     "lat": 25.67574,
+     "lon": 94.10924
+    },
+    {
+     "name": "Regional Centre of Excellence for Music & Performing Arts",
+     "district": "Kohima",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Regional_Centre_of_Excellence_for_Music_%26_Performing_Arts",
+     "lat": 25.66348,
+     "lon": 94.07507
+    },
+    {
+     "name": "Sakhrie Park",
+     "district": "Kohima",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sakhrie_Park",
+     "lat": 25.655,
+     "lon": 94.10583
     },
     {
      "name": "Shamator",
@@ -16825,10 +16913,10 @@
   }
  },
  "totals": {
-  "places": 2005,
-  "photos": 1984,
-  "reviewQueue": 1345,
-  "districtsCovered": 513,
+  "places": 2105,
+  "photos": 2084,
+  "reviewQueue": 1446,
+  "districtsCovered": 520,
   "districtsReference": 768
  }
 }
