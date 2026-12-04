@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-04T07:47:53
+Generated: 2026-12-04T13:25:31
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -26,9 +26,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Nagaland | 19 | 18 | 6/17 | 8 | 27 | 6/20 |
 | Odisha | 120 | 119 | 26/30 | 10 | 37 | 41/130 |
 | Punjab | 51 | 51 | 14/14 | 7 | 17 | 14/49 |
-| Rajasthan | 152 | 149 | 33/49 | 15 | 20 | 49/285 |
-| Sikkim | 20 | 20 | 4/6 | 8 | 26 | 6/6 |
-| Tamil Nadu | 30 | 30 | 19/38 | 7 | 16 | 20/99 |
+| Rajasthan | 201 | 198 | 34/49 | 15 | 37 | 63/285 |
+| Sikkim | 24 | 24 | 5/6 | 8 | 23 | 7/6 |
+| Tamil Nadu | 163 | 163 | 31/38 | 9 | 41 | 46/99 |
 | Telangana | 63 | 63 | 22/31 | 10 | 12 | 23/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
 | Uttar Pradesh | 50 | 49 | 24/70 | 9 | 13 | 28/224 |
@@ -504,7 +504,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Rajasthan
 
-**Districts with zero published places:** Anupgarh, Baran, Beawar, Dholpur, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Khairthal-Tijara, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
+**Districts with zero published places:** Anupgarh, Baran, Beawar, Dholpur, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
 
 **Categories missing entirely:** Cave
 
@@ -514,20 +514,20 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Dadhimati Mata Temple | Banswara | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Khole Ke Hanuman Ji Temple | Jaipur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Tijara Jain temple | Khairthal-Tijara | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Jalore Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
 | Rojhri dham | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Shri Raghunath Ji Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Agroha Dham | — | Temple | hiwiki, wikidata, wikipedia |
 | Andeshwar Parshwanath Jain Temple | — | Temple | category, wikidata, wikipedia |
 | Arna Jharna Museum | Jodhpur | Museum | category, geosearch, wikipedia |
-| Bhandavapur | — | Temple | category, wikidata, wikipedia |
+| Balsamand Lake | Jodhpur | Lake | geosearch, wikipedia |
 | Chhatri, Ajmer | Ajmer | Monument | geosearch, wikipedia |
+| Diggi Palace | Jaipur | Palace | geosearch, wikipedia |
 | Dobra Mahadev Temple | Bundi | Temple | geosearch, wikipedia |
+| Lal Masjid, Tijara | Khairthal-Tijara | Monument | geosearch, wikipedia |
+| Manibandh Shaktipeeth | Ajmer | Lake | geosearch, wikipedia |
 
 ## Sikkim
 
-**Districts with zero published places:** Namchi, Soreng
+**Districts with zero published places:** Namchi
 
 **Categories missing entirely:** Fort, Palace, Museum, Cave, Stepwell, Dargah, Desert, Nature
 
@@ -537,39 +537,39 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Lake Menmecho | Gangtok | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
 | Changey Falls | Pakyong | Waterfall | geosearch, hiwiki, wikidata, wikipedia |
-| Kitam Bird Sanctuary | Namchi | Wildlife | category, geosearch, wikidata, wikipedia |
 | Kyongnosla Alpine Sanctuary | Gangtok | Wildlife | category, geosearch, wikidata, wikipedia |
 | Pangolakha Wildlife Sanctuary | Gangtok | Wildlife | category, geosearch, wikidata, wikipedia |
 | Shri Viswa Vinayaka Mandir Rhenock | Pakyong | Monument | category, geosearch, wikidata, wikipedia |
 | Tso Lhamo Lake | Mangan | Lake | category, geosearch, wikidata, wikipedia |
-| Varsey Rhododendron Sanctuary | Soreng | Wildlife | category, geosearch, wikidata, wikipedia |
 | Kirateshwar Mahadev Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Maenam Wildlife Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | Amitabh Bachchan Falls | — | Monument | category, wikidata, wikipedia |
-| Fambong Lho Wildlife Sanctuary | Gangtok | Wildlife | category, geosearch, wikipedia |
+| Shingba Rhododendron Sanctuary | — | Wildlife | category, wikidata, wikipedia |
+| Jongsong Peak | Mangan | Hill Station | geosearch, wikipedia |
+| Kitam Bird Sanctuary | Namchi | Wildlife | geosearch, wikipedia |
 
 ## Tamil Nadu
 
-**Districts with zero published places:** Ariyalur, Cuddalore, Kallakurichi, Kanchipuram, Karur, Krishnagiri, Mayiladuthurai, Nagapattinam, Perambalur, Pudukkottai, Ranipet, Sivaganga, Tiruchirappalli, Tiruvallur, Tiruvannamalai, Tiruvarur, Vellore, Viluppuram, Virudhunagar
+**Districts with zero published places:** Tiruchirappalli, Tiruvallur, Tiruvannamalai, Tiruvarur, Vellore, Viluppuram, Virudhunagar
 
-**Categories missing entirely:** Palace, Lake, Museum, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Agasthiyar Falls | Tirunelveli | Waterfall | category, geosearch, wikipedia |
-| Bhoothalingaswamy Temple | — | Temple | category, wikidata, wikipedia |
 | Chetpet Lake | Chennai | Lake | category, geosearch, wikipedia |
+| Kaliyuga Varadaraja Perumal Temple | Ariyalur | Temple | category, geosearch, wikipedia |
+| Kodandaramaswamy Temple, Ayodhyapatinam | Salem | Temple | category, geosearch, wikipedia |
+| Mallikarjunar Temple, Dharmapuri | Dharmapuri | Temple | category, geosearch, wikipedia |
 | Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
-| Thirukutralam | — | Temple | category, wikidata, wikipedia |
 | Thrippara Shiva Kshetram | — | Temple | hiwiki, wikidata, wikipedia |
+| Walajapet Kasiviswanathar Temple | Ranipet | Temple | category, geosearch, wikipedia |
 | Adithyapuram Sun Temple | — | Temple | wikidata, wikipedia |
 | Amaramkavu | — | Temple | wikidata, wikipedia |
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
 | Avanangattilkalari Vishnumaya Temple | — | Temple | wikidata, wikipedia |
-| Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
-| Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 
 ## Telangana
 
