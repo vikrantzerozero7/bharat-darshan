@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-04T01:59:04
+Generated: 2026-12-04T07:47:53
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -24,9 +24,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Meghalaya | 24 | 24 | 7/12 | 9 | 31 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
 | Nagaland | 19 | 18 | 6/17 | 8 | 27 | 6/20 |
-| Odisha | 61 | 61 | 22/30 | 9 | 9 | 28/130 |
-| Punjab | 40 | 40 | 14/14 | 7 | 13 | 13/49 |
-| Rajasthan | 118 | 115 | 31/49 | 15 | 12 | 41/285 |
+| Odisha | 120 | 119 | 26/30 | 10 | 37 | 41/130 |
+| Punjab | 51 | 51 | 14/14 | 7 | 17 | 14/49 |
+| Rajasthan | 152 | 149 | 33/49 | 15 | 20 | 49/285 |
 | Sikkim | 20 | 20 | 4/6 | 8 | 26 | 6/6 |
 | Tamil Nadu | 30 | 30 | 19/38 | 7 | 16 | 20/99 |
 | Telangana | 63 | 63 | 22/31 | 10 | 12 | 23/81 |
@@ -458,23 +458,26 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Odisha
 
-**Districts with zero published places:** Balasore, Bhadrak, Debagarh, Jharsuguda, Kandhamal, Koraput, Malkangiri, Nabarangpur, Nuapada
+**Districts with zero published places:** Balasore, Jharsuguda, Malkangiri, Nabarangpur, Nuapada
 
-**Categories missing entirely:** Palace, Stepwell, Garden, Hill Station, Dargah, Desert, Nature
+**Categories missing entirely:** Stepwell, Garden, Hill Station, Dargah, Desert, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Badaghagara Waterfall | Kendujhar | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
-| Sanaghagara Waterfall | Kendujhar | Waterfall | category, geosearch, hiwiki, wikidata, wikipedia |
-| Chateshwar Temple | Cuttack | Temple | category, geosearch, wikidata, wikipedia |
 | Chintamanisvara Siva Temple | Khordha | Temple | geosearch, hiwiki, wikidata, wikipedia |
-| Dhabaleswar Temple | Cuttack | Temple | category, geosearch, wikidata, wikipedia |
 | Sisupalgarh | Khordha | Fort | category, geosearch, wikidata, wikipedia |
-| Gupteswar Cave | — | Monument | category, hiwiki, wikidata, wikipedia |
+| Baneswara Temple, Balasore | Balasore | Temple | category, geosearch, wikipedia |
+| Bhuvaneshwar Temple, Boudh | Boudh | Temple | category, geosearch, wikipedia |
+| Budha Ganesha Temple | Jajpur | Temple | category, geosearch, wikipedia |
+| Chakra Narasimha Temple | Puri | Temple | category, geosearch, wikipedia |
 | Lakhmi Varaha Temple | — | Temple | category, wikidata, wikipedia |
-| Madhava Temple | — | Temple | category, wikidata, wikipedia |
+| Sureswari temple | Subarnapur | Temple | category, geosearch, wikipedia |
+| Veer Surendra Sai Museum | Sambalpur | Monument | category, geosearch, wikipedia |
+| Balimela Wildlife Sanctuary | Malkangiri | Wildlife | article, geosearch, wikipedia |
+| Belgadia Palace | Mayurbhanj | Palace | geosearch, wikipedia |
+| Ghanashyam Hemlata Vidya Mandir, Jharsuguda | Jharsuguda | Temple | geosearch, wikipedia |
 
 ## Punjab
 
@@ -486,7 +489,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Buddhu's Tomb | Lahore District | Monument | geosearch, wikidata, wikipedia |
 | Firozpur Fort | Firozpur | Fort | geosearch, wikidata, wikipedia |
 | Keshgarh Qila | Rupnagar | Fort | geosearch, wikidata, wikipedia |
 | Agroha Dham | — | Temple | hiwiki, wikidata, wikipedia |
@@ -498,10 +500,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Hiran Minar | — | Monument | wikidata, wikipedia |
 | Hujra of Mir Mahdi | — | Monument | wikidata, wikipedia |
 | Jama Masjid Dharamshala | — | Monument | wikidata, wikipedia |
+| Kartikeya Temple, Pehowa | — | Temple | wikidata, wikipedia |
 
 ## Rajasthan
 
-**Districts with zero published places:** Anupgarh, Banswara, Baran, Beawar, Dholpur, Dudu, GangapurCity, Hanumangarh, Jaipur Gramin, Jodhpur Gramin, Kekri, Khairthal-Tijara, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
+**Districts with zero published places:** Anupgarh, Baran, Beawar, Dholpur, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Khairthal-Tijara, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
 
 **Categories missing entirely:** Cave
 
@@ -509,11 +512,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Bhatner fort | Hanumangarh | Fort | category, geosearch, hiwiki, wikidata, wikipedia |
 | Dadhimati Mata Temple | Banswara | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Khole Ke Hanuman Ji Temple | Jaipur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Tijara Jain temple | Khairthal-Tijara | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Akbari Fort & Museum | Ajmer | Museum | category, geosearch, wikidata, wikipedia |
 | Jalore Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
 | Rojhri dham | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Shri Raghunath Ji Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
@@ -521,6 +522,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Andeshwar Parshwanath Jain Temple | — | Temple | category, wikidata, wikipedia |
 | Arna Jharna Museum | Jodhpur | Museum | category, geosearch, wikipedia |
 | Bhandavapur | — | Temple | category, wikidata, wikipedia |
+| Chhatri, Ajmer | Ajmer | Monument | geosearch, wikipedia |
+| Dobra Mahadev Temple | Bundi | Temple | geosearch, wikipedia |
 
 ## Sikkim
 
