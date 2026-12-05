@@ -1,43 +1,43 @@
 # Coverage report
 
-Generated: 2026-12-05T05:10:58
+Generated: 2026-12-05T05:19:55
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 92 | 92 | 23/28 | 11 | 91 | 36/238 |
+| Andhra Pradesh | 90 | 90 | 23/28 | 11 | 91 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
 | Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
-| Bihar | 63 | 63 | 21/34 | 10 | 64 | 26/84 |
-| Chhattisgarh | 58 | 53 | 21/30 | 13 | 25 | 27/126 |
+| Bihar | 62 | 62 | 21/34 | 10 | 64 | 26/84 |
+| Chhattisgarh | 57 | 52 | 21/30 | 12 | 25 | 27/126 |
 | Goa | 65 | 65 | 3/3 | 9 | 36 | 5/6 |
 | Gujarat | 100 | 99 | 29/33 | 11 | 82 | 45/130 |
 | Haryana | 39 | 39 | 16/23 | 11 | 62 | 16/56 |
-| Himachal Pradesh | 77 | 77 | 10/10 | 6 | 39 | 17/48 |
-| Jharkhand | 45 | 45 | 14/24 | 8 | 17 | 16/54 |
-| Karnataka | 166 | 165 | 31/29 | 10 | 231 | 47/150 |
+| Himachal Pradesh | 76 | 76 | 10/10 | 6 | 39 | 16/48 |
+| Jharkhand | 44 | 44 | 14/24 | 8 | 17 | 16/54 |
+| Karnataka | 165 | 164 | 31/29 | 10 | 231 | 47/150 |
 | Kerala | 169 | 169 | 14/14 | 11 | 111 | 18/60 |
 | Madhya Pradesh | 180 | 177 | 43/56 | 13 | 45 | 64/247 |
-| Maharashtra | 194 | 193 | 33/35 | 12 | 203 | 68/221 |
+| Maharashtra | 192 | 191 | 33/35 | 12 | 203 | 68/221 |
 | Manipur | 20 | 20 | 9/16 | 8 | 33 | 5/35 |
 | Meghalaya | 24 | 24 | 7/12 | 9 | 31 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
 | Nagaland | 19 | 18 | 6/17 | 8 | 27 | 6/20 |
 | Odisha | 120 | 119 | 26/30 | 10 | 37 | 41/130 |
 | Punjab | 51 | 51 | 14/14 | 7 | 17 | 14/49 |
-| Rajasthan | 201 | 198 | 34/49 | 15 | 37 | 63/285 |
-| Sikkim | 24 | 24 | 5/6 | 8 | 23 | 7/6 |
+| Rajasthan | 200 | 197 | 34/49 | 15 | 37 | 63/285 |
+| Sikkim | 23 | 23 | 5/6 | 8 | 23 | 7/6 |
 | Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
 | Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
-| Uttar Pradesh | 137 | 136 | 39/70 | 11 | 44 | 48/224 |
+| Uttar Pradesh | 132 | 131 | 38/70 | 11 | 44 | 48/224 |
 | Uttarakhand | 64 | 64 | 11/13 | 7 | 15 | 17/56 |
-| West Bengal | 119 | 118 | 22/22 | 12 | 28 | 32/108 |
+| West Bengal | 118 | 117 | 22/22 | 12 | 28 | 32/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 12 | 12 | 3/2 | 8 | 13 | 3/10 |
-| Delhi | 51 | 50 | 3/11 | 9 | 9 | 3/4 |
+| Delhi | 50 | 49 | 3/11 | 9 | 9 | 3/4 |
 | Jammu and Kashmir | 60 | 59 | 15/19 | 10 | 15 | 13/126 |
 | Ladakh | 15 | 15 | 3/8 | 8 | 17 | 9/88 |
 | Puducherry | 15 | 15 | 2/4 | 5 | 32 | 3/60 |
@@ -138,7 +138,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Balod, Baloda Bazar-Bhatapara, Bemetara, Gaurela-Pendra-Marwahi, Jashpur, Khairagarh-Chhuikhadan-Gandai, Kondagaon, Mohla-Manpur-Ambagarh Chowki, Mungeli, Sarangarh-Bilaigarh, Sukma, Surajpur
 
-**Categories missing entirely:** Stepwell, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -619,7 +619,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Uttar Pradesh
 
-**Districts with zero published places:** Ambedkar Nagar, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Farrukhabad, Fatehpur, Firozabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kasganj, Kaushambi, Mainpuri, Mau, Moradabad, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
+**Districts with zero published places:** Ambedkar Nagar, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Farrukhabad, Fatehpur, Firozabad, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kasganj, Kaushambi, Mainpuri, Mau, Moradabad, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
 
 **Categories missing entirely:** Waterfall, Cave, Stepwell, Hill Station, Desert
 
