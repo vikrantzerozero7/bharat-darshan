@@ -1,12 +1,12 @@
 # Coverage report
 
-Generated: 2026-12-05T10:32:14
+Generated: 2026-12-05T10:55:27
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 110 | 107 | 23/28 | 11 | 69 | 38/238 |
+| Andhra Pradesh | 116 | 110 | 24/28 | 11 | 62 | 41/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
 | Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
 | Bihar | 61 | 61 | 21/34 | 10 | 64 | 26/84 |
@@ -26,14 +26,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Nagaland | 19 | 18 | 6/17 | 8 | 27 | 6/20 |
 | Odisha | 120 | 119 | 26/30 | 10 | 37 | 41/130 |
 | Punjab | 50 | 50 | 14/14 | 7 | 17 | 14/49 |
-| Rajasthan | 200 | 197 | 34/49 | 15 | 37 | 63/285 |
+| Rajasthan | 201 | 198 | 34/49 | 15 | 37 | 63/285 |
 | Sikkim | 23 | 23 | 5/6 | 8 | 23 | 7/6 |
 | Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
 | Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
 | Uttar Pradesh | 132 | 131 | 38/70 | 11 | 44 | 48/224 |
 | Uttarakhand | 64 | 64 | 11/13 | 7 | 15 | 17/56 |
-| West Bengal | 118 | 117 | 22/22 | 12 | 28 | 32/108 |
+| West Bengal | 119 | 118 | 22/22 | 12 | 28 | 32/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 12 | 12 | 3/2 | 8 | 13 | 3/10 |
@@ -44,7 +44,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Andhra Pradesh
 
-**Districts with zero published places:** Konaseema, Krishna, Nellore, Parvathipuram Manyam, Polavaram
+**Districts with zero published places:** Konaseema, Nellore, Parvathipuram Manyam, Polavaram
 
 **Categories missing entirely:** Palace, Stepwell, Dargah, Desert, Heritage Town
 
@@ -62,8 +62,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Buckingham Canal | Kakinada | Monument | category, wikipedia |
 | Chalukya Kumararama Bhimeswara Temple | East Godavari | Temple | category, wikipedia |
 | Chengalamma Parameshwari Temple | Tirupati | Temple | category, wikipedia |
-| Chennampalli Fort | Kurnool | Monument | category, wikipedia |
 | Dr PVG Raju ACA Sports Complex | Vizianagaram | Monument | category, wikipedia |
+| Dr. Y. S. Rajasekhara Reddy Central Park | Visakhapatnam | Garden | category, wikipedia |
 
 ## Arunachal Pradesh
 

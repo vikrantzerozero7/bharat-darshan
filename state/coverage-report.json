@@ -1,20 +1,21 @@
 {
- "generatedAt": "2026-12-05T10:32:14",
+ "generatedAt": "2026-12-05T10:55:27",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
-   "places": 110,
-   "photos": 107,
-   "districtsCovered": 23,
+   "places": 116,
+   "photos": 110,
+   "districtsCovered": 24,
    "districtsReference": 28,
    "districts": {
     "Visakhapatnam": 19,
     "Tirupati": 11,
-    "Kakinada": 10,
     "Anantapur": 9,
+    "Kakinada": 9,
     "Eluru": 7,
     "Guntur": 6,
+    "Kurnool": 6,
     "Anakapalli": 5,
     "NTR": 5,
     "Palnadu": 5,
@@ -26,24 +27,23 @@
     "Vizianagaram": 3,
     "West Godavari": 3,
     "East Godavari": 2,
-    "Kurnool": 2,
+    "Krishna": 2,
+    "Markapuram": 2,
     "Nandyal": 2,
     "Kadapa": 1,
-    "Markapuram": 1,
     "Prakasam": 1,
     "Sri Sathya Sai": 1
    },
    "missingDistricts": [
     "Konaseema",
-    "Krishna",
     "Nellore",
     "Parvathipuram Manyam",
     "Polavaram"
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 45,
-    "Monument": 35,
+    "Temple": 47,
+    "Monument": 39,
     "Lake": 6,
     "Fort": 6,
     "Garden": 4,
@@ -72,12 +72,13 @@
      "Anakapalli": 2,
      "Annamayya": 2,
      "East Godavari": 2,
+     "Kurnool": 2,
      "NTR": 2,
      "Palnadu": 2,
      "Srikakulam": 2,
      "Bapatla": 1,
      "Guntur": 1,
-     "Kurnool": 1,
+     "Krishna": 1,
      "Markapuram": 1,
      "Nandyal": 1,
      "Sri Sathya Sai": 1,
@@ -90,10 +91,13 @@
      "Anantapur": 3,
      "Bapatla": 3,
      "Eluru": 3,
+     "Kurnool": 3,
      "Anakapalli": 2,
-     "Kakinada": 2,
      "Tirupati": 2,
      "Vizianagaram": 2,
+     "Kakinada": 1,
+     "Krishna": 1,
+     "Markapuram": 1,
      "NTR": 1,
      "Palnadu": 1,
      "Prakasam": 1,
@@ -146,10 +150,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 238,
-    "cellsWithPlaces": 38,
+    "cellsWithPlaces": 41,
     "cellsWithCandidates": 61
    },
-   "reviewQueue": 69,
+   "reviewQueue": 62,
    "famousGaps": [
     {
      "name": "Ameen Peer Dargah",
@@ -318,22 +322,6 @@
      "lon": 80.01292
     },
     {
-     "name": "Chennampalli Fort",
-     "district": "Kurnool",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chennampalli_Fort",
-     "lat": 15.3025,
-     "lon": 77.59444
-    },
-    {
      "name": "Dr PVG Raju ACA Sports Complex",
      "district": "Vizianagaram",
      "category": "Monument",
@@ -494,22 +482,6 @@
      "lon": 77.55109
     },
     {
-     "name": "Jaladheeswara Temple",
-     "district": "Krishna",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jaladheeswara_Temple",
-     "lat": 16.16962,
-     "lon": 80.94436
-    },
-    {
      "name": "Jegurupadu Combined Cycle Power Plant",
      "district": "East Godavari",
      "category": "Monument",
@@ -622,9 +594,9 @@
      "lon": 77.77639
     },
     {
-     "name": "Koulutla Chennakesava Temple",
-     "district": "Kurnool",
-     "category": "Temple",
+     "name": "Krishnapatnam Port",
+     "district": "Nellore",
+     "category": "Monument",
      "reasons": [
       "no reusable photo"
      ],
@@ -633,9 +605,41 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Koulutla_Chennakesava_Temple",
-     "lat": 15.85639,
-     "lon": 77.37694
+     "wikiUrl": "https://en.wikipedia.org/wiki/Krishnapatnam_Port",
+     "lat": 14.25,
+     "lon": 80.13333
+    },
+    {
+     "name": "Kurnool Ultra Mega Solar Park",
+     "district": "Kurnool",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kurnool_Ultra_Mega_Solar_Park",
+     "lat": 15.68152,
+     "lon": 78.28375
+    },
+    {
+     "name": "LIC Building, Visakhapatnam",
+     "district": "Visakhapatnam",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/LIC_Building,_Visakhapatnam",
+     "lat": 17.72262,
+     "lon": 83.30354
     }
    ]
   },
@@ -11863,12 +11867,12 @@
   "rajasthan": {
    "state": "Rajasthan",
    "slug": "rajasthan",
-   "places": 200,
-   "photos": 197,
+   "places": 201,
+   "photos": 198,
    "districtsCovered": 34,
    "districtsReference": 49,
    "districts": {
-    "Jaipur": 21,
+    "Jaipur": 22,
     "Udaipur": 17,
     "Ajmer": 13,
     "Jaisalmer": 13,
@@ -11925,7 +11929,7 @@
     "Monument": 70,
     "Temple": 47,
     "Fort": 28,
-    "Palace": 13,
+    "Palace": 14,
     "Lake": 11,
     "Museum": 7,
     "Garden": 7,
@@ -12017,7 +12021,7 @@
      "Sirohi": 1
     },
     "Palace": {
-     "Jaipur": 4,
+     "Jaipur": 5,
      "Udaipur": 3,
      "Bikaner": 1,
      "Bundi": 1,
@@ -15895,8 +15899,8 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 118,
-   "photos": 117,
+   "places": 119,
+   "photos": 118,
    "districtsCovered": 22,
    "districtsReference": 22,
    "districts": {
@@ -15908,8 +15912,8 @@
     "North 24 Parganas": 8,
     "Birbhum": 6,
     "Cooch Behar": 6,
+    "Kalimpong": 6,
     "Alipurduar": 5,
-    "Kalimpong": 5,
     "Paschim Medinipur": 4,
     "Purba Bardhaman": 4,
     "Purba Medinipur": 4,
@@ -15932,7 +15936,7 @@
     "Museum": 8,
     "Hill Station": 7,
     "Fort": 4,
-    "Lake": 3,
+    "Lake": 4,
     "Palace": 3,
     "Garden": 2,
     "Heritage Town": 1,
@@ -16005,7 +16009,8 @@
     "Lake": {
      "Cooch Behar": 1,
      "Darjeeling": 1,
-     "Howrah": 1
+     "Howrah": 1,
+     "Kalimpong": 1
     },
     "Palace": {
      "Jhargram": 1,
@@ -18581,10 +18586,10 @@
   }
  },
  "totals": {
-  "places": 2639,
-  "photos": 2614,
-  "reviewQueue": 1570,
-  "districtsCovered": 566,
+  "places": 2647,
+  "photos": 2619,
+  "reviewQueue": 1563,
+  "districtsCovered": 567,
   "districtsReference": 768
  }
 }
