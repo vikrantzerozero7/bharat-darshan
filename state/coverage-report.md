@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-04T19:03:29
+Generated: 2026-12-05T00:46:34
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -31,9 +31,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
 | Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
-| Uttar Pradesh | 68 | 67 | 28/70 | 11 | 15 | 34/224 |
-| Uttarakhand | 50 | 50 | 11/13 | 7 | 14 | 16/56 |
-| West Bengal | 75 | 74 | 20/22 | 9 | 21 | 28/108 |
+| Uttar Pradesh | 137 | 136 | 39/70 | 11 | 44 | 48/224 |
+| Uttarakhand | 64 | 64 | 11/13 | 7 | 15 | 17/56 |
+| West Bengal | 100 | 99 | 21/22 | 10 | 23 | 30/108 |
 | Andaman and Nicobar Islands | 27 | 27 | 4/4 | 6 | 8 | 7/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 11 | 11 | 3/2 | 7 | 14 | 3/10 |
@@ -619,7 +619,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Uttar Pradesh
 
-**Districts with zero published places:** Ambedkar Nagar, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Etawah, Farrukhabad, Fatehpur, Firozabad, Gautam Buddha Nagar, Ghaziabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kanpur Nagar, Kasganj, Kaushambi, Kushinagar, Maharajganj, Mahoba, Mainpuri, Mau, Moradabad, Muzaffarnagar, Pilibhit, Raebareli, Sambhal, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
+**Districts with zero published places:** Ambedkar Nagar, Amroha, Auraiya, Azamgarh, Bahraich, Ballia, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Farrukhabad, Fatehpur, Firozabad, Ghazipur, Gonda, Hapur, Hardoi, Jalaun, Kannauj, Kasganj, Kaushambi, Mainpuri, Mau, Moradabad, Sant Kabir Nagar, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
 
 **Categories missing entirely:** Waterfall, Cave, Stepwell, Hill Station, Desert
 
@@ -633,12 +633,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chandrika Devi Temple, Lucknow | — | Temple | category, hiwiki, wikidata, wikipedia |
 | National Chambal Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
 | Sikri Mata Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Aliganj Hanuman Temple | Lucknow | Temple | category, geosearch, wikipedia |
 | Asola Bhatti Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Bageshwar Dham Balaji Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Bagh-e-Khusrau | Prayagraj | Garden | category, geosearch, wikipedia |
 | Bijethua Mahavir | — | Temple | category, wikidata, wikipedia |
 | Dhua Kund | — | Waterfall | hiwiki, wikidata, wikipedia |
+| Govind Ballabh Pant Sagar | — | Lake | hiwiki, wikidata, wikipedia |
+| Moti Mahal | Prayagraj | Monument | category, geosearch, wikipedia |
 
 ## Uttarakhand
 
@@ -650,7 +650,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Tapkeshwar Temple | Dehradun | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Gauri Kund | Rudraprayag | Temple | geosearch, hiwiki, wikidata, wikipedia |
 | Gujrugarhi | Almora | Fort | category, geosearch, wikidata, wikipedia |
 | Askot Musk Deer Sanctuary | — | Wildlife | category, hiwiki, wikidata, wikipedia |
@@ -660,23 +659,22 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Sikri Mata Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Api Nampa Conservation Area | — | Wildlife | wikidata, wikipedia |
 | Aryabhatt Planetarium | — | Museum | wikidata, wikipedia |
+| Birla Vidya Mandir | Nainital | Temple | geosearch, wikipedia |
 | Kamanda Mahadev | — | Temple | wikidata, wikipedia |
 | Kuchesar Fort | — | Fort | wikidata, wikipedia |
 
 ## West Bengal
 
-**Districts with zero published places:** Dakshin Dinajpur, Malda
+**Districts with zero published places:** Malda
 
-**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Garden, Dargah, Desert
+**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Garden, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Ahalya Sthan | — | Temple | hiwiki, wikidata, wikipedia |
-| Ananta Basudeba Temple | North 24 Parganas | Temple | category, geosearch, wikipedia |
 | Birla Industrial & Technological Museum | Howrah | Museum | category, geosearch, wikipedia |
-| Hangseshwari Temple | North 24 Parganas | Temple | category, geosearch, wikipedia |
 | Jagannath Temple, Digha | Purba Medinipur | Temple | category, geosearch, wikipedia |
 | Jeshorehwari Kali Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Mittheswarnath Shiv Temple | — | Temple | hiwiki, wikidata, wikipedia |
@@ -685,6 +683,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Baba Mukteshwarnath Dham | — | Temple | wikidata, wikipedia |
 | Baidyanath Dham | — | Temple | wikidata, wikipedia |
 | Basuki Nath Mahadev Mandir | — | Temple | wikidata, wikipedia |
+| Chandika Sthan | — | Temple | wikidata, wikipedia |
+| Gopinath Temple, Pabna | — | Temple | wikidata, wikipedia |
 
 ## Andaman and Nicobar Islands
 
