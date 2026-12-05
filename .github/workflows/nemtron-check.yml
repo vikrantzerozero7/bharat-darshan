@@ -22,3 +22,7 @@ jobs:
 
       - name: Run nemtron place check
         run: python scripts/nemtron_check.py
+
+      - name: Probe Petroglyph (is it a place?)
+        if: ${{ always() }}
+        run: python scripts/nemtron_petroglyph.py
