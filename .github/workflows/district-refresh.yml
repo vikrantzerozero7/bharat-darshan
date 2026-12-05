@@ -121,6 +121,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "330"
+          # Nemtron (NVIDIA NIM) - places ka cross-check (category/district/
+          # coords). Secret na ho to layer chupchaap skip ho jaati hai.
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
           # Sirf discovery cache expire karo (cache_age=0 => fresh).
           if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
