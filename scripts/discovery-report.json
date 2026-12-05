@@ -1,0 +1,439 @@
+{
+ "at": "2026-12-05T09:32:47",
+ "sources": [
+  "category",
+  "geo",
+  "sparql"
+ ],
+ "target": {
+  "states": [
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "goa",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "kerala",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
+  ],
+  "districts": [],
+  "districtCategories": true
+ },
+ "states": {
+  "andhra-pradesh:Alluri Sitharama Raju": {
+   "state": "andhra-pradesh",
+   "district": "Alluri Sitharama Raju",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 92,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "andhra-pradesh:Anakapalli": {
+   "state": "andhra-pradesh",
+   "district": "Anakapalli",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 94,
+   "added": [
+    {
+     "name": "Kotturu Dhanadibbalu",
+     "district": "Anakapalli",
+     "category": "Monument",
+     "wikidata": "Q6434370",
+     "lat": 17.5275,
+     "lon": 82.90806,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Nookambika Temple",
+     "district": "Anakapalli",
+     "category": "Temple",
+     "wikidata": "Q7586285",
+     "lat": 17.681,
+     "lon": 83.01095,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Devipuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Anakapalli district"
+    },
+    {
+     "title": "Kondakarla Ava",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Anakapalli district"
+    },
+    {
+     "title": "Raiwada Reservoir",
+     "reason": "duplicate",
+     "category": "Reservoirs in Anakapalli district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Nookambika Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Anakapalli district"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "andhra-pradesh:Anantapur": {
+   "state": "andhra-pradesh",
+   "district": "Anantapur",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 99,
+   "added": [
+    {
+     "name": "Lakshmi Narasimha swamy temple, Penna Ahobilam",
+     "district": "Anantapur",
+     "category": "Temple",
+     "wikidata": "Q28170026",
+     "lat": 14.8603,
+     "lon": 77.3065,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Sri Sunama Jakini Matha",
+     "district": "Anantapur",
+     "category": "Temple",
+     "wikidata": "Q23808627",
+     "lat": 15.13318,
+     "lon": 77.62619,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "MPR Dam",
+     "district": "Anantapur",
+     "category": "Monument",
+     "wikidata": "Q25552566",
+     "lat": 14.87056,
+     "lon": 77.40944,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "PABR Dam",
+     "district": "Anantapur",
+     "category": "Monument",
+     "wikidata": "Q7118026",
+     "lat": 14.79056,
+     "lon": 77.29972,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    },
+    {
+     "name": "Police Parade Ground",
+     "district": "Anantapur",
+     "category": "Monument",
+     "wikidata": "Q118875536",
+     "lat": 14.6746,
+     "lon": 77.5939,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Bugga Ramalingeswara Swamy Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Anantapur district"
+    },
+    {
+     "title": "Chintalarayaswami Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Anantapur district"
+    },
+    {
+     "title": "Clock Tower, Anantapur",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Anantapur district"
+    },
+    {
+     "title": "Gooty Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Anantapur district"
+    },
+    {
+     "title": "Mounagiri Hanuman Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Anantapur district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "MPR Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Anantapur district"
+    },
+    {
+     "title": "PABR Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Anantapur district"
+    },
+    {
+     "title": "Police Parade Ground",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Anantapur district"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    },
+    {
+     "title": "Prasanthi Nilayam",
+     "reason": "district mismatch (Sri Sathya Sai)",
+     "category": "Buildings and structures in Anantapur district"
+    }
+   ]
+  },
+  "andhra-pradesh:Annamayya": {
+   "state": "andhra-pradesh",
+   "district": "Annamayya",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 100,
+   "added": [
+    {
+     "name": "Sri Santhana Venugopala Swamy Temple, Thettu",
+     "district": "Annamayya",
+     "category": "Temple",
+     "wikidata": "Q97656866",
+     "lat": 14.0198,
+     "lon": 78.7384,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Gurramkonda Fort",
+     "reason": "duplicate",
+     "category": "fort in Annamayya"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Boyakonda Gangamma",
+     "reason": "duplicate",
+     "category": "Hindu temples in Annamayya district"
+    },
+    {
+     "title": "Sri Santhana Venugopala Swamy Temple, Thettu",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Annamayya district"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "andhra-pradesh:Bapatla": {
+   "state": "andhra-pradesh",
+   "district": "Bapatla",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 101,
+   "added": [
+    {
+     "name": "Ramalingeswara Swamy Temple",
+     "district": "Bapatla",
+     "category": "Temple",
+     "wikidata": "Q16966334",
+     "lat": 15.80528,
+     "lon": 80.2575,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhattiprolu",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bapatla district"
+    },
+    {
+     "title": "Bhavanarayana Temple, Bapatla",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Bapatla district"
+    },
+    {
+     "title": "Buddam, India",
+     "reason": "duplicate",
+     "category": "Religious buildings and structures in Bapatla district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Ramalingeswara Swamy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Bapatla district"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "andhra-pradesh:Chittoor": {
+   "state": "andhra-pradesh",
+   "district": "Chittoor",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 102,
+   "added": [
+    {
+     "name": "Ardhagiri",
+     "district": "Chittoor",
+     "category": "Temple",
+     "wikidata": "Q4788024",
+     "lat": 13.29483,
+     "lon": 78.95132,
+     "sources": [
+      "category",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Konetirayala Temple, Keelapatla",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chittoor district"
+    },
+    {
+     "title": "Venugopalaswamy Temple, Karvetinagaram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chittoor district"
+    },
+    {
+     "title": "Vinayaka Temple, Kanipakam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chittoor district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Beach",
+     "reason": "generic place name",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  }
+ },
+ "written": 10,
+ "merged": 0,
+ "review": 1589
+}
