@@ -16,6 +16,14 @@ on:
         type: boolean
         default: true
         required: false
+      state:
+        description: "Targeted state slug (khaali = rotate mode). Jaise: chhattisgarh"
+        default: ""
+        required: false
+      district:
+        description: "Targeted district naam (state ke saath). Jaise: Jashpur"
+        default: ""
+        required: false
       cache_age:
         description: "Cache kitna din purana ho to dobara fetch (0 = poora fresh)"
         default: "30"
@@ -97,7 +105,11 @@ jobs:
             DISTRICT_LIMIT=6
             DISTRICT_CATEGORIES=true
           fi
+          STATE="${{ github.event.inputs.state || '' }}"
+          DISTRICT="${{ github.event.inputs.district || '' }}"
           echo "CACHE_AGE=$CACHE_AGE" >> "$GITHUB_ENV"
+          echo "STATE=$STATE" >> "$GITHUB_ENV"
+          echo "DISTRICT=$DISTRICT" >> "$GITHUB_ENV"
           echo "ROTATE=$ROTATE" >> "$GITHUB_ENV"
           echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
           echo "DISTRICT_CATEGORIES=$DISTRICT_CATEGORIES" >> "$GITHUB_ENV"
@@ -117,7 +129,12 @@ jobs:
           else
             echo "cache: fresh discovery (cache chhodo)"
           fi
-          ARGS="--district-rotate $ROTATE --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          # Targeted run (state+district) me rotate off rahega.
+          if [ -n "$STATE" ] && [ -n "$DISTRICT" ]; then
+            ARGS="--state $STATE --district $DISTRICT --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          else
+            ARGS="--district-rotate $ROTATE --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          fi
           if [ "$DISTRICT_CATEGORIES" = "true" ]; then ARGS="$ARGS --district-categories"; fi
           if [ "${{ github.event.inputs.mode || 'direct' }}" = "pr" ]; then
             ARGS="$ARGS --pr"
