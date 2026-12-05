@@ -119,10 +119,13 @@ jobs:
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
-          if [ -z "$NVIDIA_API_KEY" ]; then
-            echo "::warning::NVIDIA_API_KEY khaali - Nemtron layer skip (petroglyph-type generic bas local filter se rukega)"
+          set -x
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::warning::NVIDIA_API_KEY khaali - Nemtron layer skip"
+            echo "nemtron_key=missing" >> "$GITHUB_ENV"
           else
             echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+            echo "nemtron_key=present:${#NVIDIA_API_KEY}" >> "$GITHUB_ENV"
           fi
 
       - name: Refresh dataset
