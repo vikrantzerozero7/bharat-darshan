@@ -1,15 +1,15 @@
 # Coverage report
 
-Generated: 2026-12-05T09:59:00
+Generated: 2026-12-05T10:32:14
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 100 | 98 | 23/28 | 11 | 81 | 36/238 |
+| Andhra Pradesh | 110 | 107 | 23/28 | 11 | 69 | 38/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
 | Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
-| Bihar | 62 | 62 | 21/34 | 10 | 64 | 26/84 |
+| Bihar | 61 | 61 | 21/34 | 10 | 64 | 26/84 |
 | Chhattisgarh | 57 | 52 | 21/30 | 12 | 25 | 27/126 |
 | Goa | 65 | 65 | 3/3 | 9 | 36 | 5/6 |
 | Gujarat | 100 | 99 | 29/33 | 11 | 82 | 45/130 |
@@ -25,7 +25,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
 | Nagaland | 19 | 18 | 6/17 | 8 | 27 | 6/20 |
 | Odisha | 120 | 119 | 26/30 | 10 | 37 | 41/130 |
-| Punjab | 51 | 51 | 14/14 | 7 | 17 | 14/49 |
+| Punjab | 50 | 50 | 14/14 | 7 | 17 | 14/49 |
 | Rajasthan | 200 | 197 | 34/49 | 15 | 37 | 63/285 |
 | Sikkim | 23 | 23 | 5/6 | 8 | 23 | 7/6 |
 | Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
@@ -52,18 +52,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Kodandarama Temple, Gollala Mamidada | East Godavari | Monument | category, geosearch, wikidata, wikipedia |
 | Ameen Peer Dargah | Kadapa | Monument | category, geosearch, wikipedia |
 | Bhagwan Mahavir Government Museum | Kadapa | Monument | category, geosearch, wikipedia |
-| Dharmaraya Swamy Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Gupteswar Cave | — | Temple | hiwiki, wikidata, wikipedia |
 | Kondaveedu Fort | Palnadu | Fort | category, wikidata, wikipedia |
-| Kotasattemma Temple, Nidadavolu | East Godavari | Temple | category, geosearch, wikipedia |
 | Padmavati Temple | Tirupati | Monument | category, geosearch, wikipedia |
-| Ravishwarar Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Sri Moolastaneswara Swamy Temple, Mulapeta | Nellore | Temple | category, geosearch, wikipedia |
 | Sri Sampath Vinayagar Temple | Visakhapatnam | Temple | category, geosearch, wikipedia |
-| Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur | — | Temple | wikidata, wikipedia |
+| Bobbili Fort | Vizianagaram | Monument | category, wikipedia |
+| Buckingham Canal | Kakinada | Monument | category, wikipedia |
+| Chalukya Kumararama Bhimeswara Temple | East Godavari | Temple | category, wikipedia |
+| Chengalamma Parameshwari Temple | Tirupati | Temple | category, wikipedia |
+| Chennampalli Fort | Kurnool | Monument | category, wikipedia |
+| Dr PVG Raju ACA Sports Complex | Vizianagaram | Monument | category, wikipedia |
 
 ## Arunachal Pradesh
 
