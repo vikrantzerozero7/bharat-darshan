@@ -1,12 +1,12 @@
 # Coverage report
 
-Generated: 2026-12-05T09:14:18
+Generated: 2026-12-05T09:59:00
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 90 | 90 | 23/28 | 11 | 91 | 36/238 |
+| Andhra Pradesh | 100 | 98 | 23/28 | 11 | 81 | 36/238 |
 | Arunachal Pradesh | 27 | 26 | 14/27 | 9 | 37 | 17/78 |
 | Assam | 50 | 50 | 17/35 | 7 | 29 | 19/153 |
 | Bihar | 62 | 62 | 21/34 | 10 | 64 | 26/84 |
@@ -59,11 +59,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Gupteswar Cave | — | Temple | hiwiki, wikidata, wikipedia |
 | Kondaveedu Fort | Palnadu | Fort | category, wikidata, wikipedia |
 | Kotasattemma Temple, Nidadavolu | East Godavari | Temple | category, geosearch, wikipedia |
-| Nookambika Temple | Anakapalli | Temple | category, geosearch, wikipedia |
 | Padmavati Temple | Tirupati | Monument | category, geosearch, wikipedia |
 | Ravishwarar Temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Sri Moolastaneswara Swamy Temple, Mulapeta | Nellore | Temple | category, geosearch, wikipedia |
 | Sri Sampath Vinayagar Temple | Visakhapatnam | Temple | category, geosearch, wikipedia |
+| Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur | — | Temple | wikidata, wikipedia |
 
 ## Arunachal Pradesh
 
