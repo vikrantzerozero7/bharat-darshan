@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:55:15",
+ "updated": "2026-12-05T19:58:10",
  "count": 1486,
  "items": [
   {
@@ -3486,96 +3486,6 @@
   },
   {
    "state": "goa",
-   "slug": "fort-naroa",
-   "name": "Fort Naroa",
-   "wiki": "Fort Naroa",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Naroa",
-   "wikidata": "Q107980299",
-   "lat": 15.53795,
-   "lon": 73.92241,
-   "category": "Fort",
-   "district": "",
-   "signals": [
-    "category",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-22"
-  },
-  {
-   "state": "goa",
-   "slug": "gandaulim-fort",
-   "name": "Gandaulim Fort",
-   "wiki": "Gandaulim Fort",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gandaulim_Fort",
-   "wikidata": "Q107175578",
-   "lat": 15.51382,
-   "lon": 73.94358,
-   "category": "Fort",
-   "district": "",
-   "signals": [
-    "category",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-22"
-  },
-  {
-   "state": "goa",
-   "slug": "vajrapoha-falls",
-   "name": "Vajrapoha Falls",
-   "wiki": "Vajrapoha Falls",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Vajrapoha_Falls",
-   "wikidata": "Q7908950",
-   "lat": 15.62389,
-   "lon": 74.33194,
-   "category": "Waterfall",
-   "district": "",
-   "signals": [
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-02",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "state": "goa",
-   "slug": "vimleshwar-temple",
-   "name": "Vimleshwar Temple",
-   "wiki": "Vimleshwar Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Vimleshwar_Temple",
-   "wikidata": "Q7931291",
-   "lat": 15.165,
-   "lon": 74.107,
-   "category": "Temple",
-   "district": "Kushavati",
-   "signals": [
-    "category",
-    "geosearch",
-    "hiwiki",
-    "wikidata",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "state": "goa",
    "slug": "alorna-fort",
    "name": "Alorna Fort",
    "wiki": "Alorna Fort",
@@ -3684,6 +3594,26 @@
   },
   {
    "state": "goa",
+   "slug": "fort-naroa",
+   "name": "Fort Naroa",
+   "wiki": "Fort Naroa",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Naroa",
+   "wikidata": "Q107980299",
+   "lat": 15.53795,
+   "lon": 73.92241,
+   "category": "Fort",
+   "district": "North Goa",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-05",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-22"
+  },
+  {
+   "state": "goa",
    "slug": "fort-santo-estev-o",
    "name": "Fort Santo Estevão",
    "wiki": "Fort Santo Estevão",
@@ -3727,6 +3657,26 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "goa",
+   "slug": "gandaulim-fort",
+   "name": "Gandaulim Fort",
+   "wiki": "Gandaulim Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gandaulim_Fort",
+   "wikidata": "Q107175578",
+   "lat": 15.51382,
+   "lon": 73.94358,
+   "category": "Fort",
+   "district": "North Goa",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-05",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-22"
   },
   {
    "state": "goa",
@@ -4252,6 +4202,46 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "goa",
+   "slug": "vajrapoha-falls",
+   "name": "Vajrapoha Falls",
+   "wiki": "Vajrapoha Falls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vajrapoha_Falls",
+   "wikidata": "Q7908950",
+   "lat": 15.62389,
+   "lon": 74.33194,
+   "category": "Waterfall",
+   "district": "South Goa",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-05",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "goa",
+   "slug": "vimleshwar-temple",
+   "name": "Vimleshwar Temple",
+   "wiki": "Vimleshwar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vimleshwar_Temple",
+   "wikidata": "Q7931291",
+   "lat": 15.165,
+   "lon": 74.107,
+   "category": "Temple",
+   "district": "South Goa",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-05",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "state": "gujarat",
