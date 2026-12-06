@@ -1,9 +1,10 @@
 name: Genuine check (Nemtron)
 
-# Sirf ye workflow Nemtron se places verify karta hai (Wikipedia lists ->
-# Nemtron -> seed). Baaki discovery workflows se ALAG rakha gaya hai:
-# iska apna concurrency group hai, isliye jab ye chalega tab koi doosra
-# discovery workflow nahi chalega (aur vice-versa).
+# ALAG SYSTEM: Tourism-in-<State> / <District> article ki lists se places
+# nikaalo -> Nemtron se verify -> seed -> BUILD -> site par deploy.
+#
+# Baaki discovery workflows se alag rakha gaya hai (same concurrency group
+# isliye ek waqt me sirf ek discovery run chalega).
 
 on:
   workflow_dispatch:
@@ -25,12 +26,12 @@ on:
         default: "13"
         required: false
       dry_run:
-        description: "Dry run (seed me mat likho)"
+        description: "Dry run (seed/build mat karo)"
         type: boolean
         default: false
         required: false
   schedule:
-    # Har raat 20:00 UTC (01:30 IST) - discovery chain ke baad
+    # Har raat 20:00 UTC (01:30 IST)
     - cron: "0 20 * * *"
 
 permissions:
@@ -38,15 +39,13 @@ permissions:
   actions: write
 
 concurrency:
-  # bd-refresh group: isi group me district/state/image refresh bhi hain,
-  # isliye genuine check ke chalte hue wo nahi chalenge.
   group: bd-refresh
   cancel-in-progress: false
 
 jobs:
   genuine:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     env:
       PYTHONIOENCODING: utf-8
       BD_NEMTRON: "1"
@@ -69,7 +68,7 @@ jobs:
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
           cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
-          for f in discovery-progress.json discovery-report.json coverage-report.json coverage-report.md license-issues.json run-schedule.json; do
+          for f in discovery-progress.json discovery-report.json run-schedule.json; do
             if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
 
@@ -77,10 +76,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
+      - name: Install image + OCR dependencies
         run: |
           python -m pip install --upgrade pip -q
           python -m pip install -r scripts/requirements.txt -q
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin
 
       - name: Nemtron key check
         env:
@@ -92,76 +93,28 @@ jobs:
           fi
           echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
 
-      - name: Genuine check
+      - name: Genuine check (list -> nemtron -> seed -> build)
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
-          ARGS="--genuine-check --per-state 0"
+          ARGS=""
           if [ -n "${{ github.event.inputs.state || '' }}" ]; then
             ARGS="$ARGS --state ${{ github.event.inputs.state }}"
           fi
           if [ -n "${{ github.event.inputs.district || '' }}" ]; then
             ARGS="$ARGS --district ${{ github.event.inputs.district }}"
           fi
+          ARGS="$ARGS --limit ${{ github.event.inputs.limit || '6' }}"
+          ARGS="$ARGS --batch ${{ github.event.inputs.batch || '13' }}"
           if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
-            echo "dry-run mode"
-          else
-            ARGS="$ARGS --write"
+            ARGS="$ARGS --dry-run"
           fi
-          echo "python scripts/discover.py $ARGS"
-          python scripts/discover.py $ARGS
+          python scripts/genuine_check.py $ARGS
 
-      - name: Build dataset
-        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
-        run: |
-          # Genuine check ne seed me naye places daale - unhe site data
-          # (tourism/data/*.json) me laao. State filter ho to sirf wahi build.
-          STATE_ARG="${{ github.event.inputs.state || '' }}"
-          if [ -n "$STATE_ARG" ]; then
-            for slug in $(echo "$STATE_ARG" | tr ',' ' '); do
-              echo "build: $slug"
-              python scripts/build_dataset.py --state "$slug" --no-watermark || true
-            done
-          else
-            echo "build: saare states"
-            python scripts/build_dataset.py --no-watermark || true
-          fi
-          python scripts/rebuild_indexes.py || true
-
-      - name: Coverage audit
+      - name: Trigger Cloudflare deploy after data push
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
         continue-on-error: true
-        run: python scripts/coverage_audit.py --offline || true
-
-      - name: Persist state
-        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p state/seed state/cache state/district-seed
-          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
-          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
-          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-          for f in discovery-progress.json discovery-report.json coverage-report.json coverage-report.md license-issues.json run-schedule.json; do
-            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
-          done
-
-      - name: Commit changes
-        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
-        run: |
-          git rm -r -f --cached --quiet scripts 2>/dev/null || true
-          git config user.name "bharat-darshan-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add -A -- tourism state 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "Kuch naya nahi"
-            exit 0
-          fi
-          git commit -m "data: genuine check (nemtron verified list places)"
-          for attempt in 1 2 3; do
-            git fetch origin main || exit 0
-            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
-            if git push origin HEAD:main; then
-              echo "genuine check data pushed"
-              gh workflow run cloudflare-pages-deploy.yml || true
-              exit 0
-            fi
-          done
+          gh workflow run cloudflare-pages-deploy.yml || true
