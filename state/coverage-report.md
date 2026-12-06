@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-06T08:48:18
+Generated: 2026-12-06T19:26:45
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -11,15 +11,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Assam | 68 | 65 | 18/35 | 8 | 11 | 20/153 |
 | Bihar | 113 | 96 | 27/34 | 12 | 10 | 31/84 |
 | Chhattisgarh | 67 | 60 | 25/30 | 12 | 29 | 30/126 |
-| Goa | 93 | 88 | 3/3 | 10 | 13 | 5/6 |
-| Gujarat | 176 | 154 | 32/33 | 13 | 21 | 59/130 |
+| Goa | 98 | 93 | 3/3 | 10 | 8 | 5/6 |
+| Gujarat | 187 | 161 | 32/33 | 13 | 15 | 60/130 |
 | Haryana | 62 | 53 | 18/23 | 13 | 37 | 18/56 |
-| Himachal Pradesh | 109 | 102 | 10/10 | 11 | 9 | 20/48 |
+| Himachal Pradesh | 110 | 103 | 10/10 | 11 | 9 | 20/48 |
 | Jharkhand | 54 | 51 | 15/24 | 10 | 8 | 19/54 |
-| Karnataka | 270 | 251 | 34/29 | 13 | 136 | 61/150 |
-| Kerala | 174 | 172 | 14/14 | 11 | 107 | 18/60 |
-| Madhya Pradesh | 180 | 177 | 43/56 | 13 | 45 | 64/247 |
-| Maharashtra | 192 | 191 | 33/35 | 12 | 203 | 68/221 |
+| Karnataka | 326 | 299 | 34/29 | 13 | 62 | 62/150 |
+| Kerala | 250 | 243 | 14/14 | 11 | 45 | 20/60 |
+| Madhya Pradesh | 215 | 194 | 45/56 | 13 | 22 | 70/247 |
+| Maharashtra | 300 | 237 | 38/35 | 12 | 121 | 92/221 |
 | Manipur | 20 | 20 | 9/16 | 8 | 33 | 5/35 |
 | Meghalaya | 24 | 24 | 7/12 | 9 | 31 | 8/28 |
 | Mizoram | 19 | 18 | 6/12 | 3 | 26 | 9/32 |
@@ -171,11 +171,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Carmona, Goa | South Goa | Nature | category, wikipedia |
 | INS Hansa | South Goa | Monument | category, wikipedia |
 | Zagor | North Goa | Monument | category, wikipedia |
-| Fort Santo Estevão | North Goa | Fort | review-retry |
-| Fortaleza de São Sebastião | North Goa | Fort | review-retry |
-| Gandaulim Fort | North Goa | Fort | review-retry |
-| Mandodari Temple, Betki | North Goa | Temple | review-retry |
-| Naval Aviation Museum | North Goa | Museum | review-retry |
+| Vajrapoha Falls | South Goa | Waterfall | review-retry |
 
 ## Gujarat
 
@@ -187,18 +183,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Vastrapur Lake | Ahmedabad | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
 | Crystal Mall Rajkot | Rajkot | Monument | category, geosearch, wikipedia |
-| Kutch Desert Wildlife Sanctuary | Kutch | Monument | category, geosearch, wikipedia |
 | 1979 Machchhu dam failure | Morbi | Lake | geosearch, wikipedia |
 | Karelibaug | Vadodara | Garden | geosearch, wikipedia |
 | Ahmedpur Mandvi Beach | Gir Somnath | Monument | category, wikipedia |
 | Bhadbhut barrage | Narmada | Lake | category, wikipedia |
-| Chari-Dhand Wetland Conservation Reserve | Kutch | Monument | category, wikipedia |
 | Gati Shakti Vishwavidyalaya | Vadodara | Monument | category, wikipedia |
 | Indroda Dinosaur and Fossil Park | Ahmedabad | Monument | category, wikipedia |
 | Kadi Sarva Vishwavidyalaya | Gandhinagar | Monument | category, wikipedia |
 | Kala Bhavan, Vadodara | Vadodara | Monument | category, wikipedia |
+| Morarji Desai Setu | Surat | Monument | category, wikipedia |
+| Nadabet | Vav-Tharad | Monument | category, wikipedia |
+| National Academy of Indian Railways | Vadodara | Monument | category, wikipedia |
 
 ## Haryana
 
@@ -274,16 +270,16 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Sarakki lake | Bengaluru Urban | Lake | category, geosearch, wikidata, wikipedia |
 | Atal Bihari Vajpayee TTMC | Bengaluru Urban | Monument | category, geosearch, wikipedia |
-| Dwadasha Jyotirlinga Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Gavi Gangadhareshwara Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| ISKCON Temple, Bengaluru | Bengaluru Urban | Monument | category, geosearch, wikipedia |
-| Jnanakshi Rajarajeshwari Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Matsya Narayana Temple, Bengaluru | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Ragigudda Anjaneya Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Ranganathaswamy Temple, Bengaluru | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Sri Ananda Lingeshwara Temple | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra | Bengaluru Urban | Temple | category, geosearch, wikipedia |
-| The Leela Palace Bengaluru | Bengaluru Urban | Monument | category, geosearch, wikipedia |
+| A. Timmasagar | Dharwad | Lake | geosearch, wikipedia |
+| Dhamane S.Belgaum | Belagavi | Temple | geosearch, wikipedia |
+| Dharmambudhi Lake | Bengaluru Urban | Lake | geosearch, wikipedia |
+| Gokarnanatheshwara Temple | Mangaluru | Temple | geosearch, wikipedia |
+| Kaalikaamba Kamatheshwara Temple | Bengaluru Urban | Temple | geosearch, wikipedia |
+| Kadri Manjunath Temple | Mangaluru | Temple | geosearch, wikipedia |
+| Kudroli Bhagavathi Temple | Mangaluru | Temple | geosearch, wikipedia |
+| Lalbagh metro station | Bengaluru Urban | Garden | geosearch, wikipedia |
+| Mahalakshmi Layout | Bengaluru Urban | Palace | geosearch, wikipedia |
+| Mahalakshmi metro station | Bengaluru Urban | Palace | geosearch, wikipedia |
 
 ## Kerala
 
@@ -295,22 +291,22 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Edappally Juma Mosque | Ernakulam | Monument | category, geosearch, wikipedia |
 | Keralam - Museum of History and Heritage | Thiruvananthapuram | Museum | category, geosearch, wikipedia |
 | Muchundi Mosque | Kozhikode | Monument | category, geosearch, wikipedia |
 | Neendoor Subrahmanya Swami Temple | Kottayam | Temple | category, geosearch, wikipedia |
-| Nellikunnu Muhyaddin Juma Masjid | Kasaragod | Monument | category, geosearch, wikipedia |
 | Pazhassi Raja Archaeological Museum | Kozhikode | Monument | category, geosearch, wikipedia |
-| Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
-| Bhoothalingaswamy Temple | — | Temple | wikidata, wikipedia |
-| Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
 | Fort Maidan | Palakkad | Fort | geosearch, wikipedia |
 | Kodumbu Subramanya Swamy Temple | Palakkad | Temple | geosearch, wikipedia |
+| Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | geosearch, wikipedia |
+| Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | geosearch, wikipedia |
+| Sree Bhuvaneswary Temple, Valamchuzhy | Pathanamthitta | Temple | geosearch, wikipedia |
+| Thirupuraikkal Temple | Palakkad | Temple | geosearch, wikipedia |
+| Aluva metro station | Ernakulam | Monument | category, wikipedia |
 
 ## Madhya Pradesh
 
-**Districts with zero published places:** Alirajpur, Balaghat, Barwani, Chachaura, Dindori, Harda, Hoshangabad, Mauganj, Nagda, Narsinghpur, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
+**Districts with zero published places:** Alirajpur, Balaghat, Chachaura, Dindori, Harda, Mauganj, Nagda, Narsinghpur, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
 
 **Categories missing entirely:** Stepwell, Dargah, Desert
 
@@ -319,21 +315,21 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Bijasan Mata Temple, Salkanpur | Hoshangabad | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Brahma Temple, Khajuraho | Chhatarpur | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
-| Ghantai temple | Chhatarpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Parshvanatha temple, Khajuraho | Chhatarpur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Adinatha temple, Khajuraho | Chhatarpur | Temple | category, geosearch, wikidata, wikipedia |
-| Bawangaja | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Avari Mata temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Bhadbhada Dam | Bhopal | Monument | category, geosearch, wikipedia |
-| Bijasan Mata Temple, Indore | Indore | Temple | category, geosearch, wikipedia |
-| Garh Ganesh Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Gatha Falls | Panna | Monument | category, geosearch, wikipedia |
 | Adhartal | Jabalpur | Lake | geosearch, wikipedia |
+| Barua Sagar | Jhansi | Lake | geosearch, wikipedia |
+| Bilawali Lake | Indore | Lake | article, geosearch, wikipedia |
+| Ghat Khedi, Bhopal | Bhopal | Nature | geosearch, wikipedia |
+| Malhargarh | Rajgarh | Fort | geosearch, wikipedia |
+| Sagar Cantonment | Sagar | Lake | geosearch, wikipedia |
+| Ancient monuments in Ujjain | Ujjain | Monument | category, wikipedia |
+| Aslana | Damoh | Lake | category, wikipedia |
+| Bandhaji | Tikamgarh | Monument | category, wikipedia |
+| Bansatar Kheda | Damoh | Lake | category, wikipedia |
 
 ## Maharashtra
 
-**Districts with zero published places:** Ahmednagar, Bhandara, Hingoli, Jalna, Osmanabad, Sangli
+**Districts with zero published places:** Sangli
 
 **Categories missing entirely:** Waterfall, Stepwell, Desert, Heritage Town
 
@@ -341,18 +337,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Mumba Devi Temple | Mumbai | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Sion Hillock Fort | Mumbai City | Fort | category, geosearch, hiwiki, wikidata, wikipedia |
-| Amruteshwar Temple | Ahilyanagar | Temple | category, geosearch, wikidata, wikipedia |
-| Riwa Fort | — | Fort | category, hiwiki, wikidata, wikipedia |
-| Shri Dev Rameshwar Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Ashti Dam, Mohol | Solapur | Lake | category, geosearch, wikipedia |
-| Bahadur Fort | — | Fort | category, wikidata, wikipedia |
-| Changdeva Temple | — | Temple | category, wikidata, wikipedia |
 | Ekburji Dam | Washim | Lake | category, geosearch, wikipedia |
-| Gambhirgad | — | Fort | category, wikidata, wikipedia |
 | Ghanewadi Dam | Jalna | Lake | category, geosearch, wikipedia |
-| Hargad Fort | — | Fort | category, wikidata, wikipedia |
+| Katepurna Dam | Akola | Lake | category, geosearch, wikipedia |
+| Railadevi Lake | Thane | Lake | category, geosearch, wikipedia |
+| 2004 Jalna Mosque bomb attack | Jalna | Monument | geosearch, wikipedia |
+| Antarang Museum | Mumbai City | Museum | geosearch, wikipedia |
+| Cavel | Mumbai City | Cave | geosearch, wikipedia |
+| Church of Our Lady of Health, Cavel | Mumbai City | Cave | geosearch, wikipedia |
+| F. D. Alpaiwalla Museum | Mumbai City | Museum | geosearch, wikipedia |
+| Hanging Gardens of Mumbai | Mumbai City | Garden | geosearch, wikipedia |
+| Horniman Circle Gardens | Mumbai City | Garden | geosearch, wikipedia |
 
 ## Manipur
 
