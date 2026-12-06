@@ -50,6 +50,8 @@ jobs:
       PYTHONIOENCODING: utf-8
       BD_NEMTRON: "1"
       BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '13' }}
+      # 5h job timeout se pehle discovery stop -> build/commit ho jaaye.
+      BD_DEADLINE_MIN: "240"
     steps:
       - uses: actions/checkout@v4
 
