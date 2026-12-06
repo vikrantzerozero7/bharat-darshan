@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "karnataka",
- "in_progress_district": "Chikmagalur",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -169,7 +169,11 @@
    "Vijayanagara",
    "Yadgir",
    "Ballari",
-   "Belagavi"
+   "Belagavi",
+   "Dakshina Kannada",
+   "Hassan",
+   "Mandya",
+   "Udupi"
   ],
   "kerala": []
  },
@@ -369,7 +373,8 @@
    "Surendranagar",
    "Tapi",
    "Vadodara",
-   "Valsad"
+   "Valsad",
+   "Kutch"
   ],
   "haryana": [
    "Bhiwani",
@@ -427,14 +432,17 @@
    "Kullu",
    "Mandi",
    "Sirmaur",
-   "Una"
+   "Una",
+   "Solan"
   ],
   "karnataka": [
    "Bengaluru",
    "Bengaluru South",
    "Coorg",
    "Mangaluru",
-   "Mysuru"
+   "Mysuru",
+   "Chikmagalur",
+   "Davanagere"
   ]
  },
  "district_partial": {
@@ -483,48 +491,40 @@
    "Uttara Kannada"
   ],
   "kerala": [
-   "Alappuzha"
+   "Alappuzha",
+   "Ernakulam",
+   "Idukki",
+   "Kannur",
+   "Kasaragod",
+   "Kollam",
+   "Kottayam",
+   "Kozhikode",
+   "Malappuram"
   ]
  },
  "started": "2026-12-02T21:06:51",
  "district_checked_at": {
-  "gujarat:Kheda": "2026-12-06T08:53:15",
-  "gujarat:Morbi": "2026-12-06T08:53:20",
-  "gujarat:Patan": "2026-12-06T08:53:28",
-  "gujarat:Porbandar": "2026-12-06T08:53:32",
-  "gujarat:Rajkot": "2026-12-06T08:53:40",
-  "gujarat:Sabarkantha": "2026-12-06T08:53:57",
-  "gujarat:Surat": "2026-12-06T08:55:00",
-  "gujarat:Surendranagar": "2026-12-06T08:55:04",
-  "gujarat:Tapi": "2026-12-06T08:55:09",
-  "gujarat:Vadodara": "2026-12-06T08:55:30",
-  "gujarat:Valsad": "2026-12-06T08:55:32",
-  "gujarat:Ahmedabad": "2026-12-06T08:57:17",
-  "gujarat:Kutch": "2026-12-06T09:04:20",
-  "haryana:Ambala": "2026-12-06T09:04:21",
-  "haryana:Faridabad": "2026-12-06T09:04:26",
-  "haryana:Gurgaon": "2026-12-06T09:04:53",
-  "haryana:Gurugram": "2026-12-06T09:05:08",
-  "haryana:Jind": "2026-12-06T09:05:13",
-  "haryana:Kaithal": "2026-12-06T09:05:18",
-  "haryana:Kurukshetra": "2026-12-06T09:06:27",
-  "haryana:Nuh": "2026-12-06T09:06:32",
-  "haryana:Panchkula": "2026-12-06T09:07:50",
-  "haryana:Sonipat": "2026-12-06T09:08:01",
-  "himachal-pradesh:Chamba": "2026-12-06T09:08:07",
-  "himachal-pradesh:Kangra": "2026-12-06T09:08:22",
-  "himachal-pradesh:Kinnaur": "2026-12-06T09:08:25",
-  "himachal-pradesh:Kullu": "2026-12-06T09:09:17",
-  "himachal-pradesh:Mandi": "2026-12-06T09:09:19",
-  "himachal-pradesh:Sirmaur": "2026-12-06T09:09:20",
-  "himachal-pradesh:Solan": "2026-12-06T09:12:59",
-  "himachal-pradesh:Una": "2026-12-06T09:13:00",
-  "jharkhand:Bokaro": "2026-12-06T09:13:21",
-  "jharkhand:Deoghar": "2026-12-06T09:13:31",
-  "jharkhand:Koderma": "2026-12-06T09:13:41",
-  "goa:North Goa": "2026-12-06T09:17:26",
-  "karnataka:Ballari": "2026-12-06T09:21:18",
-  "karnataka:Belagavi": "2026-12-06T09:26:20",
-  "karnataka:Bengaluru Urban": "2026-12-06T09:36:20"
+  "gujarat:Kutch": "2026-12-06T09:40:52",
+  "himachal-pradesh:Solan": "2026-12-06T09:40:55",
+  "karnataka:Bengaluru Urban": "2026-12-06T09:41:51",
+  "karnataka:Chikmagalur": "2026-12-06T09:41:57",
+  "karnataka:Dakshina Kannada": "2026-12-06T09:49:15",
+  "karnataka:Davanagere": "2026-12-06T09:49:31",
+  "karnataka:Hassan": "2026-12-06T09:57:38",
+  "karnataka:Kodagu": "2026-12-06T10:03:39",
+  "karnataka:Mandya": "2026-12-06T10:09:40",
+  "karnataka:Mysore": "2026-12-06T10:16:42",
+  "karnataka:Tumakuru": "2026-12-06T10:23:38",
+  "karnataka:Udupi": "2026-12-06T10:31:39",
+  "karnataka:Uttara Kannada": "2026-12-06T10:38:39",
+  "kerala:Alappuzha": "2026-12-06T10:42:50",
+  "kerala:Ernakulam": "2026-12-06T10:50:02",
+  "kerala:Idukki": "2026-12-06T10:57:44",
+  "kerala:Kannur": "2026-12-06T11:05:41",
+  "kerala:Kasaragod": "2026-12-06T11:13:03",
+  "kerala:Kollam": "2026-12-06T11:22:42",
+  "kerala:Kottayam": "2026-12-06T11:40:01",
+  "kerala:Kozhikode": "2026-12-06T11:52:43",
+  "kerala:Malappuram": "2026-12-06T12:06:00"
  }
 }
