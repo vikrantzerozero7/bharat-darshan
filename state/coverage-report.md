@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-05T21:23:02
+Generated: 2026-12-06T03:04:21
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -9,13 +9,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Andhra Pradesh | 154 | 145 | 25/28 | 11 | 37 | 46/238 |
 | Arunachal Pradesh | 34 | 31 | 15/27 | 9 | 32 | 17/78 |
 | Assam | 68 | 65 | 18/35 | 8 | 11 | 20/153 |
-| Bihar | 101 | 96 | 27/34 | 12 | 23 | 31/84 |
+| Bihar | 112 | 96 | 27/34 | 12 | 11 | 31/84 |
 | Chhattisgarh | 67 | 60 | 25/30 | 12 | 29 | 30/126 |
-| Goa | 74 | 73 | 3/3 | 9 | 29 | 5/6 |
-| Gujarat | 114 | 111 | 29/33 | 11 | 64 | 47/130 |
-| Haryana | 39 | 39 | 16/23 | 11 | 62 | 16/56 |
-| Himachal Pradesh | 76 | 76 | 10/10 | 6 | 39 | 16/48 |
-| Jharkhand | 44 | 44 | 14/24 | 8 | 17 | 16/54 |
+| Goa | 84 | 81 | 3/3 | 10 | 19 | 5/6 |
+| Gujarat | 161 | 144 | 32/33 | 13 | 30 | 58/130 |
+| Haryana | 61 | 53 | 18/23 | 13 | 39 | 18/56 |
+| Himachal Pradesh | 106 | 99 | 10/10 | 10 | 12 | 19/48 |
+| Jharkhand | 50 | 48 | 15/24 | 9 | 12 | 19/54 |
 | Karnataka | 165 | 164 | 31/29 | 10 | 231 | 47/150 |
 | Kerala | 169 | 169 | 14/14 | 11 | 111 | 18/60 |
 | Madhya Pradesh | 180 | 177 | 43/56 | 13 | 45 | 64/247 |
@@ -123,15 +123,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chandra Prabha Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Chandrika Devi Temple, Lucknow | — | Temple | hiwiki, wikidata, wikipedia |
 | Raiganj Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
-| Sita Kund | Sitamarhi | Temple | category, geosearch, wikipedia |
 | Baidyanath Dham | Purnia | Temple | geosearch, wikipedia |
 | Baidyanath Temple | Purnia | Temple | geosearch, wikipedia |
 | Naulakha Temple, Deoghar | Purnia | Temple | geosearch, wikipedia |
 | Satsang Ashram | Purnia | Temple | geosearch, wikipedia |
-| Adbhutanath Mahadev Mandir | Sitamarhi | Temple | category, wikipedia |
-| Amneswarnath Mahadev Mandir | Sitamarhi | Temple | category, wikipedia |
 | Gautam Budha Wildlife Sanctuary | Gaya | Monument | category, wikipedia |
-| Haleshwar Sthan | Sitamarhi | Temple | category, wikipedia |
+| Shukeshwar Nath Mahadev Mandir | Sitamarhi | Temple | category, wikipedia |
+| Varameshwarnath Mahadev Mandir | Sitamarhi | Temple | category, wikipedia |
+| Pandu Pokhar | Araria | Monument | article, wikipedia |
 
 ## Chhattisgarh
 
@@ -160,116 +159,116 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Palace, Stepwell, Garden, Hill Station, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Palace, Stepwell, Garden, Hill Station, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Salim Ali Bird Sanctuary | North Goa | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Fort Santo Estevão | North Goa | Fort | category, geosearch, wikidata, wikipedia |
 | Fortaleza de São Sebastião | North Goa | Fort | category, geosearch, wikidata, wikipedia |
-| Madhav Govind Rameshwar Temple | South Goa | Temple | category, geosearch, wikidata, wikipedia |
 | Mandodari Temple, Betki | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Navdurga Temple, Kundaim | North Goa | Temple | category, geosearch, wikidata, wikipedia |
-| Rachol Fort | South Goa | Fort | category, geosearch, wikidata, wikipedia |
-| Sharvani Devasthan | North Goa | Temple | category, geosearch, wikidata, wikipedia |
 | Brahma Temple, Bramha Karmali | North Goa | Temple | category, geosearch, wikipedia |
 | Mormugão fort | North Goa | Fort | category, geosearch, wikipedia |
 | Naval Aviation Museum | North Goa | Museum | category, geosearch, wikipedia |
 | Anshi National Park | — | Wildlife | wikidata, wikipedia |
+| Bhimgad Fort | — | Fort | wikidata, wikipedia |
+| Epidemics in Chorão Island | North Goa | Hill Station | geosearch, wikipedia |
+| Campal Indoor Complex | North Goa | Monument | category, wikipedia |
+| Carmona, Goa | South Goa | Nature | category, wikipedia |
+| INS Hansa | South Goa | Monument | category, wikipedia |
 
 ## Gujarat
 
-**Districts with zero published places:** Aravalli, Chhota Udaipur, Kutch, Morbi, Navsari, Tapi, Vav-Tharad
+**Districts with zero published places:** Aravalli, Chhota Udaipur, Navsari, Vav-Tharad
 
-**Categories missing entirely:** Waterfall, Garden, Hill Station, Dargah, Heritage Town
+**Categories missing entirely:** Waterfall, Hill Station, Dargah
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Vastrapur Lake | Ahmedabad | Lake | category, geosearch, hiwiki, wikidata, wikipedia |
-| EME Temple | Vadodara | Temple | category, geosearch, wikidata, wikipedia |
 | Crystal Mall Rajkot | Rajkot | Monument | category, geosearch, wikipedia |
 | Kutch Desert Wildlife Sanctuary | Kutch | Monument | category, geosearch, wikipedia |
-| Malik Alam's Mosque | Ahmedabad | Monument | category, geosearch, wikipedia |
-| Mir Abu Turab's Tomb | Ahmedabad | Monument | category, geosearch, wikipedia |
-| Miya Khan Chishti's Mosque | Ahmedabad | Monument | category, geosearch, wikipedia |
-| Mohammed Ghous Mosque | Ahmedabad | Monument | category, geosearch, wikipedia |
+| Qutub-e-Alam's Mosque | Ahmedabad | Monument | category, geosearch, wikipedia |
 | 1979 Machchhu dam failure | Morbi | Lake | geosearch, wikipedia |
 | Karelibaug | Vadodara | Garden | geosearch, wikipedia |
-| Nayka Dam | Surendranagar | Lake | geosearch, wikipedia |
-| New Palace, Morbi | Morbi | Palace | geosearch, wikipedia |
+| Ahmedpur Mandvi Beach | Gir Somnath | Monument | category, wikipedia |
+| Banni Grasslands Reserve | Kutch | Monument | category, wikipedia |
+| Bhadbhut barrage | Narmada | Lake | category, wikipedia |
+| Chadva Rakhal | Kutch | Monument | category, wikipedia |
+| Chari-Dhand Wetland Conservation Reserve | Kutch | Monument | category, wikipedia |
+| Chimnabai Lake | Mehsana | Monument | category, wikipedia |
 
 ## Haryana
 
-**Districts with zero published places:** Bhiwani, Charkhi Dadri, Gurgaon, Hansi, Mahendragarh, Palwal, Sirsa, Sonipat
+**Districts with zero published places:** Bhiwani, Charkhi Dadri, Hansi, Mahendragarh, Palwal, Sirsa
 
-**Categories missing entirely:** Waterfall, Cave, Stepwell, Desert, Nature
+**Categories missing entirely:** Waterfall, Cave, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Asola Bhatti Wildlife Sanctuary | Faridabad | Wildlife | category, geosearch, hiwiki, wikidata, wikipedia |
-| Baoli Ghaus Ali Shah | Gurugram | Monument | category, geosearch, wikidata, wikipedia |
-| Dehra Temple | Nuh | Temple | category, geosearch, wikidata, wikipedia |
-| Haryana Rural Antique Museum | Hisar | Museum | category, geosearch, wikidata, wikipedia |
-| Khwaja Khizr Tomb | Sonipat | Monument | category, geosearch, wikidata, wikipedia |
 | Lotus Temple | Faridabad | Temple | geosearch, hiwiki, wikidata, wikipedia |
 | Mata Mansa Devi Mandir | Panchkula | Temple | category, geosearch, wikidata, wikipedia |
-| Asigarh Fort | Hisar | Monument | category, hiwiki, wikidata, wikipedia |
-| Blue Bird Lake | Hisar | Monument | category, geosearch, wikipedia |
 | Jhandewalan Temple | — | Temple | hiwiki, wikidata, wikipedia |
-| Khol Hi-Raitan Wildlife Sanctuary | Panchkula | Monument | category, geosearch, wikipedia |
-| Laxminarayan Temple | — | Temple | hiwiki, wikidata, wikipedia |
+| Radha Damodar Temple, Vrindavan | — | Temple | hiwiki, wikidata, wikipedia |
+| Burail Fort | Panchkula | Fort | geosearch, wikipedia |
+| Chandigarh Bird Park | Panchkula | Fort | geosearch, wikipedia |
+| Chandigarh Capital Region | Panchkula | Fort | geosearch, wikipedia |
+| Chandigarh Capitol Complex | Panchkula | Fort | geosearch, wikipedia |
+| Chandigarh Golf Club | Panchkula | Fort | geosearch, wikipedia |
+| Chandigarh Metro | Panchkula | Fort | geosearch, wikipedia |
+| Chandimandir Cantonment | Panchkula | Temple | geosearch, wikipedia |
+| Garden of Silence | Panchkula | Garden | geosearch, wikipedia |
 
 ## Himachal Pradesh
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Fort, Palace, Waterfall, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Dehnasar Lake | Kullu | Lake | category, geosearch, wikidata, wikipedia |
-| Kibber Wildlife Sanctuary | Kinnaur | Wildlife | category, geosearch, wikidata, wikipedia |
-| Pohlani Mata Temple | Chamba | Temple | category, geosearch, wikidata, wikipedia |
-| Pong Dam Lake Wildlife Sanctuary | Kangra | Wildlife | category, geosearch, wikidata, wikipedia |
-| Ghadhasaru Lake | — | Lake | category, hiwiki, wikidata, wikipedia |
-| Sissu Falls | — | Waterfall | category, hiwiki, wikidata, wikipedia |
-| Chandratal Wildlife Sanctuary | — | Wildlife | category, wikidata, wikipedia |
-| Gauri Kund | — | Temple | hiwiki, wikidata, wikipedia |
-| Shri Raghunath Mandir | Kullu | Monument | category, wikidata, wikipedia |
-| Bajwara Fort | — | Fort | wikidata, wikipedia |
-| Bhima Devi Temple Complex | — | Temple | wikidata, wikipedia |
 | Chandigarh Bird Park | — | Nature | wikidata, wikipedia |
+| Chamera II Hydroelectric Plant | Chamba | Monument | category, wikipedia |
+| Kasauli Brewery and Distillery | Solan | Monument | category, wikipedia |
+| Shanan Power House | Mandi | Monument | category, wikipedia |
+| Bajwara Fort | Chamba | Fort | review-retry |
+| Bhima Devi Temple Complex | Chamba | Temple | review-retry |
+| Chandratal Wildlife Sanctuary | Lahaul and Spiti | Wildlife | review-retry |
+| City Bird Sanctuary | Chamba | Wildlife | review-retry |
+| Gauri Kund | Chamba | Temple | review-retry |
+| Gurdwara Qila Anandgarh Sahib | Chamba | Fort | review-retry |
+| Kibber Wildlife Sanctuary | Lahaul and Spiti | Wildlife | review-retry |
+| Sissu Falls | Lahaul and Spiti | Waterfall | review-retry |
 
 ## Jharkhand
 
-**Districts with zero published places:** Chatra, Dumka, Garhwa, Godda, Gumla, Jamtara, Koderma, Lohardaga, Pakur, Sahebganj
+**Districts with zero published places:** Chatra, Dumka, Garhwa, Godda, Gumla, Jamtara, Lohardaga, Pakur, Sahebganj
 
-**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Dimna Lake | Seraikela Kharsawan | Lake | category, geosearch, wikidata, wikipedia |
 | Raja Talab | Dhanbad | Lake | category, geosearch, wikidata, wikipedia |
-| Topchanchi Wildlife Sanctuary | Giridih | Wildlife | category, geosearch, wikidata, wikipedia |
 | Jama masid, Ramgargh | Ramgarh | Monument | geosearch, wikidata, wikipedia |
-| Lodh Falls | — | Waterfall | category, hiwiki, wikidata, wikipedia |
-| Sadni Falls | — | Waterfall | category, hiwiki, wikidata, wikipedia |
-| Lawapani Falls | — | Waterfall | category, wikidata, wikipedia |
-| Lower Ghaghri Falls | — | Waterfall | category, wikidata, wikipedia |
-| Mahuadanr Wolf Sanctuary | — | Wildlife | category, wikidata, wikipedia |
 | Bandh Dih | Bokaro | Lake | geosearch, wikipedia |
 | Bandhgora | Bokaro | Lake | geosearch, wikipedia |
 | Kadma, Hazaribagh | Hazaribagh | Garden | geosearch, wikipedia |
+| Marar, Ramgarh | Ramgarh | Fort | geosearch, wikipedia |
+| Mayurbhanj Palace | — | Palace | wikidata, wikipedia |
+| Pondar Kanali | Dhanbad | Lake | geosearch, wikipedia |
+| Jharkhand War Memorial | Ranchi | Monument | category, wikipedia |
+| Lodh Falls | Bokaro | Waterfall | review-retry |
+| Mahuadanr Wolf Sanctuary | Latehar | Wildlife | review-retry |
+| Topchanchi Wildlife Sanctuary | Dhanbad | Wildlife | review-retry |
 
 ## Karnataka
 
