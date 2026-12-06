@@ -1,0 +1,145 @@
+name: Genuine check (Nemtron)
+
+# Sirf ye workflow Nemtron se places verify karta hai (Wikipedia lists ->
+# Nemtron -> seed). Baaki discovery workflows se ALAG rakha gaya hai:
+# iska apna concurrency group hai, isliye jab ye chalega tab koi doosra
+# discovery workflow nahi chalega (aur vice-versa).
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "State slug (khaali = saare states)"
+        default: ""
+        required: false
+      district:
+        description: "District naam (khaali = poori state)"
+        default: ""
+        required: false
+      limit:
+        description: "Max places per district"
+        default: "6"
+        required: false
+      batch:
+        description: "Nemtron batch size (10 recommended)"
+        default: "10"
+        required: false
+      dry_run:
+        description: "Dry run (seed me mat likho)"
+        type: boolean
+        default: false
+        required: false
+  schedule:
+    # Har raat 20:00 UTC (01:30 IST) - discovery chain ke baad
+    - cron: "0 20 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  # bd-refresh group: isi group me district/state/image refresh bhi hain,
+  # isliye genuine check ke chalte hue wo nahi chalenge.
+  group: bd-refresh
+  cancel-in-progress: false
+
+jobs:
+  genuine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PYTHONIOENCODING: utf-8
+      BD_NEMTRON: "1"
+      BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '10' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress.json discovery-report.json coverage-report.json coverage-report.md license-issues.json run-schedule.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+
+      - name: Nemtron key check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::error::NVIDIA_API_KEY missing - genuine check bina key ke nahi chalta"
+            exit 1
+          fi
+          echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+
+      - name: Genuine check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          ARGS="--genuine-check --per-state 0"
+          if [ -n "${{ github.event.inputs.state || '' }}" ]; then
+            ARGS="$ARGS --state ${{ github.event.inputs.state }}"
+          fi
+          if [ -n "${{ github.event.inputs.district || '' }}" ]; then
+            ARGS="$ARGS --district ${{ github.event.inputs.district }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            echo "dry-run mode"
+          else
+            ARGS="$ARGS --write"
+          fi
+          echo "python scripts/discover.py $ARGS"
+          python scripts/discover.py $ARGS
+
+      - name: Persist state
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress.json discovery-report.json coverage-report.json coverage-report.md license-issues.json run-schedule.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+
+      - name: Commit changes
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi"
+            exit 0
+          fi
+          git commit -m "data: genuine check (nemtron verified list places)"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then
+              echo "genuine check data pushed"
+              gh workflow run cloudflare-pages-deploy.yml || true
+              exit 0
+            fi
+          done
