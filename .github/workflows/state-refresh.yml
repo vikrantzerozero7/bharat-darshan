@@ -132,6 +132,8 @@ jobs:
           BD_DEADLINE_MIN: "300"
           # Nemtron (NVIDIA NIM) - state refresh me bhi places verify honge.
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BD_NEMTRON: "1"
+          BD_NEMTRON_BATCH: "13"
         run: |
           if [ -n "$CROP_STATE" ]; then
             echo "crop-only state: $CROP_STATE (OCR ke liye 'Watermark OCR refresh' use karo)"

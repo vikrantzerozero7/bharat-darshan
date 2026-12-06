@@ -138,6 +138,7 @@ jobs:
           # coords). Secret na ho to layer chupchaap skip ho jaati hai.
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           BD_NEMTRON: "1"
+          BD_NEMTRON_BATCH: "13"
         run: |
           # Sirf discovery cache expire karo (cache_age=0 => fresh).
           if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
