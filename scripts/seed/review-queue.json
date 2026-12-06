@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:34:08",
- "count": 1040,
+ "updated": "2026-12-06T11:22:42",
+ "count": 1145,
  "items": [
   {
    "state": "andaman-nicobar",
@@ -3430,9 +3430,10 @@
    "category": "Monument",
    "district": "Kutch",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -4411,6 +4412,27 @@
   },
   {
    "state": "himachal-pradesh",
+   "slug": "chandigarh-bird-park",
+   "name": "Chandigarh Bird Park",
+   "wiki": "Chandigarh Bird Park",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
+   "wikidata": "Q138941046",
+   "lat": 30.74861,
+   "lon": 76.81028,
+   "category": "Nature",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "himachal-pradesh",
    "slug": "bajwara-fort",
    "name": "Bajwara Fort",
    "wiki": "Bajwara Fort",
@@ -4553,23 +4575,24 @@
   },
   {
    "state": "himachal-pradesh",
-   "slug": "chandigarh-bird-park",
-   "name": "Chandigarh Bird Park",
-   "wiki": "Chandigarh Bird Park",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
-   "wikidata": "Q138941046",
-   "lat": 30.74861,
-   "lon": 76.81028,
-   "category": "Nature",
+   "slug": "kasauli-brewery-and-distillery",
+   "name": "Kasauli Brewery and Distillery",
+   "wiki": "Kasauli Brewery and Distillery",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kasauli_Brewery_and_Distillery",
+   "wikidata": "Q6374051",
+   "lat": 30.9032,
+   "lon": 76.9748,
+   "category": "Monument",
    "district": "Solan",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-11-30"
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "jammu-kashmir",
@@ -5079,6 +5102,27 @@
   },
   {
    "state": "karnataka",
+   "slug": "abaya-hastha-swayambu-sri-lakshmi-narasimha-swamy-temple-agaram-village-hosur",
+   "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+   "wiki": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Abaya_Hastha_Swayambu_Sri_Lakshmi_Narasimha_Swamy_Temple,_Agaram_Village,_Hosur",
+   "wikidata": "Q24945800",
+   "lat": 12.6,
+   "lon": 77.94,
+   "category": "Temple",
+   "district": "",
+   "signals": [
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-02",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "karnataka",
    "slug": "hosdurg-fort",
    "name": "Hosdurg Fort",
    "wiki": "Hosdurg Fort",
@@ -5456,6 +5500,28 @@
   },
   {
    "state": "karnataka",
+   "slug": "atal-bihari-vajpayee-ttmc",
+   "name": "Atal Bihari Vajpayee TTMC",
+   "wiki": "Atal Bihari Vajpayee TTMC",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee_TTMC",
+   "wikidata": "Q7489090",
+   "lat": 12.95427,
+   "lon": 77.5924,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
    "slug": "banashankari-ttmc",
    "name": "Banashankari TTMC",
    "wiki": "Banashankari TTMC",
@@ -5467,6 +5533,48 @@
    "district": "Bengaluru Urban",
    "signals": [
     "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "byadarahalli-inscription-and-hero-stone",
+   "name": "Byadarahalli inscription and hero stone",
+   "wiki": "Byadarahalli inscription and hero stone",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Byadarahalli_inscription_and_hero_stone",
+   "wikidata": "Q131320080",
+   "lat": 12.98267,
+   "lon": 77.48408,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "dasarahalli-inscriptions-and-hero-stones",
+   "name": "Dasarahalli inscriptions and hero stones",
+   "wiki": "Dasarahalli inscriptions and hero stones",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dasarahalli_inscriptions_and_hero_stones",
+   "wikidata": "Q131320086",
+   "lat": 13.04261,
+   "lon": 77.50964,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
     "wikipedia"
    ],
    "lastSeen": "2026-12-03",
@@ -5490,7 +5598,7 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-11-25",
    "reasons": [
     "no reusable photo"
    ],
@@ -5540,6 +5648,90 @@
   },
   {
    "state": "karnataka",
+   "slug": "hazrat-tawakkal-mastan-dargah",
+   "name": "Hazrat Tawakkal Mastan Dargah",
+   "wiki": "Hazrat Tawakkal Mastan Dargah",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Hazrat_Tawakkal_Mastan_Dargah",
+   "wikidata": "Q97262500",
+   "lat": 12.973,
+   "lon": 77.572,
+   "category": "Dargah",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
+   "slug": "hebbal-kittayya-inscription",
+   "name": "Hebbal-Kittayya inscription",
+   "wiki": "Hebbal-Kittayya inscription",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Hebbal-Kittayya_inscription",
+   "wikidata": "Q93806860",
+   "lat": 13.04044,
+   "lon": 77.59125,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "hudson-memorial-church-bengaluru",
+   "name": "Hudson Memorial Church, Bengaluru",
+   "wiki": "Hudson Memorial Church, Bengaluru",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Hudson_Memorial_Church,_Bengaluru",
+   "wikidata": "Q24937604",
+   "lat": 12.9674,
+   "lon": 77.58791,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
+   "slug": "jalahalli-inscriptions-and-hero-stones",
+   "name": "Jalahalli inscriptions and hero stones",
+   "wiki": "Jalahalli inscriptions and hero stones",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jalahalli_inscriptions_and_hero_stones",
+   "wikidata": "Q131320082",
+   "lat": 13.04575,
+   "lon": 77.54761,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
    "slug": "kaalikaamba-kamatheshwara-temple",
    "name": "Kaalikaamba Kamatheshwara Temple",
    "wiki": "Kaalikaamba Kamatheshwara Temple",
@@ -5554,6 +5746,27 @@
     "wikipedia"
    ],
    "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
+   "slug": "katigenahalli-inscription-and-hero-stone",
+   "name": "Katigenahalli inscription and hero stone",
+   "wiki": "Katigenahalli inscription and hero stone",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Katigenahalli_inscription_and_hero_stone",
+   "wikidata": "Q131320084",
+   "lat": 12.97503,
+   "lon": 77.59567,
+   "category": "Monument",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -5582,6 +5795,27 @@
   },
   {
    "state": "karnataka",
+   "slug": "madiwala-lake",
+   "name": "Madiwala Lake",
+   "wiki": "Madiwala Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Madiwala_Lake",
+   "wikidata": "Q30621418",
+   "lat": 12.90583,
+   "lon": 77.61472,
+   "category": "Lake",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "state": "karnataka",
    "slug": "magadi",
    "name": "Magadi",
    "wiki": "Magadi",
@@ -5603,6 +5837,27 @@
   },
   {
    "state": "karnataka",
+   "slug": "mahalakshmi-layout",
+   "name": "Mahalakshmi Layout",
+   "wiki": "Mahalakshmi Layout",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mahalakshmi_Layout",
+   "wikidata": "Q6732908",
+   "lat": 13.01667,
+   "lon": 77.53833,
+   "category": "Palace",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
    "slug": "mahalakshmi-metro-station",
    "name": "Mahalakshmi metro station",
    "wiki": "Mahalakshmi metro station",
@@ -5611,6 +5866,27 @@
    "lat": 13.00822,
    "lon": 77.54882,
    "category": "Palace",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
+   "slug": "malleshwaram-inscriptions-and-hero-stones",
+   "name": "Malleshwaram inscriptions and hero stones",
+   "wiki": "Malleshwaram inscriptions and hero stones",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Malleshwaram_inscriptions_and_hero_stones",
+   "wikidata": "Q131319913",
+   "lat": 13.00475,
+   "lon": 77.57177,
+   "category": "Monument",
    "district": "Bengaluru Urban",
    "signals": [
     "geosearch",
@@ -5666,6 +5942,27 @@
   },
   {
    "state": "karnataka",
+   "slug": "museum-of-art-and-photography",
+   "name": "Museum of Art & Photography",
+   "wiki": "Museum of Art & Photography",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Art_%26_Photography",
+   "wikidata": "Q85787143",
+   "lat": 12.9745,
+   "lon": 77.5969,
+   "category": "Museum",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "karnataka",
    "slug": "national-military-memorial",
    "name": "National Military Memorial",
    "wiki": "National Military Memorial",
@@ -5684,27 +5981,6 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-11-25"
-  },
-  {
-   "state": "karnataka",
-   "slug": "nrityagram",
-   "name": "Nrityagram",
-   "wiki": "Nrityagram",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Nrityagram",
-   "wikidata": "Q7067540",
-   "lat": 13.161,
-   "lon": 77.45,
-   "category": "Monument",
-   "district": "Bengaluru Urban",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
   },
   {
    "state": "karnataka",
@@ -5878,27 +6154,6 @@
   },
   {
    "state": "karnataka",
-   "slug": "thottikallu",
-   "name": "Thottikallu",
-   "wiki": "Thottikallu",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Thottikallu",
-   "wikidata": "Q7796940",
-   "lat": 12.80603,
-   "lon": 77.53799,
-   "category": "Monument",
-   "district": "Bengaluru Urban",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "karnataka",
    "slug": "ulsoor-lake",
    "name": "Ulsoor Lake",
    "wiki": "Ulsoor Lake",
@@ -5920,24 +6175,24 @@
   },
   {
    "state": "karnataka",
-   "slug": "vv-puram-food-street",
-   "name": "VV Puram Food Street",
-   "wiki": "VV Puram Food Street",
-   "wikiUrl": "https://en.wikipedia.org/wiki/VV_Puram_Food_Street",
-   "wikidata": "Q30693619",
-   "lat": 12.9513,
-   "lon": 77.57759,
-   "category": "Monument",
+   "slug": "venkatappa-art-gallery",
+   "name": "Venkatappa Art Gallery",
+   "wiki": "Venkatappa Art Gallery",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Venkatappa_Art_Gallery",
+   "wikidata": "Q24950240",
+   "lat": 12.974154,
+   "lon": 77.596148,
+   "category": "Museum",
    "district": "Bengaluru Urban",
    "signals": [
-    "category",
+    "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-11-25",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "karnataka",
@@ -5980,6 +6235,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "visvesvaraya-industrial-and-technological-museum",
+   "name": "Visvesvaraya Industrial and Technological Museum",
+   "wiki": "Visvesvaraya Industrial and Technological Museum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Visvesvaraya_Industrial_and_Technological_Museum",
+   "wikidata": "Q3537014",
+   "lat": 12.9751,
+   "lon": 77.5964,
+   "category": "Museum",
+   "district": "Bengaluru Urban",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "karnataka",
@@ -6088,26 +6364,6 @@
   },
   {
    "state": "karnataka",
-   "slug": "abaya-hastha-swayambu-sri-lakshmi-narasimha-swamy-temple-agaram-village-hosur",
-   "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
-   "wiki": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Abaya_Hastha_Swayambu_Sri_Lakshmi_Narasimha_Swamy_Temple,_Agaram_Village,_Hosur",
-   "wikidata": "Q24945800",
-   "lat": 12.6,
-   "lon": 77.94,
-   "category": "Temple",
-   "district": "Chikmagalur",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "state": "karnataka",
    "slug": "a-timmasagar",
    "name": "A. Timmasagar",
    "wiki": "A. Timmasagar",
@@ -6149,26 +6405,6 @@
   },
   {
    "state": "karnataka",
-   "slug": "pushpagiri",
-   "name": "Pushpagiri",
-   "wiki": "Pushpagiri (mountain)",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Pushpagiri_(mountain)",
-   "wikidata": "Q3696262",
-   "lat": 12.66667,
-   "lon": 75.68333,
-   "category": "Monument",
-   "district": "Kodagu",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "karnataka",
    "slug": "sai-sanctuary",
    "name": "SAI Sanctuary",
    "wiki": "SAI Sanctuary",
@@ -6179,7 +6415,8 @@
    "category": "Monument",
    "district": "Kodagu",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
    "lastSeen": "2026-12-06",
    "reasons": [
@@ -6199,9 +6436,10 @@
    "category": "Monument",
    "district": "Kodagu",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6293,6 +6531,27 @@
   },
   {
    "state": "karnataka",
+   "slug": "cheluvamba-mansion",
+   "name": "Cheluvamba Mansion",
+   "wiki": "Cheluvamba Mansion",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Cheluvamba_Mansion",
+   "wikidata": "Q16257879",
+   "lat": 12.31637,
+   "lon": 76.63914,
+   "category": "Palace",
+   "district": "Mysore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
    "slug": "group-of-temples-at-talakadu-karnataka",
    "name": "Group of temples at Talakadu, Karnataka",
    "wiki": "Group of temples at Talakadu, Karnataka",
@@ -6303,9 +6562,10 @@
    "category": "Temple",
    "district": "Mysore",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6397,19 +6657,62 @@
   },
   {
    "state": "karnataka",
-   "slug": "sonda-karnataka",
-   "name": "Sonda, Karnataka",
-   "wiki": "Sonda, Karnataka",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sonda,_Karnataka",
-   "wikidata": "Q7553262",
-   "lat": 14.72639,
-   "lon": 74.79917,
-   "category": "Temple",
-   "district": "Udupi",
+   "slug": "kasturi-rangappa-nayaka-fort",
+   "name": "Kasturi Rangappa Nayaka Fort",
+   "wiki": "Kasturi Rangappa Nayaka Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kasturi_Rangappa_Nayaka_Fort",
+   "wikidata": "Q24949615",
+   "lat": 13.74306,
+   "lon": 76.91389,
+   "category": "Monument",
+   "district": "Tumakuru",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
    "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "kenkere",
+   "name": "Kenkere",
+   "wiki": "Kenkere",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kenkere",
+   "wikidata": "Q6389404",
+   "lat": 13.61,
+   "lon": 76.53,
+   "category": "Temple",
+   "district": "Tumakuru",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "pavagada-solar-park",
+   "name": "Pavagada Solar Park",
+   "wiki": "Pavagada Solar Park",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park",
+   "wikidata": "Q29026621",
+   "lat": 14.25,
+   "lon": 77.45,
+   "category": "Monument",
+   "district": "Tumakuru",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6438,6 +6741,132 @@
   },
   {
    "state": "karnataka",
+   "slug": "benne-hole-falls",
+   "name": "Benne Hole Falls",
+   "wiki": "Benne Hole Falls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Benne_Hole_Falls",
+   "wikidata": "Q115575096",
+   "lat": 14.50444,
+   "lon": 74.6244,
+   "category": "Monument",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "idagunji",
+   "name": "Idagunji",
+   "wiki": "Idagunji",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Idagunji",
+   "wikidata": "Q5987286",
+   "lat": 14.35,
+   "lon": 74.7,
+   "category": "Monument",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "kadra-dam",
+   "name": "Kadra Dam",
+   "wiki": "Kadra Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kadra_Dam",
+   "wikidata": "Q15232178",
+   "lat": 14.89917,
+   "lon": 74.35528,
+   "category": "Monument",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "lakshmi-narayan-mahamaya-devasthan",
+   "name": "Lakshmi Narayan Mahamaya Devasthan",
+   "wiki": "Lakshmi Narayan Mahamaya Devasthan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narayan_Mahamaya_Devasthan",
+   "wikidata": "Q141302805",
+   "lat": 14.6538,
+   "lon": 74.3115,
+   "category": "Temple",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "oyster-rock-lighthouse",
+   "name": "Oyster Rock Lighthouse",
+   "wiki": "Oyster Rock Lighthouse",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Oyster_Rock_Lighthouse",
+   "wikidata": "Q7116356",
+   "lat": 14.82048,
+   "lon": 74.06058,
+   "category": "Monument",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "shivaganga-falls",
+   "name": "Shivaganga Falls",
+   "wiki": "Shivaganga Falls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shivaganga_Falls",
+   "wikidata": "Q115575095",
+   "lat": 14.79722,
+   "lon": 74.75699,
+   "category": "Monument",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
    "slug": "shivganga-falls",
    "name": "Shivganga Falls",
    "wiki": "Shivganga Falls",
@@ -6448,9 +6877,10 @@
    "category": "Monument",
    "district": "Uttara Kannada",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6468,7 +6898,29 @@
    "category": "Temple",
    "district": "Uttara Kannada",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "karnataka",
+   "slug": "sonda-karnataka",
+   "name": "Sonda, Karnataka",
+   "wiki": "Sonda, Karnataka",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sonda,_Karnataka",
+   "wikidata": "Q7553262",
+   "lat": 14.72639,
+   "lon": 74.79917,
+   "category": "Temple",
+   "district": "Uttara Kannada",
+   "signals": [
+    "category",
+    "wikipedia"
    ],
    "lastSeen": "2026-12-06",
    "reasons": [
@@ -6488,9 +6940,10 @@
    "category": "Temple",
    "district": "Uttara Kannada",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6506,11 +6959,12 @@
    "lat": 9.6647,
    "lon": 77.3036,
    "category": "Temple",
-   "district": "Alappuzha",
+   "district": "",
    "signals": [
-    "review-retry"
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6518,96 +6972,14 @@
   },
   {
    "state": "kerala",
-   "slug": "bhoothalingaswamy-temple",
-   "name": "Bhoothalingaswamy Temple",
-   "wiki": "Bhoothalingaswamy Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bhoothalingaswamy_Temple",
-   "wikidata": "Q4901986",
-   "lat": 8.2631,
-   "lon": 77.44902,
-   "category": "Temple",
-   "district": "Alappuzha",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "state": "kerala",
-   "slug": "chittoorkavu-devi-temple",
-   "name": "Chittoorkavu Devi Temple",
-   "wiki": "Chittoorkavu Devi Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Chittoorkavu_Devi_Temple",
-   "wikidata": "Q5102516",
-   "lat": 10.7036,
-   "lon": 76.7387,
-   "category": "Temple",
-   "district": "Alappuzha",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "state": "kerala",
-   "slug": "kalarickal-manikanda-swami-temple",
-   "name": "Kalarickal Manikanda Swami Temple",
-   "wiki": "Kalarickal Manikanda Swami Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Kalarickal_Manikanda_Swami_Temple",
-   "wikidata": "Q6350715",
-   "lat": 9.45028,
-   "lon": 76.56383,
-   "category": "Temple",
-   "district": "Alappuzha",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "kerala",
-   "slug": "marth-mariam-immaculate-conception-shrine-basilica",
-   "name": "Marth Mariam Immaculate Conception Shrine Basilica",
-   "wiki": "Marth Mariam Immaculate Conception Shrine Basilica",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Marth_Mariam_Immaculate_Conception_Shrine_Basilica",
-   "wikidata": "",
-   "lat": 9.4553,
-   "lon": 76.552,
-   "category": "Temple",
-   "district": "Alappuzha",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "kerala",
-   "slug": "nalpathaneeswaram-sree-mahadeva-temple",
-   "name": "Nalpathaneeswaram Sree Mahadeva Temple",
-   "wiki": "Nalpathaneeswaram Sree Mahadeva Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Nalpathaneeswaram_Sree_Mahadeva_Temple",
-   "wikidata": "Q13112889",
-   "lat": 9.81581,
-   "lon": 76.34225,
-   "category": "Temple",
+   "slug": "diocese-of-alleppey",
+   "name": "Diocese of Alleppey",
+   "wiki": "Diocese of Alleppey",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Diocese_of_Alleppey",
+   "wikidata": "Q651606",
+   "lat": 9.4965,
+   "lon": 76.3289,
+   "category": "Monument",
    "district": "Alappuzha",
    "signals": [
     "category",
@@ -6726,26 +7098,6 @@
   },
   {
    "state": "kerala",
-   "slug": "sarada-mutt",
-   "name": "Sarada Mutt",
-   "wiki": "Sarada Mutt",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sarada_Mutt",
-   "wikidata": "Q7421963",
-   "lat": 8.73944,
-   "lon": 76.73139,
-   "category": "Temple",
-   "district": "Alappuzha",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "state": "kerala",
    "slug": "sree-narayanapuram-thrikkayil-temple",
    "name": "Sree Narayanapuram Thrikkayil Temple",
    "wiki": "Sree Narayanapuram Thrikkayil Temple",
@@ -6809,69 +7161,6 @@
   },
   {
    "state": "kerala",
-   "slug": "chirakkal-mahadeva-temple",
-   "name": "Chirakkal Mahadeva temple",
-   "wiki": "Chirakkal Mahadeva temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Chirakkal_Mahadeva_temple",
-   "wikidata": "Q16137794",
-   "lat": 10.20356,
-   "lon": 76.35532,
-   "category": "Temple",
-   "district": "Ernakulam",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "kerala",
-   "slug": "church-of-our-lady-of-life",
-   "name": "Church of Our Lady of Life",
-   "wiki": "Church of Our Lady of Life",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Life",
-   "wikidata": "Q125018128",
-   "lat": 9.9613,
-   "lon": 76.2581,
-   "category": "Monument",
-   "district": "Ernakulam",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "kerala",
-   "slug": "don-bosco-church-north-paravur",
-   "name": "Don Bosco Church, North Paravur",
-   "wiki": "Don Bosco Church, North Paravur",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Don_Bosco_Church,_North_Paravur",
-   "wikidata": "Q5292258",
-   "lat": 10.14715,
-   "lon": 76.21618,
-   "category": "Monument",
-   "district": "Ernakulam",
-   "signals": [
-    "category",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-03",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "kerala",
    "slug": "holy-magi-syro-malabar-forane-church-muvattupuzha",
    "name": "Holy Magi Syro-Malabar Forane Church, Muvattupuzha",
    "wiki": "Holy Magi Syro-Malabar Forane Church, Muvattupuzha",
@@ -6914,81 +7203,20 @@
   },
   {
    "state": "kerala",
-   "slug": "national-shrine-basilica-of-our-lady-of-ransom",
-   "name": "National Shrine Basilica of Our Lady of Ransom",
-   "wiki": "National Shrine Basilica of Our Lady of Ransom",
-   "wikiUrl": "https://en.wikipedia.org/wiki/National_Shrine_Basilica_of_Our_Lady_of_Ransom",
-   "wikidata": "Q3595669",
-   "lat": 9.99,
-   "lon": 76.25,
-   "category": "Temple",
-   "district": "Ernakulam",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "kerala",
-   "slug": "thamaramkulangara-sree-dharma-sastha-temple",
-   "name": "Thamaramkulangara Sree Dharma Sastha Temple",
-   "wiki": "Thamaramkulangara Sree Dharma Sastha Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Thamaramkulangara_Sree_Dharma_Sastha_Temple",
-   "wikidata": "Q7709802",
-   "lat": 9.95167,
-   "lon": 76.33861,
-   "category": "Temple",
-   "district": "Ernakulam",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "state": "kerala",
-   "slug": "csi-christ-church-munnar",
-   "name": "CSI Christ Church, Munnar",
-   "wiki": "CSI Christ Church, Munnar",
-   "wikiUrl": "https://en.wikipedia.org/wiki/CSI_Christ_Church,_Munnar",
-   "wikidata": "Q141368656",
-   "lat": 10.08096,
-   "lon": 77.06156,
-   "category": "Monument",
-   "district": "Idukki",
-   "signals": [
-    "review-retry"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "kerala",
-   "slug": "our-lady-of-sorrows-church-kasargode",
-   "name": "Our Lady of Sorrows Church, Kasargode",
-   "wiki": "Our Lady of Sorrows Church, Kasargode",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Sorrows_Church,_Kasargode",
-   "wikidata": "Q4881766",
-   "lat": 12.58706,
-   "lon": 75.02234,
+   "slug": "bekal-gokulam-goushala",
+   "name": "Bekal Gokulam Goushala",
+   "wiki": "Bekal Gokulam Goushala",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bekal_Gokulam_Goushala",
+   "wikidata": "Q141272831",
+   "lat": 12.39525,
+   "lon": 75.08412,
    "category": "Monument",
    "district": "Kasaragod",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -6996,13 +7224,13 @@
   },
   {
    "state": "kerala",
-   "slug": "sree-chakrapani-temple-thrikaripur",
-   "name": "Sree Chakrapani Temple, Thrikaripur",
-   "wiki": "Sree Chakrapani Temple, Thrikaripur",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Chakrapani_Temple,_Thrikaripur",
-   "wikidata": "Q127592832",
-   "lat": 12.1306,
-   "lon": 75.17586,
+   "slug": "bhoothalingaswamy-temple",
+   "name": "Bhoothalingaswamy Temple",
+   "wiki": "Bhoothalingaswamy Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhoothalingaswamy_Temple",
+   "wikidata": "Q4901986",
+   "lat": 8.2631,
+   "lon": 77.44902,
    "category": "Temple",
    "district": "Kasaragod",
    "signals": [
@@ -7012,7 +7240,68 @@
    "reasons": [
     "no reusable photo"
    ],
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "kerala",
+   "slug": "chittoorkavu-devi-temple",
+   "name": "Chittoorkavu Devi Temple",
+   "wiki": "Chittoorkavu Devi Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chittoorkavu_Devi_Temple",
+   "wikidata": "Q5102516",
+   "lat": 10.7036,
+   "lon": 76.7387,
+   "category": "Temple",
+   "district": "Kasaragod",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "kerala",
+   "slug": "kanipura-sri-gopalakrishna-temple",
+   "name": "Kanipura Sri Gopalakrishna Temple",
+   "wiki": "Kanipura Sri Gopalakrishna Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kanipura_Sri_Gopalakrishna_Temple",
+   "wikidata": "Q19898457",
+   "lat": 12.59491,
+   "lon": 74.9424,
+   "category": "Temple",
+   "district": "Kasaragod",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "sarada-mutt",
+   "name": "Sarada Mutt",
+   "wiki": "Sarada Mutt",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sarada_Mutt",
+   "wikidata": "Q7421963",
+   "lat": 8.73944,
+   "lon": 76.73139,
+   "category": "Temple",
+   "district": "Kasaragod",
+   "signals": [
+    "review-retry"
+   ],
+   "lastSeen": "2026-12-06",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "state": "kerala",
@@ -7026,9 +7315,31 @@
    "category": "Temple",
    "district": "Kasaragod",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "diocese-of-quilon",
+   "name": "Diocese of Quilon",
+   "wiki": "Diocese of Quilon",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Diocese_of_Quilon",
+   "wikidata": "Q874794",
+   "lat": 8.8843,
+   "lon": 76.566,
+   "category": "Monument",
+   "district": "Kollam",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7046,9 +7357,10 @@
    "category": "Monument",
    "district": "Kollam",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7066,9 +7378,31 @@
    "category": "Temple",
    "district": "Kottayam",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "diocese-of-vijayapuram",
+   "name": "Diocese of Vijayapuram",
+   "wiki": "Diocese of Vijayapuram",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Diocese_of_Vijayapuram",
+   "wikidata": "Q877872",
+   "lat": 9.59194,
+   "lon": 76.53333,
+   "category": "Monument",
+   "district": "Kottayam",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7086,34 +7420,14 @@
    "category": "Temple",
    "district": "Kottayam",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
-  },
-  {
-   "state": "kerala",
-   "slug": "kadamuri-narasimhaswamy-temple-kadamuri",
-   "name": "Kadamuri Narasimhaswamy Temple, Kadamuri",
-   "wiki": "Kadamuri Narasimhaswamy Temple, Kadamuri",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Kadamuri_Narasimhaswamy_Temple,_Kadamuri",
-   "wikidata": "Q6345135",
-   "lat": 9.5335,
-   "lon": 76.58322,
-   "category": "Temple",
-   "district": "Kottayam",
-   "signals": [
-    "geosearch",
-    "wikipedia"
-   ],
-   "lastSeen": "2026-12-06",
-   "reasons": [
-    "no reusable photo"
-   ],
-   "firstSeen": "2026-12-06"
   },
   {
    "state": "kerala",
@@ -7127,9 +7441,10 @@
    "category": "Monument",
    "district": "Kottayam",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7147,9 +7462,10 @@
    "category": "Temple",
    "district": "Kottayam",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7220,6 +7536,49 @@
   },
   {
    "state": "kerala",
+   "slug": "neelamperoor-palli-bhagavathi-temple",
+   "name": "Neelamperoor Palli Bhagavathi Temple",
+   "wiki": "Neelamperoor Palli Bhagavathi Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Neelamperoor_Palli_Bhagavathi_Temple",
+   "wikidata": "Q6986781",
+   "lat": 9.49653,
+   "lon": 76.50564,
+   "category": "Temple",
+   "district": "Kottayam",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "neendoor-subrahmanya-swami-temple",
+   "name": "Neendoor Subrahmanya Swami Temple",
+   "wiki": "Neendoor Subrahmanya Swami Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Neendoor_Subrahmanya_Swami_Temple",
+   "wikidata": "Q17064174",
+   "lat": 9.67794,
+   "lon": 76.50669,
+   "category": "Temple",
+   "district": "Kottayam",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
    "slug": "archdiocese-of-calicut",
    "name": "Archdiocese of Calicut",
    "wiki": "Archdiocese of Calicut",
@@ -7230,9 +7589,10 @@
    "category": "Monument",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7250,13 +7610,35 @@
    "category": "Monument",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "kerala",
+   "slug": "beypore-lighthouse",
+   "name": "Beypore Lighthouse",
+   "wiki": "Beypore Lighthouse",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Beypore_Lighthouse",
+   "wikidata": "Q16137790",
+   "lat": 11.15827,
+   "lon": 75.80585,
+   "category": "Monument",
+   "district": "Kozhikode",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "kerala",
@@ -7270,9 +7652,10 @@
    "category": "Lake",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7290,9 +7673,10 @@
    "category": "Monument",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7310,9 +7694,10 @@
    "category": "Monument",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7330,9 +7715,10 @@
    "category": "Temple",
    "district": "Kozhikode",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7403,6 +7789,28 @@
   },
   {
    "state": "kerala",
+   "slug": "muchundi-mosque",
+   "name": "Muchundi Mosque",
+   "wiki": "Muchundi Mosque",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Muchundi_Mosque",
+   "wikidata": "Q1705099",
+   "lat": 11.24194,
+   "lon": 75.77667,
+   "category": "Monument",
+   "district": "Kozhikode",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
    "slug": "nadapuram-iringannur-siva-temple",
    "name": "Nadapuram Iringannur Siva Temple",
    "wiki": "Nadapuram Iringannur Siva Temple",
@@ -7412,6 +7820,154 @@
    "lon": 75.61722,
    "category": "Temple",
    "district": "Kozhikode",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "pazhassi-raja-archaeological-museum",
+   "name": "Pazhassi Raja Archaeological Museum",
+   "wiki": "Pazhassi Raja Archaeological Museum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pazhassi_Raja_Archaeological_Museum",
+   "wikidata": "Q4163676",
+   "lat": 11.2925,
+   "lon": 75.7781,
+   "category": "Monument",
+   "district": "Kozhikode",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "arya-vaidya-sala",
+   "name": "Arya Vaidya Sala",
+   "wiki": "Arya Vaidya Sala",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Arya_Vaidya_Sala",
+   "wikidata": "Q13111683",
+   "lat": 10.99719,
+   "lon": 76.00895,
+   "category": "Monument",
+   "district": "Malappuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "juma-mosque-pullancheri",
+   "name": "Juma Mosque, Pullancheri",
+   "wiki": "Juma Mosque, Pullancheri",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Juma_Mosque,_Pullancheri",
+   "wikidata": "Q6310737",
+   "lat": 11.0944,
+   "lon": 76.147,
+   "category": "Monument",
+   "district": "Malappuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "keralamkundu-waterfalls",
+   "name": "Keralamkundu Waterfalls",
+   "wiki": "Keralamkundu Waterfalls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Keralamkundu_Waterfalls",
+   "wikidata": "Q31696992",
+   "lat": 11.13234,
+   "lon": 76.38656,
+   "category": "Monument",
+   "district": "Malappuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "kozhippara-waterfalls",
+   "name": "Kozhippara Waterfalls",
+   "wiki": "Kozhippara Waterfalls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kozhippara_Waterfalls",
+   "wikidata": "Q61367885",
+   "lat": 11.35344,
+   "lon": 76.10798,
+   "category": "Monument",
+   "district": "Malappuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "little-flower-forane-church-nilambur",
+   "name": "Little Flower Forane Church, Nilambur",
+   "wiki": "Little Flower Forane Church, Nilambur",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Little_Flower_Forane_Church,_Nilambur",
+   "wikidata": "Q13598853",
+   "lat": 11.28108,
+   "lon": 76.23324,
+   "category": "Monument",
+   "district": "Malappuram",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "mamburam-makham-shareef",
+   "name": "Mamburam Makham Shareef",
+   "wiki": "Mamburam Makham Shareef",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mamburam_Makham_Shareef",
+   "wikidata": "Q6745968",
+   "lat": 11.04167,
+   "lon": 76.07944,
+   "category": "Monument",
+   "district": "Malappuram",
    "signals": [
     "category",
     "wikipedia"
@@ -7434,9 +7990,10 @@
    "category": "Monument",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7454,9 +8011,10 @@
    "category": "Temple",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7474,9 +8032,10 @@
    "category": "Monument",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7494,9 +8053,10 @@
    "category": "Monument",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7514,9 +8074,10 @@
    "category": "Temple",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7534,9 +8095,10 @@
    "category": "Temple",
    "district": "Malappuram",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7691,6 +8253,27 @@
   },
   {
    "state": "kerala",
+   "slug": "fort-maidan",
+   "name": "Fort Maidan",
+   "wiki": "Fort Maidan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Maidan",
+   "wikidata": "Q5471579",
+   "lat": 10.76684167,
+   "lon": 76.65690556,
+   "category": "Fort",
+   "district": "Palakkad",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "kerala",
    "slug": "kattil-madam-temple",
    "name": "Kattil Madam Temple",
    "wiki": "Kattil Madam Temple",
@@ -7701,9 +8284,10 @@
    "category": "Monument",
    "district": "Palakkad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7721,13 +8305,35 @@
    "category": "Temple",
    "district": "Palakkad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "kodumbu-subramanya-swamy-temple",
+   "name": "Kodumbu Subramanya Swamy Temple",
+   "wiki": "Kodumbu Subramanya Swamy Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kodumbu_Subramanya_Swamy_Temple",
+   "wikidata": "Q96386194",
+   "lat": 10.741399,
+   "lon": 76.697824,
+   "category": "Temple",
+   "district": "Palakkad",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "kerala",
@@ -7741,9 +8347,10 @@
    "category": "Temple",
    "district": "Palakkad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7761,9 +8368,10 @@
    "category": "Monument",
    "district": "Palakkad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7781,13 +8389,35 @@
    "category": "Monument",
    "district": "Palakkad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "ootukulangara-bhagavathy-temple-peruvemba",
+   "name": "Ootukulangara Bhagavathy Temple, Peruvemba",
+   "wiki": "Ootukulangara Bhagavathy Temple, Peruvemba",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ootukulangara_Bhagavathy_Temple,_Peruvemba",
+   "wikidata": "Q17107705",
+   "lat": 10.7066,
+   "lon": 76.6917,
+   "category": "Temple",
+   "district": "Palakkad",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "kerala",
@@ -7804,11 +8434,53 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-11-25",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "kerala",
+   "slug": "anathode-dam",
+   "name": "Anathode Dam",
+   "wiki": "Anathode Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Anathode_Dam",
+   "wikidata": "Q61372493",
+   "lat": 9.34167,
+   "lon": 77.15056,
+   "category": "Lake",
+   "district": "Pathanamthitta",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "bethel-marthoma-church-chengara",
+   "name": "Bethel Marthoma Church, Chengara",
+   "wiki": "Bethel Marthoma Church, Chengara",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bethel_Marthoma_Church,_Chengara",
+   "wikidata": "Q4897912",
+   "lat": 9.2723,
+   "lon": 76.8537,
+   "category": "Monument",
+   "district": "Pathanamthitta",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "kerala",
@@ -7833,6 +8505,48 @@
   },
   {
    "state": "kerala",
+   "slug": "kadakkad-sree-bhadrakali-temple",
+   "name": "Kadakkad Sree Bhadrakali Temple",
+   "wiki": "Kadakkad Sree Bhadrakali Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kadakkad_Sree_Bhadrakali_Temple",
+   "wikidata": "Q28172804",
+   "lat": 9.22375,
+   "lon": 76.69122,
+   "category": "Temple",
+   "district": "Pathanamthitta",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "mahadeva-temple-kalanjoor",
+   "name": "Mahadeva Temple, Kalanjoor",
+   "wiki": "Mahadeva Temple, Kalanjoor",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mahadeva_Temple,_Kalanjoor",
+   "wikidata": "Q6732760",
+   "lat": 9.12125,
+   "lon": 76.84978,
+   "category": "Temple",
+   "district": "Pathanamthitta",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
    "slug": "mar-thoma-sleeha-syro-malabar-church-thulappally",
    "name": "Mar Thoma Sleeha Syro-Malabar Church, Thulappally",
    "wiki": "Mar Thoma Sleeha Syro-Malabar Church, Thulappally",
@@ -7843,9 +8557,10 @@
    "category": "Monument",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7863,13 +8578,35 @@
    "category": "Monument",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "muringamangalam-sreemahadevar-temple",
+   "name": "Muringamangalam Sreemahadevar Temple",
+   "wiki": "Muringamangalam Sreemahadevar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Muringamangalam_Sreemahadevar_Temple",
+   "wikidata": "Q6938726",
+   "lat": 9.232995,
+   "lon": 76.854455,
+   "category": "Temple",
+   "district": "Pathanamthitta",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "kerala",
@@ -7883,9 +8620,10 @@
    "category": "Temple",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7903,9 +8641,10 @@
    "category": "Temple",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7923,9 +8662,10 @@
    "category": "Temple",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7943,9 +8683,10 @@
    "category": "Temple",
    "district": "Pathanamthitta",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -7971,6 +8712,27 @@
     "no reusable photo"
    ],
    "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "kerala",
+   "slug": "sree-bhuvaneswary-temple-valamchuzhy",
+   "name": "Sree Bhuvaneswary Temple, Valamchuzhy",
+   "wiki": "Sree Bhuvaneswary Temple, Valamchuzhy",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Bhuvaneswary_Temple,_Valamchuzhy",
+   "wikidata": "Q7585626",
+   "lat": 9.26038889,
+   "lon": 76.79930556,
+   "category": "Temple",
+   "district": "Pathanamthitta",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
   },
   {
    "state": "kerala",
@@ -8037,45 +8799,67 @@
   },
   {
    "state": "kerala",
-   "slug": "ayyanthole-karthyayani-temple",
-   "name": "Ayyanthole Karthyayani Temple",
-   "wiki": "Ayyanthole Karthyayani Temple",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Ayyanthole_Karthyayani_Temple",
-   "wikidata": "Q7602876",
-   "lat": 10.53307,
-   "lon": 76.18803,
-   "category": "Temple",
-   "district": "Thrissur",
+   "slug": "keralam-museum-of-history-and-heritage",
+   "name": "Keralam - Museum of History and Heritage",
+   "wiki": "Keralam - Museum of History and Heritage",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Keralam_-_Museum_of_History_and_Heritage",
+   "wikidata": "Q48727497",
+   "lat": 8.50818,
+   "lon": 76.95381,
+   "category": "Museum",
+   "district": "Thiruvananthapuram",
    "signals": [
+    "category",
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-06"
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "kerala",
-   "slug": "bhavan-s-vidya-mandir-poochatty",
-   "name": "Bhavan's Vidya Mandir, Poochatty",
-   "wiki": "Bhavan's Vidya Mandir, Poochatty",
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bhavan%27s_Vidya_Mandir,_Poochatty",
-   "wikidata": "Q4901510",
-   "lat": 10.5109,
-   "lon": 76.2678,
-   "category": "Temple",
-   "district": "Thrissur",
+   "slug": "banasura-hill-resort",
+   "name": "Banasura Hill Resort",
+   "wiki": "Banasura Hill Resort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Banasura_Hill_Resort",
+   "wikidata": "Q4853962",
+   "lat": 11.71361,
+   "lon": 75.92306,
+   "category": "Monument",
+   "district": "Wayanad",
    "signals": [
-    "geosearch",
+    "category",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
-   "firstSeen": "2026-12-06"
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "kerala",
+   "slug": "mazhuvannur-maha-siva-kshethram",
+   "name": "Mazhuvannur Maha Siva Kshethram",
+   "wiki": "Mazhuvannur Maha Siva Kshethram",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mazhuvannur_Maha_Siva_Kshethram",
+   "wikidata": "Q6798530",
+   "lat": 11.73129,
+   "lon": 75.98768,
+   "category": "Temple",
+   "district": "Wayanad",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "ladakh",
@@ -8450,11 +9234,13 @@
    "lat": 24.63574,
    "lon": 74.47355,
    "category": "Temple",
-   "district": "Agar Malwa",
+   "district": "",
    "signals": [
-    "review-retry"
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8470,11 +9256,14 @@
    "lat": 21.996,
    "lon": 74.862,
    "category": "Temple",
-   "district": "Agar Malwa",
+   "district": "",
    "signals": [
-    "review-retry"
+    "category",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8490,15 +9279,260 @@
    "lat": 26.94535,
    "lon": 75.82696,
    "category": "Temple",
-   "district": "Agar Malwa",
+   "district": "",
    "signals": [
-    "review-retry"
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "bhadbhada-dam",
+   "name": "Bhadbhada Dam",
+   "wiki": "Bhadbhada Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhadbhada_Dam",
+   "wikidata": "Q4900513",
+   "lat": 23.20833,
+   "lon": 77.37889,
+   "category": "Monument",
+   "district": "Bhopal",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "ghat-khedi-bhopal",
+   "name": "Ghat Khedi, Bhopal",
+   "wiki": "Ghat Khedi, Bhopal",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ghat_Khedi,_Bhopal",
+   "wikidata": "Q24913262",
+   "lat": 23.32485,
+   "lon": 77.43183,
+   "category": "Nature",
+   "district": "Bhopal",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "kerwa-dam",
+   "name": "Kerwa Dam",
+   "wiki": "Kerwa Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kerwa_Dam",
+   "wikidata": "Q27962556",
+   "lat": 23.17423,
+   "lon": 77.36517,
+   "category": "Monument",
+   "district": "Bhopal",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "remember-bhopal-museum",
+   "name": "Remember Bhopal Museum",
+   "wiki": "Remember Bhopal Museum",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Remember_Bhopal_Museum",
+   "wikidata": "Q21036684",
+   "lat": 23.29266,
+   "lon": 77.4006,
+   "category": "Museum",
+   "district": "Bhopal",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "adinatha-temple-khajuraho",
+   "name": "Adinatha temple, Khajuraho",
+   "wiki": "Adinatha temple, Khajuraho",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Adinatha_temple,_Khajuraho",
+   "wikidata": "Q28035249",
+   "lat": 24.84511,
+   "lon": 79.93661,
+   "category": "Temple",
+   "district": "Chhatarpur",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "brahma-temple-khajuraho",
+   "name": "Brahma Temple, Khajuraho",
+   "wiki": "Brahma Temple, Khajuraho",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Temple,_Khajuraho",
+   "wikidata": "Q12443091",
+   "lat": 24.8506,
+   "lon": 79.9328,
+   "category": "Monument",
+   "district": "Chhatarpur",
+   "signals": [
+    "category",
+    "geosearch",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "ghantai-temple",
+   "name": "Ghantai temple",
+   "wiki": "Ghantai temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ghantai_temple",
+   "wikidata": "Q28171838",
+   "lat": 24.84615,
+   "lon": 79.93335,
+   "category": "Temple",
+   "district": "Chhatarpur",
+   "signals": [
+    "category",
+    "geosearch",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "parshvanatha-temple-khajuraho",
+   "name": "Parshvanatha temple, Khajuraho",
+   "wiki": "Parshvanatha temple, Khajuraho",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Parshvanatha_temple,_Khajuraho",
+   "wikidata": "Q12437742",
+   "lat": 24.84485,
+   "lon": 79.93657,
+   "category": "Temple",
+   "district": "Chhatarpur",
+   "signals": [
+    "category",
+    "geosearch",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "aslana",
+   "name": "Aslana",
+   "wiki": "Aslana",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Aslana",
+   "wikidata": "Q4807299",
+   "lat": 23.93333,
+   "lon": 79.31667,
+   "category": "Lake",
+   "district": "Damoh",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "bansatar-kheda",
+   "name": "Bansatar Kheda",
+   "wiki": "Bansatar Kheda",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bansatar_Kheda",
+   "wikidata": "Q622759",
+   "lat": 23.79194,
+   "lon": 79.34,
+   "category": "Lake",
+   "district": "Damoh",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "rail-spring-karkhana",
+   "name": "Rail Spring Karkhana",
+   "wiki": "Rail Spring Karkhana",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rail_Spring_Karkhana",
+   "wikidata": "Q7283915",
+   "lat": 26.14353,
+   "lon": 78.18661,
+   "category": "Monument",
+   "district": "Gwalior",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "madhya-pradesh",
@@ -8536,9 +9570,10 @@
    "category": "Monument",
    "district": "Hoshangabad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8556,9 +9591,159 @@
    "category": "Monument",
    "district": "Hoshangabad",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "bijasan-mata-temple-indore",
+   "name": "Bijasan Mata Temple, Indore",
+   "wiki": "Bijasan Mata Temple, Indore",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bijasan_Mata_Temple,_Indore",
+   "wikidata": "Q4907186",
+   "lat": 22.73036,
+   "lon": 75.79827,
+   "category": "Temple",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "bilawali-lake",
+   "name": "Bilawali Lake",
+   "wiki": "Bilawali Lake",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bilawali_Lake",
+   "wikidata": "Q109536617",
+   "lat": 22.63333,
+   "lon": 75.83333,
+   "category": "Lake",
+   "district": "Indore",
+   "signals": [
+    "article",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "chl-indore",
+   "name": "CHL Indore",
+   "wiki": "CHL Indore",
+   "wikiUrl": "https://en.wikipedia.org/wiki/CHL_Indore",
+   "wikidata": "Q24939923",
+   "lat": 22.732,
+   "lon": 75.889,
+   "category": "Monument",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "gajanan-maharaj-temple-indore",
+   "name": "Gajanan Maharaj Temple, Indore",
+   "wiki": "Gajanan Maharaj Temple, Indore",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gajanan_Maharaj_Temple,_Indore",
+   "wikidata": "Q5517549",
+   "lat": 22.723,
+   "lon": 75.898,
+   "category": "Temple",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "gulawat-lotus-valley",
+   "name": "Gulawat Lotus valley",
+   "wiki": "Gulawat Lotus valley",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gulawat_Lotus_valley",
+   "wikidata": "Q114352187",
+   "lat": 22.78722,
+   "lon": 75.69639,
+   "category": "Monument",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "kamla-nehru-prani-sangrahalay",
+   "name": "Kamla Nehru Prani Sangrahalay",
+   "wiki": "Kamla Nehru Prani Sangrahalay",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kamla_Nehru_Prani_Sangrahalay",
+   "wikidata": "Q24038908",
+   "lat": 22.702,
+   "lon": 75.88,
+   "category": "Monument",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "manik-bagh",
+   "name": "Manik Bagh",
+   "wiki": "Manik Bagh",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Manik_Bagh",
+   "wikidata": "Q1890381",
+   "lat": 22.6925,
+   "lon": 75.85639,
+   "category": "Monument",
+   "district": "Indore",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8576,9 +9761,10 @@
    "category": "Monument",
    "district": "Indore",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8596,9 +9782,31 @@
    "category": "Monument",
    "district": "Indore",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "adhartal",
+   "name": "Adhartal",
+   "wiki": "Adhartal",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Adhartal",
+   "wikidata": "Q24951803",
+   "lat": 23.2,
+   "lon": 79.95,
+   "category": "Lake",
+   "district": "Jabalpur",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8627,6 +9835,48 @@
   },
   {
    "state": "madhya-pradesh",
+   "slug": "narmada-kothi",
+   "name": "Narmada Kothi",
+   "wiki": "Narmada Kothi",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Narmada_Kothi",
+   "wikidata": "Q30601871",
+   "lat": 22.22975,
+   "lon": 76.04844,
+   "category": "Monument",
+   "district": "Khargone",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "pahargarh-caves",
+   "name": "Pahargarh Caves",
+   "wiki": "Pahargarh Caves",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pahargarh_Caves",
+   "wikidata": "Q33134644",
+   "lat": 26.211,
+   "lon": 77.769,
+   "category": "Monument",
+   "district": "Morena",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
    "slug": "singorgarh-fort",
    "name": "Singorgarh fort",
    "wiki": "Singorgarh fort",
@@ -8637,9 +9887,10 @@
    "category": "Fort",
    "district": "Narsinghpur",
    "signals": [
-    "review-retry"
+    "article",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8660,7 +9911,50 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "gatha-falls",
+   "name": "Gatha Falls",
+   "wiki": "Gatha Falls",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gatha_Falls",
+   "wikidata": "Q37627",
+   "lat": 24.71398,
+   "lon": 80.095,
+   "category": "Monument",
+   "district": "Panna",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "halali-reservoir",
+   "name": "Halali Reservoir",
+   "wiki": "Halali Reservoir",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Halali_Reservoir",
+   "wikidata": "Q5641066",
+   "lat": 23.49,
+   "lon": 77.51,
+   "category": "Monument",
+   "district": "Raisen",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8681,11 +9975,158 @@
     "geosearch",
     "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "sagar-cantonment",
+   "name": "Sagar Cantonment",
+   "wiki": "Sagar Cantonment",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sagar_Cantonment",
+   "wikidata": "Q2248547",
+   "lat": 23.85472222,
+   "lon": 78.73972222,
+   "category": "Lake",
+   "district": "Sagar",
+   "signals": [
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-11-25",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "karera-wildlife-sanctuary",
+   "name": "Karera Wildlife Sanctuary",
+   "wiki": "Karera Wildlife Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Karera_Wildlife_Sanctuary",
+   "wikidata": "Q17064063",
+   "lat": 25.457,
+   "lon": 78.128,
+   "category": "Monument",
+   "district": "Shivpuri",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "bandhaji",
+   "name": "Bandhaji",
+   "wiki": "Bandhaji",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bandhaji",
+   "wikidata": "Q28172903",
+   "lat": 25.0403,
+   "lon": 78.74304,
+   "category": "Monument",
+   "district": "Tikamgarh",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "paporaji",
+   "name": "Paporaji",
+   "wiki": "Paporaji",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Paporaji",
+   "wikidata": "Q7133060",
+   "lat": 24.74722,
+   "lon": 78.83333,
+   "category": "Monument",
+   "district": "Tikamgarh",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "ancient-monuments-in-ujjain",
+   "name": "Ancient monuments in Ujjain",
+   "wiki": "Ancient monuments in Ujjain",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ancient_monuments_in_Ujjain",
+   "wikidata": "Q4752969",
+   "lat": 23.17125,
+   "lon": 75.76667,
+   "category": "Monument",
+   "district": "Ujjain",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "chintaman-ganesh-temple-ujjain",
+   "name": "Chintaman Ganesh Temple, Ujjain",
+   "wiki": "Chintaman Ganesh Temple, Ujjain",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chintaman_Ganesh_Temple,_Ujjain",
+   "wikidata": "Q5101315",
+   "lat": 23.1467,
+   "lon": 75.7391,
+   "category": "Temple",
+   "district": "Ujjain",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "kaliadeh-palace",
+   "name": "Kaliadeh Palace",
+   "wiki": "Kaliadeh Palace",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kaliadeh_Palace",
+   "wikidata": "Q24939912",
+   "lat": 23.249,
+   "lon": 75.778,
+   "category": "Monument",
+   "district": "Ujjain",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "madhya-pradesh",
@@ -8709,6 +10150,70 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "state": "madhya-pradesh",
+   "slug": "maharishi-sandipani-rashtriya-ved-vidya-pratishthan",
+   "name": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+   "wiki": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Maharishi_Sandipani_Rashtriya_Ved_Vidya_Pratishthan",
+   "wikidata": "Q55621759",
+   "lat": 23.132,
+   "lon": 75.73715,
+   "category": "Monument",
+   "district": "Ujjain",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "madhya-pradesh",
+   "slug": "ujjain-airstrip",
+   "name": "Ujjain Airstrip",
+   "wiki": "Ujjain Airstrip",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ujjain_Airstrip",
+   "wikidata": "Q21974266",
+   "lat": 23.095,
+   "lon": 75.88472,
+   "category": "Monument",
+   "district": "Ujjain",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "bahadur-fort",
+   "name": "Bahadur Fort",
+   "wiki": "Bahadur Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bahadur_Fort",
+   "wikidata": "Q76834606",
+   "lat": 18.50795,
+   "lon": 74.70413,
+   "category": "Fort",
+   "district": "",
+   "signals": [
+    "category",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
    "state": "maharashtra",
    "slug": "changdeva-temple",
    "name": "Changdeva Temple",
@@ -8718,11 +10223,13 @@
    "lat": 21.09194,
    "lon": 76.00611,
    "category": "Temple",
-   "district": "Ahilyanagar",
+   "district": "",
    "signals": [
-    "review-retry"
+    "category",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-02",
    "reasons": [
     "no reusable photo"
    ],
@@ -8738,11 +10245,13 @@
    "lat": 20.05508,
    "lon": 73.05042,
    "category": "Fort",
-   "district": "Ahilyanagar",
+   "district": "",
    "signals": [
-    "review-retry"
+    "category",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-02",
    "reasons": [
     "no reusable photo"
    ],
@@ -8758,11 +10267,13 @@
    "lat": 20.75494,
    "lon": 74.03939,
    "category": "Fort",
-   "district": "Ahilyanagar",
+   "district": "",
    "signals": [
-    "review-retry"
+    "category",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-01",
    "reasons": [
     "no reusable photo"
    ],
@@ -8778,15 +10289,40 @@
    "lat": 16.8317,
    "lon": 80.5198,
    "category": "Temple",
-   "district": "Ahilyanagar",
+   "district": "",
    "signals": [
-    "review-retry"
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-02",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-12-01"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "riwa-fort",
+   "name": "Riwa Fort",
+   "wiki": "Riwa Fort",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Riwa_Fort",
+   "wikidata": "Q7338999",
+   "lat": 19.05111,
+   "lon": 72.85998,
+   "category": "Fort",
+   "district": "",
+   "signals": [
+    "category",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-02"
   },
   {
    "state": "maharashtra",
@@ -8798,15 +10334,210 @@
    "lat": 16.07444,
    "lon": 73.66861,
    "category": "Temple",
-   "district": "Ahilyanagar",
+   "district": "",
    "signals": [
-    "review-retry"
+    "category",
+    "hiwiki",
+    "wikidata",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
    "firstSeen": "2026-11-29"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "amruteshwar-temple",
+   "name": "Amruteshwar Temple",
+   "wiki": "Amruteshwar Temple",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Amruteshwar_Temple",
+   "wikidata": "Q29025058",
+   "lat": 19.51774,
+   "lon": 73.72298,
+   "category": "Temple",
+   "district": "Ahilyanagar",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikidata",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "januna-dam",
+   "name": "Januna Dam",
+   "wiki": "Januna Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Januna_Dam",
+   "wikidata": "Q6155920",
+   "lat": 20.47849,
+   "lon": 77.03728,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "katepurna-dam",
+   "name": "Katepurna Dam",
+   "wiki": "Katepurna Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Katepurna_Dam",
+   "wikidata": "Q6375939",
+   "lat": 20.48018,
+   "lon": 77.15681,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "geosearch",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "nirguna-dam",
+   "name": "Nirguna Dam",
+   "wiki": "Nirguna Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Nirguna_Dam",
+   "wikidata": "Q7039970",
+   "lat": 20.34205,
+   "lon": 76.85419,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "popatkhed-dam",
+   "name": "Popatkhed Dam",
+   "wiki": "Popatkhed Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Popatkhed_Dam",
+   "wikidata": "Q7229110",
+   "lat": 21.20421,
+   "lon": 77.08441,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "uma-dam",
+   "name": "Uma Dam",
+   "wiki": "Uma Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Uma_Dam",
+   "wikidata": "Q7881010",
+   "lat": 20.60419,
+   "lon": 77.40113,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "vishwamitri-dam",
+   "name": "Vishwamitri Dam",
+   "wiki": "Vishwamitri Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Vishwamitri_Dam",
+   "wikidata": "Q7936052",
+   "lat": 20.41379,
+   "lon": 76.76997,
+   "category": "Lake",
+   "district": "Akola",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "chandrabhaga-dam",
+   "name": "Chandrabhaga Dam",
+   "wiki": "Chandrabhaga Dam (Amravati)",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chandrabhaga_Dam_(Amravati)",
+   "wikidata": "Q5071317",
+   "lat": 21.34167,
+   "lon": 77.39056,
+   "category": "Lake",
+   "district": "Amravati",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "chargad-dam",
+   "name": "Chargad Dam",
+   "wiki": "Chargad Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chargad_Dam",
+   "wikidata": "Q5074230",
+   "lat": 21.37124,
+   "lon": 77.81754,
+   "category": "Lake",
+   "district": "Amravati",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
   },
   {
    "state": "maharashtra",
@@ -8820,9 +10551,325 @@
    "category": "Lake",
    "district": "Amravati",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "malkhed-dam",
+   "name": "Malkhed Dam",
+   "wiki": "Malkhed Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Malkhed_Dam",
+   "wikidata": "Q6743891",
+   "lat": 20.83699,
+   "lon": 77.9068,
+   "category": "Lake",
+   "district": "Amravati",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "purna-dam",
+   "name": "Purna Dam",
+   "wiki": "Purna Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Purna_Dam",
+   "wikidata": "Q7261329",
+   "lat": 21.37485,
+   "lon": 77.75962,
+   "category": "Lake",
+   "district": "Amravati",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "wan-wildlife-sanctuary",
+   "name": "Wan Wildlife Sanctuary",
+   "wiki": "Wan Wildlife Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Wan_Wildlife_Sanctuary",
+   "wikidata": "Q137596748",
+   "lat": 21.3,
+   "lon": 77.25,
+   "category": "Wildlife",
+   "district": "Amravati",
+   "signals": [
+    "article",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "borna-dam",
+   "name": "Borna Dam",
+   "wiki": "Borna Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Borna_Dam",
+   "wikidata": "Q4946027",
+   "lat": 18.85218,
+   "lon": 76.5933,
+   "category": "Lake",
+   "district": "Beed",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "kundlika-dam",
+   "name": "Kundlika Dam",
+   "wiki": "Kundlika Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kundlika_Dam",
+   "wikidata": "Q6444346",
+   "lat": 18.94016,
+   "lon": 76.12737,
+   "category": "Lake",
+   "district": "Beed",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "mehakari-dam",
+   "name": "Mehakari Dam",
+   "wiki": "Mehakari Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mehakari_Dam",
+   "wikidata": "Q6809204",
+   "lat": 18.86715,
+   "lon": 75.00285,
+   "category": "Lake",
+   "district": "Beed",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "pargaon-ghatshil-dam",
+   "name": "Pargaon Ghatshil Dam",
+   "wiki": "Pargaon Ghatshil Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pargaon_Ghatshil_Dam",
+   "wikidata": "Q7136955",
+   "lat": 19.11821,
+   "lon": 75.3578,
+   "category": "Lake",
+   "district": "Beed",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "sindphana-dam",
+   "name": "Sindphana Dam",
+   "wiki": "Sindphana Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sindphana_Dam",
+   "wikidata": "Q7522326",
+   "lat": 18.99339,
+   "lon": 75.3896,
+   "category": "Lake",
+   "district": "Beed",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "chandpur-dam",
+   "name": "Chandpur Dam",
+   "wiki": "Chandpur Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chandpur_Dam",
+   "wikidata": "Q5071256",
+   "lat": 21.51843,
+   "lon": 79.81045,
+   "category": "Lake",
+   "district": "Bhandara",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "dnyanganga-dam",
+   "name": "Dnyanganga Dam",
+   "wiki": "Dnyanganga Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dnyanganga_Dam",
+   "wikidata": "Q5623992",
+   "lat": 20.53965,
+   "lon": 76.41602,
+   "category": "Lake",
+   "district": "Buldhana",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "dnyanganga-wildlife-sanctuary",
+   "name": "Dnyanganga Wildlife Sanctuary",
+   "wiki": "Dnyanganga Wildlife Sanctuary",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dnyanganga_Wildlife_Sanctuary",
+   "wikidata": "Q137670177",
+   "lat": 20.548,
+   "lon": 76.65,
+   "category": "Wildlife",
+   "district": "Buldhana",
+   "signals": [
+    "article",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "koradi-dam",
+   "name": "Koradi Dam",
+   "wiki": "Koradi Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Koradi_Dam",
+   "wikidata": "Q6431325",
+   "lat": 20.21102,
+   "lon": 76.50438,
+   "category": "Lake",
+   "district": "Buldhana",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "mas-dam",
+   "name": "Mas Dam",
+   "wiki": "Mas Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mas_Dam",
+   "wikidata": "Q6782221",
+   "lat": 20.60271,
+   "lon": 76.66244,
+   "category": "Lake",
+   "district": "Buldhana",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "mun-dam",
+   "name": "Mun Dam",
+   "wiki": "Mun Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Mun_Dam",
+   "wikidata": "Q16895536",
+   "lat": 20.4622,
+   "lon": 76.66158,
+   "category": "Lake",
+   "district": "Buldhana",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "nalganga-dam",
+   "name": "Nalganga Dam",
+   "wiki": "Nalganga Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Nalganga_Dam",
+   "wikidata": "Q15260861",
+   "lat": 20.72611,
+   "lon": 76.18028,
+   "category": "Lake",
+   "district": "Buldhana",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8840,9 +10887,10 @@
    "category": "Lake",
    "district": "Buldhana",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8860,9 +10908,136 @@
    "category": "Lake",
    "district": "Buldhana",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "amalocalalla-dam",
+   "name": "Amalocalalla Dam",
+   "wiki": "Amalocalalla Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Amalocalalla_Dam",
+   "wikidata": "Q4739428",
+   "lat": 19.6995,
+   "lon": 79.1639,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "asolamendha-dam",
+   "name": "Asolamendha Dam",
+   "wiki": "Asolamendha Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Asolamendha_Dam",
+   "wikidata": "Q4807576",
+   "lat": 20.24204,
+   "lon": 79.82198,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "chandai-dam",
+   "name": "Chandai Dam",
+   "wiki": "Chandai Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Chandai_Dam",
+   "wikidata": "Q5070915",
+   "lat": 20.42206,
+   "lon": 79.22108,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "dongargaon-dam",
+   "name": "Dongargaon Dam",
+   "wiki": "Dongargaon Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dongargaon_Dam",
+   "wikidata": "Q5295820",
+   "lat": 19.59473,
+   "lon": 79.40094,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "human-dam",
+   "name": "Human Dam",
+   "wiki": "Human Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Human_Dam",
+   "wikidata": "Q15226757",
+   "lat": 20.31667,
+   "lon": 79.53333,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "irai-dam",
+   "name": "Irai Dam",
+   "wiki": "Irai Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Irai_Dam",
+   "wikidata": "Q5384823",
+   "lat": 20.16774,
+   "lon": 79.30481,
+   "category": "Lake",
+   "district": "Chandrapur",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8880,9 +11055,10 @@
    "category": "Wildlife",
    "district": "Chandrapur",
    "signals": [
-    "review-retry"
+    "article",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8900,9 +11076,10 @@
    "category": "Waterfall",
    "district": "Chandrapur",
    "signals": [
-    "review-retry"
+    "article",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8920,9 +11097,10 @@
    "category": "Lake",
    "district": "Chandrapur",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8940,9 +11118,136 @@
    "category": "Lake",
    "district": "Dhule",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "bhamer-dhule",
+   "name": "Bhamer Dhule",
+   "wiki": "Bhamer Dhule",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Bhamer_Dhule",
+   "wikidata": "Q4900946",
+   "lat": 21.07,
+   "lon": 74.33,
+   "category": "Monument",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "burai-dam",
+   "name": "Burai Dam",
+   "wiki": "Burai Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Burai_Dam",
+   "wikidata": "Q4998082",
+   "lat": 21.15338,
+   "lon": 74.57283,
+   "category": "Lake",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "jamkhedi-dam",
+   "name": "Jamkhedi Dam",
+   "wiki": "Jamkhedi Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jamkhedi_Dam",
+   "wikidata": "Q6147901",
+   "lat": 21.00288,
+   "lon": 74.10294,
+   "category": "Lake",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "karwand-dam",
+   "name": "Karwand Dam",
+   "wiki": "Karwand Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Karwand_Dam",
+   "wikidata": "Q6373789",
+   "lat": 21.45269,
+   "lon": 74.96449,
+   "category": "Lake",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "lower-panzara-dam",
+   "name": "Lower Panzara Dam",
+   "wiki": "Lower Panzara Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Lower_Panzara_Dam",
+   "wikidata": "Q6693693",
+   "lat": 20.94216,
+   "lon": 74.45308,
+   "category": "Lake",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
+   "reasons": [
+    "no reusable photo"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "state": "maharashtra",
+   "slug": "malangaon-dam",
+   "name": "Malangaon Dam",
+   "wiki": "Malangaon Dam",
+   "wikiUrl": "https://en.wikipedia.org/wiki/Malangaon_Dam",
+   "wikidata": "Q6741265",
+   "lat": 21.08659,
+   "lon": 74.09531,
+   "category": "Lake",
+   "district": "Dhule",
+   "signals": [
+    "category",
+    "wikipedia"
+   ],
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8960,9 +11265,10 @@
    "category": "Lake",
    "district": "Dhule",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -8980,9 +11286,10 @@
    "category": "Lake",
    "district": "Dhule",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9000,9 +11307,10 @@
    "category": "Lake",
    "district": "Dhule",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
@@ -9020,9 +11328,10 @@
    "category": "Lake",
    "district": "Dhule",
    "signals": [
-    "review-retry"
+    "category",
+    "wikipedia"
    ],
-   "lastSeen": "2026-12-06",
+   "lastSeen": "2026-12-03",
    "reasons": [
     "no reusable photo"
    ],
