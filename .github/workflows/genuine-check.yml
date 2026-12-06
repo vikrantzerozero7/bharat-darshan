@@ -21,8 +21,8 @@ on:
         default: "6"
         required: false
       batch:
-        description: "Nemtron batch size (10 recommended)"
-        default: "10"
+        description: "Nemtron batch size (13 recommended)"
+        default: "13"
         required: false
       dry_run:
         description: "Dry run (seed me mat likho)"
@@ -50,7 +50,7 @@ jobs:
     env:
       PYTHONIOENCODING: utf-8
       BD_NEMTRON: "1"
-      BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '10' }}
+      BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '13' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -110,6 +110,28 @@ jobs:
           fi
           echo "python scripts/discover.py $ARGS"
           python scripts/discover.py $ARGS
+
+      - name: Build dataset
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          # Genuine check ne seed me naye places daale - unhe site data
+          # (tourism/data/*.json) me laao. State filter ho to sirf wahi build.
+          STATE_ARG="${{ github.event.inputs.state || '' }}"
+          if [ -n "$STATE_ARG" ]; then
+            for slug in $(echo "$STATE_ARG" | tr ',' ' '); do
+              echo "build: $slug"
+              python scripts/build_dataset.py --state "$slug" --no-watermark || true
+            done
+          else
+            echo "build: saare states"
+            python scripts/build_dataset.py --no-watermark || true
+          fi
+          python scripts/rebuild_indexes.py || true
+
+      - name: Coverage audit
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        run: python scripts/coverage_audit.py --offline || true
 
       - name: Persist state
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
