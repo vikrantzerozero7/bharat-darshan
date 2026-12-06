@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "states": [
   {
    "state": "Andaman and Nicobar Islands",
@@ -157,7 +157,7 @@
    "state": "Bihar",
    "slug": "bihar",
    "kind": "State",
-   "count": 101,
+   "count": 112,
    "center": [
     25.65,
     85.35
@@ -333,7 +333,7 @@
    "state": "Goa",
    "slug": "goa",
    "kind": "State",
-   "count": 74,
+   "count": 84,
    "center": [
     15.4,
     74.05
@@ -346,6 +346,7 @@
    "categories": [
     "Cave",
     "Fort",
+    "Heritage Town",
     "Lake",
     "Monument",
     "Museum",
@@ -359,7 +360,7 @@
    "state": "Gujarat",
    "slug": "gujarat",
    "kind": "State",
-   "count": 114,
+   "count": 161,
    "center": [
     22.3,
     71.4
@@ -381,9 +382,11 @@
     "Junagadh",
     "Kachchh",
     "Kheda",
+    "Kutch",
     "Mahesana",
     "Mahisagar",
     "Mehsana",
+    "Morbi",
     "Narmada",
     "Panchmahal",
     "Patan",
@@ -392,6 +395,7 @@
     "Sabarkantha",
     "Surat",
     "Surendranagar",
+    "Tapi",
     "Vadodara",
     "Valsad"
    ],
@@ -399,6 +403,8 @@
     "Cave",
     "Desert",
     "Fort",
+    "Garden",
+    "Heritage Town",
     "Lake",
     "Monument",
     "Museum",
@@ -413,7 +419,7 @@
    "state": "Haryana",
    "slug": "haryana",
    "kind": "State",
-   "count": 39,
+   "count": 61,
    "center": [
     29.15,
     76.0
@@ -422,6 +428,7 @@
     "Ambala",
     "Faridabad",
     "Fatehabad",
+    "Gurgaon",
     "Gurugram",
     "Hisar",
     "Jhajjar",
@@ -434,6 +441,7 @@
     "Panipat",
     "Rewari",
     "Rohtak",
+    "Sonipat",
     "Yamunanagar"
    ],
    "categories": [
@@ -445,7 +453,9 @@
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
     "Palace",
+    "Stepwell",
     "Temple",
     "Wildlife"
    ]
@@ -454,7 +464,7 @@
    "state": "Himachal Pradesh",
    "slug": "himachal-pradesh",
    "kind": "State",
-   "count": 76,
+   "count": 106,
    "center": [
     31.65,
     77.35
@@ -472,10 +482,14 @@
     "Una"
    ],
    "categories": [
+    "Fort",
     "Hill Station",
+    "Hot Spring",
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
+    "Palace",
     "Temple",
     "Wildlife"
    ]
@@ -523,7 +537,7 @@
    "state": "Jharkhand",
    "slug": "jharkhand",
    "kind": "State",
-   "count": 44,
+   "count": 50,
    "center": [
     23.35,
     85.3
@@ -536,6 +550,7 @@
     "Giridih",
     "Hazaribagh",
     "Khunti",
+    "Koderma",
     "Latehar",
     "Palamu",
     "Ramgarh",
@@ -550,6 +565,7 @@
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
     "Temple",
     "Waterfall",
     "Wildlife"
@@ -1392,5 +1408,5 @@
    ]
   }
  ],
- "total": 2783
+ "total": 2909
 }
