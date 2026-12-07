@@ -14525,10 +14525,93 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Gurgaon": {
+   "state": "haryana",
+   "district": "Gurgaon",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [
+    {
+     "parent": "haryana-iskate",
+     "parentName": "ISKATE",
+     "name": "Ambience Mall Gurgaon",
+     "lat": 28.50364,
+     "lon": 77.09734,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ambience_Mall_Gurgaon",
+     "wikidata": "Q28153963",
+     "source": "Buildings and structures in Gurgaon",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambience Mall Gurgaon",
+     "reason": "merged into ISKATE",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "The Oberoi, Gurgaon",
+     "reason": "nemtron: organisation - Hotel, not a leisure sightseeing spot",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Heritage Transport Museum, Gurgaon",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "ISKATE",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Om Shanti Retreat Centre",
+     "reason": "nemtron: place - Spiritual centre, not leisure tourism",
+     "category": "Buildings and structures in Gurgaon district"
+    },
+    {
+     "title": "History of Haryana",
+     "reason": "list-model: Generic historical topic, not a place",
+     "category": "Tourism in Haryana: Tourism by theme"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Appu Ghar",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Kingdom of Dreams",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Pataudi Palace",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon district"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 121,
+ "merged": 122,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -14734,6 +14817,7 @@
   "haryana:Bhiwani",
   "haryana:Charkhi Dadri",
   "haryana:Faridabad",
-  "haryana:Fatehabad"
+  "haryana:Fatehabad",
+  "haryana:Gurgaon"
  ]
 }
