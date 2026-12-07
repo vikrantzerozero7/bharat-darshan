@@ -546,11 +546,173 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:Kadapa": {
+   "state": "andhra-pradesh",
+   "district": "Kadapa",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 173,
+   "added": [
+    {
+     "name": "Kodandarama Temple, Vontimitta",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q17351083",
+     "lat": 14.3833,
+     "lon": 79.0333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mylavaram Dam",
+     "district": "Kadapa",
+     "category": "Lake",
+     "wikidata": "Q15260512",
+     "lat": 14.84944,
+     "lon": 78.34,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Pushpagiri Temple Complex",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q19895539",
+     "lat": 14.59475,
+     "lon": 78.763,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siddayya Gari Matham",
+     "district": "Kadapa",
+     "category": "Monument",
+     "wikidata": "Q7508057",
+     "lat": 14.90666,
+     "lon": 78.92745,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Soumyanatha Swamy Temple",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q130260013",
+     "lat": 14.25,
+     "lon": 79.1167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ameen Peer Dargah",
+     "district": "Kadapa",
+     "category": "Dargah",
+     "wikidata": "Q4742117",
+     "lat": 14.48502,
+     "lon": 78.82426,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-gandikota",
+     "parentName": "Gandikota",
+     "name": "Madhavaraya Temple, Gandikota",
+     "lat": 14.81306,
+     "lon": 78.28389,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhavaraya_Temple,_Gandikota",
+     "wikidata": "Q17351044",
+     "source": "Hindu temples in Kadapa district",
+     "nemtron": true
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Gandikota",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kadapa district"
+    },
+    {
+     "title": "K. C. Canal",
+     "reason": "nemtron: place - Infrastructure, not a leisure destination",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Madhavaraya Temple, Gandikota",
+     "reason": "merged into Gandikota",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Siddayya Gari Matham",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kadapa district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Ameen Peer Dargah",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kadapa district"
+    },
+    {
+     "title": "Bhagwan Mahavir Government Museum",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Kadapa Ultra Mega Solar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Narapura Venkateswara Temple, Jammalamadugu",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Veligallu Dam Reservoir",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
- "written": 3,
- "merged": 0,
- "review": 799,
+ "written": 9,
+ "merged": 1,
+ "review": 796,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -560,6 +722,7 @@
   "andhra-pradesh:Chittoor",
   "andhra-pradesh:East Godavari",
   "andhra-pradesh:Eluru",
-  "andhra-pradesh:Guntur"
+  "andhra-pradesh:Guntur",
+  "andhra-pradesh:Kadapa"
  ]
 }
