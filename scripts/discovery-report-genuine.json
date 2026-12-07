@@ -1179,9 +1179,67 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:NTR": {
+   "state": "andhra-pradesh",
+   "district": "NTR",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 180,
+   "added": [
+    {
+     "name": "Kanaka Durga Temple",
+     "district": "NTR",
+     "category": "Temple",
+     "wikidata": "Q6360375",
+     "lat": 16.51903,
+     "lon": 80.62149,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mogalrajapuram Caves",
+     "reason": "duplicate",
+     "category": "Hindu temples in NTR district"
+    },
+    {
+     "title": "Paritala Anjaneya Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in NTR district"
+    },
+    {
+     "title": "Vedadri Narasimha Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in NTR district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Kanaka Durga Varadhi",
+     "reason": "nemtron: place - Bridge not a tourist attraction",
+     "category": "Buildings and structures in NTR district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
- "written": 15,
+ "written": 16,
  "merged": 2,
  "review": 792,
  "scannedScopes": [
@@ -1200,6 +1258,7 @@
   "andhra-pradesh:Krishna",
   "andhra-pradesh:Kurnool",
   "andhra-pradesh:Markapuram",
+  "andhra-pradesh:NTR",
   "andhra-pradesh:Nandyal",
   "andhra-pradesh:Nellore"
  ]
