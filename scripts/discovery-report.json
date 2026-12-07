@@ -7492,10 +7492,370 @@
      "category": "Hindu temples in Thrissur district"
     }
    ]
+  },
+  "tamil-nadu:Chennai": {
+   "state": "tamil-nadu",
+   "district": "Chennai",
+   "candidates": 288,
+   "considered": 80,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 289,
+   "added": [
+    {
+     "name": "Ayyappan Temple, Perambur",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q116266899",
+     "lat": 13.11086,
+     "lon": 80.24556,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Bahram Jung Mosque",
+     "district": "Chennai",
+     "category": "Monument",
+     "wikidata": "Q4842845",
+     "lat": 13.06277,
+     "lon": 80.26431,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Birla Planetarium, Chennai",
+     "district": "Chennai",
+     "category": "Museum",
+     "wikidata": "Q4916535",
+     "lat": 13.012,
+     "lon": 80.2437,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Bodyguard Muniswaran Temple",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q30692841",
+     "lat": 13.0769,
+     "lon": 80.2758,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chennai Lighthouse",
+     "district": "Chennai",
+     "category": "Monument",
+     "wikidata": "Q111728267",
+     "lat": 13.0396,
+     "lon": 80.2795,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chennakesava Perumal Temple",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q5091480",
+     "lat": 13.08389,
+     "lon": 80.27,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Armenian Church, Chennai",
+     "lat": 13.0891,
+     "lon": 80.2873,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Armenian_Church,_Chennai",
+     "wikidata": "Q4504905",
+     "source": "Churches in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-amir-mahal",
+     "parentName": "Amir Mahal",
+     "name": "Big Mosque, Poonamallee",
+     "lat": 13.05374,
+     "lon": 80.27418,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Big_Mosque,_Poonamallee",
+     "wikidata": "Q4906033",
+     "source": "Mosques in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anna-memorial",
+     "parentName": "Anna Memorial",
+     "name": "Chepauk Palace",
+     "lat": 13.06336,
+     "lon": 80.28171,
+     "category": "Palace",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chepauk_Palace",
+     "wikidata": "Q5091701",
+     "source": "Heritage sites in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Dare House",
+     "lat": 13.0891,
+     "lon": 80.2902,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dare_House",
+     "wikidata": "Q30671801",
+     "source": "Office buildings in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-marina-beach",
+     "parentName": "Marina Beach",
+     "name": "Dr. Annie Besant Park",
+     "lat": 13.05028,
+     "lon": 80.28056,
+     "category": "Garden",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dr._Annie_Besant_Park",
+     "wikidata": "Q5303965",
+     "source": "Parks in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+     "parentName": "Annai Velankanni Shrine, Chennai",
+     "name": "Edward Elliot's Beach",
+     "lat": 12.99953,
+     "lon": 80.27241,
+     "category": "Nature",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Edward_Elliot%27s_Beach",
+     "wikidata": "Q4455449",
+     "source": "Tourist attractions in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Accord Metropolitan Hotel, Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "Adikesava Perumal temple, Mylapore",
+     "reason": "duplicate",
+     "category": "Perumal temples in Chennai district"
+    },
+    {
+     "title": "Ambattur Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Amir Mahal",
+     "reason": "duplicate",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Anderson Church, Chennai",
+     "reason": "duplicate",
+     "category": "Churches in Chennai"
+    },
+    {
+     "title": "Anjaneya Temple, Nanganallur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Anna Centenary Library",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Anna Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges and flyovers in Chennai"
+    },
+    {
+     "title": "Anna Memorial",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Anna Nagar Ayyappan Koil, Chennai",
+     "reason": "non-tourist place",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Anna Nagar Tower Park",
+     "reason": "duplicate",
+     "category": "Parks in Chennai"
+    },
+    {
+     "title": "Anna Nagar twin arches",
+     "reason": "non-tourist place",
+     "category": "Monuments and memorials in Chennai"
+    },
+    {
+     "title": "Annai Velankanni Shrine, Chennai",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Arignar Anna Zoological Park",
+     "reason": "duplicate",
+     "category": "Parks in Chennai"
+    },
+    {
+     "title": "Arihant Majestic Towers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Residential buildings in Chennai"
+    },
+    {
+     "title": "Armenian Church, Chennai",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Churches in Chennai"
+    },
+    {
+     "title": "Ashtalakshmi Temple, Chennai",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Ayodhya Mandapam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "Bhaktavatsala Perumal Temple, Thirunindravur",
+     "reason": "duplicate",
+     "category": "Perumal temples in Chennai district"
+    },
+    {
+     "title": "Bharat Insurance Building",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Big Mosque, Poonamallee",
+     "reason": "merged into Amir Mahal",
+     "category": "Mosques in Chennai"
+    },
+    {
+     "title": "Chennai Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "Chennai Trade Centre",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "Chepauk Palace",
+     "reason": "merged into Anna Memorial",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Chromepet Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges and flyovers in Chennai"
+    },
+    {
+     "title": "Consulate General of the United States, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in Chennai"
+    },
+    {
+     "title": "Crowne Plaza Chennai Adyar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "DLF Cybercity Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Software technology parks in Chennai"
+    },
+    {
+     "title": "Dare House",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Office buildings in Chennai"
+    },
+    {
+     "title": "Deputy High Commission of Sri Lanka, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in Chennai"
+    },
+    {
+     "title": "Deputy High Commission of the United Kingdom, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Cultural centres in Chennai"
+    },
+    {
+     "title": "Dr. Annie Besant Park",
+     "reason": "merged into Marina Beach",
+     "category": "Parks in Chennai"
+    },
+    {
+     "title": "Edward Elliot's Beach",
+     "reason": "merged into Annai Velankanni Shrine, Chennai",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Chembarambakkam Lake",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Covelong",
+     "reason": "district mismatch (Chengalpattu)",
+     "category": "Tourist attractions in Chennai"
+    }
+   ]
   }
  },
- "written": 69,
- "merged": 115,
+ "written": 75,
+ "merged": 121,
  "review": 795,
  "scannedScopes": [
   "chhattisgarh:Durg",
