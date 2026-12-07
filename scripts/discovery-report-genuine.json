@@ -14666,10 +14666,202 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Hisar": {
+   "state": "haryana",
+   "district": "Hisar",
+   "candidates": 25,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [
+    {
+     "parent": "haryana-agroha-mound",
+     "parentName": "Agroha Mound",
+     "name": "Agroha Dham",
+     "lat": 29.33167,
+     "lon": 75.62528,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
+     "wikidata": "Q4694243",
+     "source": "Tourist attractions in Hisar district",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-firoz-shah-palace-complex",
+     "parentName": "Firoz Shah palace complex",
+     "name": "Jahaj Kothi Zonal Museum",
+     "lat": 29.16631,
+     "lon": 75.72059,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahaj_Kothi_Zonal_Museum",
+     "wikidata": "Q24950730",
+     "source": "Museums in Hisar",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-deer-park-hisar",
+     "parentName": "Deer Park, Hisar",
+     "name": "Shatavar Vatika Herbal Park, Hisar",
+     "lat": 29.19083,
+     "lon": 75.75889,
+     "category": "Garden",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shatavar_Vatika_Herbal_Park,_Hisar",
+     "wikidata": "Q18357678",
+     "source": "Tourist attractions in Hisar district",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-barsi-gate",
+     "parentName": "Barsi Gate",
+     "name": "Sheikhpura Kothi",
+     "lat": 29.1,
+     "lon": 75.97,
+     "category": "Palace",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sheikhpura_Kothi",
+     "wikidata": "Q7492988",
+     "source": "Buildings and structures in Hisar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "merged into Agroha Mound",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Agroha Mound",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Asigarh Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar (city)"
+    },
+    {
+     "title": "Barsi Gate",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Deer Park, Hisar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Firoz Shah palace complex",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar (city)"
+    },
+    {
+     "title": "Haryana Rural Antique Museum",
+     "reason": "duplicate",
+     "category": "Museums in Hisar"
+    },
+    {
+     "title": "Jahaj Kothi Zonal Museum",
+     "reason": "merged into Firoz Shah palace complex",
+     "category": "Museums in Hisar"
+    },
+    {
+     "title": "Rakhigarhi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar (city)"
+    },
+    {
+     "title": "Shatavar Vatika Herbal Park, Hisar",
+     "reason": "merged into Deer Park, Hisar",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Siswal",
+     "reason": "nemtron: village - Archaeological site, not a tourist attraction",
+     "category": "Archaeological sites in Hisar district"
+    },
+    {
+     "title": "St. Thomas Church, Hisar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar (city)"
+    },
+    {
+     "title": "Blue Bird Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Central Sheep Breeding Farm",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Government Livestock Farm, Hisar",
+     "reason": "nemtron: organisation - Research institute, not tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Haryana Space Applications Centre, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Indo-Israeli Centre of Excellence for Animal Husbandary & Dairying, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "National Research Centre on Equines",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "National Research Centre on Plant Biotechnology, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Rakhigarhi Indus Valley Civilisation Museum",
+     "reason": "duplicate",
+     "category": "Museums in Hisar"
+    },
+    {
+     "title": "Sheikhpura Kothi",
+     "reason": "merged into Barsi Gate",
+     "category": "Buildings and structures in Hisar district"
+    },
+    {
+     "title": "Tigrana, Bhiwani",
+     "reason": "nemtron: village - Not a tourist destination; archaeological village",
+     "category": "Archaeological sites in Hisar district"
+    },
+    {
+     "title": "History of Haryana",
+     "reason": "list-model: Generic historical topic, not a place",
+     "category": "Tourism in Haryana: Tourism by theme"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 122,
+ "merged": 126,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -14878,6 +15070,7 @@
   "haryana:Fatehabad",
   "haryana:Gurgaon",
   "haryana:Gurugram",
-  "haryana:Hansi"
+  "haryana:Hansi",
+  "haryana:Hisar"
  ]
 }
