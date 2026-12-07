@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-07T01:10:26
+Generated: 2026-12-07T07:00:18
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -17,16 +17,16 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himachal Pradesh | 110 | 103 | 10/10 | 11 | 9 | 20/48 |
 | Jharkhand | 54 | 51 | 15/24 | 10 | 8 | 19/54 |
 | Karnataka | 332 | 301 | 34/29 | 13 | 62 | 62/150 |
-| Kerala | 322 | 314 | 14/14 | 12 | 37 | 22/60 |
-| Madhya Pradesh | 217 | 194 | 45/56 | 13 | 20 | 70/247 |
-| Maharashtra | 401 | 292 | 39/35 | 14 | 80 | 100/221 |
+| Kerala | 392 | 380 | 14/14 | 13 | 30 | 22/60 |
+| Madhya Pradesh | 219 | 196 | 45/56 | 13 | 20 | 70/247 |
+| Maharashtra | 457 | 330 | 39/35 | 14 | 74 | 102/221 |
 | Manipur | 25 | 23 | 9/16 | 8 | 28 | 7/35 |
 | Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 22 | 19 | 6/12 | 5 | 23 | 9/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 141 | 130 | 28/30 | 11 | 18 | 47/130 |
-| Punjab | 50 | 50 | 14/14 | 7 | 17 | 14/49 |
-| Rajasthan | 201 | 198 | 34/49 | 15 | 37 | 63/285 |
+| Odisha | 154 | 137 | 29/30 | 12 | 9 | 47/130 |
+| Punjab | 59 | 58 | 14/14 | 9 | 12 | 14/49 |
+| Rajasthan | 229 | 216 | 37/49 | 15 | 20 | 68/285 |
 | Sikkim | 23 | 23 | 5/6 | 8 | 23 | 7/6 |
 | Tamil Nadu | 218 | 218 | 38/38 | 9 | 52 | 54/99 |
 | Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
@@ -285,24 +285,24 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Cave, Stepwell, Garden, Desert
+**Categories missing entirely:** Cave, Stepwell, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Neendoor Subrahmanya Swami Temple | Kottayam | Temple | category, geosearch, wikipedia |
-| Pazhassi Raja Archaeological Museum | Kozhikode | Monument | category, geosearch, wikipedia |
+| Azhakodi Devi Temple | Kozhikode | Temple | category, geosearch, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
 | Fort Maidan | Palakkad | Fort | geosearch, wikipedia |
 | Kodumbu Subramanya Swamy Temple | Palakkad | Temple | geosearch, wikipedia |
 | Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | geosearch, wikipedia |
 | Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | geosearch, wikipedia |
-| Sree Bhuvaneswary Temple, Valamchuzhy | Pathanamthitta | Temple | geosearch, wikipedia |
 | Thirupuraikkal Temple | Palakkad | Temple | geosearch, wikipedia |
+| Abhimanyu Temple, Vayotthidam | Kozhikode | Temple | category, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
 | Archdiocese of Calicut | Kozhikode | Monument | category, wikipedia |
 | Arya Vaidya Sala | Malappuram | Monument | category, wikipedia |
+| Bekal Gokulam Goushala | Kasaragod | Monument | category, wikipedia |
 
 ## Madhya Pradesh
 
@@ -348,7 +348,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | SS Fort Stikine | Mumbai City | Fort | geosearch, wikipedia |
 | Salsette Island | Thane | Hill Station | geosearch, wikipedia |
 | Shitaladevi Mandir metro station | Mumbai Suburban | Temple | geosearch, wikipedia |
-| Tulshi Dam | Thane | Lake | geosearch, wikipedia |
+| Tulsi Lake | Thane | Lake | geosearch, wikipedia |
 
 ## Manipur
 
@@ -444,53 +444,50 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Odisha
 
-**Districts with zero published places:** Jharsuguda, Nabarangpur, Nuapada
+**Districts with zero published places:** Jharsuguda, Nuapada
 
-**Categories missing entirely:** Stepwell, Garden, Hill Station, Dargah, Desert, Nature
+**Categories missing entirely:** Stepwell, Garden, Hill Station, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Chakra Narasimha Temple | Puri | Temple | category, geosearch, wikipedia |
-| Sureswari temple | Subarnapur | Temple | category, geosearch, wikipedia |
-| Veer Surendra Sai Museum | Sambalpur | Monument | category, geosearch, wikipedia |
-| Belgadia Palace | Mayurbhanj | Palace | geosearch, wikipedia |
 | Ghanashyam Hemlata Vidya Mandir, Jharsuguda | Jharsuguda | Temple | geosearch, wikipedia |
 | Ib Valley Coalfield | Jharsuguda | Hill Station | geosearch, wikipedia |
-| Tampara Lake | Ganjam | Lake | geosearch, wikipedia |
-| Beleswar Temple | Puri | Temple | category, wikipedia |
 | Bhagabati Temple, Banapur | Khordha | Temple | category, wikipedia |
-| Biranchinarayan Temple, Palia | Nabarangpur | Temple | category, wikipedia |
 | Hirakud Airstrip | Sambalpur | Monument | category, wikipedia |
 | Hirakud Captive Power Plant | Sambalpur | Monument | category, wikipedia |
+| Khalasuni Wildlife Sanctuary | Sambalpur | Monument | category, wikipedia |
+| Kumudabali | Rayagada | Temple | category, wikipedia |
+| Sisua village | Cuttack | Monument | category, wikipedia |
+| Sitalsasthi | Sambalpur | Monument | category, wikipedia |
 
 ## Punjab
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Dargah, Desert, Heritage Town, Nature
+**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Firozpur Fort | Firozpur | Fort | geosearch, wikidata, wikipedia |
-| Keshgarh Qila | Rupnagar | Fort | geosearch, wikidata, wikipedia |
 | Agroha Dham | — | Temple | hiwiki, wikidata, wikipedia |
-| Himani Chamunda | — | Temple | hiwiki, wikidata, wikipedia |
 | Jyotisar | — | Temple | hiwiki, wikidata, wikipedia |
-| Kareri Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | City Bird Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Dal Lake | — | Lake | wikidata, wikipedia |
-| Hiran Minar | — | Monument | wikidata, wikipedia |
-| Hujra of Mir Mahdi | — | Monument | wikidata, wikipedia |
-| Jama Masjid Dharamshala | — | Monument | wikidata, wikipedia |
-| Kartikeya Temple, Pehowa | — | Temple | wikidata, wikipedia |
+| Guru Gobind Singh Bhawan | Patiala | Monument | category, wikipedia |
+| Madhopur Headworks | Pathankot | Monument | category, wikipedia |
+| Himani Chamunda | Kangra | Temple | review-retry |
+| Hiran Minar | Sheikhupura | Monument | review-retry |
+| Hujra of Mir Mahdi | Amritsar | Monument | review-retry |
+| Jama Masjid Dharamshala | Kangra | Monument | review-retry |
+| Kareri Lake | Kangra | Lake | review-retry |
+| Kartikeya Temple, Pehowa | Kurukshetra | Temple | review-retry |
 
 ## Rajasthan
 
-**Districts with zero published places:** Anupgarh, Baran, Beawar, Dholpur, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
+**Districts with zero published places:** Beawar, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura, Sri Ganganagar
 
 **Categories missing entirely:** Cave
 
@@ -498,18 +495,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Dadhimati Mata Temple | Banswara | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Khole Ke Hanuman Ji Temple | Jaipur | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
-| Rojhri dham | — | Temple | category, hiwiki, wikidata, wikipedia |
 | Agroha Dham | — | Temple | hiwiki, wikidata, wikipedia |
-| Andeshwar Parshwanath Jain Temple | — | Temple | category, wikidata, wikipedia |
-| Arna Jharna Museum | Jodhpur | Museum | category, geosearch, wikipedia |
-| Balsamand Lake | Jodhpur | Lake | geosearch, wikipedia |
-| Chhatri, Ajmer | Ajmer | Monument | geosearch, wikipedia |
 | Diggi Palace | Jaipur | Palace | geosearch, wikipedia |
-| Dobra Mahadev Temple | Bundi | Temple | geosearch, wikipedia |
-| Lal Masjid, Tijara | Khairthal-Tijara | Monument | geosearch, wikipedia |
-| Manibandh Shaktipeeth | Ajmer | Lake | geosearch, wikipedia |
+| The Raj Palace | Jaipur | Palace | geosearch, wikipedia |
+| Bohra Ganesh Temple | Udaipur | Temple | category, wikipedia |
+| Chandravati | Sirohi | Monument | category, wikipedia |
+| Dehmi | Alwar | Monument | category, wikipedia |
+| Deogarh, Rajasthan | Rajsamand | Monument | category, wikipedia |
+| Devigarh | Udaipur | Monument | category, wikipedia |
+| Goverdhan Sagar Lake | Udaipur | Lake | category, wikipedia |
+| Gurudwara Buddha Johad | Sri Ganganagar | Monument | category, wikipedia |
+| Khandar Fort | Sawai Madhopur | Monument | category, wikipedia |
 
 ## Sikkim
 
