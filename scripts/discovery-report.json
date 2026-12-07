@@ -1301,10 +1301,157 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Bundi": {
+   "state": "rajasthan",
+   "district": "Bundi",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 246,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-raniji-ki-baori",
+     "parentName": "Raniji ki Baori",
+     "name": "Malan Masi Balaji Temple",
+     "lat": 25.44,
+     "lon": 75.64,
+     "category": "Temple",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malan_Masi_Balaji_Temple",
+     "wikidata": "Q133278736",
+     "source": "Tourist attractions in Bundi district",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-bundi-palace",
+     "parentName": "Bundi Palace",
+     "name": "Charbhuja Nath Temple",
+     "lat": 25.4459,
+     "lon": 75.6373,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Charbhuja_Nath_Temple",
+     "wikidata": "Q133284202",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-bundi-palace",
+     "parentName": "Bundi Palace",
+     "name": "Nawal Sagar Lake",
+     "lat": 25.44636,
+     "lon": 75.6333,
+     "category": "Lake",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nawal_Sagar_Lake",
+     "wikidata": "Q124707178",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-raniji-ki-baori",
+     "parentName": "Raniji ki Baori",
+     "name": "Bundi",
+     "lat": 25.44,
+     "lon": 75.64,
+     "category": "Heritage Town",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bundi",
+     "wikidata": "Q862612",
+     "source": "Tourist attractions in Bundi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bardha Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Chaurasi Khambon ki Chhatri, Bundi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Malan Masi Balaji Temple",
+     "reason": "merged into Raniji ki Baori",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Raniji ki Baori",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Sukh Mahal",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Charbhuja Nath Temple",
+     "reason": "merged into Bundi Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chauth Mata Temple, Bundi",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jait Sagar Lake",
+     "reason": "duplicate",
+     "category": "lake in Bundi"
+    },
+    {
+     "title": "Mandhata Balaji Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nagar Sagar Kund",
+     "reason": "non-tourist place",
+     "category": "monument in Bundi"
+    },
+    {
+     "title": "Nawal Sagar Lake",
+     "reason": "merged into Bundi Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Phool Sagar Palace",
+     "reason": "duplicate",
+     "category": "palace in Bundi"
+    },
+    {
+     "title": "Taragarh Fort, Bundi",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bundi",
+     "reason": "merged into Raniji ki Baori",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Dobra Mahadev Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 9,
- "merged": 16,
+ "merged": 20,
  "review": 796,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -1350,6 +1497,7 @@
   "rajasthan:Banswara",
   "rajasthan:Baran",
   "rajasthan:Barmer",
+  "rajasthan:Bundi",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
