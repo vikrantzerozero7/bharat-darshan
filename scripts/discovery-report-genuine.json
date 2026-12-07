@@ -21290,10 +21290,128 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Haveri": {
+   "state": "karnataka",
+   "district": "Haveri",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 350,
+   "added": [
+    {
+     "name": "Dargah of Irshad Ali Baba",
+     "district": "Haveri",
+     "category": "Dargah",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Hangal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Haveri district"
+    },
+    {
+     "title": "Nagareshvara Temple, Bankapura",
+     "reason": "duplicate",
+     "category": "Hindu temples in Haveri district"
+    },
+    {
+     "title": "Siddhesvara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Haveri district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Galaganatha",
+     "reason": "duplicate",
+     "category": "Hindu temples in Haveri district"
+    },
+    {
+     "title": "Havanur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Haveri district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dargah of Irshad Ali Baba",
+     "reason": "no reusable photo",
+     "category": "Haveri district: tourism section"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
- "written": 68,
- "merged": 219,
+ "written": 69,
+ "merged": 220,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -21570,6 +21688,7 @@
   "karnataka:Davanagere",
   "karnataka:Dharwad",
   "karnataka:Gadag",
-  "karnataka:Hassan"
+  "karnataka:Hassan",
+  "karnataka:Haveri"
  ]
 }
