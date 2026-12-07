@@ -13912,10 +13912,113 @@
      "category": "Tourist attractions in Sabarkantha district"
     }
    ]
+  },
+  "gujarat:Surat": {
+   "state": "gujarat",
+   "district": "Surat",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 190,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Heritage Square",
+     "lat": 21.19627,
+     "lon": 72.81778,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Heritage_Square_(Surat,_Gujarat)",
+     "wikidata": "Q28178720",
+     "source": "Tourist attractions in Surat",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amaazia",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "British Cemetery, Surat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Dumas Beach",
+     "reason": "duplicate",
+     "category": "Beaches of Surat"
+    },
+    {
+     "title": "Dutch Cemetery, Surat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Gopi Talav",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Saraswati Mandir",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Surat Castle",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Surat Diamond Bourse",
+     "reason": "nemtron: organisation - Commercial office building not tourist attraction",
+     "category": "Buildings and structures in Surat"
+    },
+    {
+     "title": "Suvali Beach",
+     "reason": "duplicate",
+     "category": "Beaches of Surat"
+    },
+    {
+     "title": "Ukai Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Surat"
+    },
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Heritage Square",
+     "reason": "merged into Surat Castle",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Morarji Desai Setu",
+     "reason": "nemtron: place - Bridge not a leisure tourist spot",
+     "category": "Buildings and structures in Surat"
+    },
+    {
+     "title": "Sardar Patel Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Umbharat Beach",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surat district"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 114,
+ "merged": 115,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -14110,6 +14213,7 @@
   "gujarat:Patan",
   "gujarat:Porbandar",
   "gujarat:Rajkot",
-  "gujarat:Sabarkantha"
+  "gujarat:Sabarkantha",
+  "gujarat:Surat"
  ]
 }
