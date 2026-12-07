@@ -1585,11 +1585,72 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Dausa": {
+   "state": "rajasthan",
+   "district": "Dausa",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 237,
+   "added": [
+    {
+     "name": "Chand Baori",
+     "district": "Dausa",
+     "category": "Stepwell",
+     "wikidata": "Q2273412",
+     "lat": 27.0073,
+     "lon": 76.6065,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Harshat Mata Temple",
+     "district": "Dausa",
+     "category": "Temple",
+     "wikidata": "Q16008848",
+     "lat": 27.0075,
+     "lon": 76.60528,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mehandipur Balaji Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Dausa district"
+    },
+    {
+     "title": "Khawaraoji",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Dausa district"
+    },
+    {
+     "title": "Ma Ambika Mandir, Musen Mata",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Dausa district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 9,
+ "written": 11,
  "merged": 24,
- "review": 796,
+ "review": 795,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -1636,6 +1697,7 @@
   "rajasthan:Barmer",
   "rajasthan:Bundi",
   "rajasthan:Chittorgarh",
+  "rajasthan:Dausa",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
