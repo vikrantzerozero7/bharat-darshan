@@ -56,6 +56,11 @@ jobs:
       BD_NEMTRON_CONCURRENCY: "1"
       # 5h job timeout se pehle discovery stop -> build/commit ho jaaye.
       BD_DEADLINE_MIN: "240"
+      # Har district ke baad seed/progress push (cancel par bhi data safe).
+      # Genuine apna progress/report rakhta hai (script env se set karta hai).
+      BD_CHECKPOINT: "1"
+      BD_CHECKPOINT_PLACES: "50"
+      BD_GENUINE_ROTATE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -68,15 +73,34 @@ jobs:
 
       - name: Assemble workspace
         run: |
+          # Pichhla run cancel hua ho to uske checkpoint data public repo ke
+          # scripts/ me committed hote hain (state/ persist step chala hi nahi).
+          # Use recover karke state/ ke upar overlay karo - warna wo data
+          # rm -rf scripts me chala jaata tha.
+          mkdir -p _recover/seed _recover/district-seed _recover/cache _recover/meta
+          cp -a scripts/seed/. _recover/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. _recover/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. _recover/cache/ 2>/dev/null || true
+          for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "_recover/meta/$f"; fi
+          done
           rm -rf scripts
           cp -a _code/scripts ./scripts
           mkdir -p scripts/seed scripts/cache scripts/district-seed
           cp -a state/seed/. scripts/seed/ 2>/dev/null || true
           cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a state/cache/. scripts/cache/ 2>/dev/null || true
-          for f in discovery-progress.json discovery-report.json run-schedule.json; do
+          for f in discovery-progress.json discovery-report.json run-schedule.json \
+                   discovery-progress-genuine.json discovery-report-genuine.json \
+                   district-cursor-genuine.json; do
             if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
+          # Cancelled-run checkpoint data state/ se naya hai - overlay karo.
+          cp -a _recover/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a _recover/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a _recover/cache/. scripts/cache/ 2>/dev/null || true
+          cp -a _recover/meta/. scripts/ 2>/dev/null || true
+          rm -rf _recover
 
       - uses: actions/setup-python@v5
         with:
@@ -116,6 +140,62 @@ jobs:
             ARGS="$ARGS --dry-run"
           fi
           python scripts/genuine_check.py $ARGS
+
+      - name: Persist checkpoint state (runs even on cancel)
+        # Discovery ke dauran checkpoints scripts/ me data push karte hain.
+        # Cancel/timeout par ye step state/ me persist karke commit karta hai,
+        # taake agla run wahin se continue kare (data drop na ho).
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            # Koi naya state nahi - par end commit push fail hua ho to local
+            # HEAD remote se aage ho sakta hai. Use bhi push karo, warna
+            # last batch ka state data runner ke saath chala jaayega.
+            git fetch origin main 2>/dev/null || true
+            if ! git merge-base --is-ancestor HEAD origin/main 2>/dev/null; then
+              git config user.name "bharat-darshan-bot"
+              git config user.email "bot@users.noreply.github.com"
+              for attempt in 1 2 3; do
+                git fetch origin main || exit 0
+                if ! git rebase origin/main; then
+                  git rebase --abort || true
+                  echo "Pending commit rebase conflict - checkpoint scripts/ me safe hai"
+                  exit 0
+                fi
+                if git push origin HEAD:main; then
+                  echo "pending end commit pushed"
+                  exit 0
+                fi
+              done
+            fi
+            echo "Kuch naya nahi - persist skip"
+            exit 0
+          fi
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git commit -m "data: genuine checkpoint persist (run ${GITHUB_RUN_ID})"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Persist rebase conflict - checkpoint scripts/ me safe hai"
+              exit 0
+            fi
+            if git push origin HEAD:main; then
+              echo "checkpoint state persisted"
+              exit 0
+            fi
+          done
+          echo "persist push fail (checkpoint scripts/ me safe hai)"
 
       - name: Trigger Cloudflare deploy after data push
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
