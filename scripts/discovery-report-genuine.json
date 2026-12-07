@@ -4540,11 +4540,80 @@
      "category": "West Karbi Anglong district: tourism section"
     }
    ]
+  },
+  "bihar:Araria": {
+   "state": "bihar",
+   "district": "Araria",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 122,
+   "added": [
+    {
+     "name": "Pandu Pokhar",
+     "district": "Araria",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Vishnupad Temple",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Religious tourism"
+    },
+    {
+     "title": "Someshwar Fort",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Architectural tourism"
+    },
+    {
+     "title": "Pillars of Ashoka",
+     "reason": "duplicate (name) of Pillars of Ashoka",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Adventure tourism"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 35,
+ "written": 36,
  "merged": 20,
- "review": 782,
+ "review": 781,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -4636,6 +4705,7 @@
   "assam:Tamulpur",
   "assam:Tinsukia",
   "assam:Udalguri",
-  "assam:West Karbi Anglong"
+  "assam:West Karbi Anglong",
+  "bihar:Araria"
  ]
 }
