@@ -25744,10 +25744,192 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Kasaragod": {
+   "state": "kerala",
+   "district": "Kasaragod",
+   "candidates": 21,
+   "considered": 21,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 431,
+   "added": [
+    {
+     "name": "Arikady Fort",
+     "district": "Kasaragod",
+     "category": "Fort",
+     "wikidata": "Q102637694",
+     "lat": 12.61838,
+     "lon": 74.94529,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Hosdurg Fort",
+     "district": "Kasaragod",
+     "category": "Fort",
+     "wikidata": "Q3595928",
+     "lat": 12.3093,
+     "lon": 75.0938,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kanila Shree Bhagavathi Temple",
+     "district": "Kasaragod",
+     "category": "Temple",
+     "wikidata": "Q6363203",
+     "lat": 12.71261,
+     "lon": 74.90117,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nellikunnu Muhyaddin Juma Masjid",
+     "district": "Kasaragod",
+     "category": "Dargah",
+     "wikidata": "Q6990173",
+     "lat": 12.50049,
+     "lon": 74.97901,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Our Lady of Sorrows Church, Kasargode",
+     "district": "Kasaragod",
+     "category": "Monument",
+     "wikidata": "Q4881766",
+     "lat": 12.58706,
+     "lon": 75.02234,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sree Chakrapani Temple, Thrikaripur",
+     "district": "Kasaragod",
+     "category": "Temple",
+     "wikidata": "Q127592832",
+     "lat": 12.1306,
+     "lon": 75.17586,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-sree-madiyan-koolom-temple",
+     "parentName": "Sree Madiyan Koolom Temple",
+     "name": "Madiyan Kulom temple",
+     "lat": 12.352,
+     "lon": 75.081,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madiyan_Kulom_temple",
+     "wikidata": "",
+     "source": "Hindu temples in Kasaragod district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Altharakkal Sree Muthappan Madapura",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Ananthapura Lake Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Bekal Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Chandragiri Fort, Kerala",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Madhur Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Malik Dinar Mosque",
+     "reason": "duplicate",
+     "category": "Religious buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Nileshwar Muthappan Madappura",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Ranipuram Hills",
+     "reason": "outside state (Karnataka)",
+     "category": "Tourist attractions in Kasaragod district"
+    },
+    {
+     "title": "Sree Madiyan Koolom Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Bekal Gokulam Goushala",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Kanipura Sri Gopalakrishna Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Madiyan Kulom temple",
+     "reason": "merged into Sree Madiyan Koolom Temple",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 104,
- "merged": 280,
+ "written": 110,
+ "merged": 281,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -26045,6 +26227,7 @@
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
-  "kerala:Kannur"
+  "kerala:Kannur",
+  "kerala:Kasaragod"
  ]
 }
