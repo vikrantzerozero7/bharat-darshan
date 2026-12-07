@@ -3672,11 +3672,73 @@
      "category": "Tourism in Arunachal Pradesh: Ancient Hindu sites"
     }
    ]
+  },
+  "assam:Bajali": {
+   "state": "assam",
+   "district": "Bajali",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 74,
+   "added": [
+    {
+     "name": "Ketakeshwar Dewal",
+     "district": "Bajali",
+     "category": "Temple",
+     "wikidata": "Q6395304",
+     "lat": 26.6488,
+     "lon": 92.7804,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Aokora Mosjid",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aokora Mosjid",
+     "reason": "outside state (Rangpur Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Boro Kali Bari Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Boro Kali Bari Temple",
+     "reason": "outside state (Mymensingh Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Changey Falls",
+     "reason": "nemtron: belongs to Sikkim, not Assam",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ketakeshwar Dewal",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Malinithan",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Assam",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 31,
+ "written": 32,
  "merged": 14,
- "review": 784,
+ "review": 783,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -3732,6 +3794,7 @@
   "arunachal-pradesh:Upper Siang",
   "arunachal-pradesh:Upper Subansiri",
   "arunachal-pradesh:West Kameng",
-  "arunachal-pradesh:West Siang"
+  "arunachal-pradesh:West Siang",
+  "assam:Bajali"
  ]
 }
