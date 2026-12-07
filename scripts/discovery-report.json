@@ -1,0 +1,539 @@
+{
+ "at": "2026-12-07T20:33:28",
+ "sources": [
+  "category",
+  "geo",
+  "sparql"
+ ],
+ "target": {
+  "states": [
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "goa",
+   "kerala",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
+  ],
+  "districts": [],
+  "districtCategories": true
+ },
+ "states": {
+  "madhya-pradesh:Hoshangabad": {
+   "state": "madhya-pradesh",
+   "district": "Hoshangabad",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 221,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-jata-shankar",
+     "parentName": "Jata Shankar",
+     "name": "Jatashankar",
+     "lat": 22.482,
+     "lon": 78.439,
+     "category": "Cave",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jatashankar",
+     "wikidata": "Q6164506",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-pachmarhi",
+     "parentName": "Pachmarhi",
+     "name": "Pachmarhi Biosphere Reserve",
+     "lat": 22.47,
+     "lon": 78.41,
+     "category": "Wildlife",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pachmarhi_Biosphere_Reserve",
+     "wikidata": "Q7122045",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jatashankar",
+     "reason": "merged into Jata Shankar",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Pachmarhi Biosphere Reserve",
+     "reason": "merged into Pachmarhi",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Rajat Prapat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Satpura Tiger Reserve",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Sethani Ghat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Adamgarh Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Bori Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Tawa Reservoir",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijasan Mata Temple, Salkanpur",
+     "reason": "district mismatch (Sehore)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "madhya-pradesh:Raisen": {
+   "state": "madhya-pradesh",
+   "district": "Raisen",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 221,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhimbetka rock shelters",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Bhojeshwar Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Bhojpur, Madhya Pradesh",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Ginnorgarh",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Sanchi Stupa",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Sanchi Stupa No. 2",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Sonari Stupas",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Barna Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Halali Reservoir",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Ratapani Tiger Reserve",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "maharashtra:Ahilyanagar": {
+   "state": "maharashtra",
+   "district": "Ahilyanagar",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 494,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "maharashtra:Amravati": {
+   "state": "maharashtra",
+   "district": "Amravati",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 494,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Shahanoor Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Upper Wardha Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Chandrabhaga Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Chargad Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Lower Wardha Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Malkhed Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Purna Dam",
+     "reason": "duplicate",
+     "category": "Dams in Amravati district"
+    },
+    {
+     "title": "Wan Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "wildlife sanctuary in Amravati"
+    }
+   ]
+  },
+  "maharashtra:Beed": {
+   "state": "maharashtra",
+   "district": "Beed",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 415,
+   "added": [
+    {
+     "name": "Kundlika Dam",
+     "district": "Beed",
+     "category": "Lake",
+     "wikidata": "Q6444346",
+     "lat": 18.94016,
+     "lon": 76.12737,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Majalgaon Dam",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Shivleni Caves",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Beed district"
+    },
+    {
+     "title": "Shri Vaijnath Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Beed district"
+    },
+    {
+     "title": "Wan Dam, Ambejogai",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Borna Dam",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Kundlika Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Mehakari Dam",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Pargaon Ghatshil Dam",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    },
+    {
+     "title": "Sindphana Dam",
+     "reason": "duplicate",
+     "category": "Dams in Beed district"
+    }
+   ]
+  },
+  "maharashtra:Gadchiroli": {
+   "state": "maharashtra",
+   "district": "Gadchiroli",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 494,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dina Dam",
+     "reason": "duplicate",
+     "category": "Dams in Gadchiroli district"
+    },
+    {
+     "title": "Karwappa Dam",
+     "reason": "duplicate",
+     "category": "Dams in Gadchiroli district"
+    },
+    {
+     "title": "Tultuli Dam",
+     "reason": "duplicate",
+     "category": "Dams in Gadchiroli district"
+    },
+    {
+     "title": "Pranhita Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "wildlife sanctuary in Gadchiroli"
+    }
+   ]
+  },
+  "maharashtra:Nanded": {
+   "state": "maharashtra",
+   "district": "Nanded",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 494,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hazur Sahib",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Kandhar Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Mahur Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Mahur, Maharashtra",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Sahasrakund Waterfall",
+     "reason": "outside state (Telangana)",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Isapur Dam",
+     "reason": "duplicate",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Jamkhed Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Karadkhed Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Kundrala Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Manar Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nanded district"
+    },
+    {
+     "title": "Nanded Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nanded district"
+    },
+    {
+     "title": "Pethwadaj Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nanded district"
+    }
+   ]
+  }
+ },
+ "written": 1,
+ "merged": 2,
+ "review": 798,
+ "scannedScopes": [
+  "chhattisgarh:Durg",
+  "kerala:Alappuzha",
+  "kerala:Ernakulam",
+  "kerala:Idukki",
+  "kerala:Kannur",
+  "kerala:Kollam",
+  "kerala:Kottayam",
+  "kerala:Kozhikode",
+  "kerala:Palakkad",
+  "kerala:Pathanamthitta",
+  "kerala:Thiruvananthapuram",
+  "kerala:Thrissur",
+  "madhya-pradesh:Hoshangabad",
+  "madhya-pradesh:Raisen",
+  "maharashtra:Ahilyanagar",
+  "maharashtra:Amravati",
+  "maharashtra:Beed",
+  "maharashtra:Gadchiroli",
+  "maharashtra:Nanded",
+  "maharashtra:Pune",
+  "manipur:Bishnupur",
+  "mizoram:Aizawl",
+  "odisha:Boudh",
+  "odisha:Cuttack",
+  "odisha:Kendujhar",
+  "odisha:Khordha",
+  "odisha:Malkangiri",
+  "punjab:Lahore",
+  "rajasthan:Jaipur",
+  "rajasthan:Neem Ka Thana",
+  "rajasthan:Pali",
+  "rajasthan:Phalodi",
+  "rajasthan:Rajsamand",
+  "rajasthan:Salumbar",
+  "rajasthan:Sanchore",
+  "rajasthan:Sawai Madhopur",
+  "rajasthan:Shahpura",
+  "rajasthan:Sikar",
+  "rajasthan:Sirohi",
+  "rajasthan:Sri Ganganagar",
+  "rajasthan:Tonk",
+  "rajasthan:Udaipur",
+  "sikkim:Gangtok",
+  "sikkim:Gyalshing",
+  "sikkim:Mangan",
+  "sikkim:Namchi",
+  "sikkim:Pakyong",
+  "sikkim:Soreng",
+  "tamil-nadu:Ariyalur",
+  "tamil-nadu:Chengalpattu",
+  "tamil-nadu:Chennai",
+  "tamil-nadu:Coimbatore",
+  "tamil-nadu:Cuddalore",
+  "tamil-nadu:Dharmapuri",
+  "tamil-nadu:Dindigul",
+  "tamil-nadu:Erode",
+  "tamil-nadu:Kallakurichi",
+  "tamil-nadu:Kanchipuram",
+  "tamil-nadu:Kanyakumari",
+  "tamil-nadu:Karur",
+  "tamil-nadu:Krishnagiri",
+  "tamil-nadu:Madurai",
+  "tamil-nadu:Mayiladuthurai",
+  "tamil-nadu:Nagapattinam"
+ ]
+}
