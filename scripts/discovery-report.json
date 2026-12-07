@@ -5127,11 +5127,356 @@
      "category": "Buildings and structures in Kottayam district"
     }
    ]
+  },
+  "kerala:Kozhikode": {
+   "state": "kerala",
+   "district": "Kozhikode",
+   "candidates": 49,
+   "considered": 49,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 506,
+   "added": [
+    {
+     "name": "Vellarimala",
+     "district": "Kozhikode",
+     "category": "Hill Station",
+     "wikidata": "Q13114824",
+     "lat": 11.45,
+     "lon": 76.15,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-marine-cemetery",
+     "parentName": "Marine Cemetery",
+     "name": "Beypore Lighthouse",
+     "lat": 11.15827,
+     "lon": 75.80585,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Beypore_Lighthouse",
+     "wikidata": "Q16137790",
+     "source": "Buildings and structures in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kozhikkode-lighthouse",
+     "parentName": "Kozhikkode Lighthouse",
+     "name": "Kozhikode Beach",
+     "lat": 11.25607,
+     "lon": 75.7694,
+     "category": "Nature",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kozhikode_Beach",
+     "wikidata": "Q56240718",
+     "source": "Tourist attractions in Kozhikode",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-lulu-mall-kozhikode",
+     "parentName": "Lulu Mall, Kozhikode",
+     "name": "Valayanad Devi Temple",
+     "lat": 11.24385,
+     "lon": 75.8039,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Valayanad_Devi_Temple",
+     "wikidata": "Q7909295",
+     "source": "Hindu temples in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-muchundi-mosque",
+     "parentName": "Muchundi Mosque",
+     "name": "Kuttichira Beach",
+     "lat": 11.24289,
+     "lon": 75.77927,
+     "category": "Nature",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuttichira_Beach",
+     "wikidata": "Q7780984",
+     "source": "Kozhikode beach",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-mishkal-mosque",
+     "parentName": "Mishkal Mosque",
+     "name": "Samoothiri Tower",
+     "lat": 11.25,
+     "lon": 75.77,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samoothiri_Tower",
+     "wikidata": "Q7410024",
+     "source": "Buildings and structures in Kozhikode",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Archdiocese of Calicut",
+     "reason": "nemtron: organisation - Ecclesiastical jurisdiction, not a tourist site",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "Aripara Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kozhikode district"
+    },
+    {
+     "title": "Beypore",
+     "reason": "duplicate",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Beypore Lighthouse",
+     "reason": "merged into Marine Cemetery",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Chembukkadavu Weir",
+     "reason": "duplicate",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Feroke",
+     "reason": "nemtron: town - Industrial town, not a tourist spot",
+     "category": "Tourist attractions in Kozhikode"
+    },
+    {
+     "title": "HiLITE Business Park",
+     "reason": "nemtron: organisation - Commercial office complex, not tourist spot",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Hilite Mall Calicut",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Jamiul Futuh",
+     "reason": "duplicate",
+     "category": "Religious buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Kadalur Point Lighthouse",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Kakkayam Dam",
+     "reason": "duplicate",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Kanjilassery Maha Siva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Kappad",
+     "reason": "duplicate",
+     "category": "Beaches of Kozhikode district"
+    },
+    {
+     "title": "Kozhikkode Lighthouse",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Kozhikode Beach",
+     "reason": "merged into Kozhikkode Lighthouse",
+     "category": "Tourist attractions in Kozhikode"
+    },
+    {
+     "title": "Lokanarkavu Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Lulu Mall, Kozhikode",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kozhikode district"
+    },
+    {
+     "title": "Mananchira",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Marine Cemetery",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Mishkal Mosque",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Muchundi Mosque",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Nadapuram Iringannur Siva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Payyanakkal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Pazhassi Raja Archaeological Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Peruvannamuzhi Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Poozhithodu Weir",
+     "reason": "duplicate",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Sarovaram Bio Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kozhikode"
+    },
+    {
+     "title": "Sree Kattayattu Bhagavathi Kshethram",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "St. George's Syro-Malabar Forane Church, Kulathuvayal",
+     "reason": "duplicate",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "St. Mary's Syriac Orthodox Church, Maikave",
+     "reason": "duplicate",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "Tali Shiva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Thalikkunu Shiva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Urumi 2 Weir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Valayanad Devi Temple",
+     "reason": "merged into Lulu Mall, Kozhikode",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Government Mental Health Centre, Kozhikode",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Abhimanyu Temple, Vayotthidam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Azhakodi Devi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Chennamangalam Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Indian Business Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Karyat Sree Ayyappa Temple Vanimal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Kuttichira Beach",
+     "reason": "merged into Muchundi Mosque",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Pisharikavu",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Polur Temple, Kozhikode",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Ponmeri Shiva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Sacred Heart Forane Church, Thiruvambady",
+     "reason": "duplicate",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "Samoothiri Tower",
+     "reason": "merged into Mishkal Mosque",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Varakkal Devi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Vellarimala",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kozhikode district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chennamangalam Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Kozhikode district"
+    }
+   ]
   }
  },
- "written": 44,
- "merged": 76,
- "review": 794,
+ "written": 45,
+ "merged": 81,
+ "review": 788,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
