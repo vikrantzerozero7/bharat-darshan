@@ -503,11 +503,128 @@
      "category": "Museums in Pune"
     }
    ]
+  },
+  "odisha:Sambalpur": {
+   "state": "odisha",
+   "district": "Sambalpur",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 144,
+   "added": [
+    {
+     "name": "Khalasuni Wildlife Sanctuary",
+     "district": "Sambalpur",
+     "category": "Wildlife",
+     "wikidata": "Q129677593",
+     "lat": 21.3471,
+     "lon": 84.555,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "odisha-maa-samleswari-temple",
+     "parentName": "Maa Samleswari Temple",
+     "name": "Anantasaayi Vishnu Temple",
+     "lat": 21.47139,
+     "lon": 83.9625,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anantasaayi_Vishnu_Temple",
+     "wikidata": "Q4751455",
+     "source": "Hindu temples in Sambalpur district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Budharaja",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Chipilima Hydro Electric Project",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Debrigarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Chhattisgarh, not Odisha",
+     "category": "Tourist attractions in Sambalpur district"
+    },
+    {
+     "title": "Ghanteswari Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur district"
+    },
+    {
+     "title": "Hirakud Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Leaning Temple of Huma",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Sambalpuri sari",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Samleswari Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Anantasaayi Vishnu Temple",
+     "reason": "merged into Maa Samleswari Temple",
+     "category": "Hindu temples in Sambalpur district"
+    },
+    {
+     "title": "Hirakud Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Hirakud Captive Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Khalasuni Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sambalpur district"
+    },
+    {
+     "title": "Sitalsasthi",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Ushakothi Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sambalpur district"
+    },
+    {
+     "title": "Veer Surendra Sai Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Sambalpur"
+    }
+   ]
   }
  },
- "written": 6,
- "merged": 6,
- "review": 798,
+ "written": 7,
+ "merged": 7,
+ "review": 797,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -540,6 +657,7 @@
   "odisha:Nabarangpur",
   "odisha:Puri",
   "odisha:Rayagada",
+  "odisha:Sambalpur",
   "punjab:Lahore",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
