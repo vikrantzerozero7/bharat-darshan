@@ -10459,11 +10459,169 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Pudukkottai": {
+   "state": "tamil-nadu",
+   "district": "Pudukkottai",
+   "candidates": 38,
+   "considered": 38,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 351,
+   "added": [
+    {
+     "name": "Pallikonda Perumal Temple, Malayadippatti",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q19809738",
+     "lat": 10.65417,
+     "lon": 78.89667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Periyanayagi Madha Shrine, Avur",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q4829571",
+     "lat": 10.6596,
+     "lon": 78.6724,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sathyagirisvarar Temple",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q97480563",
+     "lat": 10.2469,
+     "lon": 78.7516,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sathyamurthi Perumal Temple, Thirumayam",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q7785360",
+     "lat": 10.24695,
+     "lon": 78.752,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sikharagiriswara Temple, Kudumiyamalai",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q7513692",
+     "lat": 10.41651,
+     "lon": 78.65963,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Perungaraiyadi Meenda Ayyanar Temple",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q7586181",
+     "lat": 10.27639,
+     "lon": 79.04389,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-government-museum-pudukkottai",
+     "parentName": "Government Museum, Pudukkottai",
+     "name": "Muthumariamman Temple, Tiruvappur",
+     "lat": 10.38549,
+     "lon": 78.79772,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Muthumariamman_Temple,_Tiruvappur",
+     "wikidata": "Q25551286",
+     "source": "Hindu temples in Pudukkottai district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Adikesava Perumal Temple, Paramandur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Arangulanathar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Government Museum, Pudukkottai",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Kokarneswarar Temple, Thirukokarnam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Kunnandarkoil Cave Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Moovar Koil",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Muthumariamman Temple, Tiruvappur",
+     "reason": "merged into Government Museum, Pudukkottai",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Anjaneya Temple, Azhiyanilai",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Panchavarnaswamy Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thanthondreeswarar Temple, Woraiyur",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 131,
- "merged": 156,
- "review": 804,
+ "written": 137,
+ "merged": 157,
+ "review": 805,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10557,6 +10715,7 @@
   "tamil-nadu:Nagapattinam",
   "tamil-nadu:Namakkal",
   "tamil-nadu:Nilgiris",
-  "tamil-nadu:Perambalur"
+  "tamil-nadu:Perambalur",
+  "tamil-nadu:Pudukkottai"
  ]
 }
