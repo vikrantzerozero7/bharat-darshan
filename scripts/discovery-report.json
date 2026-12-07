@@ -1,0 +1,581 @@
+{
+ "at": "2026-12-07T20:53:06",
+ "sources": [
+  "category",
+  "geo",
+  "sparql"
+ ],
+ "target": {
+  "states": [
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "goa",
+   "kerala",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
+  ],
+  "districts": [],
+  "districtCategories": true
+ },
+ "states": {
+  "maharashtra:Pune": {
+   "state": "maharashtra",
+   "district": "Pune",
+   "candidates": 148,
+   "considered": 80,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 427,
+   "added": [
+    {
+     "name": "ISKCON Temple, Pune",
+     "district": "Pune",
+     "category": "Temple",
+     "wikidata": "Q15227685",
+     "lat": 18.26,
+     "lon": 73.52,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mulshi Dam",
+     "district": "Pune",
+     "category": "Lake",
+     "wikidata": "Q6934337",
+     "lat": 18.54407,
+     "lon": 73.46495,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Naneghat",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q3309717",
+     "lat": 19.29194,
+     "lon": 73.67597,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ohel David Synagogue",
+     "district": "Pune",
+     "category": "Monument",
+     "wikidata": "Q7080652",
+     "lat": 18.51928,
+     "lon": 73.87466,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Panshet Dam",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q3532394",
+     "lat": 18.37972,
+     "lon": 73.61111,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Parvati Hill",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q8531005",
+     "lat": 18.49722,
+     "lon": 73.84667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Dagadusheth Halwai Ganapati Temple",
+     "lat": 18.51639,
+     "lon": 73.85611,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
+     "wikidata": "Q5208445",
+     "source": "Tourist attractions in Pune",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Kasba Ganapati",
+     "lat": 18.51889,
+     "lon": 73.85694,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasba_Ganapati",
+     "wikidata": "Q6374068",
+     "source": "Hindu temples in Pune",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Lal Mahal",
+     "lat": 18.51879,
+     "lon": 73.85654,
+     "category": "Palace",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lal_Mahal",
+     "wikidata": "Q13642664",
+     "source": "Tourist attractions in Pune",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-raja-dinkar-kelkar-museum",
+     "parentName": "Raja Dinkar Kelkar Museum",
+     "name": "Mahatma Phule Mandai",
+     "lat": 18.51294,
+     "lon": 73.8563,
+     "category": "Monument",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
+     "wikidata": "Q6747716",
+     "source": "Retail markets in Pune",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-bal-gandharva-ranga-mandir",
+     "parentName": "Bal Gandharva Ranga Mandir",
+     "name": "Mahatma Phule Museum",
+     "lat": 18.52355,
+     "lon": 73.84517,
+     "category": "Museum",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Phule_Museum",
+     "wikidata": "Q17071127",
+     "source": "Museums in Pune",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-bal-gandharva-ranga-mandir",
+     "parentName": "Bal Gandharva Ranga Mandir",
+     "name": "Pataleshwar Caves",
+     "lat": 18.527,
+     "lon": 73.84978,
+     "category": "Cave",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pataleshwar_Caves",
+     "wikidata": "Q7144204",
+     "source": "Tourist attractions in Pune",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aga Khan Palace",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Alandi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Anjanvel Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Bal Gandharva Ranga Mandir",
+     "reason": "duplicate",
+     "category": "Theatres in Pune"
+    },
+    {
+     "title": "Baner-Pashan Biodiversity Park",
+     "reason": "duplicate",
+     "category": "Parks in Pune"
+    },
+    {
+     "title": "Baneshwar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bedse Caves",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Bhatghar Dam",
+     "reason": "duplicate",
+     "category": "Dams in Pune district"
+    },
+    {
+     "title": "Bhimashankar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bhuleshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Bhushi Dam",
+     "reason": "duplicate",
+     "category": "Dams in Pune district"
+    },
+    {
+     "title": "Cafe Good Luck",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pune"
+    },
+    {
+     "title": "Chakan fort",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Chaturshringi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune"
+    },
+    {
+     "title": "Chhatrapati Shivaji Maharaj Museum of Indian History",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Chintamani Temple, Theur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Dagadusheth Halwai Ganapati Temple",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Dilawar Khan's Tomb and Mosque",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pune district"
+    },
+    {
+     "title": "Fort Jadhavgadh",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pune"
+    },
+    {
+     "title": "Gambhirgad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Ganesha Temple, Morgaon",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Gayakwadwada",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pune"
+    },
+    {
+     "title": "Ghangad",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Girawali Observatory",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pune district"
+    },
+    {
+     "title": "Hadapsar",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Software technology parks in Pune"
+    },
+    {
+     "title": "Hadsar",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Hargad Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Hinjawadi",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Software technology parks in Pune"
+    },
+    {
+     "title": "Indori fort",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Jejuri",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Jivdhan",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Kamala Nehru Park, Pune",
+     "reason": "duplicate",
+     "category": "Parks in Pune"
+    },
+    {
+     "title": "Karla Caves",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Kasba Ganapati",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Hindu temples in Pune"
+    },
+    {
+     "title": "Khadakwasla Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Kharadi",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Software technology parks in Pune"
+    },
+    {
+     "title": "Korigad",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Kothaligad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Kukdeshwar Temple",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pune district"
+    },
+    {
+     "title": "Lal Mahal",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Laxmi Narsimha Temple, Nira Narsingpur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Lenyadri",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pune district"
+    },
+    {
+     "title": "Lohagad",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "Lok Bhavan, Pune",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pune"
+    },
+    {
+     "title": "Magarpatta",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Software technology parks in Pune"
+    },
+    {
+     "title": "Mahatma Phule Mandai",
+     "reason": "merged into Raja Dinkar Kelkar Museum",
+     "category": "Retail markets in Pune"
+    },
+    {
+     "title": "Mahatma Phule Museum",
+     "reason": "merged into Bal Gandharva Ranga Mandir",
+     "category": "Museums in Pune"
+    },
+    {
+     "title": "Malhargad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Mayureshwar Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Mohangad",
+     "reason": "duplicate",
+     "category": "Forts in Pune district"
+    },
+    {
+     "title": "National War Memorial Southern Command",
+     "reason": "duplicate",
+     "category": "Museums in Pune"
+    },
+    {
+     "title": "Pashan Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Pataleshwar Caves",
+     "reason": "merged into Bal Gandharva Ranga Mandir",
+     "category": "Tourist attractions in Pune"
+    },
+    {
+     "title": "Pune Tribal Museum",
+     "reason": "duplicate",
+     "category": "Museums in Pune"
+    },
+    {
+     "title": "R. K. Laxman Museum",
+     "reason": "duplicate",
+     "category": "Museums in Pune"
+    },
+    {
+     "title": "Raigad Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pune district"
+    },
+    {
+     "title": "Raja Dinkar Kelkar Museum",
+     "reason": "duplicate",
+     "category": "Museums in Pune"
+    }
+   ]
+  }
+ },
+ "written": 6,
+ "merged": 6,
+ "review": 798,
+ "scannedScopes": [
+  "chhattisgarh:Durg",
+  "kerala:Alappuzha",
+  "kerala:Ernakulam",
+  "kerala:Idukki",
+  "kerala:Kannur",
+  "kerala:Kollam",
+  "kerala:Kottayam",
+  "kerala:Kozhikode",
+  "kerala:Palakkad",
+  "kerala:Pathanamthitta",
+  "kerala:Thiruvananthapuram",
+  "kerala:Thrissur",
+  "madhya-pradesh:Hoshangabad",
+  "madhya-pradesh:Raisen",
+  "maharashtra:Ahilyanagar",
+  "maharashtra:Amravati",
+  "maharashtra:Beed",
+  "maharashtra:Gadchiroli",
+  "maharashtra:Nanded",
+  "maharashtra:Pune",
+  "manipur:Bishnupur",
+  "mizoram:Aizawl",
+  "odisha:Boudh",
+  "odisha:Cuttack",
+  "odisha:Kendujhar",
+  "odisha:Khordha",
+  "odisha:Malkangiri",
+  "odisha:Mayurbhanj",
+  "odisha:Nabarangpur",
+  "odisha:Puri",
+  "odisha:Rayagada",
+  "punjab:Lahore",
+  "rajasthan:Jaipur",
+  "rajasthan:Neem Ka Thana",
+  "rajasthan:Pali",
+  "rajasthan:Phalodi",
+  "rajasthan:Rajsamand",
+  "rajasthan:Salumbar",
+  "rajasthan:Sanchore",
+  "rajasthan:Sawai Madhopur",
+  "rajasthan:Shahpura",
+  "rajasthan:Sikar",
+  "rajasthan:Sirohi",
+  "rajasthan:Sri Ganganagar",
+  "rajasthan:Tonk",
+  "rajasthan:Udaipur",
+  "sikkim:Gangtok",
+  "sikkim:Gyalshing",
+  "sikkim:Mangan",
+  "sikkim:Namchi",
+  "sikkim:Pakyong",
+  "sikkim:Soreng",
+  "tamil-nadu:Ariyalur",
+  "tamil-nadu:Chengalpattu",
+  "tamil-nadu:Chennai",
+  "tamil-nadu:Coimbatore",
+  "tamil-nadu:Cuddalore",
+  "tamil-nadu:Dharmapuri",
+  "tamil-nadu:Dindigul",
+  "tamil-nadu:Erode",
+  "tamil-nadu:Kallakurichi",
+  "tamil-nadu:Kanchipuram",
+  "tamil-nadu:Kanyakumari",
+  "tamil-nadu:Karur",
+  "tamil-nadu:Krishnagiri",
+  "tamil-nadu:Madurai",
+  "tamil-nadu:Mayiladuthurai",
+  "tamil-nadu:Nagapattinam"
+ ]
+}
