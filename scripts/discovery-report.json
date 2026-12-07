@@ -1876,11 +1876,127 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Jodhpur": {
+   "state": "rajasthan",
+   "district": "Jodhpur",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 246,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-umaid-bhawan-palace",
+     "parentName": "Umaid Bhawan Palace",
+     "name": "Birkha Bawari",
+     "lat": 26.28004,
+     "lon": 73.05186,
+     "category": "Stepwell",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Birkha_Bawari",
+     "wikidata": "Q48734925",
+     "source": "Buildings and structures in Jodhpur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-mehrangarh-fort",
+     "parentName": "Mehrangarh Fort",
+     "name": "Ghanta Ghar",
+     "lat": 26.29512,
+     "lon": 73.02404,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghanta_Ghar_(Jodhpur)",
+     "wikidata": "Q5555624",
+     "source": "Tourist attractions in Jodhpur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Birkha Bawari",
+     "reason": "merged into Umaid Bhawan Palace",
+     "category": "Buildings and structures in Jodhpur"
+    },
+    {
+     "title": "Ghanta Ghar",
+     "reason": "merged into Mehrangarh Fort",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Jaswant Thada",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Kaylana Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Khejarli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Jodhpur district"
+    },
+    {
+     "title": "Khichan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Jodhpur district"
+    },
+    {
+     "title": "Mandore",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Mehrangarh",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Osian, Rajasthan",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur district"
+    },
+    {
+     "title": "Sachiya Mata Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur district"
+    },
+    {
+     "title": "Umaid Bhawan Palace",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Barli Inscription",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sardar Government Museum",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Balsamand Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 11,
- "merged": 25,
- "review": 795,
+ "merged": 27,
+ "review": 794,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -1933,6 +2049,7 @@
   "rajasthan:Jaipur",
   "rajasthan:Jaisalmer",
   "rajasthan:Jalore",
+  "rajasthan:Jodhpur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
   "rajasthan:Phalodi",
