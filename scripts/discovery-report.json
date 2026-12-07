@@ -9556,10 +9556,236 @@
      "category": "Tourist attractions in Madurai"
     }
    ]
+  },
+  "tamil-nadu:Mayiladuthurai": {
+   "state": "tamil-nadu",
+   "district": "Mayiladuthurai",
+   "candidates": 85,
+   "considered": 80,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 331,
+   "added": [
+    {
+     "name": "Kurumanakkudi Kannayiram Udayar Temple",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q12984034",
+     "lat": 11.17917,
+     "lon": 79.73139,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Marine Archaeological Museum, Poompuhar",
+     "district": "Mayiladuthurai",
+     "category": "Museum",
+     "wikidata": "Q12984767",
+     "lat": 11.14313,
+     "lon": 79.85602,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Masilamaniswara Temple, Thiruvaduthurai",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q6783268",
+     "lat": 11.0386,
+     "lon": 79.52163,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nagannathaswamy Temple, Keelaperumpallam",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q6958429",
+     "lat": 11.1351,
+     "lon": 79.8353,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Pallavaneswarar Temple",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q7127766",
+     "lat": 11.14676,
+     "lon": 79.82955,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Parimala Ranganatha Perumal Temple",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q7137113",
+     "lat": 11.10972,
+     "lon": 79.64611,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "Maritime Museum, Tranquebar",
+     "lat": 11.02589,
+     "lon": 79.85492,
+     "category": "Museum",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maritime_Museum,_Tranquebar",
+     "wikidata": "Q63993718",
+     "source": "Museums in Mayiladuthurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-kumarakattalai-subramaniya-swamy-temple",
+     "parentName": "Kumarakattalai Subramaniya Swamy Temple",
+     "name": "Mayuranathaswami Temple, Mayiladuthurai",
+     "lat": 11.09556,
+     "lon": 79.65611,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayuranathaswami_Temple,_Mayiladuthurai",
+     "wikidata": "Q6798115",
+     "source": "Hindu temples in Mayiladuthurai district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "New Jerusalem Church, Tranquebar",
+     "lat": 11.02717,
+     "lon": 79.85428,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Jerusalem_Church,_Tranquebar",
+     "wikidata": "Q20990690",
+     "source": "Buildings and structures in Mayiladuthurai district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amritaghateswarar-Abirami Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Azhagiyasingar Temple, Thiruvali",
+     "reason": "duplicate",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Danish Governor Bungalow",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Devaadi Raja Perumal temple",
+     "reason": "duplicate",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Fort Dansborg",
+     "reason": "duplicate",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
+     "title": "Iluppaipattu Neelakandeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kalyanasundareswarar Temple, Thiruvelvikudi",
+     "reason": "duplicate",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kambarmedu, Mayiladuthurai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Karuppariyalur Kutram Poruttha Naathar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kazheesirama Vinnagaram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kodiyampalayam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Koorainadu Punukeeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kumarakattalai Subramaniya Swamy Temple",
+     "reason": "duplicate",
+     "category": "Murugan temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Maritime Museum, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
+     "title": "Mayuranathaswami Temple, Mayiladuthurai",
+     "reason": "merged into Kumarakattalai Subramaniya Swamy Temple",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "New Jerusalem Church, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Buildings and structures in Mayiladuthurai district"
+    },
+    {
+     "title": "Kundala Karaneswarar Temple",
+     "reason": "nemtron: different district",
+     "category": "Shiva temples in Mayiladuthurai district"
+    }
+   ]
   }
  },
- "written": 111,
- "merged": 147,
+ "written": 117,
+ "merged": 150,
  "review": 802,
  "scannedScopes": [
   "chhattisgarh:Durg",
