@@ -12757,11 +12757,58 @@
      "category": "Buildings and structures in Gandhinagar"
     }
    ]
+  },
+  "gujarat:Gir Somnath": {
+   "state": "gujarat",
+   "district": "Gir Somnath",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 178,
+   "added": [
+    {
+     "name": "Ahmedpur Mandvi Beach",
+     "district": "Gir Somnath",
+     "category": "Nature",
+     "wikidata": "Q4696142",
+     "lat": 20.73994,
+     "lon": 71.02431,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Ahmedpur Mandvi Beach",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "outside state (Dadra and Nagar Haveli and Daman and Diu)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 51,
+ "written": 52,
  "merged": 94,
- "review": 776,
+ "review": 775,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -12938,6 +12985,7 @@
   "gujarat:Dahod",
   "gujarat:Dang",
   "gujarat:Devbhumi Dwarka",
-  "gujarat:Gandhinagar"
+  "gujarat:Gandhinagar",
+  "gujarat:Gir Somnath"
  ]
 }
