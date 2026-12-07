@@ -17201,9 +17201,68 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Latehar": {
+   "state": "jharkhand",
+   "district": "Latehar",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 53,
+   "added": [
+    {
+     "name": "Netarhat",
+     "district": "Latehar",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 23.47528,
+     "lon": 84.26722,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dassam Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Waterfalls of Jharkhand"
+    },
+    {
+     "title": "Dimna Lake",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Lakes"
+    },
+    {
+     "title": "Palamu fort",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Archaeological sites and heritage"
+    },
+    {
+     "title": "Ranchi Science Centre",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Museums"
+    },
+    {
+     "title": "Tilaiya Dam",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Dams"
+    },
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 55,
+ "written": 56,
  "merged": 146,
  "review": 775,
  "scannedScopes": [
@@ -17453,6 +17512,7 @@
   "jharkhand:Hazaribagh",
   "jharkhand:Jamtara",
   "jharkhand:Khunti",
-  "jharkhand:Koderma"
+  "jharkhand:Koderma",
+  "jharkhand:Latehar"
  ]
 }
