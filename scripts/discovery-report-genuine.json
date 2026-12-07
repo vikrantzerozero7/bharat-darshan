@@ -20451,10 +20451,165 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Dakshina Kannada": {
+   "state": "karnataka",
+   "district": "Dakshina Kannada",
+   "candidates": 20,
+   "considered": 20,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 344,
+   "added": [
+    {
+     "name": "Shri Vinayaka Shankaranarayana Durgamba Temple",
+     "district": "Dakshina Kannada",
+     "category": "Temple",
+     "wikidata": "Q7503920",
+     "lat": 12.87039,
+     "lon": 75.03675,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-annapoorneshwari-temple",
+     "parentName": "Annapoorneshwari Temple",
+     "name": "Sri Parashakthi Kshetra",
+     "lat": 13.2705,
+     "lon": 75.3414,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Parashakthi_Kshetra",
+     "wikidata": "Q24935422",
+     "source": "Hindu temples in Dakshina Kannada district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Dharmasthala Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Jamalabad",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Dakshina Kannada district"
+    },
+    {
+     "title": "Karinjeshwara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Kukke Subramanya Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Manjusha Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Dakshina Kannada district"
+    },
+    {
+     "title": "Masjid Zeenath Baksh",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Dakshina Kannada district"
+    },
+    {
+     "title": "Polali Rajarajeshwari Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Puttur Shree Mahalingeshwara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Santhoor Subramanya Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Shri Vinayaka Shankaranarayana Durgamba Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Sri Parashakthi Kshetra",
+     "reason": "merged into Annapoorneshwari Temple",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
- "written": 62,
- "merged": 206,
+ "written": 63,
+ "merged": 208,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -20726,6 +20881,7 @@
   "karnataka:Chikkaballapura",
   "karnataka:Chikmagalur",
   "karnataka:Chitradurga",
-  "karnataka:Coorg"
+  "karnataka:Coorg",
+  "karnataka:Dakshina Kannada"
  ]
 }
