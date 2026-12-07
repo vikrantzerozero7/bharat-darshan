@@ -1192,10 +1192,93 @@
      "category": "Jagannath Temple, Puri"
     }
    ]
+  },
+  "odisha:Rayagada": {
+   "state": "odisha",
+   "district": "Rayagada",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 156,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-jagannath-temple-rayagada",
+     "parentName": "Jagannath Temple, Rayagada",
+     "name": "Majhighariani Temple",
+     "lat": 19.16003,
+     "lon": 83.40779,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Majhighariani_Temple",
+     "wikidata": "Q6737771",
+     "source": "Hindu temples in Rayagada district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhimashankar Jyotirlinga (Dakinyam), Bhimpur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Chatikona",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Jagannath Temple, Gunupur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Jagannath Temple, Rayagada",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Laxminarayan Temple, Therubali",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Maa Markama Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Majhighariani Temple",
+     "reason": "merged into Jagannath Temple, Rayagada",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Nilakantheswar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Paikapada, Rayagada",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Kumudabali",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Minajhola",
+     "reason": "duplicate",
+     "category": "Hindu temples in Rayagada district"
+    }
+   ]
   }
  },
  "written": 7,
- "merged": 17,
+ "merged": 18,
  "review": 798,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -1228,6 +1311,7 @@
   "odisha:Mayurbhanj",
   "odisha:Nabarangpur",
   "odisha:Puri",
+  "odisha:Rayagada",
   "punjab:Lahore",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
