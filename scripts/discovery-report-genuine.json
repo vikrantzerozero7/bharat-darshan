@@ -6219,10 +6219,131 @@
      "category": "Tourism in Bihar: Adventure tourism"
     }
    ]
+  },
+  "bihar:Nalanda": {
+   "state": "bihar",
+   "district": "Nalanda",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 122,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-jal-mandir",
+     "parentName": "Jal Mandir",
+     "name": "Pawapuri",
+     "lat": 25.09167,
+     "lon": 85.53889,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pawapuri",
+     "wikidata": "Q3634793",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-son-bhandar-caves",
+     "parentName": "Son Bhandar Caves",
+     "name": "Saptaparni Cave",
+     "lat": 25.00718,
+     "lon": 85.41079,
+     "category": "Cave",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Saptaparni_Cave",
+     "wikidata": "Q7421148",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jal Mandir",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Nalanda mahavihara",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Pant Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Pawapuri",
+     "reason": "merged into Jal Mandir",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Rajgir",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Rajgir Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Saptaparni Cave",
+     "reason": "merged into Son Bhandar Caves",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Vishnupad Temple",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Religious tourism"
+    },
+    {
+     "title": "Someshwar Fort",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Architectural tourism"
+    },
+    {
+     "title": "Pillars of Ashoka",
+     "reason": "duplicate (name) of Pillars of Ashoka",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Adventure tourism"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "district mismatch (Araria)",
+     "category": "Tourism in Bihar: Adventure tourism"
+    }
+   ]
   }
  },
  "written": 36,
- "merged": 29,
+ "merged": 31,
  "review": 782,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -6337,6 +6458,7 @@
   "bihar:Madhepura",
   "bihar:Madhubani",
   "bihar:Munger",
-  "bihar:Muzaffarpur"
+  "bihar:Muzaffarpur",
+  "bihar:Nalanda"
  ]
 }
