@@ -21702,10 +21702,146 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Kolar": {
+   "state": "karnataka",
+   "district": "Kolar",
+   "candidates": 19,
+   "considered": 19,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 339,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-kolaramma-temple",
+     "parentName": "Kolaramma Temple",
+     "name": "Someshwara Temple, Kolar",
+     "lat": 13.13747,
+     "lon": 78.13815,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple,_Kolar",
+     "wikidata": "Q7559998",
+     "source": "Hindu temples in Kolar district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Antara Gange",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "Budikote",
+     "reason": "nemtron: village - Village not major tourist destination",
+     "category": "Buildings and structures in Kolar district"
+    },
+    {
+     "title": "Chikka Tirupati",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "Kolar Gold Fields",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kolar district"
+    },
+    {
+     "title": "Kotilingeshwara",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "Kurudumale",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "Ramalingeshwara group of temples, Avani",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "Someshwara Temple, Kolar",
+     "reason": "merged into Kolaramma Temple",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "St. Michael's and All Angels' Church, Oorgaum, KGF",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kolar district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "King George Hall, Kolar Gold Fields",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kolar district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "district mismatch (Uttara Kannada)",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
  "written": 69,
- "merged": 223,
+ "merged": 225,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -21985,6 +22121,7 @@
   "karnataka:Hassan",
   "karnataka:Haveri",
   "karnataka:Kalaburagi",
-  "karnataka:Kodagu"
+  "karnataka:Kodagu",
+  "karnataka:Kolar"
  ]
 }
