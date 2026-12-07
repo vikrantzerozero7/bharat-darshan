@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-07T16:14:11
+Generated: 2026-12-07T20:46:06
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -9,17 +9,17 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Andhra Pradesh | 153 | 144 | 25/28 | 11 | 37 | 46/238 |
 | Arunachal Pradesh | 34 | 31 | 15/27 | 9 | 32 | 17/78 |
 | Assam | 68 | 65 | 18/35 | 8 | 11 | 20/153 |
-| Bihar | 113 | 96 | 27/34 | 12 | 10 | 31/84 |
+| Bihar | 112 | 96 | 27/34 | 12 | 10 | 31/84 |
 | Chhattisgarh | 67 | 60 | 25/30 | 12 | 29 | 30/126 |
-| Goa | 98 | 93 | 3/3 | 10 | 8 | 5/6 |
-| Gujarat | 187 | 161 | 32/33 | 13 | 15 | 60/130 |
+| Goa | 89 | 86 | 3/3 | 10 | 8 | 5/6 |
+| Gujarat | 172 | 151 | 32/33 | 13 | 15 | 60/130 |
 | Haryana | 62 | 53 | 18/23 | 13 | 37 | 18/56 |
-| Himachal Pradesh | 110 | 103 | 10/10 | 11 | 9 | 20/48 |
-| Jharkhand | 54 | 51 | 15/24 | 10 | 8 | 19/54 |
-| Karnataka | 332 | 301 | 34/29 | 13 | 62 | 62/150 |
-| Kerala | 453 | 438 | 14/14 | 13 | 39 | 22/60 |
+| Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
+| Jharkhand | 52 | 50 | 15/24 | 9 | 7 | 19/54 |
+| Karnataka | 350 | 311 | 34/29 | 13 | 60 | 62/150 |
+| Kerala | 522 | 490 | 14/14 | 13 | 24 | 22/60 |
 | Madhya Pradesh | 219 | 196 | 45/56 | 13 | 20 | 70/247 |
-| Maharashtra | 485 | 346 | 39/35 | 14 | 58 | 102/221 |
+| Maharashtra | 412 | 302 | 39/35 | 14 | 57 | 100/221 |
 | Manipur | 27 | 24 | 9/16 | 8 | 26 | 7/35 |
 | Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -223,7 +223,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Waterfall, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -243,7 +243,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Chatra, Dumka, Garhwa, Godda, Gumla, Jamtara, Lohardaga, Pakur, Sahebganj
 
-**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Desert, Heritage Town
+**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -256,7 +256,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Marar, Ramgarh | Ramgarh | Fort | geosearch, wikipedia |
 | Mayurbhanj Palace | — | Palace | wikidata, wikipedia |
 | Pondar Kanali | Dhanbad | Lake | geosearch, wikipedia |
-| Topchanchi Wildlife Sanctuary | Dhanbad | Wildlife | review-retry |
 
 ## Karnataka
 
@@ -292,17 +291,17 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Kodumbu Subramanya Swamy Temple | Palakkad | Temple | category, geosearch, wikipedia |
-| Thamaramkulangara Sree Dharma Sastha Temple | Ernakulam | Temple | category, geosearch, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
 | Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | geosearch, wikipedia |
 | Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | geosearch, wikipedia |
 | Thirupuraikkal Temple | Palakkad | Temple | geosearch, wikipedia |
-| Adichikkavu Sree Durga Devi Kshetram | Alappuzha | Temple | category, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
 | Archdiocese of Calicut | Kozhikode | Monument | category, wikipedia |
 | Arya Vaidya Sala | Malappuram | Monument | category, wikipedia |
 | Bekal Gokulam Goushala | Kasaragod | Monument | category, wikipedia |
 | Bethel Marthoma Church, Chengara | Pathanamthitta | Monument | category, wikipedia |
+| Centre Square Mall, Kochi | Ernakulam | Monument | category, wikipedia |
+| Chennamangalam Temple | Kozhikode | Temple | category, wikipedia |
 
 ## Madhya Pradesh
 
