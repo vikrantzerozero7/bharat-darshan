@@ -15795,10 +15795,111 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Kangra": {
+   "state": "himachal-pradesh",
+   "district": "Kangra",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 111,
+   "added": [],
+   "merged": [
+    {
+     "parent": "himachal-pradesh-maharana-pratap-sagar",
+     "parentName": "Maharana Pratap Sagar",
+     "name": "Pong Dam Lake Wildlife Sanctuary",
+     "lat": 32.01667,
+     "lon": 76.08333,
+     "category": "Wildlife",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pong_Dam_Lake_Wildlife_Sanctuary",
+     "wikidata": "Q125881279",
+     "source": "Buildings and structures in Kangra district",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-tibet-museum",
+     "parentName": "Tibet Museum",
+     "name": "Tushita Meditation Centre",
+     "lat": 32.2386,
+     "lon": 76.32388,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tushita_Meditation_Centre",
+     "wikidata": "Q24906430",
+     "source": "Buildings and structures in Kangra district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aadi Himani Chamunda",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Baijnath Temple",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Bajreshwari Mata Temple, Kangra",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Bathu Temples",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Gopalpur Zoo",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Kangra Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Maharana Pratap Sagar",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Masrur Temples",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "merged into Maharana Pratap Sagar",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Tushita Meditation Centre",
+     "reason": "merged into Tibet Museum",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Pong Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 136,
+ "merged": 138,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -16024,6 +16125,7 @@
   "haryana:Sirsa",
   "haryana:Sonipat",
   "haryana:Yamunanagar",
-  "himachal-pradesh:Chamba"
+  "himachal-pradesh:Chamba",
+  "himachal-pradesh:Kangra"
  ]
 }
