@@ -13684,10 +13684,68 @@
      "category": "Tourism in Gujarat: Hill stations"
     }
    ]
+  },
+  "gujarat:Patan": {
+   "state": "gujarat",
+   "district": "Patan",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 190,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-rani-ki-vav",
+     "parentName": "Rani ki Vav",
+     "name": "Sahasralinga Tank",
+     "lat": 23.8625,
+     "lon": 72.09722,
+     "category": "Lake",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sahasralinga_Tank",
+     "wikidata": "Q7399544",
+     "source": "Tourist attractions in Patan district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mohamedally Tower",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Patan district"
+    },
+    {
+     "title": "Rani ki Vav",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Patan district"
+    },
+    {
+     "title": "Sahasralinga Tank",
+     "reason": "merged into Rani ki Vav",
+     "category": "Tourist attractions in Patan district"
+    },
+    {
+     "title": "Shristhal Sangrahalay",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Patan district"
+    },
+    {
+     "title": "Siddhpur",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Patan district"
+    },
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 111,
+ "merged": 112,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -13878,6 +13936,7 @@
   "gujarat:Morbi",
   "gujarat:Narmada",
   "gujarat:Navsari",
-  "gujarat:Panchmahal"
+  "gujarat:Panchmahal",
+  "gujarat:Patan"
  ]
 }
