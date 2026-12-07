@@ -23170,10 +23170,186 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Tumakuru": {
+   "state": "karnataka",
+   "district": "Tumakuru",
+   "candidates": 25,
+   "considered": 25,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 355,
+   "added": [
+    {
+     "name": "Mandaragiri",
+     "district": "Tumakuru",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 13.30306,
+     "lon": 77.18597,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-devarayanadurga",
+     "parentName": "Devarayanadurga",
+     "name": "Yoganarasimha Temple, Devarayanadurga",
+     "lat": 13.375,
+     "lon": 77.213,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yoganarasimha_Temple,_Devarayanadurga",
+     "wikidata": "Q24946748",
+     "source": "Hindu temples in Tumakuru district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Chennakeshava Temple, Aralaguppe",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Chowdeshwari Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Devarayanadurga",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Huliyurdurga",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Tumakuru district"
+    },
+    {
+     "title": "Kote Anjaneya",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Lakshminarasimha Temple, Vignasante",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Madhugiri",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Tumakuru district"
+    },
+    {
+     "title": "Moole Shankareshvara Temple, Turuvekere",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Narasimha Swamy Temple, Seebi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Pavagada Solar Park",
+     "reason": "nemtron: place - Industrial facility, not a leisure tourist destination",
+     "category": "Buildings and structures in Tumakuru district"
+    },
+    {
+     "title": "Shivagange",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Yoga Madhava Temple, Settikere",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Yoganarasimha Temple, Devarayanadurga",
+     "reason": "merged into Devarayanadurga",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Kasturi Rangappa Nayaka Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Tumakuru district"
+    },
+    {
+     "title": "Kenkere",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tumakuru district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
- "written": 73,
- "merged": 249,
+ "written": 74,
+ "merged": 251,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -23462,6 +23638,7 @@
   "karnataka:Mysuru",
   "karnataka:Raichur",
   "karnataka:Shimoga",
-  "karnataka:Shivamogga"
+  "karnataka:Shivamogga",
+  "karnataka:Tumakuru"
  ]
 }
