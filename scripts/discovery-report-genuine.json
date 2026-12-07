@@ -17974,10 +17974,196 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Belagavi": {
+   "state": "karnataka",
+   "district": "Belagavi",
+   "candidates": 28,
+   "considered": 28,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 339,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-saundatti",
+     "parentName": "Saundatti",
+     "name": "Hooli",
+     "lat": 15.7833,
+     "lon": 75.1167,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hooli",
+     "wikidata": "Q3595139",
+     "source": "Hindu temples in Belagavi district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Belgaum Fort",
+     "reason": "duplicate",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Bhimgad Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Chorla Ghat",
+     "reason": "outside state (Goa)",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Godchinamalaki Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Halasi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Hooli",
+     "reason": "merged into Saundatti",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Kamala Narayana Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Kittur Fort",
+     "reason": "duplicate",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Parasgad Fort",
+     "reason": "duplicate",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Raja Lakhamagouda dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Belagavi district"
+    },
+    {
+     "title": "Saundatti",
+     "reason": "duplicate",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Shri Kalika Devi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Suvarna Vidhana Soudha",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Belagavi district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Bailhongal",
+     "reason": "duplicate",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Rakaskop",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Ramdurg",
+     "reason": "duplicate",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "nemtron: belongs to Goa, not Karnataka",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dhamane S.Belgaum",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "district mismatch (Belgaum)",
+     "category": "Forts in Belagavi district"
+    }
+   ]
   }
  },
  "written": 56,
- "merged": 152,
+ "merged": 154,
  "review": 775,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -18238,6 +18424,7 @@
   "jharkhand:Simdega",
   "jharkhand:West Singhbhum",
   "karnataka:Bagalkot",
-  "karnataka:Ballari"
+  "karnataka:Ballari",
+  "karnataka:Belagavi"
  ]
 }
