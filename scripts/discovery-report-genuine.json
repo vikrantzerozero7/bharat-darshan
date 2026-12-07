@@ -16674,11 +16674,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Dhanbad": {
+   "state": "jharkhand",
+   "district": "Dhanbad",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 52,
+   "added": [
+    {
+     "name": "Topchanchi Wildlife Sanctuary",
+     "district": "Dhanbad",
+     "category": "Wildlife",
+     "wikidata": "Q116169552",
+     "lat": 23.93611,
+     "lon": 86.19222,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Dassam Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Waterfalls of Jharkhand"
+    },
+    {
+     "title": "Dimna Lake",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Lakes"
+    },
+    {
+     "title": "Palamu fort",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Archaeological sites and heritage"
+    },
+    {
+     "title": "Ranchi Science Centre",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Museums"
+    },
+    {
+     "title": "Tilaiya Dam",
+     "reason": "duplicate",
+     "category": "Tourism in Jharkhand: Dams"
+    },
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pondar Kanali",
+     "reason": "nemtron: village - Village, not a tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raja Talab",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Topchanchi Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 54,
+ "written": 55,
  "merged": 146,
- "review": 776,
+ "review": 775,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -16915,6 +16987,7 @@
   "himachal-pradesh:Una",
   "jharkhand:Bokaro",
   "jharkhand:Chatra",
-  "jharkhand:Deoghar"
+  "jharkhand:Deoghar",
+  "jharkhand:Dhanbad"
  ]
 }
