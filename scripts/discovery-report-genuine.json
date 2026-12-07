@@ -1051,11 +1051,139 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:Nellore": {
+   "state": "andhra-pradesh",
+   "district": "Nellore",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 179,
+   "added": [
+    {
+     "name": "Bara Shaheed Dargah",
+     "district": "Nellore",
+     "category": "Dargah",
+     "wikidata": "Q4858052",
+     "lat": 14.43747,
+     "lon": 79.96423,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Beeramgunta Poleramma Temple",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q48731043",
+     "lat": 14.62814,
+     "lon": 80.03513,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kodandarama Temple, Buchireddipalem",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q17069954",
+     "lat": 14.54556,
+     "lon": 79.88167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siddalakona",
+     "district": "Nellore",
+     "category": "Waterfall",
+     "wikidata": "Q19898356",
+     "lat": 14.20377,
+     "lon": 79.72673,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Somasila Dam",
+     "district": "Nellore",
+     "category": "Lake",
+     "wikidata": "Q21855118",
+     "lat": 14.48944,
+     "lon": 79.30528,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q133457454",
+     "lat": 14.87885,
+     "lon": 79.29786,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Krishnapatnam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Kandaleru Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Meenakshi Power Plant Nellore",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Ramatheertam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Nellore district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
- "written": 9,
+ "written": 15,
  "merged": 2,
- "review": 796,
+ "review": 792,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -1072,6 +1200,7 @@
   "andhra-pradesh:Krishna",
   "andhra-pradesh:Kurnool",
   "andhra-pradesh:Markapuram",
-  "andhra-pradesh:Nandyal"
+  "andhra-pradesh:Nandyal",
+  "andhra-pradesh:Nellore"
  ]
 }
