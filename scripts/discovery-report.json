@@ -1448,10 +1448,147 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Chittorgarh": {
+   "state": "rajasthan",
+   "district": "Chittorgarh",
+   "candidates": 14,
+   "considered": 14,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 246,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-baroli-temples",
+     "parentName": "Baroli Temples",
+     "name": "Ghateshwar Temple",
+     "lat": 24.95806,
+     "lon": 75.59361,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghateshwar_Temple",
+     "wikidata": "Q85763398",
+     "source": "Buildings and structures in Chittorgarh district",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-kalika-mata-temple",
+     "parentName": "Kalika Mata Temple",
+     "name": "Kalika Mata Temple, Chittorgarh Fort",
+     "lat": 24.88124,
+     "lon": 74.64418,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Chittorgarh_Fort",
+     "wikidata": "Q15233008",
+     "source": "Chittorgarh Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-chittorgarh-fort",
+     "parentName": "Chittorgarh Fort",
+     "name": "Kirti Stambha",
+     "lat": 24.89222,
+     "lon": 74.65,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kirti_Stambha",
+     "wikidata": "Q3351581",
+     "source": "Chittorgarh Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-vijay-stambh",
+     "parentName": "Vijay Stambh",
+     "name": "Samadhishvara Temple, Chittorgarh",
+     "lat": 24.8873,
+     "lon": 74.6445,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samadhishvara_Temple,_Chittorgarh",
+     "wikidata": "Q61479227",
+     "source": "Chittorgarh Fort",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baroli Temples",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Bassi Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Bhainsrorgarh",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Chittor Fort",
+     "reason": "duplicate",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Ghateshwar Temple",
+     "reason": "merged into Baroli Temples",
+     "category": "Buildings and structures in Chittorgarh district"
+    },
+    {
+     "title": "Kalika Mata Temple, Chittorgarh Fort",
+     "reason": "merged into Kalika Mata Temple",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Kirti Stambha",
+     "reason": "merged into Chittorgarh Fort",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Nagari, Rajasthan",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Samadhishvara Temple, Chittorgarh",
+     "reason": "merged into Vijay Stambh",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Siege of Chittorgarh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Vijaya Stambha",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Chittorgarh",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bhensrodgarh Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 9,
- "merged": 20,
+ "merged": 24,
  "review": 796,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -1498,6 +1635,7 @@
   "rajasthan:Baran",
   "rajasthan:Barmer",
   "rajasthan:Bundi",
+  "rajasthan:Chittorgarh",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
