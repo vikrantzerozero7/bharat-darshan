@@ -804,6 +804,40 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "punjab:Firozpur": {
+   "state": "punjab",
+   "district": "Firozpur",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 66,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 8,
@@ -843,6 +877,7 @@
   "odisha:Rayagada",
   "odisha:Sambalpur",
   "punjab:Amritsar",
+  "punjab:Firozpur",
   "punjab:Lahore",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
