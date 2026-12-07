@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "odisha",
- "in_progress_district": "Boudh",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -270,7 +270,8 @@
    "Firozpur",
    "Gurdaspur",
    "Patiala",
-   "Rupnagar"
+   "Rupnagar",
+   "Lahore"
   ],
   "rajasthan": [
    "Ajmer",
@@ -288,7 +289,28 @@
    "Jodhpur",
    "Khairthal-Tijara",
    "Kota",
-   "Nagaur"
+   "Nagaur",
+   "Jaipur",
+   "Pali",
+   "Rajsamand",
+   "Sawai Madhopur",
+   "Sikar",
+   "Sirohi",
+   "Sri Ganganagar"
+  ],
+  "sikkim": [
+   "Gangtok",
+   "Mangan",
+   "Namchi",
+   "Pakyong"
+  ],
+  "tamil-nadu": [
+   "Ariyalur",
+   "Chengalpattu",
+   "Dharmapuri",
+   "Dindigul",
+   "Karur",
+   "Krishnagiri"
   ]
  },
  "district_empty": {
@@ -743,7 +765,10 @@
    "Nuapada",
    "Subarnapur",
    "Sundergarh",
-   "Angul"
+   "Angul",
+   "Boudh",
+   "Kendujhar",
+   "Malkangiri"
   ],
   "punjab": [
    "Bathinda",
@@ -774,7 +799,20 @@
    "Jodhpur Gramin",
    "Karauli",
    "Kekri",
-   "Kotputli-Behror"
+   "Kotputli-Behror",
+   "Neem Ka Thana",
+   "Phalodi",
+   "Salumbar",
+   "Sanchore",
+   "Shahpura",
+   "Tonk"
+  ],
+  "sikkim": [
+   "Gyalshing",
+   "Soreng"
+  ],
+  "tamil-nadu": [
+   "Kallakurichi"
   ]
  },
  "district_partial": {
@@ -872,36 +910,79 @@
    "Lahore"
   ],
   "rajasthan": [
-   "Jaipur"
+   "Jaipur",
+   "Udaipur"
+  ],
+  "tamil-nadu": [
+   "Chennai",
+   "Coimbatore",
+   "Cuddalore",
+   "Erode",
+   "Kanchipuram",
+   "Kanyakumari",
+   "Madurai",
+   "Mayiladuthurai",
+   "Nagapattinam"
   ]
  },
  "started": "2026-12-02T21:06:51",
  "district_checked_at": {
-  "andhra-pradesh:NTR": "2026-12-07T08:49:30",
-  "chhattisgarh:Durg": "2026-12-07T08:49:35",
-  "karnataka:Koppal": "2026-12-07T08:49:37",
-  "maharashtra:Solapur": "2026-12-07T08:49:39",
-  "maharashtra:Wardha": "2026-12-07T08:49:41",
-  "maharashtra:Washim": "2026-12-07T08:49:43",
-  "maharashtra:Yavatmal": "2026-12-07T08:49:45",
-  "maharashtra:Ahmednagar": "2026-12-07T08:49:50",
-  "maharashtra:Mumbai": "2026-12-07T08:50:01",
-  "maharashtra:Nagpur": "2026-12-07T08:50:05",
-  "maharashtra:Nashik": "2026-12-07T08:50:13",
-  "maharashtra:Pune": "2026-12-07T08:51:05",
-  "maharashtra:Raigad": "2026-12-07T08:51:08",
-  "maharashtra:Ratnagiri": "2026-12-07T08:51:14",
-  "maharashtra:Satara": "2026-12-07T08:51:19",
-  "manipur:Bishnupur": "2026-12-07T08:52:03",
-  "manipur:Ukhrul": "2026-12-07T08:52:05",
-  "meghalaya:East Jaintia Hills": "2026-12-07T08:52:07",
-  "meghalaya:East Khasi Hills": "2026-12-07T08:52:09",
-  "meghalaya:Ri-Bhoi": "2026-12-07T08:52:11",
-  "meghalaya:South Garo Hills": "2026-12-07T08:52:14",
-  "meghalaya:West Jaintia Hills": "2026-12-07T08:52:15",
-  "mizoram:Aizawl": "2026-12-07T08:52:20",
-  "mizoram:Lawngtlai": "2026-12-07T08:52:22",
-  "nagaland:Chümoukedima": "2026-12-07T08:52:25",
-  "odisha:Angul": "2026-12-07T08:52:27"
+  "chhattisgarh:Durg": "2026-12-07T10:37:24",
+  "maharashtra:Pune": "2026-12-07T10:42:12",
+  "manipur:Bishnupur": "2026-12-07T10:54:30",
+  "mizoram:Aizawl": "2026-12-07T10:59:24",
+  "odisha:Boudh": "2026-12-07T10:59:26",
+  "odisha:Cuttack": "2026-12-07T11:05:28",
+  "odisha:Kendujhar": "2026-12-07T11:05:30",
+  "odisha:Khordha": "2026-12-07T11:10:01",
+  "odisha:Malkangiri": "2026-12-07T11:10:03",
+  "kerala:Alappuzha": "2026-12-07T11:14:34",
+  "kerala:Ernakulam": "2026-12-07T11:21:25",
+  "kerala:Idukki": "2026-12-07T11:28:25",
+  "kerala:Kannur": "2026-12-07T11:36:25",
+  "kerala:Kollam": "2026-12-07T11:43:23",
+  "kerala:Kottayam": "2026-12-07T11:48:26",
+  "kerala:Kozhikode": "2026-12-07T11:55:26",
+  "kerala:Palakkad": "2026-12-07T12:02:28",
+  "kerala:Pathanamthitta": "2026-12-07T12:09:29",
+  "kerala:Thiruvananthapuram": "2026-12-07T12:17:28",
+  "kerala:Thrissur": "2026-12-07T12:23:29",
+  "punjab:Lahore": "2026-12-07T12:27:59",
+  "rajasthan:Jaipur": "2026-12-07T12:32:34",
+  "rajasthan:Neem Ka Thana": "2026-12-07T12:32:36",
+  "rajasthan:Pali": "2026-12-07T12:39:29",
+  "rajasthan:Phalodi": "2026-12-07T12:39:31",
+  "rajasthan:Rajsamand": "2026-12-07T12:45:30",
+  "rajasthan:Salumbar": "2026-12-07T12:45:32",
+  "rajasthan:Sanchore": "2026-12-07T12:45:33",
+  "rajasthan:Sawai Madhopur": "2026-12-07T12:52:32",
+  "rajasthan:Shahpura": "2026-12-07T12:52:34",
+  "rajasthan:Sikar": "2026-12-07T12:57:15",
+  "rajasthan:Sirohi": "2026-12-07T13:03:32",
+  "rajasthan:Sri Ganganagar": "2026-12-07T13:10:31",
+  "rajasthan:Tonk": "2026-12-07T13:10:46",
+  "rajasthan:Udaipur": "2026-12-07T13:19:31",
+  "sikkim:Gangtok": "2026-12-07T13:25:11",
+  "sikkim:Gyalshing": "2026-12-07T13:25:21",
+  "sikkim:Mangan": "2026-12-07T13:31:31",
+  "sikkim:Namchi": "2026-12-07T13:36:30",
+  "sikkim:Pakyong": "2026-12-07T13:41:11",
+  "sikkim:Soreng": "2026-12-07T13:41:18",
+  "tamil-nadu:Ariyalur": "2026-12-07T13:46:20",
+  "tamil-nadu:Chengalpattu": "2026-12-07T13:51:32",
+  "tamil-nadu:Chennai": "2026-12-07T13:59:37",
+  "tamil-nadu:Coimbatore": "2026-12-07T14:07:35",
+  "tamil-nadu:Cuddalore": "2026-12-07T14:14:37",
+  "tamil-nadu:Dharmapuri": "2026-12-07T14:19:34",
+  "tamil-nadu:Dindigul": "2026-12-07T14:25:09",
+  "tamil-nadu:Erode": "2026-12-07T14:32:34",
+  "tamil-nadu:Kallakurichi": "2026-12-07T14:32:42",
+  "tamil-nadu:Kanchipuram": "2026-12-07T14:43:27",
+  "tamil-nadu:Kanyakumari": "2026-12-07T14:57:21",
+  "tamil-nadu:Karur": "2026-12-07T15:22:34",
+  "tamil-nadu:Krishnagiri": "2026-12-07T15:50:37",
+  "tamil-nadu:Madurai": "2026-12-07T15:57:35",
+  "tamil-nadu:Mayiladuthurai": "2026-12-07T16:03:37",
+  "tamil-nadu:Nagapattinam": "2026-12-07T16:09:34"
  }
 }
