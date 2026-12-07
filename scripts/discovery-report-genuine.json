@@ -19898,10 +19898,128 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Chamarajanagar": {
+   "state": "karnataka",
+   "district": "Chamarajanagar",
+   "candidates": 18,
+   "considered": 18,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 339,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Arakeshvara Temple, Hole Alur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chamarajanagar district"
+    },
+    {
+     "title": "Bandipur National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Biligiriranga Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Gaurishvara Temple, Yelandur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chamarajanagar district"
+    },
+    {
+     "title": "Gopalaswamy Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Hogenakkal Falls",
+     "reason": "nemtron: belongs to Tamil Nadu, not Karnataka",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Male Mahadeshwara Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Male Mahadeshwara Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Chamarajanagar district"
+    },
+    {
+     "title": "Vijayanarayana Temple, Gundlupet",
+     "reason": "duplicate",
+     "category": "Hindu temples in Chamarajanagar district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "district mismatch (Uttara Kannada)",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
  "written": 62,
- "merged": 200,
+ "merged": 201,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -20168,6 +20286,7 @@
   "karnataka:Bengaluru North",
   "karnataka:Bengaluru South",
   "karnataka:Bengaluru Urban",
-  "karnataka:Bidar"
+  "karnataka:Bidar",
+  "karnataka:Chamarajanagar"
  ]
 }
