@@ -9315,10 +9315,251 @@
      "category": "Hindu temples in Kanyakumari district"
     }
    ]
+  },
+  "tamil-nadu:Madurai": {
+   "state": "tamil-nadu",
+   "district": "Madurai",
+   "candidates": 46,
+   "considered": 46,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 325,
+   "added": [
+    {
+     "name": "Samanar Hills",
+     "district": "Madurai",
+     "category": "Monument",
+     "wikidata": "Q12977948",
+     "lat": 9.92278,
+     "lon": 78.0472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shri Pathirakali Mariamman Temple",
+     "district": "Madurai",
+     "category": "Temple",
+     "wikidata": "Q14623575",
+     "lat": 9.81,
+     "lon": 77.98,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Pandi Muneeswarar Temple",
+     "district": "Madurai",
+     "category": "Temple",
+     "wikidata": "Q12987111",
+     "lat": 9.93417,
+     "lon": 78.16833,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Subramaniya Swamy Temple, Thiruparankundram",
+     "district": "Madurai",
+     "category": "Temple",
+     "wikidata": "Q7785423",
+     "lat": 9.8798,
+     "lon": 78.0711,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thirumalai Nayakkar Mahal",
+     "district": "Madurai",
+     "category": "Palace",
+     "wikidata": "Q3536592",
+     "lat": 9.9148,
+     "lon": 78.1243,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thirumeninathar temple",
+     "district": "Madurai",
+     "category": "Temple",
+     "wikidata": "Q12984103",
+     "lat": 9.7,
+     "lon": 78.483,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-kazimar-big-mosque",
+     "parentName": "Kazimar Big Mosque",
+     "name": "Sungam Mosque",
+     "lat": 9.91275,
+     "lon": 78.1142,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sungam_Mosque",
+     "wikidata": "Q24265178",
+     "source": "Buildings and structures in Madurai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-goripalayam-mosque",
+     "parentName": "Goripalayam Mosque",
+     "name": "Tamukkam Palace",
+     "lat": 9.93101,
+     "lon": 78.13252,
+     "category": "Palace",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tamukkam_Palace",
+     "wikidata": "Q16933938",
+     "source": "Tourist attractions in Madurai",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    },
+    {
+     "parent": "tamil-nadu-goripalayam-mosque",
+     "parentName": "Goripalayam Mosque",
+     "name": "Thiru Aappanoor",
+     "lat": 9.9305,
+     "lon": 78.1228,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiru_Aappanoor",
+     "wikidata": "Q12984017",
+     "source": "Hindu temples in Madurai district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Athisayam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Badri Narayanan temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Gandhi Memorial Museum, Madurai",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Goripalayam Mosque",
+     "reason": "duplicate",
+     "category": "Mosques in Madurai"
+    },
+    {
+     "title": "Kallalagar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Karseri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Kazimar Big Mosque",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Koodal Azhagar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Kutladampatti Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Madurai Maqbara",
+     "reason": "duplicate",
+     "category": "Mosques in Madurai"
+    },
+    {
+     "title": "Meenakshi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Murugan Temple, Pazhamudircholai",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Narasingam Yoga Narasimha Perumal Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Pallichandai Silaiman",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Sungam Mosque",
+     "reason": "merged into Kazimar Big Mosque",
+     "category": "Buildings and structures in Madurai"
+    },
+    {
+     "title": "Tamukkam Palace",
+     "reason": "merged into Goripalayam Mosque",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Thiru Aappanoor",
+     "reason": "merged into Goripalayam Mosque",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Thirukutralam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Thiruvedagam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Edaganathar temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Kalaiyar Kovil",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Madurai"
+    }
+   ]
   }
  },
- "written": 105,
- "merged": 144,
+ "written": 111,
+ "merged": 147,
  "review": 802,
  "scannedScopes": [
   "chhattisgarh:Durg",
