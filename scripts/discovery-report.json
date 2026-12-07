@@ -10185,10 +10185,196 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Nilgiris": {
+   "state": "tamil-nadu",
+   "district": "Nilgiris",
+   "candidates": 41,
+   "considered": 41,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 344,
+   "added": [
+    {
+     "name": "Government Botanical Garden",
+     "district": "Nilgiris",
+     "category": "Garden",
+     "wikidata": "Q976405",
+     "lat": 11.41875,
+     "lon": 76.71104,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Government Rose Garden",
+     "district": "Nilgiris",
+     "category": "Garden",
+     "wikidata": "Q5589082",
+     "lat": 11.40611,
+     "lon": 76.70861,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kalhatti Falls",
+     "district": "Nilgiris",
+     "category": "Waterfall",
+     "wikidata": "Q6352357",
+     "lat": 11.47719,
+     "lon": 76.6798,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kamaraj Sagar Dam",
+     "district": "Nilgiris",
+     "category": "Lake",
+     "wikidata": "Q6355953",
+     "lat": 11.44417,
+     "lon": 76.65194,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Katary Falls",
+     "district": "Nilgiris",
+     "category": "Waterfall",
+     "wikidata": "Q6375185",
+     "lat": 11.33803,
+     "lon": 76.73678,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kodanad View Point",
+     "district": "Nilgiris",
+     "category": "Nature",
+     "wikidata": "Q6425205",
+     "lat": 11.5253,
+     "lon": 76.916,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ooty",
+     "parentName": "Ooty",
+     "name": "Holy Trinity Church, Ooty",
+     "lat": 11.41344,
+     "lon": 76.70206,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
+     "wikidata": "Q5886565",
+     "source": "Churches in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-frog-hill-view-point",
+     "parentName": "Frog Hill View Point",
+     "name": "Needle Rock View Point",
+     "lat": 11.49917,
+     "lon": 76.52139,
+     "category": "Nature",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+     "wikidata": "Q6986589",
+     "source": "Tourist attractions in Nilgiris district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Catherine Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Doddabetta",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Dolphin's Nose, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Emerald Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Frog Hill View Point",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Holy Trinity Church, Ooty",
+     "reason": "merged into Ooty",
+     "category": "Churches in Nilgiris district"
+    },
+    {
+     "title": "Kundah Power House",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Moyar hydro-electric power house",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Mukurthi National Park",
+     "reason": "outside state (Kerala)",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Needle Rock View Point",
+     "reason": "merged into Frog Hill View Point",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Ooty Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    }
+   ]
   }
  },
- "written": 124,
- "merged": 154,
+ "written": 130,
+ "merged": 156,
  "review": 805,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -10281,6 +10467,7 @@
   "tamil-nadu:Madurai",
   "tamil-nadu:Mayiladuthurai",
   "tamil-nadu:Nagapattinam",
-  "tamil-nadu:Namakkal"
+  "tamil-nadu:Namakkal",
+  "tamil-nadu:Nilgiris"
  ]
 }
