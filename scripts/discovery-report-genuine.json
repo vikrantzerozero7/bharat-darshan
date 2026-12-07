@@ -21408,10 +21408,118 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Kalaburagi": {
+   "state": "karnataka",
+   "district": "Kalaburagi",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 339,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Buddha Vihar, Kalaburagi",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kalaburagi district"
+    },
+    {
+     "title": "Gulbarga Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kalaburagi district"
+    },
+    {
+     "title": "Jama Mosque, Kalaburagi",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kalaburagi district"
+    },
+    {
+     "title": "Sharana Basaveshwara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kalaburagi district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Handerki",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kalaburagi district"
+    },
+    {
+     "title": "Kanaganahalli",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kalaburagi district"
+    },
+    {
+     "title": "Udagi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kalaburagi district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "district mismatch (Uttara Kannada)",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
  "written": 69,
- "merged": 220,
+ "merged": 221,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -21689,6 +21797,7 @@
   "karnataka:Dharwad",
   "karnataka:Gadag",
   "karnataka:Hassan",
-  "karnataka:Haveri"
+  "karnataka:Haveri",
+  "karnataka:Kalaburagi"
  ]
 }
