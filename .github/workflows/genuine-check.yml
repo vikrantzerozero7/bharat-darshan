@@ -50,9 +50,9 @@ jobs:
       PYTHONIOENCODING: utf-8
       BD_NEMTRON: "1"
       BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '13' }}
-      # District #137 jaisi pipeline (single-flight). Gap 6s = safe margin
-      # (4.0s borderline tha; local test me 5s/6s par 0 rate-limit).
-      BD_NEMTRON_GAP: "6.0"
+      # District #137 jaisi pipeline (single-flight). Gap 8s = safer margin
+      # (6.0s par bhi occasional 429 aaya; 8.0s = ~7.5 req/min).
+      BD_NEMTRON_GAP: "8.0"
       BD_NEMTRON_CONCURRENCY: "1"
       # 5h job timeout se pehle discovery stop -> build/commit ho jaaye.
       BD_DEADLINE_MIN: "240"
