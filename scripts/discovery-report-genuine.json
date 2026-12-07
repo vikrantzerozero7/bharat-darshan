@@ -11404,10 +11404,265 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:South Goa": {
+   "state": "goa",
+   "district": "South Goa",
+   "candidates": 41,
+   "considered": 41,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 99,
+   "added": [
+    {
+     "name": "Mallikarjuna Temple, Goa",
+     "district": "South Goa",
+     "category": "Temple",
+     "wikidata": "Q6744204",
+     "lat": 15.02213,
+     "lon": 74.07682,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shanta Durga Temple",
+     "district": "South Goa",
+     "category": "Temple",
+     "wikidata": "Q7489022",
+     "lat": 15.39583,
+     "lon": 73.96777,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "goa-sinquerim",
+     "parentName": "Sinquerim",
+     "name": "Taj Fort Aguada Resort",
+     "lat": 15.49728,
+     "lon": 73.76722,
+     "category": "Fort",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+     "wikidata": "Q7767915",
+     "source": "Buildings and structures in South Goa district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Goa State Museum",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Museums"
+    },
+    {
+     "title": "Agonda",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Atal Setu, Goa",
+     "reason": "duplicate",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Benaulim",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Bogmalo",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Cavelossim",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Colva",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Cotigao Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Damodar Sansthaan",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Goa Chitra Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "INS Hansa",
+     "reason": "nemtron: organisation - Military air station, not tourist site",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Igreja de Nossa Senhora das Neves",
+     "reason": "duplicate",
+     "category": "Churches in South Goa district"
+    },
+    {
+     "title": "Mahadev Temple, Tambdi Surla",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Majorda",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Mandodari Temple, Betki",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Mobor",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Nagueshi",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Netravali Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Palolem Beach",
+     "reason": "outside state (Karnataka)",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Rachol Seminary",
+     "reason": "duplicate",
+     "category": "Churches in South Goa district"
+    },
+    {
+     "title": "Ramnathi",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Salaulim Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Taj Fort Aguada Resort",
+     "reason": "merged into Sinquerim",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Three Kings Chapel",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Usgalimal rock engravings",
+     "reason": "duplicate",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Chandor",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Heritage homes"
+    },
+    {
+     "title": "Dudhsagar Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Waterfalls"
+    },
+    {
+     "title": "Pernem",
+     "reason": "list-model: Administrative town, not a tourist attraction",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Ashvek Vintage World",
+     "reason": "duplicate",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Carmona, Goa",
+     "reason": "nemtron: village - Residential village, not a tourist attraction",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Galgibaga Beach",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "IIT Goa",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Madhav Govind Rameshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Varca",
+     "reason": "duplicate",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Vimleshwar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "outside state (Karnataka)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 47,
- "merged": 61,
+ "written": 49,
+ "merged": 62,
  "review": 775,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -11571,6 +11826,7 @@
   "chhattisgarh:Surajpur",
   "chhattisgarh:Surguja",
   "goa:Kushavati",
-  "goa:North Goa"
+  "goa:North Goa",
+  "goa:South Goa"
  ]
 }
