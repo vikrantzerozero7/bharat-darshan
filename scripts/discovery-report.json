@@ -3524,11 +3524,413 @@
      "category": "Hindu temples in Ernakulam district"
     }
    ]
+  },
+  "kerala:Idukki": {
+   "state": "kerala",
+   "district": "Idukki",
+   "candidates": 63,
+   "considered": 63,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 493,
+   "added": [
+    {
+     "name": "Amaramkavu",
+     "district": "Idukki",
+     "category": "Temple",
+     "wikidata": "Q4740136",
+     "lat": 9.89081,
+     "lon": 76.69042,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thekkady",
+     "district": "Idukki",
+     "category": "Wildlife",
+     "wikidata": "Q3532776",
+     "lat": 9.533,
+     "lon": 77.2,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thommankuthu",
+     "district": "Idukki",
+     "category": "Waterfall",
+     "wikidata": "Q16133943",
+     "lat": 9.95556,
+     "lon": 76.83472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thoovanam Waterfalls",
+     "district": "Idukki",
+     "category": "Waterfall",
+     "wikidata": "Q7799498",
+     "lat": 10.2871,
+     "lon": 77.188,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Uravappara Temple",
+     "district": "Idukki",
+     "category": "Temple",
+     "wikidata": "Q27970796",
+     "lat": 9.87817,
+     "lon": 76.71533,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Valara",
+     "district": "Idukki",
+     "category": "Waterfall",
+     "wikidata": "Q7909263",
+     "lat": 10.31,
+     "lon": 76.49583,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-anamudi",
+     "parentName": "Anamudi",
+     "name": "Anaimalai Hills",
+     "lat": 10.17,
+     "lon": 77.06136,
+     "category": "Hill Station",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anaimalai_Hills",
+     "wikidata": "Q3519511",
+     "source": "Tourist attractions in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-anchuruli",
+     "parentName": "Anchuruli",
+     "name": "Anchuruli Tunnel",
+     "lat": 9.77139,
+     "lon": 77.07472,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anchuruli_Tunnel",
+     "wikidata": "Q65066138",
+     "source": "Buildings and structures in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Mount Carmel Church, Munnar",
+     "lat": 10.08816,
+     "lon": 77.05903,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Carmel_Church,_Munnar",
+     "wikidata": "Q125447742",
+     "source": "Buildings and structures in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Subramanya Temple, Munnar",
+     "lat": 10.08922,
+     "lon": 77.06094,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Subramanya_Temple,_Munnar",
+     "wikidata": "Q27996483",
+     "source": "Hindu temples in Idukki district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Adimali",
+     "reason": "nemtron: town - Commercial transit town, not a leisure destination",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Anachadikuthu Waterfalls",
+     "reason": "duplicate",
+     "category": "Waterfalls of Idukki district"
+    },
+    {
+     "title": "Anaimalai Hills",
+     "reason": "merged into Anamudi",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Anamudi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Anamudi Shola National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Anayirangal Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Anchuruli",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Anchuruli Tunnel",
+     "reason": "merged into Anchuruli",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "CSI Christ Church, Munnar",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Cardamom Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Cheeyappara Waterfalls",
+     "reason": "duplicate",
+     "category": "Waterfalls of Idukki district"
+    },
+    {
+     "title": "Cheruthoni Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Chinnar Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Erattayar Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Eravikulam National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Idukki Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "KDHP Tea Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Kallar Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Kallarkutty Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Kalvary Mount",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Kannan Devan Hills",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Kattadikkadavu",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Kulamavu Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Kundala Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Kurinjimala Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Lakkom Falls",
+     "reason": "duplicate",
+     "category": "Waterfalls of Idukki district"
+    },
+    {
+     "title": "Lockhart Tea Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Malankara Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Marayur",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Mathikettan Shola National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Mattupetty Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Mount Carmel Church, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Mullaperiyar Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Munnar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Our Lady of Good Health Church, Pattumala",
+     "reason": "duplicate",
+     "category": "Churches in Idukki district"
+    },
+    {
+     "title": "Pambla Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Pampadum Shola National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Periyar National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Ponmudi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "R. A. Headworks",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Ramakkalmedu",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Sengulam Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Sree Krishna Swami Temple, Thodupuzha",
+     "reason": "duplicate",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "St. Antony's Church, Kuninji",
+     "reason": "duplicate",
+     "category": "Churches in Idukki district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Karimannoor",
+     "reason": "duplicate",
+     "category": "Churches in Idukki district"
+    },
+    {
+     "title": "Subramanya Temple, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Carmelagiri Elephant Park",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Karikkode Bhagavathy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Kulamavu Saddle Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Nariampara Puthiyakavu Devikshethram",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Kanjiramattam Sree Mahadeva Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Idukki district"
+    }
+   ]
   }
  },
- "written": 26,
- "merged": 51,
- "review": 795,
+ "written": 32,
+ "merged": 55,
+ "review": 798,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
