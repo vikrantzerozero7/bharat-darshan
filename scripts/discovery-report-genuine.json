@@ -12419,6 +12419,35 @@
      "category": "Tourist attractions in Ahmedabad district"
     }
    ]
+  },
+  "gujarat:Amreli": {
+   "state": "gujarat",
+   "district": "Amreli",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 190,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "outside state (Rajasthan)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 51,
@@ -12588,6 +12617,7 @@
   "goa:Kushavati",
   "goa:North Goa",
   "goa:South Goa",
-  "gujarat:Ahmedabad"
+  "gujarat:Ahmedabad",
+  "gujarat:Amreli"
  ]
 }
