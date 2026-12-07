@@ -327,17 +327,119 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:East Godavari": {
+   "state": "andhra-pradesh",
+   "district": "East Godavari",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 167,
+   "added": [
+    {
+     "name": "Dowleswaram Barrage",
+     "district": "East Godavari",
+     "category": "Nature",
+     "wikidata": "Q5302740",
+     "lat": 16.93631,
+     "lon": 81.75615,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chalukya Kumararama Bhimeswara Temple",
+     "district": "East Godavari",
+     "category": "Temple",
+     "wikidata": "Q17143187",
+     "lat": 17.04222,
+     "lon": 82.17111,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Andhra Shiridi",
+     "reason": "duplicate",
+     "category": "Hindu temples in East Godavari district"
+    },
+    {
+     "title": "Kotasattemma Temple, Nidadavolu",
+     "reason": "duplicate",
+     "category": "Hindu temples in East Godavari district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Chalukya Kumararama Bhimeswara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in East Godavari district"
+    },
+    {
+     "title": "Jegurupadu Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in East Godavari district"
+    },
+    {
+     "title": "Historical temples are located at:",
+     "reason": "nemtron: generic name (Generic topic, not a specific place)",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    },
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dharmaraya Swamy Temple",
+     "reason": "nemtron: belongs to Karnataka, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 1,
+ "written": 3,
  "merged": 0,
- "review": 800,
+ "review": 799,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
   "andhra-pradesh:Anantapur",
   "andhra-pradesh:Annamayya",
   "andhra-pradesh:Bapatla",
-  "andhra-pradesh:Chittoor"
+  "andhra-pradesh:Chittoor",
+  "andhra-pradesh:East Godavari"
  ]
 }
