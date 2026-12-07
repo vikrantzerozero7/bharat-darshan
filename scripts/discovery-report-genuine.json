@@ -13584,9 +13584,56 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "gujarat:Narmada": {
+   "state": "gujarat",
+   "district": "Narmada",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 179,
+   "added": [
+    {
+     "name": "Ninai Falls",
+     "district": "Narmada",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": 21.66667,
+     "lon": 73.82222,
+     "sources": [
+      "article",
+      "wikipedia"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Sardar Sarovar Dam",
+     "reason": "duplicate",
+     "category": "Dams on the Narmada River"
+    },
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Bhadbhut barrage",
+     "reason": "nemtron: place - Barrage is infrastructure, not a leisure destination.",
+     "category": "Dams on the Narmada River"
+    },
+    {
+     "title": "Ninai Falls",
+     "reason": "no reusable photo",
+     "category": "Narmada district: tourism section"
+    }
+   ]
   }
  },
- "written": 52,
+ "written": 53,
  "merged": 111,
  "review": 776,
  "scannedScopes": [
@@ -13775,6 +13822,7 @@
   "gujarat:Mahesana",
   "gujarat:Mahisagar",
   "gujarat:Mehsana",
-  "gujarat:Morbi"
+  "gujarat:Morbi",
+  "gujarat:Narmada"
  ]
 }
