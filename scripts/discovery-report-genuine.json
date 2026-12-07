@@ -14015,10 +14015,73 @@
      "category": "Tourist attractions in Surat district"
     }
    ]
+  },
+  "gujarat:Surendranagar": {
+   "state": "gujarat",
+   "district": "Surendranagar",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 190,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-madhavav",
+     "parentName": "Madhavav",
+     "name": "Ranakdevi's Temple",
+     "lat": 22.7136,
+     "lon": 71.6761,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranakdevi%27s_Temple",
+     "wikidata": "Q63347592",
+     "source": "Tourist attractions in Surendranagar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chotila",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Ranakdevi's Temple",
+     "reason": "merged into Madhavav",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Trinetreshwar Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Hampar Vav",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Matri Vav",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Wadhwan",
+     "reason": "nemtron: town - Town not a tourist attraction",
+     "category": "Tourist attractions in Surendranagar district"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 115,
+ "merged": 116,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -14214,6 +14277,7 @@
   "gujarat:Porbandar",
   "gujarat:Rajkot",
   "gujarat:Sabarkantha",
-  "gujarat:Surat"
+  "gujarat:Surat",
+  "gujarat:Surendranagar"
  ]
 }
