@@ -990,11 +990,186 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Ajmer": {
+   "state": "rajasthan",
+   "district": "Ajmer",
+   "candidates": 19,
+   "considered": 19,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 235,
+   "added": [
+    {
+     "name": "Rojhri dham",
+     "district": "Ajmer",
+     "category": "Temple",
+     "wikidata": "Q7359929",
+     "lat": 28.81,
+     "lon": 73.07528,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "rajasthan-akbari-fort-and-museum",
+     "parentName": "Akbari Fort & Museum",
+     "name": "Badshahi Haveli",
+     "lat": 26.46139,
+     "lon": 74.63122,
+     "category": "Monument",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Badshahi_Haveli",
+     "wikidata": "Q85744882",
+     "source": "Buildings and structures in Ajmer",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-akbari-fort-and-museum",
+     "parentName": "Akbari Fort & Museum",
+     "name": "Delhi Gate, Ajmer",
+     "lat": 26.4621,
+     "lon": 74.6276,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Delhi_Gate,_Ajmer",
+     "wikidata": "Q97459263",
+     "source": "Tourist attractions in Ajmer",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-ajmer-sharif-dargah",
+     "parentName": "Ajmer Sharif Dargah",
+     "name": "Tripolia Gate",
+     "lat": 26.45602,
+     "lon": 74.62678,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tripolia_Gate",
+     "wikidata": "Q85847851",
+     "source": "Buildings and structures in Ajmer",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-brahma-temple-pushkar",
+     "parentName": "Brahma Temple, Pushkar",
+     "name": "Pushkar Lake",
+     "lat": 26.48722,
+     "lon": 74.55417,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pushkar_Lake",
+     "wikidata": "Q7261801",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Adhai Din Ka Jhonpra",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Ajmer Jain temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Akbari Fort & Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Ajmer"
+    },
+    {
+     "title": "Ana Sagar Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Badshahi Haveli",
+     "reason": "merged into Akbari Fort & Museum",
+     "category": "Buildings and structures in Ajmer"
+    },
+    {
+     "title": "Brahma Temple, Pushkar",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Ajmer district"
+    },
+    {
+     "title": "Delhi Gate, Ajmer",
+     "reason": "merged into Akbari Fort & Museum",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Nareli Jain Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Nur Chashma",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Shrine of Mu'in al-Din Chishti",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Taragarh Fort, Ajmer",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Tripolia Gate",
+     "reason": "merged into Ajmer Sharif Dargah",
+     "category": "Buildings and structures in Ajmer"
+    },
+    {
+     "title": "Urs festival, Ajmer",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Varun Sagar Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Pushkar Lake",
+     "reason": "merged into Brahma Temple, Pushkar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chhatri, Ajmer",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manibandh Shaktipeeth",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rojhri dham",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 8,
- "merged": 12,
- "review": 797,
+ "written": 9,
+ "merged": 16,
+ "review": 796,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -1034,6 +1209,7 @@
   "punjab:Lahore",
   "punjab:Patiala",
   "punjab:Rupnagar",
+  "rajasthan:Ajmer",
   "rajasthan:Jaipur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
