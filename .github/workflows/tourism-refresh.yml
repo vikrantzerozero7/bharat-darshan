@@ -62,6 +62,10 @@ on:
         default: direct
         required: false
 
+concurrency:
+  group: bd-refresh
+  cancel-in-progress: false
+
 permissions:
   contents: write
   actions: write
