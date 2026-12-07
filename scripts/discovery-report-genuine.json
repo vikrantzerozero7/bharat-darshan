@@ -20953,10 +20953,347 @@
      "category": "Tourism in Karnataka: National parks and wildlife"
     }
    ]
+  },
+  "karnataka:Hassan": {
+   "state": "karnataka",
+   "district": "Hassan",
+   "candidates": 36,
+   "considered": 36,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 349,
+   "added": [
+    {
+     "name": "Manjarabad Fort",
+     "district": "Hassan",
+     "category": "Fort",
+     "wikidata": "Q24951959",
+     "lat": 12.91,
+     "lon": 75.755,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nageshvara-Chennakeshava Temple complex, Mosale",
+     "district": "Hassan",
+     "category": "Temple",
+     "wikidata": "Q25627418",
+     "lat": 12.90167,
+     "lon": 76.14214,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shettihalli Rosary Church",
+     "district": "Hassan",
+     "category": "Monument",
+     "wikidata": "Q24950770",
+     "lat": 12.86975,
+     "lon": 76.01824,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Aane Kannambadi",
+     "district": "Hassan",
+     "category": "Temple",
+     "wikidata": "Q19599966",
+     "lat": 12.6404,
+     "lon": 76.2998,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jenukallu betta, Sakleshpura",
+     "district": "Hassan",
+     "category": "Hill Station",
+     "wikidata": "Q120176335",
+     "lat": 12.95553,
+     "lon": 75.61716,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-chennakesava-temple",
+     "parentName": "Chennakesava Temple",
+     "name": "Belur, Karnataka",
+     "lat": 13.1629,
+     "lon": 75.8571,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Belur,_Karnataka",
+     "wikidata": "Q760603",
+     "source": "Tourist attractions in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-hoysaleswara-temple",
+     "parentName": "Hoysaleswara Temple",
+     "name": "Jain temples, Halebidu",
+     "lat": 13.20867,
+     "lon": 75.99511,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples,_Halebidu",
+     "wikidata": "Q30625801",
+     "source": "Buildings and structures in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-hoysaleswara-temple",
+     "parentName": "Hoysaleswara Temple",
+     "name": "Kedareshwara Temple, Halebidu",
+     "lat": 13.20903,
+     "lon": 75.99767,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kedareshwara_Temple,_Halebidu",
+     "wikidata": "Q6382540",
+     "source": "Hindu temples in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-lakshmi-narasimha-temple-nuggehalli",
+     "parentName": "Lakshmi Narasimha Temple, Nuggehalli",
+     "name": "Sadasiva Temple, Nuggehalli",
+     "lat": 13.01125,
+     "lon": 76.47719,
+     "category": "Temple",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sadasiva_Temple,_Nuggehalli",
+     "wikidata": "Q19895958",
+     "source": "Hindu temples in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-akkana-basadi",
+     "parentName": "Akkana Basadi",
+     "name": "Shravanabelagola",
+     "lat": 12.859,
+     "lon": 76.489,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shravanabelagola",
+     "wikidata": "Q1026193",
+     "source": "Tourist attractions in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-lakshminarasimha-temple-haranhalli",
+     "parentName": "Lakshminarasimha Temple, Haranhalli",
+     "name": "Someshvara Temple, Haranhalli",
+     "lat": 13.24744,
+     "lon": 76.22625,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Someshvara_Temple,_Haranhalli",
+     "wikidata": "Q24906383",
+     "source": "Hindu temples in Hassan district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Akkana Basadi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Belur, Karnataka",
+     "reason": "merged into Chennakesava Temple",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Bisle Reserve Forest",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Bucesvara Temple, Koravangala",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Chandragiri Hill",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Chavundaraya Basadi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Chennakeshava Temple, Belur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Chennakeshava Temple, Hullekere",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Gorur dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Hasanamba Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Hoysaleswara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Ishvara Temple, Arasikere",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Jain temples, Halebidu",
+     "reason": "merged into Hoysaleswara Temple",
+     "category": "Buildings and structures in Hassan district"
+    },
+    {
+     "title": "Kedareshwara Temple, Halebidu",
+     "reason": "merged into Hoysaleswara Temple",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Lakshmi Devi Temple, Doddagaddavalli",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Lakshmi Narasimha Temple, Nuggehalli",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Lakshminarasimha Temple, Haranhalli",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Lakshminarasimha Temple, Javagal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Master Control Facility",
+     "reason": "nemtron: organisation - Operational space facility, not a tourist site",
+     "category": "Buildings and structures in Hassan district"
+    },
+    {
+     "title": "Sadasiva Temple, Nuggehalli",
+     "reason": "merged into Lakshmi Narasimha Temple, Nuggehalli",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Shravanabelagola",
+     "reason": "merged into Akkana Basadi",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Someshvara Temple, Haranhalli",
+     "reason": "merged into Lakshminarasimha Temple, Haranhalli",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Aane Kannambadi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Hassan district"
+    },
+    {
+     "title": "Jenukallu betta, Sakleshpura",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Hassan district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
- "written": 63,
- "merged": 212,
+ "written": 68,
+ "merged": 219,
  "review": 774,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -21232,6 +21569,7 @@
   "karnataka:Dakshina Kannada",
   "karnataka:Davanagere",
   "karnataka:Dharwad",
-  "karnataka:Gadag"
+  "karnataka:Gadag",
+  "karnataka:Hassan"
  ]
 }
