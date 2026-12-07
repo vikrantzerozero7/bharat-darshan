@@ -16134,10 +16134,266 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Shimla": {
+   "state": "himachal-pradesh",
+   "district": "Shimla",
+   "candidates": 30,
+   "considered": 30,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 111,
+   "added": [],
+   "merged": [
+    {
+     "parent": "himachal-pradesh-shimla",
+     "parentName": "Shimla",
+     "name": "Christ Church, Shimla",
+     "lat": 31.104,
+     "lon": 77.176,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+     "wikidata": "Q5108761",
+     "source": "Buildings and structures in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-shimla",
+     "parentName": "Shimla",
+     "name": "Gaiety Theatre, Shimla",
+     "lat": 31.1047,
+     "lon": 77.1738,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gaiety_Theatre,_Shimla",
+     "wikidata": "Q96379018",
+     "source": "Buildings and structures in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-shimla",
+     "parentName": "Shimla",
+     "name": "Kali Bari, Shimla",
+     "lat": 31.10598,
+     "lon": 77.16681,
+     "category": "Temple",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Bari,_Shimla",
+     "wikidata": "Q96418707",
+     "source": "Temples in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-shimla",
+     "parentName": "Shimla",
+     "name": "Lower Bazaar, Shimla",
+     "lat": 31.10383,
+     "lon": 77.17347,
+     "category": "Heritage Town",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lower_Bazaar,_Shimla",
+     "wikidata": "Q131747795",
+     "source": "Tourist attractions in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-jakhu-temple",
+     "parentName": "Jakhu Temple",
+     "name": "Shri Hanuman Jakhu",
+     "lat": 31.1012,
+     "lon": 77.184,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Hanuman_Jakhu_(statue)",
+     "wikidata": "Q106322253",
+     "source": "Tourist attractions in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-shimla",
+     "parentName": "Shimla",
+     "name": "The Ridge, Shimla",
+     "lat": 31.1048,
+     "lon": 77.1751,
+     "category": "Hill Station",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/The_Ridge,_Shimla",
+     "wikidata": "Q7760714",
+     "source": "Tourist attractions in Shimla",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-chapslee-estate",
+     "parentName": "Chapslee Estate",
+     "name": "Lakkar Bazaar",
+     "lat": 31.106,
+     "lon": 77.179,
+     "category": "Heritage Town",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lakkar_Bazaar",
+     "wikidata": "Q6479684",
+     "source": "Buildings and structures in Shimla",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Annadale, Shimla",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Army Heritage Museum, Shimla",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Bhimakali Temple",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla district"
+    },
+    {
+     "title": "Christ Church, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Dhingu Mata Temple",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Gaiety Theatre, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Himachal State Museum",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Jakhu Temple",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Kali Bari, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Kalka–Shimla Railway",
+     "reason": "outside state (Haryana)",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Kamna Devi Temple",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Lok Bhavan, Shimla",
+     "reason": "nemtron: organisation - Government residence, not a tourist attraction",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Lower Bazaar, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Mashobra",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Oakover",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Peterhoff, Shimla",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Rashtrapati Niwas",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Rashtrapati Niwas, Mashobra",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Sankat Mochan Temple, Shimla",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Seven Hills of Shimla",
+     "reason": "nemtron: generic name (Generic collective term, not single place)",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Shali Mata Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Shri Hanuman Jakhu",
+     "reason": "merged into Jakhu Temple",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Shri Mahaveer Hanuman Mandir Khushala",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "Summer Hill, Shimla",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Tara Devi Temple",
+     "reason": "duplicate",
+     "category": "Temples in Shimla"
+    },
+    {
+     "title": "The Ridge, Shimla",
+     "reason": "merged into Shimla",
+     "category": "Tourist attractions in Shimla"
+    },
+    {
+     "title": "Chapslee Estate",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Lakkar Bazaar",
+     "reason": "merged into Chapslee Estate",
+     "category": "Buildings and structures in Shimla"
+    },
+    {
+     "title": "Sanjauli Mosque",
+     "reason": "nemtron: place - Not a tourist attraction",
+     "category": "Buildings and structures in Shimla district"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 54,
- "merged": 139,
+ "merged": 146,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -16368,6 +16624,7 @@
   "himachal-pradesh:Kinnaur",
   "himachal-pradesh:Kullu",
   "himachal-pradesh:Lahaul and Spiti",
-  "himachal-pradesh:Mandi"
+  "himachal-pradesh:Mandi",
+  "himachal-pradesh:Shimla"
  ]
 }
