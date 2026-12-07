@@ -19036,10 +19036,108 @@
      "category": "Hindu temples in Bengaluru North district"
     }
    ]
+  },
+  "karnataka:Bengaluru South": {
+   "state": "karnataka",
+   "district": "Bengaluru South",
+   "candidates": 14,
+   "considered": 14,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 339,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Indian Deep Space Network",
+     "reason": "nemtron: organisation - Operational facility, not a tourist site",
+     "category": "Buildings and structures in Bengaluru South district"
+    },
+    {
+     "title": "Janapada Loka",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Bengaluru South district"
+    },
+    {
+     "title": "Revanasiddeshwara Betta",
+     "reason": "duplicate",
+     "category": "Hindu temples in Bengaluru South district"
+    },
+    {
+     "title": "Savandurga",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Bengaluru South district"
+    },
+    {
+     "title": "Agumbe",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Karnataka: Hill stations"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Gokak Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Waterfalls"
+    },
+    {
+     "title": "Hampi",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: North Karnataka"
+    },
+    {
+     "title": "Lal Bagh",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Botanical and Rock gardens"
+    },
+    {
+     "title": "Yana, India",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Adventure and outdoor activities"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Group of temples at Magadi, Karnataka",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru South district"
+    },
+    {
+     "title": "Dandeli",
+     "reason": "district mismatch (Uttara Kannada)",
+     "category": "Tourism in Karnataka: National parks and wildlife"
+    }
+   ]
   }
  },
  "written": 56,
- "merged": 180,
+ "merged": 181,
  "review": 775,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -19303,6 +19401,7 @@
   "karnataka:Ballari",
   "karnataka:Belagavi",
   "karnataka:Bengaluru",
-  "karnataka:Bengaluru North"
+  "karnataka:Bengaluru North",
+  "karnataka:Bengaluru South"
  ]
 }
