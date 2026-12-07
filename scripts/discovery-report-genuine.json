@@ -13839,10 +13839,83 @@
      "category": "Tourist attractions in Rajkot district"
     }
    ]
+  },
+  "gujarat:Sabarkantha": {
+   "state": "gujarat",
+   "district": "Sabarkantha",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 190,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-brahma-temple-khedbrahma",
+     "parentName": "Brahma Temple, Khedbrahma",
+     "name": "Brahma Vav",
+     "lat": 24.0386,
+     "lon": 73.0481,
+     "category": "Stepwell",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Vav",
+     "wikidata": "Q108695335",
+     "source": "Tourist attractions in Sabarkantha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brahma Vav",
+     "reason": "merged into Brahma Temple, Khedbrahma",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Dharoi dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Idar, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Jain temples, Abhapur",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Khedbrahma",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Polo Forest",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Roda Group of Temples",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Wilson Hills, Gujarat",
+     "reason": "duplicate",
+     "category": "Tourism in Gujarat: Hill stations"
+    },
+    {
+     "title": "Tropic of Cancer Science Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 113,
+ "merged": 114,
  "review": 776,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -14036,6 +14109,7 @@
   "gujarat:Panchmahal",
   "gujarat:Patan",
   "gujarat:Porbandar",
-  "gujarat:Rajkot"
+  "gujarat:Rajkot",
+  "gujarat:Sabarkantha"
  ]
 }
