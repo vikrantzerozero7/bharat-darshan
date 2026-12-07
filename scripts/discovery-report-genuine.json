@@ -5897,10 +5897,209 @@
      "category": "Tourism in Bihar: Adventure tourism"
     }
    ]
+  },
+  "bihar:Madhubani": {
+   "state": "bihar",
+   "district": "Madhubani",
+   "candidates": 28,
+   "considered": 28,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 122,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-kalidas-dih",
+     "parentName": "Kalidas Dih",
+     "name": "Uchhaith",
+     "lat": 26.45,
+     "lon": 85.88,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Uchhaith",
+     "wikidata": "Q19672282",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-kapila-ashram",
+     "parentName": "Kapila Ashram",
+     "name": "Kapileshwar Temple, Bihar",
+     "lat": 26.35087,
+     "lon": 86.00047,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapileshwar_Temple,_Bihar",
+     "wikidata": "Q19459419",
+     "source": "Shiva temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-basuki-nath-mahadev-mandir",
+     "parentName": "Basuki Nath Mahadev Mandir",
+     "name": "Maa Kali Mandir",
+     "lat": 26.59026,
+     "lon": 85.83567,
+     "category": "Temple",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maa_Kali_Mandir",
+     "wikidata": "Q134389639",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Baba Mukteshwar Dham",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Basbaria Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Kalidas Dih",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Kalyaneshwar Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Kapila Ashram",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Madhubani art",
+     "reason": "nemtron: generic name (Art style, not a specific place)",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Murali Manohar Mandir",
+     "reason": "duplicate",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Navlakha Palace",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Pancheshwar Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Phulhar",
+     "reason": "nemtron: village - Not a tourist attraction",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Uchhaith",
+     "reason": "merged into Kalidas Dih",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Vishnupad Temple",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Religious tourism"
+    },
+    {
+     "title": "Dakshineswar Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Dhaneshwar Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Hareshwar Nath Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Kapileshwar Temple, Bihar",
+     "reason": "merged into Kapila Ashram",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Maa Kali Mandir",
+     "reason": "merged into Basuki Nath Mahadev Mandir",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Shilanath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Shringi Rishi Ashram, Singiya",
+     "reason": "duplicate",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Someshwar Fort",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Architectural tourism"
+    },
+    {
+     "title": "Pillars of Ashoka",
+     "reason": "duplicate (name) of Pillars of Ashoka",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Adventure tourism"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "district mismatch (Araria)",
+     "category": "Tourism in Bihar: Adventure tourism"
+    }
+   ]
   }
  },
  "written": 36,
- "merged": 26,
+ "merged": 29,
  "review": 782,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -6012,6 +6211,7 @@
   "bihar:Khagaria",
   "bihar:Kishanganj",
   "bihar:Lakhisarai",
-  "bihar:Madhepura"
+  "bihar:Madhepura",
+  "bihar:Madhubani"
  ]
 }
