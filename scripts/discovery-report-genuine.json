@@ -10928,6 +10928,50 @@
      "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
     }
    ]
+  },
+  "goa:Kushavati": {
+   "state": "goa",
+   "district": "Kushavati",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 99,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Goa State Museum",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Museums"
+    },
+    {
+     "title": "Chandor",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Heritage homes"
+    },
+    {
+     "title": "Dudhsagar Falls",
+     "reason": "duplicate",
+     "category": "Tourism in Goa: Waterfalls"
+    },
+    {
+     "title": "Pernem",
+     "reason": "list-model: Administrative town, not a tourist attraction",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 47,
@@ -11093,6 +11137,7 @@
   "chhattisgarh:Sarangarh-Bilaigarh",
   "chhattisgarh:Sukma",
   "chhattisgarh:Surajpur",
-  "chhattisgarh:Surguja"
+  "chhattisgarh:Surguja",
+  "goa:Kushavati"
  ]
 }
