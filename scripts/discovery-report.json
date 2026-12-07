@@ -10049,11 +10049,147 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Namakkal": {
+   "state": "tamil-nadu",
+   "district": "Namakkal",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 338,
+   "added": [
+    {
+     "name": "Asaladeebesvarar Temple, Mohanur",
+     "district": "Namakkal",
+     "category": "Temple",
+     "wikidata": "Q31440894",
+     "lat": 11.0519,
+     "lon": 78.1368,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-agaya-gangai",
+     "parentName": "Agaya Gangai",
+     "name": "Arapaleeswarar Temple, Kolli Hills",
+     "lat": 11.2647,
+     "lon": 78.3897,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Arapaleeswarar_Temple,_Kolli_Hills",
+     "wikidata": "Q19806070",
+     "source": "Hindu temples in Namakkal district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-narasimhaswamy-temple-namakkal",
+     "parentName": "Narasimhaswamy Temple, Namakkal",
+     "name": "Sri Ranganatha Perumal Temple, Namakkal",
+     "lat": 11.22222,
+     "lon": 78.16417,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Ranganatha_Perumal_Temple,_Namakkal",
+     "wikidata": "Q124785470",
+     "source": "Hindu temples in Namakkal district",
+     "nemtron": true,
+     "addedAt": "2026-12-07"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Arapaleeswarar Temple, Kolli Hills",
+     "reason": "merged into Agaya Gangai",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Ardhanareeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Namakkal Anjaneyar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Narasimhaswamy Temple, Namakkal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Navaladi Karuppuswami Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Sri Ranganatha Perumal Temple, Namakkal",
+     "reason": "merged into Narasimhaswamy Temple, Namakkal",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Asaladeebesvarar Temple, Mohanur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Namakkal district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 123,
- "merged": 152,
- "review": 806,
+ "written": 124,
+ "merged": 154,
+ "review": 805,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10144,6 +10280,7 @@
   "tamil-nadu:Krishnagiri",
   "tamil-nadu:Madurai",
   "tamil-nadu:Mayiladuthurai",
-  "tamil-nadu:Nagapattinam"
+  "tamil-nadu:Nagapattinam",
+  "tamil-nadu:Namakkal"
  ]
 }
