@@ -7372,10 +7372,163 @@
      "category": "Tourism in Bihar: Adventure tourism"
     }
    ]
+  },
+  "bihar:Sitamarhi": {
+   "state": "bihar",
+   "district": "Sitamarhi",
+   "candidates": 23,
+   "considered": 23,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 122,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-punaura-dham",
+     "parentName": "Punaura Dham",
+     "name": "Sita Kund",
+     "lat": 26.58645,
+     "lon": 85.46676,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
+     "wikidata": "Q7531579",
+     "source": "Hindu temples in Sitamarhi district",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhola Baba Pahadi Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Charaut Math",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Choraut Mandir, Sursand",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Nageshwar Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Punaura Dham",
+     "reason": "duplicate",
+     "category": "Sita temples in Sitamarhi district"
+    },
+    {
+     "title": "Urvija Kund",
+     "reason": "duplicate",
+     "category": "Sita temples in Sitamarhi district"
+    },
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Vishnupad Temple",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Religious tourism"
+    },
+    {
+     "title": "Adbhutanath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Amneswarnath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Haleshwar Sthan",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Ishannath Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Lokeshwar Nath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Shukeshwar Nath Mahadev Mandir",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Shukeshwar Nath Mahadev Mandir",
+     "reason": "outside state (Madhesh Province)",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Sita Kund",
+     "reason": "merged into Punaura Dham",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Swami Bodhayan Mandir",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Varameshwarnath Mahadev Mandir",
+     "reason": "duplicate",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Someshwar Fort",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Architectural tourism"
+    },
+    {
+     "title": "Pillars of Ashoka",
+     "reason": "duplicate (name) of Pillars of Ashoka",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Adventure tourism"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "district mismatch (Araria)",
+     "category": "Tourism in Bihar: Adventure tourism"
+    }
+   ]
   }
  },
  "written": 36,
- "merged": 49,
+ "merged": 50,
  "review": 782,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -7499,6 +7652,7 @@
   "bihar:Saharsa",
   "bihar:Samastipur",
   "bihar:Saran",
-  "bihar:Sheikhpura"
+  "bihar:Sheikhpura",
+  "bihar:Sitamarhi"
  ]
 }
