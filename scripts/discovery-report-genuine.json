@@ -5086,10 +5086,123 @@
      "category": "Tourism in Bihar: Adventure tourism"
     }
    ]
+  },
+  "bihar:Darbhanga": {
+   "state": "bihar",
+   "district": "Darbhanga",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 122,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-darbhanga-fort",
+     "parentName": "Darbhanga Fort",
+     "name": "Shyama Mai Temple",
+     "lat": 26.1605,
+     "lon": 85.89986,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyama_Mai_Temple",
+     "wikidata": "Q96405601",
+     "source": "Hindu temples in Darbhanga district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ahalya Sthan",
+     "reason": "duplicate",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Darbhanga Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Darbhanga district"
+    },
+    {
+     "title": "Darbhanga Planetarium",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Darbhanga district"
+    },
+    {
+     "title": "Gangeshwar Asthan",
+     "reason": "duplicate",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Harahi Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Darbhanga district"
+    },
+    {
+     "title": "Maa Ratneshwari Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Mitheshwarnath Shiva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Shyama Mai Temple",
+     "reason": "merged into Darbhanga Fort",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Valmiki National Park",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Vishnupad Temple",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Religious tourism"
+    },
+    {
+     "title": "Someshwar Fort",
+     "reason": "duplicate",
+     "category": "Tourism in Bihar: Architectural tourism"
+    },
+    {
+     "title": "Pillars of Ashoka",
+     "reason": "duplicate (name) of Pillars of Ashoka",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Adventure tourism"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pandu Pokhar",
+     "reason": "district mismatch (Araria)",
+     "category": "Tourism in Bihar: Adventure tourism"
+    }
+   ]
   }
  },
  "written": 36,
- "merged": 21,
+ "merged": 22,
  "review": 782,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -5190,6 +5303,7 @@
   "bihar:Begusarai",
   "bihar:Bhagalpur",
   "bihar:Bhojpur",
-  "bihar:Buxar"
+  "bihar:Buxar",
+  "bihar:Darbhanga"
  ]
 }
