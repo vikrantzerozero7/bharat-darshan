@@ -4378,11 +4378,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Nagaon": {
+   "state": "assam",
+   "district": "Nagaon",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 76,
+   "added": [
+    {
+     "name": "Laokhowa Wildlife Sanctuary",
+     "district": "Nagaon",
+     "category": "Wildlife",
+     "wikidata": "Q3217688",
+     "lat": 26.50667,
+     "lon": 92.71056,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Laokhowa Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 33,
+ "written": 34,
  "merged": 20,
- "review": 783,
+ "review": 782,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -4465,6 +4497,7 @@
   "assam:Kokrajhar",
   "assam:Lakhimpur",
   "assam:Majuli",
-  "assam:Morigaon"
+  "assam:Morigaon",
+  "assam:Nagaon"
  ]
 }
