@@ -8485,10 +8485,93 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Jhansi": {
+   "state": "uttar-pradesh",
+   "district": "Jhansi",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 149,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-jhansi-fort",
+     "parentName": "Jhansi Fort",
+     "name": "Rani Mahal",
+     "lat": 25.45825,
+     "lon": 78.58002,
+     "category": "Palace",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Mahal",
+     "wikidata": "Q7292982",
+     "source": "Buildings and structures in Jhansi",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Barua Sagar Tal",
+     "reason": "duplicate of Barua Sagar Tal (same wikidata)",
+     "category": "Tourist attractions in Jhansi district"
+    },
+    {
+     "title": "Jarai-ka-Math",
+     "reason": "duplicate of Jarai-ka-Math (same wikidata)",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Jhansi Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Jhansi Fort",
+     "reason": "duplicate of Jhansi Fort (same wikidata)",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Rani Mahal",
+     "reason": "merged into Jhansi Fort",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "St. Jude's Shrine, Jhansi",
+     "reason": "duplicate of St. Jude's Shrine, Jhansi (same wikidata)",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "BHEL Jhansi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Mahavir Swami Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jhansi district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mahavir Swami Wildlife Sanctuary",
+     "reason": "district mismatch (Lalitpur)",
+     "category": "Tourist attractions in Jhansi district"
+    }
+   ]
   }
  },
  "written": 88,
- "merged": 138,
+ "merged": 139,
  "review": 734,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -8679,6 +8762,7 @@
   "uttar-pradesh:Hardoi",
   "uttar-pradesh:Hathras",
   "uttar-pradesh:Jalaun",
-  "uttar-pradesh:Jaunpur"
+  "uttar-pradesh:Jaunpur",
+  "uttar-pradesh:Jhansi"
  ]
 }
