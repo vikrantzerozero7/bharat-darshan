@@ -12201,11 +12201,99 @@
      "category": "Hindu temples in Tirunelveli district"
     }
    ]
+  },
+  "tamil-nadu:Tirupathur": {
+   "state": "tamil-nadu",
+   "district": "Tirupathur",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 393,
+   "added": [
+    {
+     "name": "Athitheeswarar Temple",
+     "district": "Tirupathur",
+     "category": "Temple",
+     "wikidata": "Q130395476",
+     "lat": 12.68056,
+     "lon": 78.59676,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Vainu Bappu Observatory",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Tirupathur district"
+    },
+    {
+     "title": "Yelagiri",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Tirupathur district"
+    },
+    {
+     "title": "Athitheeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tirupathur district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 178,
+ "written": 179,
  "merged": 163,
- "review": 800,
+ "review": 799,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12310,6 +12398,7 @@
   "tamil-nadu:Theni",
   "tamil-nadu:Thoothukudi",
   "tamil-nadu:Tiruchirappalli",
-  "tamil-nadu:Tirunelveli"
+  "tamil-nadu:Tirunelveli",
+  "tamil-nadu:Tirupathur"
  ]
 }
