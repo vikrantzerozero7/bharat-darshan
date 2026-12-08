@@ -179,7 +179,11 @@ jobs:
         if: ${{ always() }}
         env:
           PYTHONIOENCODING: utf-8
-        run: python scripts/fix_seed_encoding.py --write
+        run: |
+          python scripts/fix_seed_encoding.py --write
+          # Ek baar ka migration: purane report ke format se scannedScopes
+          # backfill karo, warna har run 200+ districts dobara scan karta hai.
+          python scripts/scope_backfill.py --write 2>/dev/null || true
 
       - name: Record run schedule
         if: ${{ always() }}
