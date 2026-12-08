@@ -8112,11 +8112,64 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Ghaziabad": {
+   "state": "uttar-pradesh",
+   "district": "Ghaziabad",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 155,
+   "added": [
+    {
+     "name": "Shalimar Garden, Ghaziabad",
+     "district": "Ghaziabad",
+     "category": "Garden",
+     "wikidata": "Q7487213",
+     "lat": 28.69028,
+     "lon": 77.35667,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Electric Loco Shed, Ghaziabad",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ghaziabad, Uttar Pradesh"
+    },
+    {
+     "title": "Raj Bagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shalimar Garden, Ghaziabad",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 84,
+ "written": 85,
  "merged": 136,
- "review": 738,
+ "review": 737,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -8297,6 +8350,7 @@
   "uttar-pradesh:Farrukhabad",
   "uttar-pradesh:Fatehpur",
   "uttar-pradesh:Firozabad",
-  "uttar-pradesh:Gautam Buddha Nagar"
+  "uttar-pradesh:Gautam Buddha Nagar",
+  "uttar-pradesh:Ghaziabad"
  ]
 }
