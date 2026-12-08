@@ -5429,10 +5429,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 19,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 70,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhimtal",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "merged into Nainital",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Naini Tal Yacht Club",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Birla Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Forest Division",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 34,
- "merged": 135,
+ "merged": 136,
  "review": 767,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -5666,6 +5734,7 @@
   "uttarakhand:Chamoli",
   "uttarakhand:Champawat",
   "uttarakhand:Dehradun",
-  "uttarakhand:Haridwar"
+  "uttarakhand:Haridwar",
+  "uttarakhand:Nainital"
  ]
 }
