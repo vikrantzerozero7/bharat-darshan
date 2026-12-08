@@ -7902,10 +7902,305 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Nilgiris": {
+   "state": "tamil-nadu",
+   "district": "Nilgiris",
+   "candidates": 41,
+   "considered": 41,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 476,
+   "added": [
+    {
+     "name": "Kotagiri",
+     "district": "Nilgiris",
+     "category": "Hill Station",
+     "wikidata": "Q279106",
+     "lat": 11.43,
+     "lon": 76.88,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mariamman temple, Ooty",
+     "district": "Nilgiris",
+     "category": "Temple",
+     "wikidata": "Q6761809",
+     "lat": 11.41214,
+     "lon": 76.71273,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nilgiri Mountain Railway",
+     "district": "Nilgiris",
+     "category": "Monument",
+     "wikidata": "Q463735",
+     "lat": 11.51028,
+     "lon": 76.93167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ooty Racecourse",
+     "district": "Nilgiris",
+     "category": "Monument",
+     "wikidata": "Q7095464",
+     "lat": 11.4028,
+     "lon": 76.7004,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Pykara",
+     "district": "Nilgiris",
+     "category": "Waterfall",
+     "wikidata": "Q38198",
+     "lat": 11.4547,
+     "lon": 76.5972,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Rangaswamy Peak and Pillar",
+     "district": "Nilgiris",
+     "category": "Nature",
+     "wikidata": "Q7292646",
+     "lat": 11.46083,
+     "lon": 76.98694,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ooty",
+     "parentName": "Ooty",
+     "name": "Holy Trinity Church, Ooty",
+     "lat": 11.41344,
+     "lon": 76.70206,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
+     "wikidata": "Q5886565",
+     "source": "Churches in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-frog-hill-view-point",
+     "parentName": "Frog Hill View Point",
+     "name": "Needle Rock View Point",
+     "lat": 11.49917,
+     "lon": 76.52139,
+     "category": "Nature",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+     "wikidata": "Q6986589",
+     "source": "Tourist attractions in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ooty",
+     "parentName": "Ooty",
+     "name": "St. Stephen's Church, Udhagamandalam",
+     "lat": 11.41469,
+     "lon": 76.70206,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Udhagamandalam",
+     "wikidata": "Q7591741",
+     "source": "Churches in Nilgiris district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Catherine Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Doddabetta",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Dolphin's Nose, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Emerald Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Frog Hill View Point",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Government Botanical Garden",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Government Rose Garden",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Holy Trinity Church, Ooty",
+     "reason": "merged into Ooty",
+     "category": "Churches in Nilgiris district"
+    },
+    {
+     "title": "Kalhatti Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Kamaraj Sagar Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Katary Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Kodanad View Point",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Kundah Power House",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Moyar hydro-electric power house",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Mukurthi National Park",
+     "reason": "outside state (Kerala)",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Needle Rock View Point",
+     "reason": "merged into Frog Hill View Point",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Ooty Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Sim's Park, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "St. Stephen's Church, Udhagamandalam",
+     "reason": "merged into Ooty",
+     "category": "Churches in Nilgiris district"
+    },
+    {
+     "title": "Wellington, Tamil Nadu",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Droog Fort, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Wellington Cantonment",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 93,
- "merged": 128,
+ "written": 99,
+ "merged": 131,
  "review": 771,
  "scannedScopes": [
   "chhattisgarh:Durg",
