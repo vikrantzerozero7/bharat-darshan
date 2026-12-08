@@ -11792,11 +11792,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Pithoragarh": {
+   "state": "uttarakhand",
+   "district": "Pithoragarh",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 69,
+   "added": [
+    {
+     "name": "Askot Musk Deer Sanctuary",
+     "district": "Pithoragarh",
+     "category": "Wildlife",
+     "wikidata": "Q4807241",
+     "lat": 30.12083,
+     "lon": 80.6525,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "outside state (Sudurpashchim Province)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Askot Musk Deer Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 124,
+ "written": 125,
  "merged": 183,
- "review": 716,
+ "review": 715,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12031,6 +12083,7 @@
   "uttarakhand:Dehradun",
   "uttarakhand:Haridwar",
   "uttarakhand:Nainital",
-  "uttarakhand:Pauri Garhwal"
+  "uttarakhand:Pauri Garhwal",
+  "uttarakhand:Pithoragarh"
  ]
 }
