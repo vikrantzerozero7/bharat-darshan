@@ -10405,11 +10405,173 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Sonbhadra": {
+   "state": "uttar-pradesh",
+   "district": "Sonbhadra",
+   "candidates": 14,
+   "considered": 14,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 186,
+   "added": [
+    {
+     "name": "Salkhan Fossils Park",
+     "district": "Sonbhadra",
+     "category": "Nature",
+     "wikidata": "Q24908100",
+     "lat": 24.58838,
+     "lon": 83.04079,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Dhanraul Dam",
+     "district": "Sonbhadra",
+     "category": "Lake",
+     "wikidata": "Q24041353",
+     "lat": 24.60833,
+     "lon": 83.17,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kaimoor Wildlife Sanctuary",
+     "district": "Sonbhadra",
+     "category": "Wildlife",
+     "wikidata": "Q15982945",
+     "lat": 24.685,
+     "lon": 83.068,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mukkha Fall",
+     "district": "Sonbhadra",
+     "category": "Waterfall",
+     "wikidata": "Q24929946",
+     "lat": 24.71556,
+     "lon": 82.69639,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vandevi Temple, Renukoot",
+     "district": "Sonbhadra",
+     "category": "Temple",
+     "wikidata": "Q24936819",
+     "lat": 26.54774,
+     "lon": 80.31892,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Govind Ballabh Pant Sagar",
+     "district": "Sonbhadra",
+     "category": "Lake",
+     "wikidata": "Q5589828",
+     "lat": 24.1383,
+     "lon": 82.8825,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Agori Fort",
+     "reason": "outside state (Madhya Pradesh)",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Renukeshwar Mahadev Temple",
+     "reason": "duplicate of Renukeshwar Mahadev Temple (same wikidata)",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Rihand Dam",
+     "reason": "duplicate of Rihand Dam (same wikidata)",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Salkhan Fossils Park",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sonbhadra district"
+    },
+    {
+     "title": "Son View Point",
+     "reason": "duplicate of Son View Point (same wikidata)",
+     "category": "Tourist attractions in Sonbhadra district"
+    },
+    {
+     "title": "Dhanraul Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Kaimoor Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sonbhadra district"
+    },
+    {
+     "title": "Mukkha Fall",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Sonbhadra district"
+    },
+    {
+     "title": "Renusagar Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Vandevi Temple, Renukoot",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Vijaygarh Fort",
+     "reason": "duplicate of Vijaygarh Fort (same wikidata)",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 110,
+ "written": 116,
  "merged": 156,
- "review": 726,
+ "review": 720,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10632,6 +10794,7 @@
   "uttar-pradesh:Shamli",
   "uttar-pradesh:Shravasti",
   "uttar-pradesh:Siddharthnagar",
-  "uttar-pradesh:Sitapur"
+  "uttar-pradesh:Sitapur",
+  "uttar-pradesh:Sonbhadra"
  ]
 }
