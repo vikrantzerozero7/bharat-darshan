@@ -8586,10 +8586,224 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Thanjavur": {
+   "state": "tamil-nadu",
+   "district": "Thanjavur",
+   "candidates": 126,
+   "considered": 80,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 488,
+   "added": [
+    {
+     "name": "Amirthakadeswarar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q4746783",
+     "lat": 10.9353,
+     "lon": 79.39983,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Appakkudathaan Perumal Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q7585787",
+     "lat": 10.83943,
+     "lon": 78.88945,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Athmanatheswarar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q4815613",
+     "lat": 10.86036,
+     "lon": 79.0691,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Banapuriswarar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q4853917",
+     "lat": 10.96466,
+     "lon": 79.38169,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Egowriamman Temple, Vallam",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q19804726",
+     "lat": 10.73306,
+     "lon": 79.05278,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Gajendra Varadha Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q2679037",
+     "lat": 10.94528,
+     "lon": 79.27528,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Brihadisvara Temple",
+     "lat": 10.78278,
+     "lon": 79.13167,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+     "wikidata": "Q916943",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Ekambeswarar Temple, Kumbakonam",
+     "lat": 10.95845,
+     "lon": 79.38083,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ekambeswarar_Temple,_Kumbakonam",
+     "wikidata": "Q24931655",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Gauthameswarar Temple",
+     "lat": 10.95485,
+     "lon": 79.3798,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gauthameswarar_Temple",
+     "wikidata": "Q24931353",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Abimukeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Adi Kumbeswarar Temple, Kumbakonam",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Agniswarar Temple, Kanjanur",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Airavatesvara Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Aiyarappar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Alandurainathar Temple, Pullamangai",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Apathsahayar Temple, Thirupazhanam",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Basilica of Our Lady of Lourdes, Poondi",
+     "reason": "duplicate",
+     "category": "Churches in Thanjavur district"
+    },
+    {
+     "title": "Brihadisvara Temple",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Brihadisvara Temple, Gangaikonda Cholapuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thanjavur"
+    },
+    {
+     "title": "Chakravageswarar Temple, Chakkarappalli",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Chandramouleesvarar Temple, Thazhamangai",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Dayanidheeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Durgai Amman Temple, Patteeswaram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Ekambeswarar Temple, Kumbakonam",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Gauthameswarar Temple",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    }
+   ]
   }
  },
- "written": 105,
- "merged": 134,
+ "written": 111,
+ "merged": 137,
  "review": 774,
  "scannedScopes": [
   "chhattisgarh:Durg",
