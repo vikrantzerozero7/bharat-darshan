@@ -12661,10 +12661,113 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Cooch Behar": {
+   "state": "west-bengal",
+   "district": "Cooch Behar",
+   "candidates": 15,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 119,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-madan-mohan-temple-cooch-behar",
+     "parentName": "Madan Mohan temple, Cooch Behar",
+     "name": "Sagardighi",
+     "lat": 26.3211,
+     "lon": 89.4398,
+     "category": "Lake",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sagardighi_(Cooch_Behar,_India)",
+     "wikidata": "Q7399048",
+     "source": "Tourist attractions in Cooch Behar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baneswar Shiva Temple",
+     "reason": "duplicate of Baneswar Shiva Temple (same wikidata)",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Cooch Behar Palace",
+     "reason": "duplicate of Cooch Behar Palace (same wikidata)",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Kamteswari Temple",
+     "reason": "duplicate of Kamteswari Temple (same wikidata)",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Madan Mohan temple, Cooch Behar",
+     "reason": "duplicate of Madan Mohan temple, Cooch Behar (same wikidata)",
+     "category": "Hindu temples in Cooch Behar district"
+    },
+    {
+     "title": "Madhupur Satra",
+     "reason": "duplicate of Madhupur Satra (same wikidata)",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Rasikbil",
+     "reason": "duplicate of Rasikbil (same wikidata)",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Sagardighi",
+     "reason": "merged into Madan Mohan temple, Cooch Behar",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyaneshwari Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 132,
- "merged": 195,
+ "merged": 196,
  "review": 710,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -12908,6 +13011,7 @@
   "uttarakhand:Uttarkashi",
   "west-bengal:Alipurduar",
   "west-bengal:Bankura",
-  "west-bengal:Birbhum"
+  "west-bengal:Birbhum",
+  "west-bengal:Cooch Behar"
  ]
 }
