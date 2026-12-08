@@ -11647,11 +11647,132 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 16,
+   "considered": 16,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 68,
+   "added": [
+    {
+     "name": "Nandhaur Wildlife Sanctuary",
+     "district": "Nainital",
+     "category": "Wildlife",
+     "wikidata": "Q6963221",
+     "lat": 29.03333,
+     "lon": 79.8,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhimtal",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bhimtal Lake",
+     "reason": "duplicate of Bhimtal Lake (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "G. B. Pant High Altitude Zoo",
+     "reason": "duplicate of G. B. Pant High Altitude Zoo (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "merged into Nainital",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lok Bhavan, Nainital",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Naini Tal Yacht Club",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital",
+     "reason": "duplicate of Nainital (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Cantonment",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Naukuchiatal",
+     "reason": "duplicate of Naukuchiatal (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Birla Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Forest Division",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sattal",
+     "reason": "duplicate of Sattal (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nandhaur Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 123,
- "merged": 182,
- "review": 717,
+ "written": 124,
+ "merged": 183,
+ "review": 716,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11884,6 +12005,7 @@
   "uttarakhand:Chamoli",
   "uttarakhand:Champawat",
   "uttarakhand:Dehradun",
-  "uttarakhand:Haridwar"
+  "uttarakhand:Haridwar",
+  "uttarakhand:Nainital"
  ]
 }
