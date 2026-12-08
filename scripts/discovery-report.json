@@ -8766,11 +8766,74 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Lakhimpur Kheri": {
+   "state": "uttar-pradesh",
+   "district": "Lakhimpur Kheri",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 160,
+   "added": [
+    {
+     "name": "Kishanpur Wildlife Sanctuary",
+     "district": "Lakhimpur Kheri",
+     "category": "Wildlife",
+     "wikidata": "Q6416552",
+     "lat": 28.4002,
+     "lon": 80.367,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "duplicate of Dudhwa National Park (same wikidata)",
+     "category": "Tourist attractions in Lakhimpur Kheri district"
+    },
+    {
+     "title": "Gola Gokaran Nath Temple",
+     "reason": "duplicate of Gola Gokaran Nath Temple (same wikidata)",
+     "category": "Tourist attractions in Lakhimpur Kheri district"
+    },
+    {
+     "title": "Kheri Eidgah",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Lakhimpur Kheri district"
+    },
+    {
+     "title": "Lower Sharda Barrage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Lakhimpur Kheri district"
+    },
+    {
+     "title": "Kishanpur Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Lakhimpur Kheri district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 89,
+ "written": 90,
  "merged": 139,
- "review": 734,
+ "review": 733,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -8967,6 +9030,7 @@
   "uttar-pradesh:Kanpur Nagar",
   "uttar-pradesh:Kasganj",
   "uttar-pradesh:Kaushambi",
-  "uttar-pradesh:Kushinagar"
+  "uttar-pradesh:Kushinagar",
+  "uttar-pradesh:Lakhimpur Kheri"
  ]
 }
