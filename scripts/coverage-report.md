@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-07T20:46:06
+Generated: 2026-12-08T02:32:59
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -17,19 +17,19 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
 | Jharkhand | 52 | 50 | 15/24 | 9 | 7 | 19/54 |
 | Karnataka | 350 | 311 | 34/29 | 13 | 60 | 62/150 |
-| Kerala | 522 | 490 | 14/14 | 13 | 24 | 22/60 |
+| Kerala | 570 | 525 | 14/14 | 13 | 40 | 22/60 |
 | Madhya Pradesh | 219 | 196 | 45/56 | 13 | 20 | 70/247 |
-| Maharashtra | 412 | 302 | 39/35 | 14 | 57 | 100/221 |
+| Maharashtra | 496 | 356 | 39/35 | 14 | 57 | 102/221 |
 | Manipur | 27 | 24 | 9/16 | 8 | 26 | 7/35 |
 | Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 156 | 138 | 29/30 | 12 | 8 | 47/130 |
+| Odisha | 157 | 138 | 29/30 | 12 | 7 | 47/130 |
 | Punjab | 63 | 62 | 14/14 | 9 | 12 | 14/49 |
-| Rajasthan | 243 | 226 | 38/49 | 15 | 12 | 70/285 |
+| Rajasthan | 247 | 229 | 38/49 | 15 | 9 | 70/285 |
 | Sikkim | 31 | 27 | 6/6 | 8 | 15 | 8/6 |
-| Tamil Nadu | 279 | 271 | 38/38 | 11 | 47 | 55/99 |
-| Telangana | 83 | 83 | 24/31 | 11 | 25 | 27/81 |
+| Tamil Nadu | 421 | 389 | 38/38 | 13 | 42 | 56/99 |
+| Telangana | 95 | 91 | 24/31 | 11 | 20 | 29/81 |
 | Tripura | 15 | 15 | 6/8 | 7 | 30 | 6/12 |
 | Uttar Pradesh | 132 | 131 | 38/70 | 11 | 44 | 48/224 |
 | Uttarakhand | 64 | 64 | 11/13 | 7 | 15 | 17/56 |
@@ -290,18 +290,18 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Kodumbu Subramanya Swamy Temple | Palakkad | Temple | category, geosearch, wikipedia |
+| Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | category, geosearch, wikipedia |
+| Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | category, geosearch, wikipedia |
+| Thirupuraikkal Temple | Palakkad | Temple | category, geosearch, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
-| Muringamangalam Sreemahadevar Temple | Pathanamthitta | Temple | geosearch, wikipedia |
-| Ootukulangara Bhagavathy Temple, Peruvemba | Palakkad | Temple | geosearch, wikipedia |
-| Thirupuraikkal Temple | Palakkad | Temple | geosearch, wikipedia |
+| National Shrine Basilica of Our Lady of Ransom | Ernakulam | Temple | geosearch, wikipedia |
+| Agasthyamala Biosphere Reserve | Kollam | Monument | category, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
+| Andoor Kandan Sree Dharma Sastha Temple, Tholady | Thiruvananthapuram | Temple | category, wikipedia |
 | Archdiocese of Calicut | Kozhikode | Monument | category, wikipedia |
 | Arya Vaidya Sala | Malappuram | Monument | category, wikipedia |
 | Bekal Gokulam Goushala | Kasaragod | Monument | category, wikipedia |
 | Bethel Marthoma Church, Chengara | Pathanamthitta | Monument | category, wikipedia |
-| Centre Square Mall, Kochi | Ernakulam | Monument | category, wikipedia |
-| Chennamangalam Temple | Kozhikode | Temple | category, wikipedia |
 
 ## Madhya Pradesh
 
@@ -455,7 +455,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Ib Valley Coalfield | Jharsuguda | Hill Station | geosearch, wikipedia |
 | Hirakud Airstrip | Sambalpur | Monument | category, wikipedia |
 | Hirakud Captive Power Plant | Sambalpur | Monument | category, wikipedia |
-| Khalasuni Wildlife Sanctuary | Sambalpur | Monument | category, wikipedia |
 | Kumudabali | Rayagada | Temple | category, wikipedia |
 | Sisua village | Cuttack | Monument | category, wikipedia |
 | Sitalsasthi | Sambalpur | Monument | category, wikipedia |
@@ -501,10 +500,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Pathmeda | Jalore | Monument | category, wikipedia |
 | Purohito Ka Talab | Udaipur | Lake | category, wikipedia |
 | Rathasena Mata Temple | Udaipur | Temple | category, wikipedia |
-| Sanchareswar Mahadev Temple | Udaipur | Monument | category, wikipedia |
 | Sarmathura | Dholpur | Monument | category, wikipedia |
-| Udai Sagar Lake | Udaipur | Lake | category, wikipedia |
-| Rojhri dham | Ajmer | Temple | review-retry |
 
 ## Sikkim
 
@@ -533,24 +529,24 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Palace, Cave, Stepwell, Desert, Heritage Town
+**Categories missing entirely:** Stepwell, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Agasthiyar Falls | Tirunelveli | Waterfall | category, geosearch, wikipedia |
 | Chetpet Lake | Chennai | Lake | category, geosearch, wikipedia |
-| Kodandaramaswamy Temple, Ayodhyapatinam | Salem | Temple | category, geosearch, wikipedia |
+| Nandinadesvarar Temple, Poikainallur | Nagapattinam | Temple | category, geosearch, wikipedia |
 | Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
 | Thrippara Shiva Kshetram | — | Temple | hiwiki, wikidata, wikipedia |
-| Valisvarar Temple, Sevur | Tiruppur | Temple | category, geosearch, wikipedia |
-| Walajapet Kasiviswanathar Temple | Ranipet | Temple | category, geosearch, wikipedia |
+| Vellalore Lake | Coimbatore | Lake | category, geosearch, wikipedia |
+| Venugopalaswamy Temple, Ganapathy | Coimbatore | Temple | category, geosearch, wikipedia |
 | Adithyapuram Sun Temple | — | Temple | wikidata, wikipedia |
 | Amaramkavu | — | Temple | wikidata, wikipedia |
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
 | Avanangattilkalari Vishnumaya Temple | — | Temple | wikidata, wikipedia |
 | Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
+| Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 
 ## Telangana
 
@@ -566,14 +562,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mrugavani National Park | Hyderabad | Monument | category, geosearch, hiwiki, wikidata, wikipedia |
 | Katta Maisamma Temple | Yadadri Bhuvanagiri | Temple | category, geosearch, wikidata, wikipedia |
 | Sanghi Temple | Ranga Reddy | Temple | category, geosearch, wikidata, wikipedia |
-| Eturnagaram Wildlife Sanctuary | — | Wildlife | hiwiki, wikidata, wikipedia |
 | Kolleru Lake | — | Lake | hiwiki, wikidata, wikipedia |
-| Pocharam Lake | — | Lake | category, wikidata, wikipedia |
-| Ranganathaswamy Temple, Jiyaguda | — | Temple | category, wikidata, wikipedia |
-| Saroornagar Lake | — | Lake | category, wikidata, wikipedia |
-| Shamirpet Lake | — | Lake | category, wikidata, wikipedia |
 | Neelakantheswara Temple, Nizamabad | Nizamabad | Temple | geosearch, wikipedia |
 | Thimmapur (Haveli), Warangal | Hanamkonda | Palace | geosearch, wikipedia |
+| Kuchadri Venkateshwara Swamy Temple | Medak | Temple | category, wikipedia |
+| Lakaram lake | Khammam | Monument | category, wikipedia |
+| Palair Lake | Khammam | Monument | category, wikipedia |
+| Panagal Museum | Nalgonda | Monument | category, wikipedia |
+| Pandavula Gutta | Hanamkonda | Monument | category, wikipedia |
 
 ## Tripura
 
