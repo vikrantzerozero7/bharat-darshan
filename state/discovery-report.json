@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T07:55:44",
+ "at": "2026-12-08T19:02:18",
  "sources": [
   "category",
   "geo",
@@ -11,21 +11,21 @@
    "arunachal-pradesh",
    "assam",
    "bihar",
-   "chhattisgarh",
    "gujarat",
    "haryana",
    "himachal-pradesh",
    "jharkhand",
    "karnataka",
+   "meghalaya",
+   "nagaland",
+   "chhattisgarh",
+   "goa",
+   "kerala",
    "madhya-pradesh",
    "maharashtra",
    "manipur",
-   "meghalaya",
    "mizoram",
-   "nagaland",
    "odisha",
-   "goa",
-   "kerala",
    "punjab",
    "rajasthan",
    "sikkim",
@@ -47,87 +47,22 @@
   "districtCategories": true
  },
  "states": {
-  "maharashtra:Pune": {
-   "state": "maharashtra",
-   "district": "Pune",
-   "candidates": 148,
-   "considered": 80,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 439,
+  "kerala:Alappuzha": {
+   "state": "kerala",
+   "district": "Alappuzha",
+   "candidates": 76,
+   "considered": 76,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 579,
    "added": [
     {
-     "name": "ISKCON Temple, Pune",
-     "district": "Pune",
+     "name": "Haripad Sree Subrahmanya Swamy Temple",
+     "district": "Alappuzha",
      "category": "Temple",
-     "wikidata": "Q15227685",
-     "lat": 18.26,
-     "lon": 73.52,
-     "sources": [
-      "category",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Rajmachi",
-     "district": "Pune",
-     "category": "Fort",
-     "wikidata": "Q3635161",
-     "lat": 18.8258,
-     "lon": 73.39553,
-     "sources": [
-      "category",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Ranjangaon Ganpati",
-     "district": "Pune",
-     "category": "Temple",
-     "wikidata": "Q7293114",
-     "lat": 18.75,
-     "lon": 74.23333,
-     "sources": [
-      "category",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Rohida fort",
-     "district": "Pune",
-     "category": "Fort",
-     "wikidata": "Q19895881",
-     "lat": 18.10278,
-     "lon": 73.82083,
-     "sources": [
-      "category",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Shantinath Jain Teerth",
-     "district": "Pune",
-     "category": "Temple",
-     "wikidata": "Q17069782",
-     "lat": 18.12386,
-     "lon": 75.01764,
-     "sources": [
-      "category",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Shinde Chhatri",
-     "district": "Pune",
-     "category": "Monument",
-     "wikidata": "Q7497295",
-     "lat": 18.49154,
-     "lon": 73.89731,
+     "wikidata": "Q13115236",
+     "lat": 9.28472,
+     "lon": 76.50139,
      "sources": [
       "category",
       "wikipedia",
@@ -137,405 +72,754 @@
    ],
    "merged": [
     {
-     "parent": "maharashtra-shaniwar-wada",
-     "parentName": "Shaniwar Wada",
-     "name": "Dagadusheth Halwai Ganapati Temple",
-     "lat": 18.51639,
-     "lon": 73.85611,
+     "parent": "kerala-chettikulangara-devi-temple",
+     "parentName": "Chettikulangara Devi Temple",
+     "name": "Chettikulangara Kumbha Bharani",
+     "lat": 9.227,
+     "lon": 76.517,
      "category": "Temple",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
-     "wikidata": "Q5208445",
-     "source": "Tourist attractions in Pune",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chettikulangara_Kumbha_Bharani",
+     "wikidata": "Q16890298",
+     "source": "Festivals in Alappuzha district",
      "nemtron": true
     },
     {
-     "parent": "maharashtra-shaniwar-wada",
-     "parentName": "Shaniwar Wada",
-     "name": "Kasba Ganapati",
-     "lat": 18.51889,
-     "lon": 73.85694,
+     "parent": "kerala-basilica-of-st-mary-champakulam",
+     "parentName": "Basilica of St. Mary, Champakulam",
+     "name": "St. Mary's Forane Church, Pulinkunnoo",
+     "lat": 9.412,
+     "lon": 76.41,
      "category": "Temple",
-     "distanceKm": 0.16,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kasba_Ganapati",
-     "wikidata": "Q6374068",
-     "source": "Hindu temples in Pune",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Forane_Church,_Pulinkunnoo",
+     "wikidata": "Q127502503",
+     "source": "Churches in Alappuzha district",
      "nemtron": true
     },
     {
-     "parent": "maharashtra-shaniwar-wada",
-     "parentName": "Shaniwar Wada",
-     "name": "Lal Mahal",
-     "lat": 18.51879,
-     "lon": 73.85654,
-     "category": "Palace",
-     "distanceKm": 0.12,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lal_Mahal",
-     "wikidata": "Q13642664",
-     "source": "Tourist attractions in Pune",
-     "nemtron": true
-    },
-    {
-     "parent": "maharashtra-raja-dinkar-kelkar-museum",
-     "parentName": "Raja Dinkar Kelkar Museum",
-     "name": "Mahatma Phule Mandai",
-     "lat": 18.51294,
-     "lon": 73.8563,
-     "category": "Monument",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
-     "wikidata": "Q6747716",
-     "source": "Retail markets in Pune",
-     "nemtron": true
-    },
-    {
-     "parent": "maharashtra-bal-gandharva-ranga-mandir",
-     "parentName": "Bal Gandharva Ranga Mandir",
-     "name": "Mahatma Phule Museum",
-     "lat": 18.52355,
-     "lon": 73.84517,
-     "category": "Museum",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Phule_Museum",
-     "wikidata": "Q17071127",
-     "source": "Museums in Pune",
-     "nemtron": true
-    },
-    {
-     "parent": "maharashtra-bal-gandharva-ranga-mandir",
-     "parentName": "Bal Gandharva Ranga Mandir",
-     "name": "Pataleshwar Caves",
-     "lat": 18.527,
-     "lon": 73.84978,
-     "category": "Cave",
-     "distanceKm": 0.53,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pataleshwar_Caves",
-     "wikidata": "Q7144204",
-     "source": "Tourist attractions in Pune",
-     "nemtron": true
-    },
-    {
-     "parent": "maharashtra-shaniwar-wada",
-     "parentName": "Shaniwar Wada",
-     "name": "Shrimant Bhausaheb Rangari Ganapati Temple",
-     "lat": 18.5175,
-     "lon": 73.8555,
+     "parent": "kerala-old-syrian-church-chengannur",
+     "parentName": "Old Syrian Church, Chengannur",
+     "name": "Thrichittatt Maha Vishnu Temple",
+     "lat": 9.32667,
+     "lon": 76.60417,
      "category": "Temple",
-     "distanceKm": 0.18,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shrimant_Bhausaheb_Rangari_Ganapati_Temple",
-     "wikidata": "Q85800998",
-     "source": "Hindu temples in Pune",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thrichittatt_Maha_Vishnu_Temple",
+     "wikidata": "Q7798125",
+     "source": "Hindu temples in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavil-malika",
+     "parentName": "Kadavil Malika",
+     "name": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "lat": 9.33658,
+     "lon": 76.60939,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kallisseri_Azhakiyakavu_Devi_Temple,_Chengannur",
+     "wikidata": "Q24906300",
+     "source": "Hindu temples in Alappuzha district",
      "nemtron": true
     }
    ],
    "review": 0,
    "rejected": [
     {
-     "title": "Chhatrapati Shivaji Maharaj Museum of Indian History",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
+     "title": "Kandiyoor Sree Mahadeva Temple",
+     "reason": "duplicate of Kandiyoor Sree Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Chintamani Temple, Theur",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
+     "title": "Kanichukulangara Devi Temple",
+     "reason": "duplicate of Kanichukulangara Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Dagadusheth Halwai Ganapati Temple",
-     "reason": "merged into Shaniwar Wada",
-     "category": "Tourist attractions in Pune"
+     "title": "Karthyayani Devi Temple, Cherthala",
+     "reason": "duplicate of Cherthala Karthyayani Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Dilawar Khan's Tomb and Mosque",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Pune district"
+     "title": "Krishnapuram Palace",
+     "reason": "duplicate of Krishnapuram Palace (same wikidata)",
+     "category": "Tourist attractions in Alappuzha district"
     },
     {
-     "title": "Fort Jadhavgadh",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Pune"
+     "title": "Kuttikattu Sree Bhadra Kali Devi Temple",
+     "reason": "duplicate of Kuttikattu Sree Bhadra Kali Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Gambhirgad",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
+     "title": "Manakkattu Devi Temple",
+     "reason": "duplicate of Manakkattu Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Ganesha Temple, Morgaon",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
+     "title": "Manakkodam Lighthouse",
+     "reason": "duplicate of Manakkodam Lighthouse (same wikidata)",
+     "category": "Buildings and structures in Alappuzha district"
     },
     {
-     "title": "Gayakwadwada",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Pune"
+     "title": "Mannar Thrikkuratti Mahadeva Temple",
+     "reason": "duplicate of Mannar Thrikkuratti Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Ghangad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
+     "title": "Mannarasala Temple",
+     "reason": "duplicate of Mannarasala Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Girawali Observatory",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Pune district"
+     "title": "Mullakkal Temple",
+     "reason": "duplicate of Mullakkal Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Hadapsar",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Software technology parks in Pune"
+     "title": "Nalpathaneeswaram Sree Mahadeva Temple",
+     "reason": "duplicate of Nalpathaneeswaram Sree Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Hadsar",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
+     "title": "Nalukulangara Maha Devi Temple",
+     "reason": "duplicate of Nalukulangara Maha Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Hargad Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
+     "title": "Old Syrian Church, Chengannur",
+     "reason": "duplicate of Old Syrian Church, Chengannur (same wikidata)",
+     "category": "Churches in Alappuzha district"
     },
     {
-     "title": "Hinjawadi",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Software technology parks in Pune"
+     "title": "Padanilam Parabrahma Temple",
+     "reason": "duplicate of Padanilam Parabrahma Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Indori fort",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
+     "title": "Padayanivettom",
+     "reason": "duplicate of Padayanivettom (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Jejuri",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
+     "title": "Puliyur Mahavishnu Temple",
+     "reason": "duplicate of Puliyur Mahavishnu Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
     },
     {
-     "title": "Jivdhan",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Kamala Nehru Park, Pune",
-     "reason": "duplicate",
-     "category": "Parks in Pune"
-    },
-    {
-     "title": "Karla Caves",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Kasba Ganapati",
-     "reason": "merged into Shaniwar Wada",
-     "category": "Hindu temples in Pune"
-    },
-    {
-     "title": "Khadakwasla Dam",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Kharadi",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Software technology parks in Pune"
-    },
-    {
-     "title": "Korigad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Kothaligad",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Kukdeshwar Temple",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Pune district"
-    },
-    {
-     "title": "Lal Mahal",
-     "reason": "merged into Shaniwar Wada",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Laxmi Narsimha Temple, Nira Narsingpur",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
-    },
-    {
-     "title": "Lenyadri",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune district"
-    },
-    {
-     "title": "Lohagad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Lok Bhavan, Pune",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Pune"
-    },
-    {
-     "title": "Magarpatta",
-     "reason": "nemtron: town - not a tourist place",
-     "category": "Software technology parks in Pune"
-    },
-    {
-     "title": "Mahatma Phule Mandai",
-     "reason": "merged into Raja Dinkar Kelkar Museum",
-     "category": "Retail markets in Pune"
-    },
-    {
-     "title": "Mahatma Phule Museum",
-     "reason": "merged into Bal Gandharva Ranga Mandir",
-     "category": "Museums in Pune"
-    },
-    {
-     "title": "Malhargad",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Mayureshwar Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Mohangad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Mulshi Dam",
-     "reason": "duplicate",
-     "category": "Dams in Pune district"
-    },
-    {
-     "title": "Naneghat",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "National War Memorial Southern Command",
-     "reason": "duplicate",
-     "category": "Museums in Pune"
-    },
-    {
-     "title": "Ohel David Synagogue",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Pune"
-    },
-    {
-     "title": "Panshet Dam",
-     "reason": "duplicate",
-     "category": "Dams in Pune district"
-    },
-    {
-     "title": "Parvati Hill",
-     "reason": "duplicate",
-     "category": "Hindu temples in Pune"
-    },
-    {
-     "title": "Pashan Lake",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Pataleshwar Caves",
-     "reason": "merged into Bal Gandharva Ranga Mandir",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Pune Riverfront",
-     "reason": "duplicate",
-     "category": "Buildings and structures in Pune"
-    },
-    {
-     "title": "Pune Tribal Museum",
-     "reason": "duplicate",
-     "category": "Museums in Pune"
-    },
-    {
-     "title": "Pune-Okayama Friendship Garden",
-     "reason": "duplicate",
-     "category": "Parks in Pune"
-    },
-    {
-     "title": "Purandar Fort",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "R. K. Laxman Museum",
-     "reason": "duplicate",
-     "category": "Museums in Pune"
-    },
-    {
-     "title": "Raigad Fort",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Raja Dinkar Kelkar Museum",
-     "reason": "duplicate",
-     "category": "Museums in Pune"
-    },
-    {
-     "title": "Rajgad",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Rajiv Gandhi Zoological Park",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Rasalgad",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune district"
-    },
-    {
-     "title": "Raviwar Peth, Pune",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Retail markets in Pune"
-    },
-    {
-     "title": "Sarasbaug",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Shaniwar Wada",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Pune"
-    },
-    {
-     "title": "Shivneri Fort",
-     "reason": "duplicate",
-     "category": "Forts in Pune district"
-    },
-    {
-     "title": "Shree Shiv Chhatrapati Sports Complex velodrome",
+     "title": "Rajiv Gandhi Combined Cycle Power Plant",
      "reason": "non-tourist place",
-     "category": "Buildings and structures in Pune"
+     "category": "Buildings and structures in Alappuzha district"
     },
     {
-     "title": "Shrimant Bhausaheb Rangari Ganapati Temple",
-     "reason": "merged into Shaniwar Wada",
-     "category": "Hindu temples in Pune"
+     "title": "Revi Karunakaran Memorial Museum",
+     "reason": "duplicate of Revi Karunakaran Memorial Museum (same wikidata)",
+     "category": "Buildings and structures in Alappuzha"
+    },
+    {
+     "title": "Sree Narayanapuram Thrikkayil Temple",
+     "reason": "duplicate of Sree Narayanapuram Thrikkayil Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "St. Andrew's Basilica, Arthunkal",
+     "reason": "duplicate of St. Andrew's Basilica, Arthunkal (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. George Orthodox Church, Cheppad",
+     "reason": "duplicate of St. George Orthodox Church, Cheppad (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Joseph's Church, Chennamkary",
+     "reason": "duplicate of St. Joseph's Church, Chennamkary (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Pulinkunnoo",
+     "reason": "merged into Basilica of St. Mary, Champakulam",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Thomas Church, Kokkamangalam",
+     "reason": "duplicate of St. Thomas Church, Kokkamangalam (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Thanneermukkom Bund",
+     "reason": "duplicate of Thanneermukkom Bund (same wikidata)",
+     "category": "Tourist attractions in Alappuzha district"
+    },
+    {
+     "title": "Thiruvanvandoor Mahavishnu Temple",
+     "reason": "duplicate of Thiruvanvandoor Mahavishnu Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Thrichattukulam Mahadeva Temple",
+     "reason": "duplicate of Thrichattukulam Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Thrichittatt Maha Vishnu Temple",
+     "reason": "merged into Old Syrian Church, Chengannur",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Valiyakulangara Devi Temple",
+     "reason": "duplicate of Valiyakulangara Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Velorvattom Sri Mahadeva Temple",
+     "reason": "duplicate of Velorvattom Sri Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Vethalan Kavu Mahadeva Temple",
+     "reason": "duplicate of Vethalan Kavu Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Vettikulangara Devi Temple Cheppad",
+     "reason": "duplicate of Vettikulangara Devi Temple Cheppad (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kumarakom Bird Sanctuary",
+     "reason": "duplicate of Kumarakom Bird Sanctuary (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Neelamperoor Palli Bhagavathi Temple",
+     "reason": "duplicate of Neelamperoor Palli Bhagavathi Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Panachikkadu Temple",
+     "reason": "duplicate of Panachikkadu Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Perunna Subrahmanya Swami Temple",
+     "reason": "duplicate of Perunna Subrahmanya Swami Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vazhappally Maha Siva Temple",
+     "reason": "duplicate of Vazhappally Maha Siva Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adichikkavu Sree Durga Devi Kshetram",
+     "reason": "duplicate of Adichikkavu Sree Durga Devi Kshetram (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Anandeshwaram Mahadeva Temple",
+     "reason": "duplicate of Anandeshwaram Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Chakkulathukavu Temple",
+     "reason": "duplicate of Chakkulathukavu Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "reason": "merged into Kadavil Malika",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Karingattukavu Devi Temple",
+     "reason": "duplicate of Karingattukavu Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kurakkavu Temple",
+     "reason": "duplicate of Kurakkavu Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Maqam Masjid",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Religious buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "Marthoma Church, Cheppad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Mavelikara Maruthakshi Devi Temple",
+     "reason": "duplicate of Mavelikara Maruthakshi Devi Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Pattambalam",
+     "reason": "duplicate of Pattambalam (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Saukar Masjid",
+     "reason": "duplicate of Saukar Masjid (same wikidata)",
+     "category": "Religious buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "Sree Venu Gopala Swamy, Purakkad",
+     "reason": "duplicate of Sree Venu Gopala Swamy, Purakkad (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "St. Bursouma's Church, Attuva",
+     "reason": "duplicate of St. Bursouma's Church, Attuva (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. George's Jacobite Church, Cheppad",
+     "reason": "duplicate of St. George's Jacobite Church, Cheppad (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Mary's Orthodox Cathedral, Puthencavu",
+     "reason": "duplicate of St. Mary's Orthodox Cathedral, Puthencavu (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Thomas Church, Thumpoly",
+     "reason": "duplicate of St. Thomas Church, Thumpoly (same wikidata)",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "St. Thomas Mar Thoma Church, Pallipad",
+     "reason": "duplicate of St. Thomas Mar Thoma Church, Pallipad (same spot (<0.7 km))",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Thakazhy Sree Dharma Sastha Temple",
+     "reason": "duplicate of Thakazhy Sree Dharma Sastha Temple (same spot (<0.7 km))",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Vadakkan Koyikkal Devi Temple Puthiyavila",
+     "reason": "duplicate of Vadakkan Koyikkal Devi Temple Puthiyavila (same spot (<0.7 km))",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kalarickal Manikanda Swami Temple",
+     "reason": "duplicate of Kalarickal Manikanda Swami Temple (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Marth Mariam Immaculate Conception Shrine Basilica",
+     "reason": "duplicate of Marth Mariam Immaculate Conception Shrine Basilica (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrikodithanam Mahavishnu Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
+  },
+  "kerala:Kottayam": {
+   "state": "kerala",
+   "district": "Kottayam",
+   "candidates": 78,
+   "considered": 78,
+   "accepted": 11,
+   "picked": 5,
+   "seedTotal": 582,
+   "added": [
+    {
+     "name": "Chirakkadavu Sree Mahadeva Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q5101815",
+     "lat": 9.54469,
+     "lon": 76.76519,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Erumely Sree Dharmasastha Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q24265929",
+     "lat": 9.48011,
+     "lon": 76.844,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. Thomas Cathedral, Pala",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7591925",
+     "lat": 9.70687,
+     "lon": 76.6802,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thazhathangady Pally",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7711588",
+     "lat": 9.5931,
+     "lon": 76.50185,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thirunakkara Sree Mahadevar Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7785378",
+     "lat": 9.59045,
+     "lon": 76.51865,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Talikotta Mahadeva Temple",
+     "lat": 9.59633,
+     "lon": 76.5066,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Talikotta_Mahadeva_Temple",
+     "wikidata": "Q13112423",
+     "source": "Hindu temples in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Thazhathangady Juma Mosque",
+     "lat": 9.59861,
+     "lon": 76.50556,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque",
+     "wikidata": "Q7711587",
+     "source": "Religious buildings and structures in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "kerala-changanassery",
+     "parentName": "Changanassery",
+     "name": "Holy Family Syro-Malabar Church, Mannila",
+     "lat": 9.46667,
+     "lon": 76.55,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Family_Syro-Malabar_Church,_Mannila",
+     "wikidata": "Q5885456",
+     "source": "Churches in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Archeparchy of Kottayam",
+     "reason": "nemtron: organisation - Administrative religious office, not a tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Aruvithura Church",
+     "reason": "duplicate of Aruvithura Church (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Changanassery",
+     "reason": "nemtron: town - Town, not a tourist attraction",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Cheruvally Devi Temple",
+     "reason": "duplicate of Cheruvally Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Diocese of Vijayapuram",
+     "reason": "nemtron: organisation - Administrative office, not tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Shastha Temple",
+     "reason": "duplicate of Elamgulam Sree Dharma Sastha Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Ettumanoor Mahadevar Temple",
+     "reason": "duplicate of Ettumanoor Mahadevar Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Illickal Kallu",
+     "reason": "duplicate of Illickal Kallu (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Immaculate Heart of Mary Cathedral, Kottayam",
+     "reason": "duplicate of Immaculate Heart of Mary Cathedral, Kottayam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kattikkayam Waterfalls",
+     "reason": "duplicate of Kattikkayam Waterfalls (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Kidangoor Subramanya Swami Temple",
+     "reason": "duplicate of Kidangoor Subramanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kottayam",
+     "reason": "nemtron: generic name (Administrative center, not a tourist attraction)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Kozha Sree Narasimhaswami Temple",
+     "reason": "duplicate of Kozha Sree Narasimhaswami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kumarakom Bird Sanctuary",
+     "reason": "duplicate of Kumarakom Bird Sanctuary (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Lakshmipuram Palace",
+     "reason": "duplicate of Lakshmipuram Palace (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Manakkattu Bhadra Temple",
+     "reason": "duplicate of Manakkattu Bhadra Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Marth Mariam Syro-Malabar Church, Kuravilangad",
+     "reason": "duplicate of Marth Mariam Syro-Malabar Church, Kuravilangad (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Monastery of Saint Thomas, Vettikkal",
+     "reason": "duplicate of Monastery of Saint Thomas, Vettikkal (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Morkulangara Devi Temple",
+     "reason": "duplicate of Morkulangara Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Munroe Lighthouse",
+     "reason": "duplicate of Munroe Lighthouse (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Neelamperoor Palli Bhagavathi Temple",
+     "reason": "duplicate of Neelamperoor Palli Bhagavathi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Neendoor Subrahmanya Swami Temple",
+     "reason": "duplicate of Neendoor Subrahmanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Nethalloor Devi Temple",
+     "reason": "duplicate of Nethalloor Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pala, Kerala",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Pampanal Waterfalls",
+     "reason": "duplicate of Pampanal Waterfalls (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Panachikkadu Temple",
+     "reason": "duplicate of Panachikkadu Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Parippu Mahadeva Temple",
+     "reason": "duplicate of Parippu Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pattupurackal Bhagavathy Temple",
+     "reason": "duplicate of Pattupurackal Bhagavathy Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Periyar National Park",
+     "reason": "duplicate of Periyar National Park (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Perunna Subrahmanya Swami Temple",
+     "reason": "duplicate of Perunna Subrahmanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Puliyannoor Mahadeva Temple",
+     "reason": "duplicate of Puliyannoor Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pundareekapuram Temple",
+     "reason": "duplicate of Pundareekapuram Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Saint Augustine's Forane Church, Ramapuram",
+     "reason": "duplicate of Saint Augustine's Forane Church, Ramapuram (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. George Orthodox Church, Puthuppally",
+     "reason": "duplicate of St. George Orthodox Church, Puthuppally (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Joseph's Monastery Shrine, Mannanam",
+     "reason": "duplicate of St. Joseph's Monastery Shrine, Mannanam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Church, Vechoor",
+     "reason": "duplicate of St. Mary's Church, Vechoor (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Athirampuzha",
+     "reason": "duplicate of St. Mary's Forane Church, Athirampuzha (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Bharananganam",
+     "reason": "duplicate of St. Mary's Forane Church, Bharananganam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral, Manarcad",
+     "reason": "duplicate of St. Mary's Jacobite Syrian Cathedral, Manarcad (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Metropolitan Cathedral, Changanassery",
+     "reason": "duplicate of St. Mary's Metropolitan Cathedral, Changanassery (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Kottayam",
+     "reason": "duplicate of St. Mary's Orthodox Church, Kottayam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Maikavu",
+     "reason": "duplicate",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Talikotta Mahadeva Temple",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Thanneermukkom Bund",
+     "reason": "duplicate of Thanneermukkom Bund (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Thazhathangady Juma Mosque",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Religious buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Vaikom Sree Mahadeva Temple",
+     "reason": "duplicate of Vaikom Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Vazhappally Maha Siva Temple",
+     "reason": "duplicate of Vazhappally Maha Siva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pentecostal Theological Seminary, Kottayam",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Anicad Sree Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Holy Family Syro-Malabar Church, Mannila",
+     "reason": "merged into Changanassery",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kadamuri Narasimhaswamy Temple, Kadamuri",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Statue of Parashurama",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Kottayam district"
     }
    ]
   }
  },
  "written": 6,
  "merged": 7,
- "review": 760,
+ "review": 762,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
