@@ -11602,11 +11602,219 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Thoothukudi": {
+   "state": "tamil-nadu",
+   "district": "Thoothukudi",
+   "candidates": 28,
+   "considered": 28,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 380,
+   "added": [
+    {
+     "name": "Makara Nedunkuzhaikathar Temple",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q6738744",
+     "lat": 8.60322,
+     "lon": 77.98603,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Srivaikuntanathan Perumal temple",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q7586534",
+     "lat": 8.63117,
+     "lon": 77.90961,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. Joseph Shrine, Panagudi",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q11165948",
+     "lat": 8.3169,
+     "lon": 77.5777,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. Stephen's Church, Kombuthurai",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q7591740",
+     "lat": 8.58063,
+     "lon": 78.1328,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Subramaniya Swamy Temple, Tiruchendur",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q7785263",
+     "lat": 8.49583,
+     "lon": 78.1292,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thirupuliyangudi Perumal Temple",
+     "district": "Thoothukudi",
+     "category": "Temple",
+     "wikidata": "Q7785239",
+     "lat": 8.63975,
+     "lon": 77.93278,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-kalugasalamoorthy-temple",
+     "parentName": "Kalugasalamoorthy temple",
+     "name": "Vettuvan Koil",
+     "lat": 9.15295,
+     "lon": 77.7044,
+     "category": "Monument",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vettuvan_Koil",
+     "wikidata": "Q24289564",
+     "source": "Hindu temples in Thoothukudi district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Adinatha Perumal Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Basilica of Our Lady of Snows, Thoothukudi",
+     "reason": "duplicate",
+     "category": "Churches in Thoothukudi district"
+    },
+    {
+     "title": "Irattai Thiruppathy",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Kailasanathar Temple, Srivaikuntam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Kalugasalamoorthy temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Karkuvel Ayyanar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Khutba Periya Palli, Kayalpattinam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Thoothukudi district"
+    },
+    {
+     "title": "Vettuvan Koil",
+     "reason": "merged into Kalugasalamoorthy temple",
+     "category": "Hindu temples in Thoothukudi district"
+    },
+    {
+     "title": "Manal Matha Shrine",
+     "reason": "no reusable photo",
+     "category": "Churches in Thoothukudi district"
+    },
+    {
+     "title": "Panchalankurichi Fort",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Srinivasa Perumal Temple, Tirukulandhai",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Thoothukudi district"
+    }
+   ]
   }
  },
- "written": 160,
- "merged": 159,
- "review": 796,
+ "written": 166,
+ "merged": 160,
+ "review": 798,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11708,6 +11916,7 @@
   "tamil-nadu:Sivaganga",
   "tamil-nadu:Tenkasi",
   "tamil-nadu:Thanjavur",
-  "tamil-nadu:Theni"
+  "tamil-nadu:Theni",
+  "tamil-nadu:Thoothukudi"
  ]
 }
