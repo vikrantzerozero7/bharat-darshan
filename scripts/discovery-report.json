@@ -5138,11 +5138,93 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 12,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 71,
+   "added": [
+    {
+     "name": "Panna Tal",
+     "district": "Almora",
+     "category": "Lake",
+     "wikidata": "Q7131367",
+     "lat": 29.357,
+     "lon": 79.531,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "outside state (Sudurpashchim Province)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panna Tal",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 32,
+ "written": 33,
  "merged": 132,
- "review": 768,
+ "review": 767,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -5369,6 +5451,7 @@
   "uttar-pradesh:Sonbhadra",
   "uttar-pradesh:Sultanpur",
   "uttar-pradesh:Unnao",
-  "uttar-pradesh:Varanasi"
+  "uttar-pradesh:Varanasi",
+  "uttarakhand:Almora"
  ]
 }
