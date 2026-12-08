@@ -11931,11 +11931,58 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Uttarkashi": {
+   "state": "uttarakhand",
+   "district": "Uttarkashi",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 70,
+   "added": [
+    {
+     "name": "Govind Pashu Vihar National Park",
+     "district": "Uttarkashi",
+     "category": "Wildlife",
+     "wikidata": "Q5589844",
+     "lat": 31.1,
+     "lon": 78.29,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Maneri Dam",
+     "reason": "duplicate of Maneri Dam (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Pashu Vihar National Park",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 125,
+ "written": 126,
  "merged": 183,
- "review": 715,
+ "review": 714,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12174,6 +12221,7 @@
   "uttarakhand:Pithoragarh",
   "uttarakhand:Rudraprayag",
   "uttarakhand:Tehri Garhwal",
-  "uttarakhand:Udham Singh Nagar"
+  "uttarakhand:Udham Singh Nagar",
+  "uttarakhand:Uttarkashi"
  ]
 }
