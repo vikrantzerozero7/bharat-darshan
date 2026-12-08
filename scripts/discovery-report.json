@@ -13502,11 +13502,165 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Hanamkonda": {
+   "state": "telangana",
+   "district": "Hanamkonda",
+   "candidates": 17,
+   "considered": 17,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 86,
+   "added": [
+    {
+     "name": "Kakatiya Trikutalayam Mutharam",
+     "district": "Hanamkonda",
+     "category": "Temple",
+     "wikidata": "Q137030939",
+     "lat": 17.7319,
+     "lon": 79.234,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Public Garden, Hanamkonda",
+     "district": "Hanamkonda",
+     "category": "Garden",
+     "wikidata": "Q28154036",
+     "lat": 18.00849,
+     "lon": 79.55995,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-warangal-fort",
+     "parentName": "Warangal Fort",
+     "name": "Kakatiya Kala Thoranam",
+     "lat": 17.95629,
+     "lon": 79.61605,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+     "wikidata": "Q17151930",
+     "source": "Tourist attractions in Warangal",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-warangal-museum",
+     "parentName": "Warangal Museum",
+     "name": "Kakatiya Musical Garden",
+     "lat": 17.9909,
+     "lon": 79.5886,
+     "category": "Garden",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+     "wikidata": "Q48727737",
+     "source": "Tourist attractions in Warangal",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhadrakali Temple, Warangal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Govindarajula Gutta",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Kakatiya Kala Thoranam",
+     "reason": "merged into Warangal Fort",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Zoological Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hanamkonda district"
+    },
+    {
+     "title": "Kota Gullu",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Padmakshi Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thousand Pillar Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Warangal Museum",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Dharmasagar, India",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kakatiya Musical Garden",
+     "reason": "merged into Warangal Museum",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Pandavula Gutta",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Public Garden, Hanamkonda",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thimmapur (Haveli), Warangal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Pandavula Gutta",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Warangal"
+    }
+   ]
   }
  },
- "written": 213,
- "merged": 165,
- "review": 789,
+ "written": 215,
+ "merged": 167,
+ "review": 788,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -13621,6 +13775,7 @@
   "tamil-nadu:Viluppuram",
   "tamil-nadu:Virudhunagar",
   "telangana:Adilabad",
-  "telangana:Bhadradri Kothagudem"
+  "telangana:Bhadradri Kothagudem",
+  "telangana:Hanamkonda"
  ]
 }
