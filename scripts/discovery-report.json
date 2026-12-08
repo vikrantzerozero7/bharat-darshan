@@ -10975,11 +10975,59 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Medak": {
+   "state": "telangana",
+   "district": "Medak",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 105,
+   "added": [
+    {
+     "name": "Kuchadri Venkateshwara Swamy Temple",
+     "district": "Medak",
+     "category": "Temple",
+     "wikidata": "Q6441392",
+     "lat": 18.07309,
+     "lon": 78.23153,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Saraswathi Kshetramu, Ananthasagar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Medak district"
+    },
+    {
+     "title": "Wargal Saraswati Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Medak district"
+    },
+    {
+     "title": "Kuchadri Venkateshwara Swamy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Medak district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 149,
+ "written": 150,
  "merged": 161,
- "review": 771,
+ "review": 770,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11107,6 +11155,7 @@
   "telangana:Komaram Bheem Asifabad",
   "telangana:Mahabubabad",
   "telangana:Mahabubnagar",
-  "telangana:Mancherial"
+  "telangana:Mancherial",
+  "telangana:Medak"
  ]
 }
