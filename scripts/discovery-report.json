@@ -7918,11 +7918,69 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Etawah": {
+   "state": "uttar-pradesh",
+   "district": "Etawah",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 154,
+   "added": [
+    {
+     "name": "Statue of Krishna, Saifai",
+     "district": "Etawah",
+     "category": "Monument",
+     "wikidata": "Q110300547",
+     "lat": 26.96159,
+     "lon": 78.95784,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Etawah Safari Park",
+     "reason": "duplicate of Etawah Safari Park (same wikidata)",
+     "category": "Tourist attractions in Etawah district"
+    },
+    {
+     "title": "Saifai Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Etawah district"
+    },
+    {
+     "title": "Sarsai Nawar Wetland",
+     "reason": "duplicate of Sarsai Nawar Wetland (same wikidata)",
+     "category": "Tourist attractions in Etawah district"
+    },
+    {
+     "title": "Statue of Krishna, Saifai",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Etawah district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 83,
+ "written": 84,
  "merged": 136,
- "review": 739,
+ "review": 738,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -8098,6 +8156,7 @@
   "uttar-pradesh:Chandauli",
   "uttar-pradesh:Chitrakoot",
   "uttar-pradesh:Deoria",
-  "uttar-pradesh:Etah"
+  "uttar-pradesh:Etah",
+  "uttar-pradesh:Etawah"
  ]
 }
