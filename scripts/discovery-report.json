@@ -4392,10 +4392,311 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Mayiladuthurai": {
+   "state": "tamil-nadu",
+   "district": "Mayiladuthurai",
+   "candidates": 85,
+   "considered": 80,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 543,
+   "added": [
+    {
+     "name": "Sayavaneswarar Temple",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q38250471",
+     "lat": 11.13056,
+     "lon": 79.79,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Swetharanyeswarar Temple",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q7655931",
+     "lat": 11.17528,
+     "lon": 79.80944,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thanthondreeswarar Temple, Akkur",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q12973924",
+     "lat": 11.10291,
+     "lon": 79.78593,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tharangambadi",
+     "district": "Mayiladuthurai",
+     "category": "Heritage Town",
+     "wikidata": "Q732594",
+     "lat": 11.02917,
+     "lon": 79.84944,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thiruarimeya Vinnagaram",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q7785259",
+     "lat": 11.17472,
+     "lon": 79.77861,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thiruchsemponsey",
+     "district": "Mayiladuthurai",
+     "category": "Temple",
+     "wikidata": "Q7785270",
+     "lat": 11.17833,
+     "lon": 79.77944,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "Maritime Museum, Tranquebar",
+     "lat": 11.02589,
+     "lon": 79.85492,
+     "category": "Museum",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maritime_Museum,_Tranquebar",
+     "wikidata": "Q63993718",
+     "source": "Museums in Mayiladuthurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-kumarakattalai-subramaniya-swamy-temple",
+     "parentName": "Kumarakattalai Subramaniya Swamy Temple",
+     "name": "Mayuranathaswami Temple, Mayiladuthurai",
+     "lat": 11.09556,
+     "lon": 79.65611,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayuranathaswami_Temple,_Mayiladuthurai",
+     "wikidata": "Q6798115",
+     "source": "Hindu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "New Jerusalem Church, Tranquebar",
+     "lat": 11.02717,
+     "lon": 79.85428,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Jerusalem_Church,_Tranquebar",
+     "wikidata": "Q20990690",
+     "source": "Buildings and structures in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-marine-archaeological-museum-poompuhar",
+     "parentName": "Marine Archaeological Museum, Poompuhar",
+     "name": "Poombuhar",
+     "lat": 11.144,
+     "lon": 79.855,
+     "category": "Heritage Town",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Poombuhar",
+     "wikidata": "Q19895332",
+     "source": "Tourist attractions in Mayiladuthurai district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amritaghateswarar-Abirami Temple",
+     "reason": "duplicate of Amritaghateswarar-Abirami Temple (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "duplicate of Anniyur Abathsahayeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Azhagiyasingar Temple, Thiruvali",
+     "reason": "duplicate of Azhagiyasingar Temple, Thiruvali (same wikidata)",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Danish Governor Bungalow",
+     "reason": "duplicate of Danish Governor Bungalow (same wikidata)",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Devaadi Raja Perumal temple",
+     "reason": "duplicate of Devaadi Raja Perumal temple (same wikidata)",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Fort Dansborg",
+     "reason": "duplicate of Fort Dansborg (same wikidata)",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
+     "title": "Iluppaipattu Neelakandeswarar Temple",
+     "reason": "duplicate of Iluppaipattu Neelakandeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kalyanasundareswarar Temple, Thiruvelvikudi",
+     "reason": "duplicate of Kalyanasundareswarar Temple, Thiruvelvikudi (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kambarmedu, Mayiladuthurai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Karuppariyalur Kutram Poruttha Naathar Temple",
+     "reason": "duplicate of Karuppariyalur Kutram Poruttha Naathar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kazheesirama Vinnagaram",
+     "reason": "duplicate of Kazheesirama Vinnagaram (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kodiyampalayam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Koorainadu Punukeeswarar Temple",
+     "reason": "duplicate of Koorainadu Punukeeswarar Temple (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kumarakattalai Subramaniya Swamy Temple",
+     "reason": "duplicate of Kumarakattalai Subramaniya Swamy Temple (same wikidata)",
+     "category": "Murugan temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kundala Karaneswarar Temple",
+     "reason": "duplicate of Kundala Karaneswarar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Kurumanakkudi Kannayiram Udayar Temple",
+     "reason": "duplicate of Kurumanakkudi Kannayiram Udayar Temple (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Marine Archaeological Museum, Poompuhar",
+     "reason": "duplicate of Marine Archaeological Museum, Poompuhar (same wikidata)",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
+     "title": "Maritime Museum, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
+     "title": "Masilamaniswara Temple, Thiruvaduthurai",
+     "reason": "duplicate of Masilamaniswara Temple, Thiruvaduthurai (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Mayuranathaswami Temple, Mayiladuthurai",
+     "reason": "merged into Kumarakattalai Subramaniya Swamy Temple",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Nagannathaswamy Temple, Keelaperumpallam",
+     "reason": "duplicate of Nagannathaswamy Temple, Keelaperumpallam (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "New Jerusalem Church, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Buildings and structures in Mayiladuthurai district"
+    },
+    {
+     "title": "Pallavaneswarar Temple",
+     "reason": "duplicate of Pallavaneswarar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Parimala Ranganatha Perumal Temple",
+     "reason": "duplicate of Parimala Ranganatha Perumal Temple (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Ponsei Natrunaiyappar Temple",
+     "reason": "duplicate of Ponsei Natrunaiyappar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Poombuhar",
+     "reason": "merged into Marine Archaeological Museum, Poompuhar",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Sattainathar Temple, Sirkazhi",
+     "reason": "duplicate of Sattainathar Temple, Sirkazhi (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Semponarkoil Swarnapureeswarar Temple",
+     "reason": "duplicate of Semponarkoil Swarnapureeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Sivalokanathar Temple, Tirupunkur",
+     "reason": "duplicate of Sivalokanathar Temple, Tirupunkur (same wikidata)",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Subramaniya Swamy Temple, Thiruvidaikazhi",
+     "reason": "duplicate of Subramaniya Swamy Temple, Thiruvidaikazhi (same wikidata)",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thalai Sanga Nanmathiyam",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    }
+   ]
   }
  },
- "written": 37,
- "merged": 71,
+ "written": 43,
+ "merged": 75,
  "review": 754,
  "scannedScopes": [
   "chhattisgarh:Durg",
