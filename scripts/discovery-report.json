@@ -4000,11 +4000,403 @@
      "category": "Hindu temples in Kanchipuram district"
     }
    ]
+  },
+  "tamil-nadu:Kanyakumari": {
+   "state": "tamil-nadu",
+   "district": "Kanyakumari",
+   "candidates": 49,
+   "considered": 49,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 537,
+   "added": [
+    {
+     "name": "Bawa Kassim Valiyullah Mosque",
+     "district": "Kanyakumari",
+     "category": "Dargah",
+     "wikidata": "Q24936247",
+     "lat": 8.16396,
+     "lon": 77.44489,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Curusadi St. Antony's Church",
+     "district": "Kanyakumari",
+     "category": "Monument",
+     "wikidata": "Q5196039",
+     "lat": 8.157,
+     "lon": 77.411,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nizhal Thangal, Nelli-ninra Vilai",
+     "district": "Kanyakumari",
+     "category": "Monument",
+     "wikidata": "Q7042192",
+     "lat": 8.32748,
+     "lon": 77.25065,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Peer Mohammed Dargah",
+     "district": "Kanyakumari",
+     "category": "Dargah",
+     "wikidata": "Q12983015",
+     "lat": 8.24806,
+     "lon": 77.31625,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vaikunda Chella Pathi",
+     "district": "Kanyakumari",
+     "category": "Monument",
+     "wikidata": "Q19899119",
+     "lat": 8.33561,
+     "lon": 77.27089,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kanniyakumari Wildlife Sanctuary",
+     "district": "Kanyakumari",
+     "category": "Wildlife",
+     "wikidata": "Q16979364",
+     "lat": 8.39,
+     "lon": 77.37,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ithiyapuram-kaavu",
+     "parentName": "Ithiyapuram kaavu",
+     "name": "Marthandam CSI Church",
+     "lat": 8.30717,
+     "lon": 77.22301,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marthandam_CSI_Church",
+     "wikidata": "Q6774642",
+     "source": "Churches in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple",
+     "parentName": "Adikesava Perumal Temple",
+     "name": "Nizhal Thangal, Attoor",
+     "lat": 8.32778,
+     "lon": 77.26101,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nizhal_Thangal,_Attoor",
+     "wikidata": "Q12064191",
+     "source": "Hindu temples in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-our-lady-of-ransom-church-kanyakumari",
+     "parentName": "Our Lady of Ransom Church, Kanyakumari",
+     "name": "St. Arockiya Nathar Church, Vavathurai",
+     "lat": 8.08236,
+     "lon": 77.55207,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Arockiya_Nathar_Church,_Vavathurai",
+     "wikidata": "Q17074628",
+     "source": "Churches in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-nagaraja-temple-nagercoil",
+     "parentName": "Nagaraja Temple, Nagercoil",
+     "name": "Shenbagavalli Amman Temple, Payanam",
+     "lat": 8.19333,
+     "lon": 77.43417,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shenbagavalli_Amman_Temple,_Payanam",
+     "wikidata": "Q7494207",
+     "source": "Hindu temples in Kanyakumari district",
+     "nemtron": true
+    }
+   ],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Adikesava Perumal Temple, Thiruvattar",
+     "reason": "duplicate of Adikesava Perumal Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Alappancode Easwara Kala Bhoothathan Temple",
+     "reason": "duplicate of Alappancode Easwara Kala Bhoothathan Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "CSI Home Church, Nagercoil",
+     "reason": "duplicate of CSI Home Church, Nagercoil (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Chitharal Jain Monuments and Bhagavati Temple",
+     "reason": "duplicate of Chitharal Jain Monuments and Bhagavati Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Eraniel Palace",
+     "reason": "duplicate of Eraniel Palace (same wikidata)",
+     "category": "Buildings and structures in Kanyakumari district"
+    },
+    {
+     "title": "Ithiyapuram Kaavu",
+     "reason": "duplicate of Ithiyapuram kaavu (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Marthandam CSI Church",
+     "reason": "merged into Ithiyapuram kaavu",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Mondaicaud Amman Temple",
+     "reason": "duplicate of Mondaicaud Amman Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Mukkadal Dam",
+     "reason": "duplicate of Mukkadal Dam (same wikidata)",
+     "category": "Buildings and structures in Kanyakumari district"
+    },
+    {
+     "title": "Nagaraja Temple, Nagercoil",
+     "reason": "duplicate of Nagaraja Temple, Nagercoil (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Nizhal Thangal, Attoor",
+     "reason": "merged into Adikesava Perumal Temple",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Our Lady of Presentation Church, Mathapuram",
+     "reason": "duplicate of Our Lady of Presentation Church, Mathapuram (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Our Lady of Ransom Church, Kanyakumari",
+     "reason": "duplicate of Our Lady of Ransom Church, Kanyakumari (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Parthasarathy temple, Parthivapuram",
+     "reason": "duplicate of Parthasarathy temple, Parthivapuram (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Perunchani Dam",
+     "reason": "duplicate of Perunchani Dam (same wikidata)",
+     "category": "Buildings and structures in Kanyakumari district"
+    },
+    {
+     "title": "Ringeltaube Vethamonikam Memorial Church, Mylaudy",
+     "reason": "duplicate of Ringeltaube Vethamonikam Memorial Church, Mylaudy (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Antony's Church, Chemmanvilai",
+     "reason": "duplicate of St. Antony's Church, Chemmanvilai (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Arockiya Nathar Church, Vavathurai",
+     "reason": "merged into Our Lady of Ransom Church, Kanyakumari",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Francis Xavier's Cathedral, Kottar",
+     "reason": "duplicate of St. Francis Xavier's Cathedral, Kottar (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Mary's Basilica, Mulagumoodu",
+     "reason": "duplicate of St. Mary's Basilica, Mulagumoodu (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Mary's Church, Thiruvithamcode",
+     "reason": "duplicate of St. Mary's Church, Thiruvithamcode (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "St. Sebastian Church, Madathattuvilai",
+     "reason": "duplicate of St. Sebastian Church, Madathattuvilai (same wikidata)",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Swamithope Pathi",
+     "reason": "duplicate of Swamithope Pathi (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thanumalayan Temple",
+     "reason": "duplicate of Thanumalayan Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thirunadhikkara Cave Temple",
+     "reason": "duplicate of Thirunadhikkara Cave Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thiruvazhmarban temple",
+     "reason": "duplicate of Thiruvazhmarban temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Padmanabhapuram Palace",
+     "reason": "duplicate of Padmanabhapuram Palace (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Udayagiri Fort",
+     "reason": "duplicate of Udayagiri Fort (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agastheeswaram Agastheeswarar Temple",
+     "reason": "duplicate of Agastheeswaram Agastheeswarar Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Bawa Kassim Valiyullah Mosque",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kanyakumari district"
+    },
+    {
+     "title": "Curusadi St. Antony's Church",
+     "reason": "no reusable photo",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Manalikkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Nizhal Thangal, Nelli-ninra Vilai",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Peer Mohammed Dargah",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kanyakumari district"
+    },
+    {
+     "title": "Shenbagavalli Amman Temple, Payanam",
+     "reason": "merged into Nagaraja Temple, Nagercoil",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thirparappu",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thiruppathisaram",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Vaikunda Chella Pathi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Kanniyakumari Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 31,
- "merged": 67,
- "review": 760,
+ "written": 37,
+ "merged": 71,
+ "review": 754,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
