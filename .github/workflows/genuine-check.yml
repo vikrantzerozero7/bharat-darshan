@@ -71,6 +71,15 @@ jobs:
           token: ${{ secrets.PRIVATE_CODE_TOKEN }}
           path: _code
 
+      - name: Sync workspace to latest main
+        run: |
+          # Queued run trigger-time SHA par checkout hota hai. Lock milne ke
+          # baad bhi tree stale ho sakta hai - isliye latest main par reset
+          # karo, warna purana snapshot naye checkpoint data ko overwrite
+          # kar deta hai (Chhattisgarh 78 -> 67 incident).
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Assemble workspace
         run: |
           # Pichhla run cancel hua ho to uske checkpoint data public repo ke
@@ -95,9 +104,9 @@ jobs:
                    district-cursor-genuine.json; do
             if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
-          # Cancelled-run checkpoint data state/ se naya hai - overlay karo.
-          cp -a _recover/seed/. scripts/seed/ 2>/dev/null || true
-          cp -a _recover/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          # Cancelled-run checkpoint data overlay karo - add-only merge se,
+          # taake older recover file state/ ke newer seed ko clobber na kare.
+          python3 scripts/state_sync.py merge scripts _recover 2>/dev/null || true
           cp -a _recover/cache/. scripts/cache/ 2>/dev/null || true
           cp -a _recover/meta/. scripts/ 2>/dev/null || true
           rm -rf _recover
@@ -148,8 +157,8 @@ jobs:
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
         run: |
           mkdir -p state/seed state/cache state/district-seed
-          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
-          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          # Add-only merge: stale run newer seed data ko clobber na kare.
+          python3 scripts/state_sync.py merge state scripts 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
           for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi

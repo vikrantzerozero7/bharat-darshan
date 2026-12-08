@@ -44,8 +44,20 @@ jobs:
           token: ${{ secrets.PRIVATE_CODE_TOKEN }}
           path: _code
 
+      - name: Sync workspace to latest main
+        run: |
+          # Queued run trigger-time SHA par checkout hota hai. Lock milne ke
+          # baad bhi tree stale ho sakta hai - isliye latest main par reset
+          # karo, warna purana snapshot naye checkpoint data ko overwrite
+          # kar deta hai (Chhattisgarh 78 -> 67 incident).
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Assemble workspace (public state + private code)
         run: |
+          # Cancelled run ke checkpoint seeds public scripts/ me ho sakte hain.
+          # Delete se pehle state/ me add-only merge karo - count kabhi kam na ho.
+          python3 _code/scripts/state_sync.py merge state scripts 2>/dev/null || true
           rm -rf scripts
           cp -a _code/scripts ./scripts
           mkdir -p scripts/seed scripts/cache scripts/district-seed
@@ -103,8 +115,8 @@ jobs:
         run: |
           mkdir -p state/seed state/cache state/district-seed
           if [ -f scripts/district-cursor.json ]; then cp scripts/district-cursor.json state/district-cursor.json; fi
-          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
-          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          # Add-only merge: stale run newer seed data ko clobber na kare.
+          python3 scripts/state_sync.py merge state scripts 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
           for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json district-cursor.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
