@@ -11224,11 +11224,150 @@
      "category": "Tourist attractions in Varanasi district"
     }
    ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 66,
+   "added": [
+    {
+     "name": "Kamanda Mahadev",
+     "district": "Almora",
+     "category": "Temple",
+     "wikidata": "Q18126525",
+     "lat": 29.62389,
+     "lon": 79.02306,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Gujrugarhi",
+     "district": "Almora",
+     "category": "Temple",
+     "wikidata": "Q25112508",
+     "lat": 29.781,
+     "lon": 79.088,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 10,
+   "rejected": [
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "outside state (Sudurpashchim Province)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Askot Musk Deer Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Pashu Vihar National Park",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kamanda Mahadev",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nandhaur Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panna Tal",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gujrugarhi",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Askot Musk Deer Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Pashu Vihar National Park",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nandhaur Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panna Tal",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 120,
+ "written": 122,
  "merged": 179,
- "review": 719,
+ "review": 717,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11455,6 +11594,7 @@
   "uttar-pradesh:Sonbhadra",
   "uttar-pradesh:Sultanpur",
   "uttar-pradesh:Unnao",
-  "uttar-pradesh:Varanasi"
+  "uttar-pradesh:Varanasi",
+  "uttarakhand:Almora"
  ]
 }
