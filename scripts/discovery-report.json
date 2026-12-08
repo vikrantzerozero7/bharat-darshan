@@ -9560,11 +9560,107 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Meerut": {
+   "state": "uttar-pradesh",
+   "district": "Meerut",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 177,
+   "added": [
+    {
+     "name": "St. John's Church, Meerut",
+     "district": "Meerut",
+     "category": "Monument",
+     "wikidata": "Q7588620",
+     "lat": 29.01262,
+     "lon": 77.70889,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mustafa Castle",
+     "district": "Meerut",
+     "category": "Palace",
+     "wikidata": "Q6943243",
+     "lat": 28.99673,
+     "lon": 77.69593,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "duplicate of Basilica of Our Lady of Graces (same wikidata)",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Clock Tower, Meerut",
+     "reason": "duplicate of Clock Tower, Meerut (same wikidata)",
+     "category": "Buildings and structures in Meerut"
+    },
+    {
+     "title": "Digamber Jain Bada Mandir Hastinapur",
+     "reason": "duplicate of Digamber Jain Bada Mandir Hastinapur (same wikidata)",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Hastinapur",
+     "reason": "duplicate of Hastinapur (same wikidata)",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Hastinapur Wildlife Sanctuary",
+     "reason": "duplicate of Hastinapur Wildlife Sanctuary (same wikidata)",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "duplicate of Jambudweep (same wikidata)",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Nauchandi Mela",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Tourist attractions in Meerut district"
+    },
+    {
+     "title": "Dr. Bhimrao Ambedkar Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Meerut"
+    },
+    {
+     "title": "Mustafa Castle",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Meerut"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 105,
+ "written": 107,
  "merged": 148,
- "review": 730,
+ "review": 729,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -9769,6 +9865,7 @@
   "uttar-pradesh:Mahoba",
   "uttar-pradesh:Mainpuri",
   "uttar-pradesh:Mathura",
-  "uttar-pradesh:Mau"
+  "uttar-pradesh:Mau",
+  "uttar-pradesh:Meerut"
  ]
 }
