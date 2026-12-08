@@ -828,11 +828,405 @@
      "category": "Buildings and structures in Kottayam district"
     }
    ]
+  },
+  "kerala:Palakkad": {
+   "state": "kerala",
+   "district": "Palakkad",
+   "candidates": 69,
+   "considered": 69,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 584,
+   "added": [
+    {
+     "name": "Anjumoorthy Temple",
+     "district": "Palakkad",
+     "category": "Temple",
+     "wikidata": "Q13109831",
+     "lat": 10.6178,
+     "lon": 76.5025,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vayilyamkunnu Bhagavathi Temple",
+     "district": "Palakkad",
+     "category": "Temple",
+     "wikidata": "Q7917570",
+     "lat": 10.87593,
+     "lon": 76.45435,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Malampuzha",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malampuzha",
+     "wikidata": "Q6741231",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-palakkad-fort",
+     "parentName": "Palakkad Fort",
+     "name": "Fort Maidan",
+     "lat": 10.76684,
+     "lon": 76.65691,
+     "category": "Monument",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Maidan",
+     "wikidata": "Q5471579",
+     "source": "Buildings and structures in Palakkad district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Jainamedu",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jainamedu",
+     "wikidata": "Q115804945",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-thunakkadavu-dam",
+     "parentName": "Thunakkadavu Dam",
+     "name": "Thoonakkadavu Dam",
+     "lat": 10.434,
+     "lon": 76.782,
+     "category": "Nature",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thoonakkadavu_Dam",
+     "wikidata": "Q107618752",
+     "source": "Dams in Palakkad district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kunnathurmedu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Malamakkavu Ayyappa Temple",
+     "reason": "duplicate of Malamakkavu Ayyappa Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Malampuzha",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Malampuzha Dam",
+     "reason": "duplicate of Malampuzha Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Manapullikavu",
+     "reason": "duplicate of Manapullikavu (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Mangalam Dam",
+     "reason": "duplicate of Mangalam Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Marutharode",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nelliampathi",
+     "reason": "duplicate of Nelliampathi (same wikidata)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Nilgiri Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Olavakkode",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad",
+     "reason": "duplicate of Palakkad (same wikidata)",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad Fort",
+     "reason": "duplicate of Palakkad Fort (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Palakkad Gap",
+     "reason": "duplicate of Palakkad Gap (same wikidata)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Panayur Palur Shiva Temple",
+     "reason": "duplicate of Panayur Palur Shiva Temple (same wikidata)",
+     "category": "Shiva temples in Palakkad district"
+    },
+    {
+     "title": "Panniyur Sri Varahamurthy Temple",
+     "reason": "duplicate of Panniyur Sri Varahamurthy Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Parambikulam Dam",
+     "reason": "duplicate of Parambikulam Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Parambikulam Tiger Reserve",
+     "reason": "duplicate of Parambikulam Tiger Reserve (same wikidata)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Peruvaripallam Dam",
+     "reason": "duplicate of Peruvaripallam Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Pokkunny Siva Temple",
+     "reason": "duplicate of Pokkunny Siva Temple (same wikidata)",
+     "category": "Shiva temples in Palakkad district"
+    },
+    {
+     "title": "Pothundi Dam",
+     "reason": "duplicate of Pothundi Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Puthuppariyaram, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Puthur",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Silent Valley National Park",
+     "reason": "duplicate of Silent Valley National Park (same wikidata)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Siruvani Dam",
+     "reason": "duplicate of Siruvani Dam (same wikidata)",
+     "category": "Dams in Palakkad district"
+    },
+    {
+     "title": "Thirumittakode Anchumoorthi Temple",
+     "reason": "duplicate of Abaya Pradhan Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Thirunellai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Thrippalur Mahadeva Temple",
+     "reason": "duplicate of Thrippalur Mahadeva Temple (same wikidata)",
+     "category": "Shiva temples in Palakkad district"
+    },
+    {
+     "title": "Thunakkadavu Dam",
+     "reason": "duplicate of Thunakkadavu Dam (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Trithala Maha Siva Temple",
+     "reason": "duplicate of Trithala Maha Siva Temple (same wikidata)",
+     "category": "Shiva temples in Palakkad district"
+    },
+    {
+     "title": "Varikkasseri Mana",
+     "reason": "duplicate of Varikkasseri Mana (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Viswanatha Swamy Temple",
+     "reason": "duplicate of Viswanatha Swamy Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Walayar Dam",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Yakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Akathethara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Diocese of Sultanpet",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Palakkad district"
+    },
+    {
+     "title": "Fort Maidan",
+     "reason": "merged into Palakkad Fort",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Jainamedu",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Kallekkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Karimpuzha Sree Ramaswamy Temple",
+     "reason": "duplicate of Karimpuzha Sree Ramaswamy Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Kodumbu Subramanya Swamy Temple",
+     "reason": "duplicate of Kodumbu Subramanya Swamy Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Mangottu Bhagavathi Temple",
+     "reason": "duplicate of Mangottu Bhagavathi Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Meenkara Dam",
+     "reason": "duplicate of Meenkara Dam (same wikidata)",
+     "category": "Dams in Palakkad district"
+    },
+    {
+     "title": "Meenkulathi Temple",
+     "reason": "duplicate of Meenkulathi Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Melamuri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mepparamba",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mundur, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nurani",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Olappamanna Mana",
+     "reason": "duplicate of Olappamanna Mana (same wikidata)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Ootukulangara Bhagavathy Temple, Peruvemba",
+     "reason": "duplicate of Ootukulangara Bhagavathy Temple, Peruvemba (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Palakkad Industrial Smart City",
+     "reason": "non-tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad KSRTC bus terminal",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Pariyanampatta Bhagavathi Temple",
+     "reason": "duplicate of Pariyanampatta Bhagavathi Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Pirayiri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "St. Raphael's Cathedral, Palakkad",
+     "reason": "duplicate of St. Raphael's Cathedral, Palakkad (same wikidata)",
+     "category": "Churches in Palakkad district"
+    },
+    {
+     "title": "Thirupuraikkal Temple",
+     "reason": "duplicate of Thirupuraikkal Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Thoonakkadavu Dam",
+     "reason": "merged into Thunakkadavu Dam",
+     "category": "Dams in Palakkad district"
+    },
+    {
+     "title": "Vadakkanthara",
+     "reason": "duplicate of Vadakkanthara (same wikidata)",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Vayilyamkunnu Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Vennakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 7,
- "merged": 7,
- "review": 762,
+ "written": 9,
+ "merged": 11,
+ "review": 761,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
