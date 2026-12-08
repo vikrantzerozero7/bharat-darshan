@@ -8213,11 +8213,82 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Gorakhpur": {
+   "state": "uttar-pradesh",
+   "district": "Gorakhpur",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 157,
+   "added": [
+    {
+     "name": "Gorakhpur Zoo",
+     "district": "Gorakhpur",
+     "category": "Wildlife",
+     "wikidata": "Q59587500",
+     "lat": 26.7192,
+     "lon": 83.4084,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vir Bahadur Singh Planetarium, Gorakhpur",
+     "district": "Gorakhpur",
+     "category": "Museum",
+     "wikidata": "Q85813275",
+     "lat": 26.7276,
+     "lon": 83.3881,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Gorakhnath Math",
+     "reason": "duplicate of Gorakhnath Math (same wikidata)",
+     "category": "Tourist attractions in Gorakhpur"
+    },
+    {
+     "title": "Gorakhpur Zoo",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Gorakhpur"
+    },
+    {
+     "title": "Vir Bahadur Singh Planetarium, Gorakhpur",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Gorakhpur"
+    },
+    {
+     "title": "Ramgarh Tal Lake",
+     "reason": "duplicate of Ramgarh Tal Lake (same wikidata)",
+     "category": "lake in Gorakhpur"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 85,
+ "written": 87,
  "merged": 136,
- "review": 737,
+ "review": 735,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -8401,6 +8472,7 @@
   "uttar-pradesh:Gautam Buddha Nagar",
   "uttar-pradesh:Ghaziabad",
   "uttar-pradesh:Ghazipur",
-  "uttar-pradesh:Gonda"
+  "uttar-pradesh:Gonda",
+  "uttar-pradesh:Gorakhpur"
  ]
 }
