@@ -3155,11 +3155,274 @@
      "category": "Tourist attractions in Chennai"
     }
    ]
+  },
+  "tamil-nadu:Cuddalore": {
+   "state": "tamil-nadu",
+   "district": "Cuddalore",
+   "candidates": 39,
+   "considered": 39,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 525,
+   "added": [
+    {
+     "name": "Cuddalore Government Museum",
+     "district": "Cuddalore",
+     "category": "Museum",
+     "wikidata": "Q5192483",
+     "lat": 11.75543,
+     "lon": 79.76514,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Nataraja Temple, Chidambaram",
+     "lat": 11.39944,
+     "lon": 79.69333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nataraja_Temple,_Chidambaram",
+     "wikidata": "Q1966341",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sivapuri-uchinathar-temple",
+     "parentName": "Sivapuri Uchinathar Temple",
+     "name": "Tirukkazhippalai Palvannanathar Temple",
+     "lat": 11.37097,
+     "lon": 79.71411,
+     "category": "Temple",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tirukkazhippalai_Palvannanathar_Temple",
+     "wikidata": "Q16312953",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Thillai Kali Temple, Chidambaram",
+     "lat": 11.39792,
+     "lon": 79.69551,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thillai_Kali_Temple,_Chidambaram",
+     "wikidata": "Q7784173",
+     "source": "Hindu temples in Cuddalore district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhu Varaha Swamy temple",
+     "reason": "duplicate of Bhu Varaha Swamy temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Devanathaswamy temple, Thiruvanthipuram",
+     "reason": "duplicate of Devanathaswamy temple, Thiruvanthipuram (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Govindaraja Perumal Temple",
+     "reason": "duplicate of Govindaraja Perumal Temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Kolanjiappar temple",
+     "reason": "duplicate of Kolanjiappar temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Mela Kadambur Amirthakadeswarar Temple",
+     "reason": "duplicate of Mela Kadambur Amirthakadeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Narthana Vallabeswarar temple",
+     "reason": "duplicate of Narthana Vallabeswarar temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Nataraja Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Omampuliyur Thuyartheertanathar Temple",
+     "reason": "duplicate of Omampuliyur Thuyartheertanathar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Pataleeswarar Temple, Cuddalore",
+     "reason": "duplicate of Pataleeswarar Temple, Cuddalore (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Pennadam Meikandar Temple",
+     "reason": "duplicate of Pennadam Meikandar Temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Satyagnana Sabha, Vadalur",
+     "reason": "duplicate of Satyagnana Sabha, Vadalur (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Sivapuri Uchinathar Temple",
+     "reason": "duplicate of Sivapuri Uchinathar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Sudarkozhundeeswarar Temple, Pennadam",
+     "reason": "duplicate of Sudarkozhundeeswarar Temple, Pennadam (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Thirukumaresar temple",
+     "reason": "duplicate of Thirukumaresar temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Tholudur Madhurantaka Choleswarar",
+     "reason": "duplicate of Tholudur Madhurantaka Choleswarar (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Tirukkazhippalai Palvannanathar Temple",
+     "reason": "merged into Sivapuri Uchinathar Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Tiruvattatthurai Theerthapurisvarar Temple",
+     "reason": "duplicate of Tiruvattatthurai Theerthapurisvarar Temple (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Tiruvetkalam Pasupatheswarar Temple",
+     "reason": "duplicate of Tiruvetkalam Pasupatheswarar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Vamaneeswarar Temple",
+     "reason": "duplicate of Vamaneeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Veerateeswarar Temple, Thiruvathigai",
+     "reason": "duplicate of Veerateeswarar Temple, Thiruvathigai (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Virudhagiriswarar temple",
+     "reason": "duplicate of Virudhagiriswarar temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Bahour Lake",
+     "reason": "outside state (Puducherry)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Fort St. David",
+     "reason": "duplicate of Fort St. David (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chidambaresvarar Temple, Kotlambakkam",
+     "reason": "duplicate of Chidambaresvarar Temple, Kotlambakkam (same wikidata)",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Kanattampuliyur Pathanchalinathar Temple",
+     "reason": "duplicate of Kanattampuliyur Pathanchalinathar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Thillai Kali Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Tirttanakiri Sivakozhundeesvarar Temple",
+     "reason": "duplicate of Tirttanakiri Sivakozhundeesvarar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Tiruchopuram Mangalapureeswarar Temple",
+     "reason": "duplicate of Tiruchopuram Mangalapureeswarar Temple (same wikidata)",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Cuddalore Government Museum",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tirunaarayur Soundaryeswarar Temple",
+     "reason": "nemtron: different district",
+     "category": "Shiva temples in Cuddalore district"
+    }
+   ]
   }
  },
- "written": 24,
- "merged": 47,
- "review": 759,
+ "written": 25,
+ "merged": 50,
+ "review": 758,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
