@@ -3201,11 +3201,485 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Pathanamthitta": {
+   "state": "kerala",
+   "district": "Pathanamthitta",
+   "candidates": 77,
+   "considered": 77,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 566,
+   "added": [
+    {
+     "name": "Mezhuveli Temple",
+     "district": "Pathanamthitta",
+     "category": "Temple",
+     "wikidata": "Q6826653",
+     "lat": 9.27339,
+     "lon": 76.6925,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Muringamangalam Sreemahadevar Temple",
+     "district": "Pathanamthitta",
+     "category": "Temple",
+     "wikidata": "Q6938726",
+     "lat": 9.233,
+     "lon": 76.85446,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nedumpuram Palace",
+     "district": "Pathanamthitta",
+     "category": "Palace",
+     "wikidata": "Q6986370",
+     "lat": 9.385,
+     "lon": 76.575,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Othera Puthukulangara Bhagawathi Temple",
+     "district": "Pathanamthitta",
+     "category": "Temple",
+     "wikidata": "Q24906294",
+     "lat": 9.33818,
+     "lon": 76.62356,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Palliyarathalam Bhadrakali Kshethram",
+     "district": "Pathanamthitta",
+     "category": "Temple",
+     "wikidata": "Q7127932",
+     "lat": 9.36439,
+     "lon": 76.53975,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. Thomas Marthoma Church, Kozhencherry",
+     "district": "Pathanamthitta",
+     "category": "Temple",
+     "wikidata": "Q7591968",
+     "lat": 9.33816,
+     "lon": 76.70766,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-sacred-heart-malankara-catholic-church-mylapra",
+     "parentName": "Sacred Heart Malankara Catholic Church, Mylapra",
+     "name": "St. George's Church, Mylapra",
+     "lat": 9.26361,
+     "lon": 76.79861,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._George%27s_Church,_Mylapra",
+     "wikidata": "Q18210384",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-mannar-thrikkuratti-mahadeva-temple",
+     "parentName": "Mannar Thrikkuratti Mahadeva Temple",
+     "name": "St. Peter and St. Paul's Church, Parumala",
+     "lat": 9.3247,
+     "lon": 76.5369,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Peter_and_St._Paul%27s_Church,_Parumala",
+     "wikidata": "Q7141209",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sreevallabha-temple",
+     "parentName": "Sreevallabha Temple",
+     "name": "Thiruvatta Mahadeva Temple",
+     "lat": 9.37452,
+     "lon": 76.56723,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvatta_Mahadeva_Temple",
+     "wikidata": "Q13112517",
+     "source": "Hindu temples in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-pattupurakkavu-bhagavathi-temple",
+     "parentName": "Pattupurakkavu Bhagavathi Temple",
+     "name": "Valiyakoikkal Temple",
+     "lat": 9.23422,
+     "lon": 76.67542,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Valiyakoikkal_Temple",
+     "wikidata": "Q7911728",
+     "source": "Hindu temples in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-st-thomas-orthodox-cathedral-kadampanad",
+     "parentName": "St. Thomas Orthodox Cathedral, Kadampanad",
+     "name": "Kadampanad Bhagavathy Temple",
+     "lat": 9.09292,
+     "lon": 76.68256,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kadampanad_Bhagavathy_Temple",
+     "wikidata": "Q6345113",
+     "source": "Hindu temples in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ranni-forest-division",
+     "parentName": "Ranni Forest Division",
+     "name": "St. Thomas Orthodox Cathedral, Thottamon",
+     "lat": 9.37028,
+     "lon": 76.77944,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Thomas_Orthodox_Cathedral,_Thottamon",
+     "wikidata": "Q7595569",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 10,
+   "rejected": [
+    {
+     "title": "Maniyar Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Mar Thoma Sleeha Syro-Malabar Church, Thulappally",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Maramon Convention",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Meenar-1 Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Meenar-2 Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Moozhiyar Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Nilakkal Sree Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Niranam Thrikkapaleeswaram Dakshinamurthy Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Oorali Appooppan Kavu",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Pamba Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "Pandalam Mahadeva Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Parumala Valiya Panayannarkavu Devi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Pathanamthitta",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Pattupurakkavu Bhagavathi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Pazhakulam Punthalaveetil Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Periyar National Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Perunthenaruvi Weir",
+     "reason": "duplicate",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Ranni Forest Division",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Ranni-Perinad Weir",
+     "reason": "duplicate",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Sabarimala Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Sacred Heart Malankara Catholic Church, Mylapra",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Sree Bhuvaneswary Temple, Valamchuzhy",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Sree Rakthakanda Swamy Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Sreenarayanapuram Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Sreevallabha Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "St Mary's Orthodox Church, Kallooppara",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St Paul's Mar Thoma Church, Chathenkary",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. George Orthodox Church, Chandanapally",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. George's Church, Mylapra",
+     "reason": "merged into Sacred Heart Malankara Catholic Church, Mylapra",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Ignatius Monastery Manjinikkara",
+     "reason": "duplicate",
+     "category": "Religious buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "St. John's Cathedral, Tiruvalla",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. John's Orthodox Church, Kadammanitta",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Peter and St. Paul's Church, Parumala",
+     "reason": "merged into Mannar Thrikkuratti Mahadeva Temple",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Cathedral, Kannamcode",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Ecumenical Church, Nilackal",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Orthodox Cathedral, Kadampanad",
+     "reason": "duplicate",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Thazhoor Bhagavathy Kshetram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thiruvatta Mahadeva Temple",
+     "reason": "merged into Sreevallabha Temple",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thrikkovil Sree Padmanabha Swami Kshetram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thumpamon Vadakkumnatha Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Upper Moozhiyar Dam",
+     "reason": "duplicate",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Valiyakoikkal Temple",
+     "reason": "merged into Pattupurakkavu Bhagavathi Temple",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Veluthodu Dam",
+     "reason": "duplicate",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Allunkal Dam",
+     "reason": "duplicate",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Kadampanad Bhagavathy Temple",
+     "reason": "merged into St. Thomas Orthodox Cathedral, Kadampanad",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Kakkad Hydro Electric Project",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "Mezhuveli Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Muringamangalam Sreemahadevar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Nedumpuram Palace",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "Othera Puthukulangara Bhagawathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Palliyarathalam Bhadrakali Kshethram",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Marthoma Church, Kozhencherry",
+     "reason": "no reusable photo",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Orthodox Cathedral, Thottamon",
+     "reason": "merged into Ranni Forest Division",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Thalappara Kotta",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thattayil Orippurathu Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Thirumalida Swayambhoo Shiva Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 36,
- "merged": 43,
- "review": 781,
+ "written": 42,
+ "merged": 49,
+ "review": 778,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
