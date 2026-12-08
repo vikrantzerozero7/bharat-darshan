@@ -11810,10 +11810,197 @@
      "category": "Hindu temples in Thoothukudi district"
     }
    ]
+  },
+  "tamil-nadu:Tiruchirappalli": {
+   "state": "tamil-nadu",
+   "district": "Tiruchirappalli",
+   "candidates": 64,
+   "considered": 64,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 386,
+   "added": [
+    {
+     "name": "Jambukeswarar Temple, Thiruvanaikaval",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q3519381",
+     "lat": 10.85333,
+     "lon": 78.70556,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kallanai Dam",
+     "district": "Tiruchirappalli",
+     "category": "Monument",
+     "wikidata": "Q3534498",
+     "lat": 10.831,
+     "lon": 78.8189,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kattu Narasimhaperumal Temple, Srirangam",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q6378366",
+     "lat": 10.86005,
+     "lon": 78.69801,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Koranganatha Temple",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q6431407",
+     "lat": 10.97333,
+     "lon": 78.3625,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mariamman Temple, Anbil",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q131869867",
+     "lat": 10.8652,
+     "lon": 78.8904,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mariamman Temple, Samayapuram",
+     "district": "Tiruchirappalli",
+     "category": "Temple",
+     "wikidata": "Q10951668",
+     "lat": 10.9185,
+     "lon": 78.7389,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-chokkanatha-nayak-palace",
+     "parentName": "Chokkanatha Nayak Palace",
+     "name": "Government Museum, Tiruchirappalli",
+     "lat": 10.825,
+     "lon": 78.6958,
+     "category": "Museum",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Tiruchirappalli",
+     "wikidata": "Q15961664",
+     "source": "Museums in Tiruchirappalli",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-anbil-sathyavaheesvarar-temple",
+     "parentName": "Anbil Sathyavaheesvarar Temple",
+     "name": "Maanturai Amravaneswarar Temple",
+     "lat": 10.85,
+     "lon": 78.86667,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maanturai_Amravaneswarar_Temple",
+     "wikidata": "Q7809329",
+     "source": "Shiva temples in Tiruchirappalli district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-chokkanatha-nayak-palace",
+     "parentName": "Chokkanatha Nayak Palace",
+     "name": "Our Lady of Lourdes Church, Tiruchirappalli",
+     "lat": 10.82694,
+     "lon": 78.6925,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Church,_Tiruchirappalli",
+     "wikidata": "Q7110853",
+     "source": "Churches in Tiruchirappalli",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Anbil Sathyavaheesvarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Tiruchirappalli district"
+    },
+    {
+     "title": "Anna Science Centre, Tiruchirappalli",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Tiruchirappalli"
+    },
+    {
+     "title": "Azhagiya Manavala Perumal Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruchirappalli"
+    },
+    {
+     "title": "Brahmapureeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Tiruchirappalli district"
+    },
+    {
+     "title": "Chokkanatha Nayak Palace",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Tiruchirappalli"
+    },
+    {
+     "title": "Erumbeeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Tiruchirappalli district"
+    },
+    {
+     "title": "Government Museum, Tiruchirappalli",
+     "reason": "merged into Chokkanatha Nayak Palace",
+     "category": "Museums in Tiruchirappalli"
+    },
+    {
+     "title": "Maanturai Amravaneswarar Temple",
+     "reason": "merged into Anbil Sathyavaheesvarar Temple",
+     "category": "Shiva temples in Tiruchirappalli district"
+    },
+    {
+     "title": "Our Lady of Lourdes Church, Tiruchirappalli",
+     "reason": "merged into Chokkanatha Nayak Palace",
+     "category": "Churches in Tiruchirappalli"
+    },
+    {
+     "title": "Panchavarnaswamy Temple",
+     "reason": "district mismatch (Pudukkottai)",
+     "category": "Hindu temples in Tiruchirappalli"
+    }
+   ]
   }
  },
- "written": 166,
- "merged": 160,
+ "written": 172,
+ "merged": 163,
  "review": 798,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -11917,6 +12104,7 @@
   "tamil-nadu:Tenkasi",
   "tamil-nadu:Thanjavur",
   "tamil-nadu:Theni",
-  "tamil-nadu:Thoothukudi"
+  "tamil-nadu:Thoothukudi",
+  "tamil-nadu:Tiruchirappalli"
  ]
 }
