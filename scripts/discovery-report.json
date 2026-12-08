@@ -5273,6 +5273,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Champawat": {
+   "state": "uttarakhand",
+   "district": "Champawat",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 70,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 33,
@@ -5507,6 +5531,7 @@
   "uttar-pradesh:Varanasi",
   "uttarakhand:Almora",
   "uttarakhand:Bageshwar",
-  "uttarakhand:Chamoli"
+  "uttarakhand:Chamoli",
+  "uttarakhand:Champawat"
  ]
 }
