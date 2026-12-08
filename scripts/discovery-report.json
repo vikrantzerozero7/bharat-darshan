@@ -11219,11 +11219,64 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Nizamabad": {
+   "state": "telangana",
+   "district": "Nizamabad",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 108,
+   "added": [
+    {
+     "name": "Neelakantheswara Temple, Nizamabad",
+     "district": "Nizamabad",
+     "category": "Temple",
+     "wikidata": "Q6986752",
+     "lat": 18.6854,
+     "lon": 78.1145,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Deval Masjid",
+     "reason": "duplicate",
+     "category": "Hindu temples in Nizamabad district"
+    },
+    {
+     "title": "Dichpally Ramalayam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Nizamabad district"
+    },
+    {
+     "title": "Nizamabad Fort",
+     "reason": "duplicate",
+     "category": "fort in Nizamabad"
+    },
+    {
+     "title": "Neelakantheswara Temple, Nizamabad",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 152,
+ "written": 153,
  "merged": 161,
- "review": 768,
+ "review": 767,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11358,6 +11411,7 @@
   "telangana:Nagarkurnool",
   "telangana:Nalgonda",
   "telangana:Narayanpet",
-  "telangana:Nirmal"
+  "telangana:Nirmal",
+  "telangana:Nizamabad"
  ]
 }
