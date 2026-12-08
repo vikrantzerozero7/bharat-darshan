@@ -9772,11 +9772,69 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Pratapgarh": {
+   "state": "uttar-pradesh",
+   "district": "Pratapgarh",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 178,
+   "added": [
+    {
+     "name": "Chandikan Dham",
+     "district": "Pratapgarh",
+     "category": "Temple",
+     "wikidata": "Q18111005",
+     "lat": 25.91917,
+     "lon": 81.98222,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Belha Devi Temple",
+     "reason": "duplicate of Belha Devi Temple (same wikidata)",
+     "category": "Hindu temples in Pratapgarh district, Uttar Pradesh"
+    },
+    {
+     "title": "Chauharjan Devi Temple",
+     "reason": "duplicate of Chauharjan Devi Temple (same wikidata)",
+     "category": "Hindu temples in Pratapgarh district, Uttar Pradesh"
+    },
+    {
+     "title": "Ghuisarnath Temple",
+     "reason": "duplicate of Ghuisarnath Temple (same wikidata)",
+     "category": "Hindu temples in Pratapgarh district, Uttar Pradesh"
+    },
+    {
+     "title": "Chandikan Dham",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pratapgarh district, Uttar Pradesh"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 107,
+ "written": 108,
  "merged": 148,
- "review": 729,
+ "review": 728,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -9986,6 +10044,7 @@
   "uttar-pradesh:Mirzapur",
   "uttar-pradesh:Moradabad",
   "uttar-pradesh:Muzaffarnagar",
-  "uttar-pradesh:Pilibhit"
+  "uttar-pradesh:Pilibhit",
+  "uttar-pradesh:Pratapgarh"
  ]
 }
