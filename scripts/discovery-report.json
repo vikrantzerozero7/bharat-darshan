@@ -8616,9 +8616,82 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Kanpur Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Kanpur Nagar",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 159,
+   "added": [
+    {
+     "name": "Ramakrishna Mission Ashrama, Kanpur",
+     "district": "Kanpur Nagar",
+     "category": "Temple",
+     "wikidata": "Q28173910",
+     "lat": 26.46876,
+     "lon": 80.31863,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "JK Temple",
+     "reason": "duplicate of JK Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kanpur Memorial Church",
+     "reason": "duplicate of Kanpur Memorial Church (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kanpur Memorial Well",
+     "reason": "duplicate of Kanpur Memorial Well (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Massacre Ghat",
+     "reason": "duplicate of Massacre Ghat (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moti Jheel metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Phool Bagh",
+     "reason": "duplicate of Phool Bagh (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moti Jheel",
+     "reason": "duplicate of Moti Jheel metro station (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 88,
+ "written": 89,
  "merged": 139,
  "review": 734,
  "scannedScopes": [
@@ -8813,6 +8886,7 @@
   "uttar-pradesh:Jaunpur",
   "uttar-pradesh:Jhansi",
   "uttar-pradesh:Kannauj",
-  "uttar-pradesh:Kanpur Dehat"
+  "uttar-pradesh:Kanpur Dehat",
+  "uttar-pradesh:Kanpur Nagar"
  ]
 }
