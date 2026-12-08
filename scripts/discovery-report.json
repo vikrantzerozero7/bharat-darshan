@@ -813,10 +813,287 @@
      "category": "Hindu temples in Mayiladuthurai district"
     }
    ]
+  },
+  "tamil-nadu:Thanjavur": {
+   "state": "tamil-nadu",
+   "district": "Thanjavur",
+   "candidates": 126,
+   "considered": 49,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 615,
+   "added": [
+    {
+     "name": "Kola Valvill Ramar Temple, Tiruvelliyangudi",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q6426966",
+     "lat": 11.05694,
+     "lon": 79.44333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Macchapurisvarar Temple, Koyildevarayanpettai",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q61066026",
+     "lat": 10.9123,
+     "lon": 79.236,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mahalingeswarar Temple, Thiruvidaimarudur",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q6732944",
+     "lat": 10.99444,
+     "lon": 79.45028,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Odhanavaneswarar Temple, Tiruchotruturai",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q16313567",
+     "lat": 10.87556,
+     "lon": 79.13778,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Oppiliappan Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q7899087",
+     "lat": 10.96156,
+     "lon": 79.43159,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Punnainallur Kailasanathar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q25551027",
+     "lat": 10.78438,
+     "lon": 79.18886,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Brihadisvara Temple",
+     "lat": 10.78278,
+     "lon": 79.13167,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+     "wikidata": "Q916943",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Ekambeswarar Temple, Kumbakonam",
+     "lat": 10.95845,
+     "lon": 79.38083,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ekambeswarar_Temple,_Kumbakonam",
+     "wikidata": "Q24931655",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Gauthameswarar Temple",
+     "lat": 10.95485,
+     "lon": 79.3798,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gauthameswarar_Temple",
+     "wikidata": "Q24931353",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-banapuriswarar-temple",
+     "parentName": "Banapuriswarar Temple",
+     "name": "Kalahasteeswarar Temple",
+     "lat": 10.96632,
+     "lon": 79.3776,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalahasteeswarar_Temple",
+     "wikidata": "Q19805726",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adi-kumbeswarar-temple-kumbakonam",
+     "parentName": "Adi Kumbeswarar Temple, Kumbakonam",
+     "name": "Kambatta Viswanathar Temple",
+     "lat": 10.95621,
+     "lon": 79.36647,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kambatta_Viswanathar_Temple",
+     "wikidata": "Q24931582",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-hara-saabha-vimocchana-perumal-temple",
+     "parentName": "Hara Saabha Vimocchana Perumal Temple",
+     "name": "Kandeeswarar Temple, Kandiyur",
+     "lat": 10.86,
+     "lon": 79.10833,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kandeeswarar_Temple,_Kandiyur",
+     "wikidata": "Q7785284",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Kasi Viswanathar Temple, Kumbakonam",
+     "lat": 10.95663,
+     "lon": 79.3822,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasi_Viswanathar_Temple,_Kumbakonam",
+     "wikidata": "Q6374500",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Nathan Kovil",
+     "lat": 11.1775,
+     "lon": 79.77917,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nathan_Kovil",
+     "wikidata": "Q7785389",
+     "source": "Hindu temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adi-kumbeswarar-temple-kumbakonam",
+     "parentName": "Adi Kumbeswarar Temple, Kumbakonam",
+     "name": "Ramaswamy Temple, Kumbakonam",
+     "lat": 10.95721,
+     "lon": 79.37366,
+     "category": "Temple",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramaswamy_Temple,_Kumbakonam",
+     "wikidata": "Q15271554",
+     "source": "Hindu temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Schwartz Church",
+     "lat": 10.78556,
+     "lon": 79.13111,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Schwartz_Church",
+     "wikidata": "Q7433162",
+     "source": "Churches in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brihadisvara Temple",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Ekambeswarar Temple, Kumbakonam",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Gauthameswarar Temple",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kalahasteeswarar Temple",
+     "reason": "merged into Banapuriswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kambatta Viswanathar Temple",
+     "reason": "merged into Adi Kumbeswarar Temple, Kumbakonam",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kandeeswarar Temple, Kandiyur",
+     "reason": "merged into Hara Saabha Vimocchana Perumal Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kasi Viswanathar Temple, Kumbakonam",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Nathan Kovil",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Ramaswamy Temple, Kumbakonam",
+     "reason": "merged into Adi Kumbeswarar Temple, Kumbakonam",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Schwartz Church",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Churches in Thanjavur district"
+    }
+   ]
   }
  },
- "written": 6,
- "merged": 30,
+ "written": 12,
+ "merged": 40,
  "review": 766,
  "scannedScopes": [
   "chhattisgarh:Durg",
