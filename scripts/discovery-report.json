@@ -5661,11 +5661,160 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Alipurduar": {
+   "state": "west-bengal",
+   "district": "Alipurduar",
+   "candidates": 21,
+   "considered": 15,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 114,
+   "added": [
+    {
+     "name": "Bipadtarini Chandibari, Rajpur",
+     "district": "Alipurduar",
+     "category": "Temple",
+     "wikidata": "Q131871643",
+     "lat": 22.42688,
+     "lon": 88.41224,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Jagatnagar Kalibari",
+     "district": "Alipurduar",
+     "category": "Temple",
+     "wikidata": "Q24952347",
+     "lat": 22.78401,
+     "lon": 88.22131,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 9,
+   "rejected": [
+    {
+     "title": "Aryaman Tea Estate",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Alipurduar district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bipadtarini Chandibari, Rajpur",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "outside state (Rajshahi Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jagatnagar Kalibari",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "outside state (Khulna Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyaneshwari Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lebong Valley",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nehru Museum of Science and Technology",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyaneshwari Temple",
+     "reason": "district mismatch (Paschim Bardhaman)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lebong Valley",
+     "reason": "district mismatch (Darjeeling)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nehru Museum of Science and Technology",
+     "reason": "district mismatch (Paschim Medinipur)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 34,
+ "written": 36,
  "merged": 136,
- "review": 767,
+ "review": 765,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -5905,6 +6054,7 @@
   "uttarakhand:Rudraprayag",
   "uttarakhand:Tehri Garhwal",
   "uttarakhand:Udham Singh Nagar",
-  "uttarakhand:Uttarkashi"
+  "uttarakhand:Uttarkashi",
+  "west-bengal:Alipurduar"
  ]
 }
