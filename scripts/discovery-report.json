@@ -12027,11 +12027,108 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Sipahijala": {
+   "state": "tripura",
+   "district": "Sipahijala",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 18,
+   "added": [
+    {
+     "name": "Clouded Leopard National Park",
+     "district": "Sipahijala",
+     "category": "Wildlife",
+     "wikidata": "Q5135742",
+     "lat": 23.66822,
+     "lon": 91.32254,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tripura-sepahijala-wildlife-sanctuary",
+     "parentName": "Sepahijala Wildlife Sanctuary",
+     "name": "Gumti Wildlife Sanctuary",
+     "lat": 23.66444,
+     "lon": 91.31167,
+     "category": "Wildlife",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gumti_Wildlife_Sanctuary",
+     "wikidata": "Q5618257",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Sepahijala Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Clouded Leopard National Park",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gumti Wildlife Sanctuary",
+     "reason": "merged into Sepahijala Wildlife Sanctuary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 157,
- "merged": 164,
- "review": 763,
+ "written": 158,
+ "merged": 165,
+ "review": 762,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12181,6 +12278,7 @@
   "tripura:Dhalai",
   "tripura:Gomati",
   "tripura:Khowai",
-  "tripura:North Tripura"
+  "tripura:North Tripura",
+  "tripura:Sipahijala"
  ]
 }
