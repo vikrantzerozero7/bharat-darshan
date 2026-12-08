@@ -427,11 +427,399 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "kerala:Kottayam": {
+   "state": "kerala",
+   "district": "Kottayam",
+   "candidates": 78,
+   "considered": 78,
+   "accepted": 11,
+   "picked": 5,
+   "seedTotal": 582,
+   "added": [
+    {
+     "name": "Chirakkadavu Sree Mahadeva Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q5101815",
+     "lat": 9.54469,
+     "lon": 76.76519,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Erumely Sree Dharmasastha Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q24265929",
+     "lat": 9.48011,
+     "lon": 76.844,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. Thomas Cathedral, Pala",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7591925",
+     "lat": 9.70687,
+     "lon": 76.6802,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thazhathangady Pally",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7711588",
+     "lat": 9.5931,
+     "lon": 76.50185,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thirunakkara Sree Mahadevar Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q7785378",
+     "lat": 9.59045,
+     "lon": 76.51865,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Talikotta Mahadeva Temple",
+     "lat": 9.59633,
+     "lon": 76.5066,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Talikotta_Mahadeva_Temple",
+     "wikidata": "Q13112423",
+     "source": "Hindu temples in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Thazhathangady Juma Mosque",
+     "lat": 9.59861,
+     "lon": 76.50556,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque",
+     "wikidata": "Q7711587",
+     "source": "Religious buildings and structures in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "kerala-changanassery",
+     "parentName": "Changanassery",
+     "name": "Holy Family Syro-Malabar Church, Mannila",
+     "lat": 9.46667,
+     "lon": 76.55,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Family_Syro-Malabar_Church,_Mannila",
+     "wikidata": "Q5885456",
+     "source": "Churches in Kottayam district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Archeparchy of Kottayam",
+     "reason": "nemtron: organisation - Administrative religious office, not a tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Aruvithura Church",
+     "reason": "duplicate of Aruvithura Church (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Changanassery",
+     "reason": "nemtron: town - Town, not a tourist attraction",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Cheruvally Devi Temple",
+     "reason": "duplicate of Cheruvally Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Diocese of Vijayapuram",
+     "reason": "nemtron: organisation - Administrative office, not tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Shastha Temple",
+     "reason": "duplicate of Elamgulam Sree Dharma Sastha Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Ettumanoor Mahadevar Temple",
+     "reason": "duplicate of Ettumanoor Mahadevar Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Illickal Kallu",
+     "reason": "duplicate of Illickal Kallu (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Immaculate Heart of Mary Cathedral, Kottayam",
+     "reason": "duplicate of Immaculate Heart of Mary Cathedral, Kottayam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kattikkayam Waterfalls",
+     "reason": "duplicate of Kattikkayam Waterfalls (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Kidangoor Subramanya Swami Temple",
+     "reason": "duplicate of Kidangoor Subramanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kottayam",
+     "reason": "nemtron: generic name (Administrative center, not a tourist attraction)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Kozha Sree Narasimhaswami Temple",
+     "reason": "duplicate of Kozha Sree Narasimhaswami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kumarakom Bird Sanctuary",
+     "reason": "duplicate of Kumarakom Bird Sanctuary (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Lakshmipuram Palace",
+     "reason": "duplicate of Lakshmipuram Palace (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Manakkattu Bhadra Temple",
+     "reason": "duplicate of Manakkattu Bhadra Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Marth Mariam Syro-Malabar Church, Kuravilangad",
+     "reason": "duplicate of Marth Mariam Syro-Malabar Church, Kuravilangad (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Monastery of Saint Thomas, Vettikkal",
+     "reason": "duplicate of Monastery of Saint Thomas, Vettikkal (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Morkulangara Devi Temple",
+     "reason": "duplicate of Morkulangara Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Munroe Lighthouse",
+     "reason": "duplicate of Munroe Lighthouse (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Neelamperoor Palli Bhagavathi Temple",
+     "reason": "duplicate of Neelamperoor Palli Bhagavathi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Neendoor Subrahmanya Swami Temple",
+     "reason": "duplicate of Neendoor Subrahmanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Nethalloor Devi Temple",
+     "reason": "duplicate of Nethalloor Devi Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pala, Kerala",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Pampanal Waterfalls",
+     "reason": "duplicate of Pampanal Waterfalls (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Panachikkadu Temple",
+     "reason": "duplicate of Panachikkadu Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Parippu Mahadeva Temple",
+     "reason": "duplicate of Parippu Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pattupurackal Bhagavathy Temple",
+     "reason": "duplicate of Pattupurackal Bhagavathy Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Periyar National Park",
+     "reason": "duplicate of Periyar National Park (same wikidata)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Perunna Subrahmanya Swami Temple",
+     "reason": "duplicate of Perunna Subrahmanya Swami Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Puliyannoor Mahadeva Temple",
+     "reason": "duplicate of Puliyannoor Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pundareekapuram Temple",
+     "reason": "duplicate of Pundareekapuram Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Saint Augustine's Forane Church, Ramapuram",
+     "reason": "duplicate of Saint Augustine's Forane Church, Ramapuram (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. George Orthodox Church, Puthuppally",
+     "reason": "duplicate of St. George Orthodox Church, Puthuppally (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Joseph's Monastery Shrine, Mannanam",
+     "reason": "duplicate of St. Joseph's Monastery Shrine, Mannanam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Church, Vechoor",
+     "reason": "duplicate of St. Mary's Church, Vechoor (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Athirampuzha",
+     "reason": "duplicate of St. Mary's Forane Church, Athirampuzha (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Bharananganam",
+     "reason": "duplicate of St. Mary's Forane Church, Bharananganam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral, Manarcad",
+     "reason": "duplicate of St. Mary's Jacobite Syrian Cathedral, Manarcad (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Metropolitan Cathedral, Changanassery",
+     "reason": "duplicate of St. Mary's Metropolitan Cathedral, Changanassery (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Kottayam",
+     "reason": "duplicate of St. Mary's Orthodox Church, Kottayam (same wikidata)",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Maikavu",
+     "reason": "duplicate",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Talikotta Mahadeva Temple",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Thanneermukkom Bund",
+     "reason": "duplicate of Thanneermukkom Bund (same wikidata)",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Thazhathangady Juma Mosque",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Religious buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Vaikom Sree Mahadeva Temple",
+     "reason": "duplicate of Vaikom Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Vazhappally Maha Siva Temple",
+     "reason": "duplicate of Vazhappally Maha Siva Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Pentecostal Theological Seminary, Kottayam",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Anicad Sree Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Holy Family Syro-Malabar Church, Mannila",
+     "reason": "merged into Changanassery",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kadamuri Narasimhaswamy Temple, Kadamuri",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Statue of Parashurama",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Kottayam district"
+    }
+   ]
   }
  },
- "written": 1,
- "merged": 4,
- "review": 760,
+ "written": 6,
+ "merged": 7,
+ "review": 762,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
