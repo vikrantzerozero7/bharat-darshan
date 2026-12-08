@@ -11390,11 +11390,73 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Suryapet": {
+   "state": "telangana",
+   "district": "Suryapet",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 110,
+   "added": [
+    {
+     "name": "Yogananda Lakshmi Narasimha Swamy Temple",
+     "district": "Suryapet",
+     "category": "Temple",
+     "wikidata": "Q115824966",
+     "lat": 16.72,
+     "lon": 79.82,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-erakeswara-temple-pillalamarri",
+     "parentName": "Erakeswara Temple, Pillalamarri",
+     "name": "Nameswara Temple, Pillalamarri",
+     "lat": 17.16916,
+     "lon": 79.58476,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nameswara_Temple,_Pillalamarri",
+     "wikidata": "Q104867203",
+     "source": "Hindu temples in Suryapet district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Erakeswara Temple, Pillalamarri",
+     "reason": "duplicate",
+     "category": "Hindu temples in Suryapet district"
+    },
+    {
+     "title": "Nameswara Temple, Pillalamarri",
+     "reason": "merged into Erakeswara Temple, Pillalamarri",
+     "category": "Hindu temples in Suryapet district"
+    },
+    {
+     "title": "Yogananda Lakshmi Narasimha Swamy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Suryapet district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 154,
- "merged": 161,
- "review": 766,
+ "written": 155,
+ "merged": 162,
+ "review": 765,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11535,6 +11597,7 @@
   "telangana:Rajanna Sircilla",
   "telangana:Ranga Reddy",
   "telangana:Sangareddy",
-  "telangana:Siddipet"
+  "telangana:Siddipet",
+  "telangana:Suryapet"
  ]
 }
