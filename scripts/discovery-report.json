@@ -2732,6 +2732,40 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Chandauli": {
+   "state": "uttar-pradesh",
+   "district": "Chandauli",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 189,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 24,
@@ -2908,6 +2942,7 @@
   "uttar-pradesh:Bhadohi",
   "uttar-pradesh:Bijnor",
   "uttar-pradesh:Budaun",
-  "uttar-pradesh:Bulandshahr"
+  "uttar-pradesh:Bulandshahr",
+  "uttar-pradesh:Chandauli"
  ]
 }
