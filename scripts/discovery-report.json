@@ -12923,11 +12923,173 @@
      "category": "Shiva temples in Tiruvarur district"
     }
    ]
+  },
+  "tamil-nadu:Vellore": {
+   "state": "tamil-nadu",
+   "district": "Vellore",
+   "candidates": 20,
+   "considered": 20,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 418,
+   "added": [
+    {
+     "name": "Thirukkadigai",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q7785282",
+     "lat": 13.0885,
+     "lon": 79.4184,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ratnagiri Murugan Temple",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q7295848",
+     "lat": 12.9412,
+     "lon": 79.24495,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shenbakkam Raghavendra Swamy Mutt",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q17069810",
+     "lat": 12.95873,
+     "lon": 79.65531,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Somanatha Pashana Lingeswarar Temple, Timiri",
+     "district": "Vellore",
+     "category": "Temple",
+     "wikidata": "Q25247497",
+     "lat": 12.78,
+     "lon": 79.29,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Amirthi Zoological Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Vellore"
+    },
+    {
+     "title": "Jalakandeswarar Temple, Vellore",
+     "reason": "duplicate",
+     "category": "Shiva temples in Vellore district"
+    },
+    {
+     "title": "Jalantheeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Lakshmi Narasimhar Temple, Narasinghapuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Sri Lakshmi Narayani Golden Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Vellore Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Vellore"
+    },
+    {
+     "title": "Ratnagiri Murugan Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Shenbakkam Raghavendra Swamy Mutt",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Vellore district"
+    },
+    {
+     "title": "Somanatha Pashana Lingeswarar Temple, Timiri",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Vellore district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vilwanatheswarar temple",
+     "reason": "district mismatch (Ranipet)",
+     "category": "Hindu temples in Vellore district"
+    }
+   ]
   }
  },
- "written": 200,
+ "written": 204,
  "merged": 165,
- "review": 793,
+ "review": 790,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -13037,6 +13199,7 @@
   "tamil-nadu:Tiruppur",
   "tamil-nadu:Tiruvallur",
   "tamil-nadu:Tiruvannamalai",
-  "tamil-nadu:Tiruvarur"
+  "tamil-nadu:Tiruvarur",
+  "tamil-nadu:Vellore"
  ]
 }
