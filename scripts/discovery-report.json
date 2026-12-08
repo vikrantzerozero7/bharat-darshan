@@ -12828,11 +12828,415 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Darjeeling": {
+   "state": "west-bengal",
+   "district": "Darjeeling",
+   "candidates": 75,
+   "considered": 75,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 112,
+   "added": [
+    {
+     "name": "Ghum, West Bengal",
+     "district": "Darjeeling",
+     "category": "Hill Station",
+     "wikidata": "Q2723508",
+     "lat": 27.0102,
+     "lon": 88.2465,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ging Gompa",
+     "district": "Darjeeling",
+     "category": "Temple",
+     "wikidata": "Q17002477",
+     "lat": 27.07866,
+     "lon": 88.2862,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Gopaldhara Tea Estate",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q96379723",
+     "lat": 26.92344,
+     "lon": 88.16234,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mag-Dhog Yolmowa Monastery",
+     "district": "Darjeeling",
+     "category": "Temple",
+     "wikidata": "Q6729540",
+     "lat": 27.02442,
+     "lon": 88.26274,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Pokhriabong Lepcha Monastery",
+     "district": "Darjeeling",
+     "category": "Temple",
+     "wikidata": "Q108532557",
+     "lat": 26.94996,
+     "lon": 88.18133,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Poobong Tea Garden",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q7228489",
+     "lat": 26.99863,
+     "lon": 88.1943,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Bhutia Busty Monastery",
+     "lat": 27.05025,
+     "lon": 88.26994,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhutia_Busty_Monastery",
+     "wikidata": "Q4902278",
+     "source": "Buddhist monasteries in Darjeeling district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-batasia-loop",
+     "parentName": "Batasia Loop",
+     "name": "Ghum Monastery",
+     "lat": 27.01167,
+     "lon": 88.25028,
+     "category": "Temple",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghum_Monastery",
+     "wikidata": "Q3320284",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Glenary's",
+     "lat": 27.04311,
+     "lon": 88.26691,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Glenary%27s",
+     "wikidata": "Q102789668",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-darjeeling-old-cemetery",
+     "parentName": "Darjeeling Old Cemetery",
+     "name": "Happy Valley Tea Estate",
+     "lat": 27.0521,
+     "lon": 88.25867,
+     "category": "Nature",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Happy_Valley_Tea_Estate",
+     "wikidata": "Q5653142",
+     "source": "Tea estates in Darjeeling district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Lloyd's Botanical Garden",
+     "lat": 27.0446,
+     "lon": 88.2629,
+     "category": "Garden",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lloyd%27s_Botanical_Garden",
+     "wikidata": "Q927658",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04774,
+     "lon": 88.26793,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Observatory Hill, Darjeeling",
+     "lat": 27.04751,
+     "lon": 88.26785,
+     "category": "Nature",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Observatory_Hill,_Darjeeling",
+     "wikidata": "Q7075462",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-darjeeling-ropeway",
+     "parentName": "Darjeeling Ropeway",
+     "name": "Padmaja Naidu Himalayan Zoological Park",
+     "lat": 27.05861,
+     "lon": 88.25441,
+     "category": "Wildlife",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Padmaja_Naidu_Himalayan_Zoological_Park",
+     "wikidata": "Q3495905",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-darjeeling-old-cemetery",
+     "parentName": "Darjeeling Old Cemetery",
+     "name": "Roy Villa",
+     "lat": 27.05662,
+     "lon": 88.2588,
+     "category": "Monument",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Roy_Villa",
+     "wikidata": "Q24906240",
+     "source": "Buildings and structures in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "St. Andrew's Church, Darjeeling",
+     "lat": 27.04794,
+     "lon": 88.26701,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Darjeeling",
+     "wikidata": "Q58685750",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Windamere Hotel",
+     "lat": 27.04583,
+     "lon": 88.26778,
+     "category": "Heritage Town",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Windamere_Hotel",
+     "wikidata": "Q3569273",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Arya Tea Estate",
+     "reason": "duplicate of Arya Tea Estate (same wikidata)",
+     "category": "Tea estates in Darjeeling district"
+    },
+    {
+     "title": "Avongrove Tea Estate",
+     "reason": "duplicate of Avongrove Tea Estate (same wikidata)",
+     "category": "Tea estates in Darjeeling district"
+    },
+    {
+     "title": "Batasia Loop",
+     "reason": "duplicate of Batasia Loop (same wikidata)",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Bhutia Busty Monastery",
+     "reason": "merged into Chowrasta",
+     "category": "Buddhist monasteries in Darjeeling district"
+    },
+    {
+     "title": "Chowrasta",
+     "reason": "duplicate of Chowrasta (same wikidata)",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Darjeeling Himalayan Railway",
+     "reason": "duplicate of Darjeeling Himalayan Railway (same wikidata)",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Darjeeling Old Cemetery",
+     "reason": "duplicate of Darjeeling Old Cemetery (same wikidata)",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Darjeeling Ropeway",
+     "reason": "duplicate of Darjeeling Ropeway (same wikidata)",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Ghum Monastery",
+     "reason": "merged into Batasia Loop",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Glenary's",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Happy Valley Tea Estate",
+     "reason": "merged into Darjeeling Old Cemetery",
+     "category": "Tea estates in Darjeeling district"
+    },
+    {
+     "title": "Kurseong",
+     "reason": "duplicate of Kurseong (same wikidata)",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Kurseong Cemetery",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Lloyd's Botanical Garden",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Lok Bhavan, Darjeeling",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Darjeeling"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Mahananda Wildlife Sanctuary",
+     "reason": "duplicate of Mahananda Wildlife Sanctuary (same wikidata)",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Mirik",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Mirik Lake",
+     "reason": "duplicate of Mirik Lake (same wikidata)",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Observatory Hill, Darjeeling",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "P. C. Mittal Memorial Bus Terminus",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Darjeeling district"
+    },
+    {
+     "title": "Padmaja Naidu Himalayan Zoological Park",
+     "reason": "merged into Darjeeling Ropeway",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Peace Pagoda, Darjeeling",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Rabindra Museum",
+     "reason": "duplicate of Rabindra Museum (same wikidata)",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "Roy Villa",
+     "reason": "merged into Darjeeling Old Cemetery",
+     "category": "Buildings and structures in Darjeeling"
+    },
+    {
+     "title": "Senchal Wildlife Sanctuary",
+     "reason": "duplicate of Senchal Wildlife Sanctuary (same wikidata)",
+     "category": "Tourist attractions in Darjeeling district"
+    },
+    {
+     "title": "St. Andrew's Church, Darjeeling",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Tibetan Refugee Self-Help Centre",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Uttar Kanya",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Darjeeling district"
+    },
+    {
+     "title": "Windamere Hotel",
+     "reason": "merged into Chowrasta",
+     "category": "Tourist attractions in Darjeeling"
+    },
+    {
+     "title": "Badamtam Tea Estate",
+     "reason": "no reusable photo",
+     "category": "Tea estates in Darjeeling district"
+    },
+    {
+     "title": "Salugara Monastery",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Darjeeling district"
+    }
+   ]
   }
  },
- "written": 132,
- "merged": 196,
- "review": 710,
+ "written": 138,
+ "merged": 207,
+ "review": 711,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -13077,6 +13481,7 @@
   "west-bengal:Bankura",
   "west-bengal:Birbhum",
   "west-bengal:Cooch Behar",
-  "west-bengal:Dakshin Dinajpur"
+  "west-bengal:Dakshin Dinajpur",
+  "west-bengal:Darjeeling"
  ]
 }
