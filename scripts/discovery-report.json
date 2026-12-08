@@ -13656,11 +13656,408 @@
      "category": "Tourist attractions in Warangal"
     }
    ]
+  },
+  "telangana:Hyderabad": {
+   "state": "telangana",
+   "district": "Hyderabad",
+   "candidates": 183,
+   "considered": 80,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 92,
+   "added": [
+    {
+     "name": "Ameenpur Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q58379737",
+     "lat": 17.52417,
+     "lon": 78.33056,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Armenian cemetery in Hyderabad",
+     "district": "Hyderabad",
+     "category": "Monument",
+     "wikidata": "Q4793252",
+     "lat": 17.3,
+     "lon": 78.5,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "British Residency, Hyderabad",
+     "district": "Hyderabad",
+     "category": "Monument",
+     "wikidata": "Q6434047",
+     "lat": 17.38372,
+     "lon": 78.48475,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Buddha Statue of Hyderabad",
+     "district": "Hyderabad",
+     "category": "Monument",
+     "wikidata": "Q4984164",
+     "lat": 17.41556,
+     "lon": 78.475,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chilkoor Balaji Temple",
+     "district": "Hyderabad",
+     "category": "Temple",
+     "wikidata": "Q5098989",
+     "lat": 17.35833,
+     "lon": 78.29861,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Durgam Cheruvu",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q5316410",
+     "lat": 17.42886,
+     "lon": 78.38779,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-salar-jung-museum",
+     "parentName": "Salar Jung Museum",
+     "name": "Aza Khane Zehra",
+     "lat": 17.37275,
+     "lon": 78.48254,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aza_Khane_Zehra",
+     "wikidata": "Q4831995",
+     "source": "Tourist attractions in Hyderabad, India",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-salar-jung-museum",
+     "parentName": "Salar Jung Museum",
+     "name": "Badshahi Ashurkhana",
+     "lat": 17.36909,
+     "lon": 78.47573,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Badshahi_Ashurkhana",
+     "wikidata": "Q4841150",
+     "source": "Tourist attractions in Hyderabad, India",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-charminar",
+     "parentName": "Charminar",
+     "name": "Bhagyalakshmi Temple",
+     "lat": 17.36139,
+     "lon": 78.47444,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhagyalakshmi_Temple",
+     "wikidata": "Q4900712",
+     "source": "Hindu temples in Hyderabad, India",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-birla-science-museum",
+     "parentName": "Birla Science Museum",
+     "name": "Birla Mandir, Hyderabad",
+     "lat": 17.40619,
+     "lon": 78.46906,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
+     "wikidata": "Q4916532",
+     "source": "Tourist attractions in Hyderabad, India",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-charminar",
+     "parentName": "Charminar",
+     "name": "Char Kaman",
+     "lat": 17.36222,
+     "lon": 78.47472,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Char_Kaman",
+     "wikidata": "Q5073641",
+     "source": "Heritage structures in Hyderabad, India",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-charminar",
+     "parentName": "Charminar",
+     "name": "Gunfoundry",
+     "lat": 17.36139,
+     "lon": 78.47444,
+     "category": "Monument",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gunfoundry",
+     "wikidata": "Q5618740",
+     "source": "Buildings and structures in Hyderabad, India",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "telangana-jagannath-temple-hyderabad",
+     "parentName": "Jagannath Temple, Hyderabad",
+     "name": "Hare Krishna Golden Temple",
+     "lat": 17.41121,
+     "lon": 78.42976,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hare_Krishna_Golden_Temple",
+     "wikidata": "Q84162080",
+     "source": "Hindu temples in Hyderabad district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Afzal Gunj Masjid",
+     "reason": "duplicate",
+     "category": "Mosques in Hyderabad, India"
+    },
+    {
+     "title": "Akkanna Madanna Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Alwal Lake",
+     "reason": "duplicate",
+     "category": "Lakes of Hyderabad, India"
+    },
+    {
+     "title": "Ashtalakshmi Temple, Hyderabad",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Asman Garh Palace",
+     "reason": "duplicate",
+     "category": "Palaces of Paigah of Hyderabad"
+    },
+    {
+     "title": "Aza Khane Zehra",
+     "reason": "merged into Salar Jung Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Badshahi Ashurkhana",
+     "reason": "merged into Salar Jung Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Balkampet Yellamma Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Banjara Lake",
+     "reason": "duplicate",
+     "category": "Lakes of Hyderabad, India"
+    },
+    {
+     "title": "Bansilalpet Stepwell",
+     "reason": "duplicate",
+     "category": "Stepwells in Hyderabad"
+    },
+    {
+     "title": "Basheer Bagh Palace",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Bella Vista, Hyderabad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Bhagyalakshmi Temple",
+     "reason": "merged into Charminar",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Biodiversity park, Hyderabad",
+     "reason": "duplicate",
+     "category": "Parks in Hyderabad, India"
+    },
+    {
+     "title": "Birla Mandir, Hyderabad",
+     "reason": "merged into Birla Science Museum",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Birla Science Museum, Hyderabad",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Chanchalguda Central Jail",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Prisons in Hyderabad, India"
+    },
+    {
+     "title": "Char Kaman",
+     "reason": "merged into Charminar",
+     "category": "Heritage structures in Hyderabad, India"
+    },
+    {
+     "title": "Charminar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Chilkoor Balaji Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Chiraan Fort Palace",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Chowk Ke Masjid",
+     "reason": "non-tourist place",
+     "category": "Mosques in Hyderabad, India"
+    },
+    {
+     "title": "Chowmahalla Palace",
+     "reason": "duplicate",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Christian Cemetery, Narayanguda",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Hyderabad, India"
+    },
+    {
+     "title": "City Central Library, Hyderabad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Libraries in Hyderabad, India"
+    },
+    {
+     "title": "Dar-ul-Shifa",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Heritage structures in Hyderabad, India"
+    },
+    {
+     "title": "Devdi Iqbal ud-Dowla",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces of Paigah of Hyderabad"
+    },
+    {
+     "title": "Dewan Devdi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Errum Manzil",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Falaknuma Palace",
+     "reason": "duplicate",
+     "category": "Palaces of Nizams of Hyderabad"
+    },
+    {
+     "title": "Golconda",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Golden Threshold",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Museums in Hyderabad, India"
+    },
+    {
+     "title": "Goshamahal Baradari",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Gulzar Houz",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Heritage structures in Hyderabad, India"
+    },
+    {
+     "title": "Gunfoundry",
+     "reason": "merged into Charminar",
+     "category": "Buildings and structures in Hyderabad, India"
+    },
+    {
+     "title": "Gyan Bagh Palace",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Hare Krishna Golden Temple",
+     "reason": "merged into Jagannath Temple, Hyderabad",
+     "category": "Hindu temples in Hyderabad district"
+    },
+    {
+     "title": "Hayat Bakshi Mosque, Hayathnagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hyderabad, India"
+    },
+    {
+     "title": "Hill Fort Palace",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Hyderabad, India"
+    },
+    {
+     "title": "Hyderabad Kalibari",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Jagannath Temple, Hyderabad",
+     "reason": "duplicate",
+     "category": "Hindu temples in Hyderabad, India"
+    },
+    {
+     "title": "Jahanuma",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Demolished buildings and structures in Hyderabad"
+    }
+   ]
   }
  },
- "written": 215,
- "merged": 167,
- "review": 788,
+ "written": 221,
+ "merged": 174,
+ "review": 787,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -13776,6 +14173,7 @@
   "tamil-nadu:Virudhunagar",
   "telangana:Adilabad",
   "telangana:Bhadradri Kothagudem",
-  "telangana:Hanamkonda"
+  "telangana:Hanamkonda",
+  "telangana:Hyderabad"
  ]
 }
