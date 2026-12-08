@@ -3457,11 +3457,73 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Lalitpur": {
+   "state": "uttar-pradesh",
+   "district": "Lalitpur",
+   "candidates": 7,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 191,
+   "added": [
+    {
+     "name": "Neelkantheshwar",
+     "district": "Lalitpur",
+     "category": "Temple",
+     "wikidata": "Q16938010",
+     "lat": 24.47611,
+     "lon": 78.39222,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "Q42103094",
+     "source": "Tourist attractions in Lalitpur district, India",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Neelkantheshwar",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 24,
- "merged": 92,
- "review": 769,
+ "written": 25,
+ "merged": 93,
+ "review": 768,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -3659,6 +3721,7 @@
   "uttar-pradesh:Kasganj",
   "uttar-pradesh:Kaushambi",
   "uttar-pradesh:Kushinagar",
-  "uttar-pradesh:Lakhimpur Kheri"
+  "uttar-pradesh:Lakhimpur Kheri",
+  "uttar-pradesh:Lalitpur"
  ]
 }
