@@ -10219,11 +10219,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Sant Kabir Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Sant Kabir Nagar",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 180,
+   "added": [
+    {
+     "name": "Bakhira Sanctuary",
+     "district": "Sant Kabir Nagar",
+     "category": "Wildlife",
+     "wikidata": "Q4251269",
+     "lat": 26.90636,
+     "lon": 83.10428,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bakhira Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 109,
+ "written": 110,
  "merged": 156,
- "review": 727,
+ "review": 726,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10439,6 +10481,7 @@
   "uttar-pradesh:Raebareli",
   "uttar-pradesh:Rampur",
   "uttar-pradesh:Saharanpur",
-  "uttar-pradesh:Sambhal"
+  "uttar-pradesh:Sambhal",
+  "uttar-pradesh:Sant Kabir Nagar"
  ]
 }
