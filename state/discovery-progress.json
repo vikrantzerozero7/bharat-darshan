@@ -1,7 +1,7 @@
 {
  "done": [],
- "in_progress": "odisha",
- "in_progress_district": "Sambalpur",
+ "in_progress": "",
+ "in_progress_district": "",
  "in_progress_count": 0,
  "district_done": {
   "andhra-pradesh": [
@@ -181,7 +181,8 @@
   "kerala": [
    "Kasaragod",
    "Malappuram",
-   "Wayanad"
+   "Wayanad",
+   "Kozhikode"
   ],
   "madhya-pradesh": [
    "Barwani",
@@ -296,7 +297,8 @@
    "Sawai Madhopur",
    "Sikar",
    "Sirohi",
-   "Sri Ganganagar"
+   "Sri Ganganagar",
+   "Udaipur"
   ],
   "sikkim": [
    "Gangtok",
@@ -310,7 +312,23 @@
    "Dharmapuri",
    "Dindigul",
    "Karur",
-   "Krishnagiri"
+   "Krishnagiri",
+   "Namakkal",
+   "Perambalur",
+   "Ramanathapuram",
+   "Ranipet",
+   "Sivaganga",
+   "Tenkasi",
+   "Theni",
+   "Tirupathur",
+   "Tiruppur",
+   "Vellore",
+   "Virudhunagar"
+  ],
+  "telangana": [
+   "Adilabad",
+   "Hanamkonda",
+   "Karimnagar"
   ]
  },
  "district_empty": {
@@ -788,7 +806,11 @@
    "Hoshiarpur",
    "Jalandhar",
    "Sahibzada Ajit Singh Nagar",
-   "Tarn Taran"
+   "Tarn Taran",
+   "Firozpur",
+   "Gurdaspur",
+   "Patiala",
+   "Rupnagar"
   ],
   "rajasthan": [
    "Alwar",
@@ -815,7 +837,21 @@
    "Salumbar",
    "Sanchore",
    "Shahpura",
-   "Tonk"
+   "Tonk",
+   "Anupgarh",
+   "Banswara",
+   "Baran",
+   "Barmer",
+   "Bundi",
+   "Chittorgarh",
+   "Dholpur",
+   "Hanumangarh",
+   "Jaisalmer",
+   "Jalore",
+   "Jodhpur",
+   "Khairthal-Tijara",
+   "Kota",
+   "Nagaur"
   ],
   "sikkim": [
    "Gyalshing",
@@ -823,6 +859,17 @@
   ],
   "tamil-nadu": [
    "Kallakurichi"
+  ],
+  "kerala": [
+   "Kannur"
+  ],
+  "telangana": [
+   "Bhadradri Kothagudem",
+   "Jagtial",
+   "Jangaon",
+   "Jayashankar Bhupalpally",
+   "Jogulamba Gadwal",
+   "Kamareddy"
   ]
  },
  "district_partial": {
@@ -932,22 +979,100 @@
    "Kanyakumari",
    "Madurai",
    "Mayiladuthurai",
-   "Nagapattinam"
+   "Nagapattinam",
+   "Nilgiris",
+   "Pudukkottai",
+   "Salem",
+   "Thanjavur",
+   "Thoothukudi",
+   "Tiruchirappalli",
+   "Tirunelveli",
+   "Tiruvallur",
+   "Tiruvannamalai",
+   "Tiruvarur",
+   "Viluppuram"
+  ],
+  "telangana": [
+   "Hyderabad"
   ]
  },
  "started": "2026-12-02T21:06:51",
  "district_checked_at": {
-  "madhya-pradesh:Hoshangabad": "2026-12-07T20:33:31",
-  "madhya-pradesh:Raisen": "2026-12-07T20:33:35",
-  "maharashtra:Ahilyanagar": "2026-12-07T20:33:36",
-  "maharashtra:Amravati": "2026-12-07T20:33:36",
-  "maharashtra:Beed": "2026-12-07T20:33:37",
-  "maharashtra:Gadchiroli": "2026-12-07T20:33:37",
-  "maharashtra:Nanded": "2026-12-07T20:33:38",
-  "maharashtra:Pune": "2026-12-07T20:41:12",
-  "odisha:Mayurbhanj": "2026-12-07T20:41:14",
-  "odisha:Nabarangpur": "2026-12-07T20:41:15",
-  "odisha:Puri": "2026-12-07T20:41:17",
-  "odisha:Rayagada": "2026-12-07T20:41:19"
+  "maharashtra:Pune": "2026-12-07T20:53:12",
+  "odisha:Sambalpur": "2026-12-07T21:00:20",
+  "punjab:Amritsar": "2026-12-07T21:04:49",
+  "punjab:Firozpur": "2026-12-07T21:04:51",
+  "punjab:Gurdaspur": "2026-12-07T21:04:53",
+  "punjab:Patiala": "2026-12-07T21:04:55",
+  "punjab:Rupnagar": "2026-12-07T21:04:57",
+  "rajasthan:Ajmer": "2026-12-07T21:09:19",
+  "rajasthan:Anupgarh": "2026-12-07T21:09:21",
+  "rajasthan:Banswara": "2026-12-07T21:09:22",
+  "rajasthan:Baran": "2026-12-07T21:09:24",
+  "rajasthan:Barmer": "2026-12-07T21:09:27",
+  "rajasthan:Bundi": "2026-12-07T21:09:28",
+  "rajasthan:Chittorgarh": "2026-12-07T21:09:30",
+  "rajasthan:Dausa": "2026-12-07T21:15:21",
+  "rajasthan:Dholpur": "2026-12-07T21:15:23",
+  "rajasthan:Hanumangarh": "2026-12-07T21:15:25",
+  "rajasthan:Jaisalmer": "2026-12-07T21:15:27",
+  "rajasthan:Jalore": "2026-12-07T21:15:28",
+  "rajasthan:Jodhpur": "2026-12-07T21:15:30",
+  "rajasthan:Khairthal-Tijara": "2026-12-07T21:15:32",
+  "rajasthan:Kota": "2026-12-07T21:15:34",
+  "rajasthan:Nagaur": "2026-12-07T21:15:35",
+  "rajasthan:Udaipur": "2026-12-07T21:21:20",
+  "kerala:Alappuzha": "2026-12-07T21:25:47",
+  "kerala:Ernakulam": "2026-12-07T21:35:19",
+  "kerala:Idukki": "2026-12-07T21:43:22",
+  "kerala:Kannur": "2026-12-07T21:43:24",
+  "kerala:Kollam": "2026-12-07T21:51:23",
+  "kerala:Kottayam": "2026-12-07T21:58:22",
+  "kerala:Kozhikode": "2026-12-07T22:05:27",
+  "kerala:Palakkad": "2026-12-07T22:12:25",
+  "kerala:Pathanamthitta": "2026-12-07T22:19:22",
+  "kerala:Thiruvananthapuram": "2026-12-07T22:29:24",
+  "kerala:Thrissur": "2026-12-07T22:34:27",
+  "tamil-nadu:Chennai": "2026-12-07T22:38:56",
+  "tamil-nadu:Coimbatore": "2026-12-07T22:46:30",
+  "tamil-nadu:Cuddalore": "2026-12-07T22:53:24",
+  "tamil-nadu:Erode": "2026-12-07T23:00:28",
+  "tamil-nadu:Kanchipuram": "2026-12-07T23:05:26",
+  "tamil-nadu:Kanyakumari": "2026-12-07T23:12:24",
+  "tamil-nadu:Madurai": "2026-12-07T23:19:27",
+  "tamil-nadu:Mayiladuthurai": "2026-12-07T23:26:27",
+  "tamil-nadu:Nagapattinam": "2026-12-07T23:33:27",
+  "tamil-nadu:Namakkal": "2026-12-07T23:38:04",
+  "tamil-nadu:Nilgiris": "2026-12-07T23:45:25",
+  "tamil-nadu:Perambalur": "2026-12-07T23:51:26",
+  "tamil-nadu:Pudukkottai": "2026-12-07T23:59:24",
+  "tamil-nadu:Ramanathapuram": "2026-12-08T00:04:29",
+  "tamil-nadu:Ranipet": "2026-12-08T00:09:25",
+  "tamil-nadu:Salem": "2026-12-08T00:17:26",
+  "tamil-nadu:Sivaganga": "2026-12-08T00:23:27",
+  "tamil-nadu:Tenkasi": "2026-12-08T00:29:30",
+  "tamil-nadu:Thanjavur": "2026-12-08T00:38:29",
+  "tamil-nadu:Theni": "2026-12-08T00:43:28",
+  "tamil-nadu:Thoothukudi": "2026-12-08T00:50:28",
+  "tamil-nadu:Tiruchirappalli": "2026-12-08T00:58:30",
+  "tamil-nadu:Tirunelveli": "2026-12-08T01:06:31",
+  "tamil-nadu:Tirupathur": "2026-12-08T01:11:09",
+  "tamil-nadu:Tiruppur": "2026-12-08T01:18:31",
+  "tamil-nadu:Tiruvallur": "2026-12-08T01:26:32",
+  "tamil-nadu:Tiruvannamalai": "2026-12-08T01:34:34",
+  "tamil-nadu:Tiruvarur": "2026-12-08T01:43:33",
+  "tamil-nadu:Vellore": "2026-12-08T01:51:35",
+  "tamil-nadu:Viluppuram": "2026-12-08T01:59:33",
+  "tamil-nadu:Virudhunagar": "2026-12-08T02:04:33",
+  "telangana:Adilabad": "2026-12-08T02:09:15",
+  "telangana:Bhadradri Kothagudem": "2026-12-08T02:09:17",
+  "telangana:Hanamkonda": "2026-12-08T02:15:43",
+  "telangana:Hyderabad": "2026-12-08T02:22:32",
+  "telangana:Jagtial": "2026-12-08T02:22:33",
+  "telangana:Jangaon": "2026-12-08T02:22:35",
+  "telangana:Jayashankar Bhupalpally": "2026-12-08T02:22:36",
+  "telangana:Jogulamba Gadwal": "2026-12-08T02:22:38",
+  "telangana:Kamareddy": "2026-12-08T02:22:40",
+  "telangana:Karimnagar": "2026-12-08T02:28:27"
  }
 }
