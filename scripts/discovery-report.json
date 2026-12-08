@@ -14148,11 +14148,123 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Karimnagar": {
+   "state": "telangana",
+   "district": "Karimnagar",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 96,
+   "added": [
+    {
+     "name": "Dubba Rajeswara Temple",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q19595650",
+     "lat": 18.87033,
+     "lon": 78.93783,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kondagattu Anjaneya Swamy Temple",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q6428929",
+     "lat": 18.4045,
+     "lon": 78.5521,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Lakshmi Narasimha Temple, Dharmapuri",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q7585879",
+     "lat": 18.9504,
+     "lon": 79.0973,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Raja Rajeswara Temple, Vemulawada",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q7586199",
+     "lat": 18.46667,
+     "lon": 78.88333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Dubba Rajeswara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Lower Manair Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Karimnagar district"
+    },
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Elgandal Fort",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kothapalli",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Raja Rajeswara Temple, Vemulawada",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kaleshwara Mukteswara Swamy Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Karimnagar district"
+    }
+   ]
   }
  },
- "written": 221,
+ "written": 225,
  "merged": 174,
- "review": 787,
+ "review": 785,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -14274,6 +14386,7 @@
   "telangana:Jangaon",
   "telangana:Jayashankar Bhupalpally",
   "telangana:Jogulamba Gadwal",
-  "telangana:Kamareddy"
+  "telangana:Kamareddy",
+  "telangana:Karimnagar"
  ]
 }
