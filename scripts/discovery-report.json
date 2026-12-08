@@ -11084,6 +11084,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Nagarkurnool": {
+   "state": "telangana",
+   "district": "Nagarkurnool",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 96,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mallela Theertham",
+     "reason": "duplicate",
+     "category": "waterfall in Nagarkurnool"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 151,
@@ -11219,6 +11243,7 @@
   "telangana:Mancherial",
   "telangana:Medak",
   "telangana:Medchal-Malkajgiri",
-  "telangana:Mulugu"
+  "telangana:Mulugu",
+  "telangana:Nagarkurnool"
  ]
 }
