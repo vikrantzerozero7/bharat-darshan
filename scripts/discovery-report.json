@@ -6764,10 +6764,183 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Howrah": {
+   "state": "west-bengal",
+   "district": "Howrah",
+   "candidates": 57,
+   "considered": 45,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 132,
+   "added": [
+    {
+     "name": "Acharya Jagadish Chandra Bose Indian Botanic Garden",
+     "district": "Howrah",
+     "category": "Garden",
+     "wikidata": "Q3346386",
+     "lat": 22.56056,
+     "lon": 88.28694,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Andul rajbari",
+     "district": "Howrah",
+     "category": "Palace",
+     "wikidata": "Q23808306",
+     "lat": 22.5832,
+     "lon": 88.2356,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Bhot Bagan Moth",
+     "district": "Howrah",
+     "category": "Temple",
+     "wikidata": "Q67590242",
+     "lat": 22.6147,
+     "lon": 88.3577,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Howrah Planetarium and Astronomical Research Centre",
+     "district": "Howrah",
+     "category": "Museum",
+     "wikidata": "Q115705087",
+     "lat": 22.58223,
+     "lon": 88.33126,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Rail Museum, Howrah",
+     "district": "Howrah",
+     "category": "Museum",
+     "wikidata": "Q56683370",
+     "lat": 22.578,
+     "lon": 88.34,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Santragachhi",
+     "district": "Howrah",
+     "category": "Nature",
+     "wikidata": "Q7420705",
+     "lat": 22.58017,
+     "lon": 88.26963,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-fort-william-west-bengal",
+     "parentName": "Fort William, West Bengal",
+     "name": "Gwalior Monument",
+     "lat": 22.56068,
+     "lon": 88.33385,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
+     "wikidata": "Q17054319",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avani Riverside Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah district"
+    },
+    {
+     "title": "Gadiara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Nabanna",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah"
+    },
+    {
+     "title": "Nivedita Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Ramakrishna Mission",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Samta, India",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Garden Reach",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Garden Reach Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Garden Reach Shipbuilders & Engineers",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gwalior Monument",
+     "reason": "merged into Fort William, West Bengal",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalighat Temple",
+     "reason": "duplicate of Kalighat Kali Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Babu Ghat",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lascar War Memorial",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 48,
- "merged": 161,
+ "written": 54,
+ "merged": 162,
  "review": 771,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -7015,6 +7188,7 @@
   "west-bengal:Cooch Behar",
   "west-bengal:Dakshin Dinajpur",
   "west-bengal:Darjeeling",
-  "west-bengal:Hooghly"
+  "west-bengal:Hooghly",
+  "west-bengal:Howrah"
  ]
 }
