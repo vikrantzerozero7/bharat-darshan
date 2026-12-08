@@ -10,6 +10,9 @@ on:
       district_limit:
         description: "Max naye places per district (district mode)"
         default: "6"
+      run_total:
+        description: "Is run me TOTAL kitne naye places chahiye (0 = deadline tak). Jaise: 20"
+        default: "0"
         required: false
       district_categories:
         description: "District ke naam wali Wikipedia categories bhi scan karo"
@@ -113,7 +116,9 @@ jobs:
           echo "ROTATE=$ROTATE" >> "$GITHUB_ENV"
           echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
           echo "DISTRICT_CATEGORIES=$DISTRICT_CATEGORIES" >> "$GITHUB_ENV"
-          echo "MODE -> district rotate=$ROTATE limit=$DISTRICT_LIMIT categories=$DISTRICT_CATEGORIES cache_age=$CACHE_AGE"
+          RUN_TOTAL="${{ github.event.inputs.run_total || '0' }}"
+          echo "RUN_TOTAL=$RUN_TOTAL" >> "$GITHUB_ENV"
+          echo "MODE -> district rotate=$ROTATE limit=$DISTRICT_LIMIT categories=$DISTRICT_CATEGORIES cache_age=$CACHE_AGE run_total=$RUN_TOTAL"
 
       - name: Nemtron key check
         env:
@@ -134,6 +139,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "330"
+          # Khaali chhodo par 0 = deadline tak; warna itne places milte hi run done.
+          BD_RUN_TOTAL: ${{ github.event.inputs.run_total || '0' }}
           # Nemtron (NVIDIA NIM) - places ka cross-check (category/district/
           # coords). Secret na ho to layer chupchaap skip ho jaati hai.
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
