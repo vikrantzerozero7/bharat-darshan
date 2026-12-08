@@ -9174,11 +9174,88 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Mahoba": {
+   "state": "uttar-pradesh",
+   "district": "Mahoba",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 169,
+   "added": [
+    {
+     "name": "Belasagar Lake",
+     "district": "Mahoba",
+     "category": "Lake",
+     "wikidata": "Q4881975",
+     "lat": 25.26415,
+     "lon": 79.58844,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vijai Sagar Wildlife Sanctuary",
+     "district": "Mahoba",
+     "category": "Wildlife",
+     "wikidata": "Q7929078",
+     "lat": 25.298,
+     "lon": 79.913,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Kulpahar",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Rawatpura, Kulpahar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Senapati fortress",
+     "reason": "duplicate of Senapati fortress (same wikidata)",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Belasagar Lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Vijai Sagar Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 97,
+ "written": 99,
  "merged": 143,
- "review": 732,
+ "review": 730,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -9379,6 +9456,7 @@
   "uttar-pradesh:Lakhimpur Kheri",
   "uttar-pradesh:Lalitpur",
   "uttar-pradesh:Lucknow",
-  "uttar-pradesh:Maharajganj"
+  "uttar-pradesh:Maharajganj",
+  "uttar-pradesh:Mahoba"
  ]
 }
