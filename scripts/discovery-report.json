@@ -12289,11 +12289,151 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Tiruppur": {
+   "state": "tamil-nadu",
+   "district": "Tiruppur",
+   "candidates": 18,
+   "considered": 18,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 396,
+   "added": [
+    {
+     "name": "Avinasilingeshwarar Temple",
+     "district": "Tiruppur",
+     "category": "Temple",
+     "wikidata": "Q15707561",
+     "lat": 11.1882,
+     "lon": 77.2685,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Choleesvarar Temple, Mulanur",
+     "district": "Tiruppur",
+     "category": "Temple",
+     "wikidata": "Q31363246",
+     "lat": 10.79655,
+     "lon": 77.71045,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Valisvarar Temple, Sevur",
+     "district": "Tiruppur",
+     "category": "Temple",
+     "wikidata": "Q31368798",
+     "lat": 11.249,
+     "lon": 77.23906,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Arjuneswarar",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Bhagavan Kovil",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Sri Venkatesa Perumal Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Sukreesvarar Temple, Kurakkuthali",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Thirumuruganatheeswar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Tiruppur district"
+    },
+    {
+     "title": "Uthanda Velayudhaswamy temple, Uthiyur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Choleesvarar Temple, Mulanur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Valisvarar Temple, Sevur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Tiruppur district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 179,
+ "written": 182,
  "merged": 163,
- "review": 799,
+ "review": 797,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12399,6 +12539,7 @@
   "tamil-nadu:Thoothukudi",
   "tamil-nadu:Tiruchirappalli",
   "tamil-nadu:Tirunelveli",
-  "tamil-nadu:Tirupathur"
+  "tamil-nadu:Tirupathur",
+  "tamil-nadu:Tiruppur"
  ]
 }
