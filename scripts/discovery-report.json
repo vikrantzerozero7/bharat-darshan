@@ -6141,11 +6141,501 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Kanchipuram": {
+   "state": "tamil-nadu",
+   "district": "Kanchipuram",
+   "candidates": 70,
+   "considered": 70,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 449,
+   "added": [
+    {
+     "name": "Thirumakaraleeswarar temple",
+     "district": "Kanchipuram",
+     "category": "Temple",
+     "wikidata": "Q24949595",
+     "lat": 12.71833,
+     "lon": 79.75472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tiger Cave",
+     "district": "Kanchipuram",
+     "category": "Monument",
+     "wikidata": "Q4991977",
+     "lat": 12.65,
+     "lon": 80.2,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vaikunda Perumal Temple, Uthiramerur",
+     "district": "Kanchipuram",
+     "category": "Temple",
+     "wikidata": "Q24937257",
+     "lat": 12.88028,
+     "lon": 79.7125,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vallakottai Subramaniyaswami temple",
+     "district": "Kanchipuram",
+     "category": "Temple",
+     "wikidata": "Q24937086",
+     "lat": 12.88361,
+     "lon": 79.93333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Varadharaja Perumal Temple, Kanchipuram",
+     "district": "Kanchipuram",
+     "category": "Temple",
+     "wikidata": "Q7915397",
+     "lat": 12.819,
+     "lon": 79.72519,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vazhukaruteeswarar Temple",
+     "district": "Kanchipuram",
+     "category": "Temple",
+     "wikidata": "Q65294752",
+     "lat": 12.83,
+     "lon": 79.7,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-anekadhangavadeswarar-temple",
+     "parentName": "Anekadhangavadeswarar temple",
+     "name": "Kailasanathar Temple, Kanchipuram",
+     "lat": 12.84231,
+     "lon": 79.68967,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram",
+     "wikidata": "Q2728976",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-chitragupta-temple-kanchipuram",
+     "parentName": "Chitragupta temple, Kanchipuram",
+     "name": "Kamakshi Amman Temple",
+     "lat": 12.84068,
+     "lon": 79.70324,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamakshi_Amman_Temple",
+     "wikidata": "Q2738610",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-jurahareswarar-temple-kanchipuram",
+     "parentName": "Jurahareswarar temple, Kanchipuram",
+     "name": "Kancheepuram Adhi Kamatchiamman Temple",
+     "lat": 12.84192,
+     "lon": 79.70214,
+     "category": "Temple",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kancheepuram_Adhi_Kamatchiamman_Temple",
+     "wikidata": "Q133868467",
+     "source": "Hindu temples in Kanchipuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-jurahareswarar-temple-kanchipuram",
+     "parentName": "Jurahareswarar temple, Kanchipuram",
+     "name": "Kumarakottam Temple",
+     "lat": 12.841,
+     "lon": 79.701,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumarakottam_Temple",
+     "wikidata": "Q14848561",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-chitragupta-temple-kanchipuram",
+     "parentName": "Chitragupta temple, Kanchipuram",
+     "name": "Madhangeeswarar Temple",
+     "lat": 12.83566,
+     "lon": 79.70825,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhangeeswarar_Temple",
+     "wikidata": "Q6786058",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ekambareswarar-temple",
+     "parentName": "Ekambareswarar Temple",
+     "name": "Nilathingal Thundam Perumal temple",
+     "lat": 12.8475,
+     "lon": 79.7,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nilathingal_Thundam_Perumal_temple",
+     "wikidata": "Q26869189",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-jurahareswarar-temple-kanchipuram",
+     "parentName": "Jurahareswarar temple, Kanchipuram",
+     "name": "Pandava Thoothar Perumal Temple",
+     "lat": 12.8425,
+     "lon": 79.69694,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pandava_Thoothar_Perumal_Temple",
+     "wikidata": "Q7130525",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ekambareswarar-temple",
+     "parentName": "Ekambareswarar Temple",
+     "name": "Pavalavannam Temple",
+     "lat": 12.84444,
+     "lon": 79.70444,
+     "category": "Temple",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pavalavannam_Temple",
+     "wikidata": "Q7155512",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-chitragupta-temple-kanchipuram",
+     "parentName": "Chitragupta temple, Kanchipuram",
+     "name": "Tiru Parameswara Vinnagaram",
+     "lat": 12.83694,
+     "lon": 79.71,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tiru_Parameswara_Vinnagaram",
+     "wikidata": "Q7809294",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-muktheshwarar-temple-kanchipuram",
+     "parentName": "Muktheshwarar Temple, Kanchipuram",
+     "name": "Tiruththanka",
+     "lat": 12.82444,
+     "lon": 79.70556,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tiruththanka",
+     "wikidata": "Q7809429",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ashtabujakaram",
+     "parentName": "Ashtabujakaram",
+     "name": "Tiruvelukkai",
+     "lat": 12.82222,
+     "lon": 79.70667,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tiruvelukkai",
+     "wikidata": "Q7809471",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-chitragupta-temple-kanchipuram",
+     "parentName": "Chitragupta temple, Kanchipuram",
+     "name": "Ulagalantha Perumal Temple, Kanchipuram",
+     "lat": 12.83917,
+     "lon": 79.705,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Kanchipuram",
+     "wikidata": "Q12976736",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-rudrakodisvarar-temple-tirukalukundram",
+     "parentName": "Rudrakodisvarar Temple, Tirukalukundram",
+     "name": "Vedagiriswarar Temple",
+     "lat": 12.60667,
+     "lon": 80.0625,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vedagiriswarar_Temple",
+     "wikidata": "Q2720665",
+     "source": "Hindu temples in Kanchipuram district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-ashtabujakaram",
+     "parentName": "Ashtabujakaram",
+     "name": "Yathothkari Perumal Temple",
+     "lat": 12.82417,
+     "lon": 79.71222,
+     "category": "Temple",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yathothkari_Perumal_Temple",
+     "wikidata": "Q8050228",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-chitragupta-temple-kanchipuram",
+     "parentName": "Chitragupta temple, Kanchipuram",
+     "name": "Chokkeeswarar Temple",
+     "lat": 12.8407,
+     "lon": 79.70406,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chokkeeswarar_Temple",
+     "wikidata": "Q25553459",
+     "source": "Hindu temples in Kanchipuram",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Adhiparasakthi Siddhar Peetam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Adikesava Perumal temple, Sriperumpudur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Aksheeswaraswamy Temple, Acharapakkam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Alamparai Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kanchipuram district"
+    },
+    {
+     "title": "Anekadhangavadeswarar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Ashtabujakaram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Chitragupta temple, Kanchipuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Ekambareswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Jurahareswarar temple, Kanchipuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Kachabeswarar temple, Thirukachur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Kailasanathar Temple, Kanchipuram",
+     "reason": "merged into Anekadhangavadeswarar temple",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Kamakshi Amman Temple",
+     "reason": "merged into Chitragupta temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Kancheepuram Adhi Kamatchiamman Temple",
+     "reason": "merged into Jurahareswarar temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Kumarakottam Temple",
+     "reason": "merged into Jurahareswarar temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Madhangeeswarar Temple",
+     "reason": "merged into Chitragupta temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Marundeeswarar Temple, Thirukachur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Metraleeswar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Muktheshwarar Temple, Kanchipuram",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Nilathingal Thundam Perumal temple",
+     "reason": "merged into Ekambareswarar Temple",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Nithyakalyana Perumal temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Ona Kantheeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Padalathri Narasimhar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Pandava Thoothar Perumal Temple",
+     "reason": "merged into Jurahareswarar temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Pavalavannam Temple",
+     "reason": "merged into Ekambareswarar Temple",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Rajiv Gandhi Memorial",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kanchipuram district"
+    },
+    {
+     "title": "Sathyanatheswarar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Sundaravarada Perumal temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Thirumarperu",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Tiru Parameswara Vinnagaram",
+     "reason": "merged into Chitragupta temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Tiruththanka",
+     "reason": "merged into Muktheshwarar Temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Tiruvelukkai",
+     "reason": "merged into Ashtabujakaram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Ulagalantha Perumal Temple, Kanchipuram",
+     "reason": "merged into Chitragupta temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Vedagiriswarar Temple",
+     "reason": "merged into Rudrakodisvarar Temple, Tirukalukundram",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Yathothkari Perumal Temple",
+     "reason": "merged into Ashtabujakaram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Agasteeswarar Temple, Kolapakkam",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Chokkeeswarar Temple",
+     "reason": "merged into Chitragupta temple, Kanchipuram",
+     "category": "Hindu temples in Kanchipuram"
+    },
+    {
+     "title": "Deivanayaka Easwarar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Kamakshi Amman Temple, Mangadu",
+     "reason": "district mismatch (Chennai)",
+     "category": "Hindu temples in Kanchipuram district"
+    },
+    {
+     "title": "Kundrathur Murugan Temple",
+     "reason": "district mismatch (Chennai)",
+     "category": "Hindu temples in Kanchipuram district"
+    }
+   ]
   }
  },
- "written": 66,
- "merged": 95,
- "review": 769,
+ "written": 72,
+ "merged": 110,
+ "review": 771,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
