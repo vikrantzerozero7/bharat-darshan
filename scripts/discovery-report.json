@@ -11460,9 +11460,92 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Dehradun": {
+   "state": "uttarakhand",
+   "district": "Dehradun",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 67,
+   "added": [
+    {
+     "name": "Santala devi temple",
+     "district": "Dehradun",
+     "category": "Temple",
+     "wikidata": "Q136659420",
+     "lat": 30.40174,
+     "lon": 78.03057,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asan Barrage",
+     "reason": "duplicate of Asan Barrage (same wikidata)",
+     "category": "Tourist attractions in Dehradun"
+    },
+    {
+     "title": "Guru Ram Rai Darbar Sahib",
+     "reason": "duplicate of Guru Ram Rai Darbar Sahib (same wikidata)",
+     "category": "Tourist attractions in Dehradun"
+    },
+    {
+     "title": "Khalanga War Memorial",
+     "reason": "duplicate of Khalanga War Memorial (same wikidata)",
+     "category": "Tourist attractions in Dehradun"
+    },
+    {
+     "title": "Lok Bhavan, Dehradun",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Dehradun"
+    },
+    {
+     "title": "Rashtrapati Niketan",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Dehradun"
+    },
+    {
+     "title": "Robber's Cave, India",
+     "reason": "duplicate of Robber's Cave, India (same wikidata)",
+     "category": "Tourist attractions in Dehradun"
+    },
+    {
+     "title": "Tapkeshwar Temple",
+     "reason": "duplicate of Tapkeshwar Temple (same wikidata)",
+     "category": "Tourist attractions in Dehradun"
+    },
+    {
+     "title": "Doon Valley",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Uttara Museum of Contemporary Art",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Dehradun"
+    }
+   ]
   }
  },
- "written": 122,
+ "written": 123,
  "merged": 179,
  "review": 717,
  "scannedScopes": [
@@ -11695,6 +11778,7 @@
   "uttarakhand:Almora",
   "uttarakhand:Bageshwar",
   "uttarakhand:Chamoli",
-  "uttarakhand:Champawat"
+  "uttarakhand:Champawat",
+  "uttarakhand:Dehradun"
  ]
 }
