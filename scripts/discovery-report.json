@@ -11036,11 +11036,165 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Sivaganga": {
+   "state": "tamil-nadu",
+   "district": "Sivaganga",
+   "candidates": 21,
+   "considered": 21,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 363,
+   "added": [
+    {
+     "name": "Sivaganga Palace",
+     "district": "Sivaganga",
+     "category": "Palace",
+     "wikidata": "Q18708399",
+     "lat": 9.84861,
+     "lon": 78.48639,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tiruttalinathar Temple",
+     "district": "Sivaganga",
+     "category": "Temple",
+     "wikidata": "Q16313657",
+     "lat": 10.13333,
+     "lon": 78.61667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vanmeekanathar Temple, Tiruvetriyur",
+     "district": "Sivaganga",
+     "category": "Temple",
+     "wikidata": "Q61065019",
+     "lat": 9.70819,
+     "lon": 78.9468,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Eriyur",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Karpaka Vinayakar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Mampatti",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Piranmalai Kodunkundreeswar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Pushpavaneswarar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Shanmughanathar Temple, Kunnakudi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Shree Kailasha Nathar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Thirukoshtiyur",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Vanmeekanathar Temple, Tiruvetriyur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sowmya Narayana Perumal temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Shree Kailasha Nathar Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Sivaganga district"
+    }
+   ]
   }
  },
- "written": 146,
+ "written": 149,
  "merged": 157,
- "review": 800,
+ "review": 799,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11138,6 +11292,7 @@
   "tamil-nadu:Pudukkottai",
   "tamil-nadu:Ramanathapuram",
   "tamil-nadu:Ranipet",
-  "tamil-nadu:Salem"
+  "tamil-nadu:Salem",
+  "tamil-nadu:Sivaganga"
  ]
 }
