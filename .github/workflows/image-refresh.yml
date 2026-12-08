@@ -132,6 +132,10 @@ jobs:
         run: |
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
+          # Safety gate: kisko bhi order me chale, data kam/overwrite na ho.
+          # Stale snapshot, cancelled run ya rebuild - sab yahan pakda jaata hai.
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
           git add -A -- tourism state 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Kuch naya nahi - commit skip"
