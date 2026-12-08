@@ -6620,11 +6620,155 @@
      "category": "Buildings and structures in Darjeeling district"
     }
    ]
+  },
+  "west-bengal:Hooghly": {
+   "state": "west-bengal",
+   "district": "Hooghly",
+   "candidates": 25,
+   "considered": 16,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 126,
+   "added": [
+    {
+     "name": "Itachuna Rajbari",
+     "district": "Hooghly",
+     "category": "Palace",
+     "wikidata": "Q67594493",
+     "lat": 23.03103,
+     "lon": 88.30864,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sacred Heart Church, Chandannagar",
+     "district": "Hooghly",
+     "category": "Monument",
+     "wikidata": "Q58685549",
+     "lat": 22.8574,
+     "lon": 88.3681,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sayed Jamaluddin Mosque",
+     "district": "Hooghly",
+     "category": "Monument",
+     "wikidata": "Q56425688",
+     "lat": 22.96028,
+     "lon": 88.36972,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Serampore Rajbari",
+     "district": "Hooghly",
+     "category": "Palace",
+     "wikidata": "Q141758387",
+     "lat": 22.75897,
+     "lon": 88.34042,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Uttarpara Public Library",
+     "district": "Hooghly",
+     "category": "Monument",
+     "wikidata": "Q7903416",
+     "lat": 22.6616,
+     "lon": 88.34767,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Zafar Khan Ghazi Mosque and Dargah",
+     "district": "Hooghly",
+     "category": "Dargah",
+     "wikidata": "Q56235894",
+     "lat": 22.97958,
+     "lon": 88.40099,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ishwar Gupta Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Hooghly district"
+    },
+    {
+     "title": "Krishna Bhabini Nari Siksha Mandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ghanteshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Hooghly district"
+    },
+    {
+     "title": "Hooghly Gour Hari Harijan Vidya Mandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kanailal Vidyamandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 42,
+ "written": 48,
  "merged": 161,
- "review": 770,
+ "review": 771,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -6870,6 +7014,7 @@
   "west-bengal:Birbhum",
   "west-bengal:Cooch Behar",
   "west-bengal:Dakshin Dinajpur",
-  "west-bengal:Darjeeling"
+  "west-bengal:Darjeeling",
+  "west-bengal:Hooghly"
  ]
 }
