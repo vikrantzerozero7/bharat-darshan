@@ -5906,11 +5906,246 @@
      "category": "Shiva temples in Cuddalore district"
     }
    ]
+  },
+  "tamil-nadu:Erode": {
+   "state": "tamil-nadu",
+   "district": "Erode",
+   "candidates": 33,
+   "considered": 33,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 443,
+   "added": [
+    {
+     "name": "Perumpallam Dam",
+     "district": "Erode",
+     "category": "Nature",
+     "wikidata": "Q7171069",
+     "lat": 11.56194,
+     "lon": 77.30444,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Erode Fort",
+     "district": "Erode",
+     "category": "Fort",
+     "wikidata": "Q5395255",
+     "lat": 11.35,
+     "lon": 77.73,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-government-museum-erode",
+     "parentName": "Government Museum, Erode",
+     "name": "VOC Park, Erode",
+     "lat": 11.352,
+     "lon": 77.719,
+     "category": "Garden",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/VOC_Park,_Erode",
+     "wikidata": "Q28174143",
+     "source": "Tourist attractions around Erode",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-government-museum-erode",
+     "parentName": "Government Museum, Erode",
+     "name": "Mahakavi Bharathi Memorial Library",
+     "lat": 11.35129,
+     "lon": 77.71758,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakavi_Bharathi_Memorial_Library",
+     "wikidata": "Q15243690",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bannari Mariamman Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Bhavani Sangameswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Bhavanisagar Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Erode district"
+    },
+    {
+     "title": "Brough Memorial Church",
+     "reason": "duplicate",
+     "category": "Churches in Erode district"
+    },
+    {
+     "title": "Kodiveri Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Kodumudi Magudeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Kooduthurai",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Pachaimalai Subramanya Swamy Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Pariyur Kondathu Kaliamman Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Sangagiri Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Sri Gurunatha Swamy temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Thindal Murugan Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Varattupallam Dam",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Erode district"
+    },
+    {
+     "title": "Vellode Bird Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Arachalur Musical Inscription",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Chennimalai",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Government Museum, Erode",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Kalingarayan Anicut",
+     "reason": "duplicate",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Nattatreeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Pavalamalai Muthukumara Swamy Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Perumpallam Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Erode district"
+    },
+    {
+     "title": "VOC Park, Erode",
+     "reason": "merged into Government Museum, Erode",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Erode Fort",
+     "reason": "no reusable photo",
+     "category": "fort in Erode"
+    },
+    {
+     "title": "Mahakavi Bharathi Memorial Library",
+     "reason": "merged into Government Museum, Erode",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 64,
- "merged": 93,
- "review": 773,
+ "written": 66,
+ "merged": 95,
+ "review": 769,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
