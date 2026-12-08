@@ -2058,10 +2058,162 @@
      "category": "Hindu temples in Kanchipuram district"
     }
    ]
+  },
+  "tamil-nadu:Kanyakumari": {
+   "state": "tamil-nadu",
+   "district": "Kanyakumari",
+   "candidates": 49,
+   "considered": 17,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 570,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ithiyapuram-kaavu",
+     "parentName": "Ithiyapuram kaavu",
+     "name": "Marthandam CSI Church",
+     "lat": 8.30717,
+     "lon": 77.22301,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marthandam_CSI_Church",
+     "wikidata": "Q6774642",
+     "source": "Churches in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple",
+     "parentName": "Adikesava Perumal Temple",
+     "name": "Nizhal Thangal, Attoor",
+     "lat": 8.32778,
+     "lon": 77.26101,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nizhal_Thangal,_Attoor",
+     "wikidata": "Q12064191",
+     "source": "Hindu temples in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-our-lady-of-ransom-church-kanyakumari",
+     "parentName": "Our Lady of Ransom Church, Kanyakumari",
+     "name": "St. Arockiya Nathar Church, Vavathurai",
+     "lat": 8.08236,
+     "lon": 77.55207,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Arockiya_Nathar_Church,_Vavathurai",
+     "wikidata": "Q17074628",
+     "source": "Churches in Kanyakumari district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-nagaraja-temple-nagercoil",
+     "parentName": "Nagaraja Temple, Nagercoil",
+     "name": "Shenbagavalli Amman Temple, Payanam",
+     "lat": 8.19333,
+     "lon": 77.43417,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shenbagavalli_Amman_Temple,_Payanam",
+     "wikidata": "Q7494207",
+     "source": "Hindu temples in Kanyakumari district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Adikesava Perumal Temple, Thiruvattar",
+     "reason": "duplicate of Adikesava Perumal Temple (same wikidata)",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Marthandam CSI Church",
+     "reason": "merged into Ithiyapuram kaavu",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Nizhal Thangal, Attoor",
+     "reason": "merged into Adikesava Perumal Temple",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "St. Arockiya Nathar Church, Vavathurai",
+     "reason": "merged into Our Lady of Ransom Church, Kanyakumari",
+     "category": "Churches in Kanyakumari district"
+    },
+    {
+     "title": "Manalikkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Shenbagavalli Amman Temple, Payanam",
+     "reason": "merged into Nagaraja Temple, Nagercoil",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thirparappu",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Thiruppathisaram",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Kanyakumari district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 13,
- "merged": 64,
+ "merged": 68,
  "review": 760,
  "scannedScopes": [
   "chhattisgarh:Durg",
