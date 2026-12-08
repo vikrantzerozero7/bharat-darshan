@@ -7789,11 +7789,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Chandauli": {
+   "state": "uttar-pradesh",
+   "district": "Chandauli",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 153,
+   "added": [
+    {
+     "name": "Chandra Prabha Wildlife Sanctuary",
+     "district": "Chandauli",
+     "category": "Wildlife",
+     "wikidata": "Q5071304",
+     "lat": 25.7,
+     "lon": 83.27,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandra Prabha Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 82,
+ "written": 83,
  "merged": 136,
- "review": 740,
+ "review": 739,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -7965,6 +8017,7 @@
   "uttar-pradesh:Bhadohi",
   "uttar-pradesh:Bijnor",
   "uttar-pradesh:Budaun",
-  "uttar-pradesh:Bulandshahr"
+  "uttar-pradesh:Bulandshahr",
+  "uttar-pradesh:Chandauli"
  ]
 }
