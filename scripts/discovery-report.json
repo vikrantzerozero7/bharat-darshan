@@ -11501,11 +11501,112 @@
      "category": "Hindu temples in Thanjavur district"
     }
    ]
+  },
+  "tamil-nadu:Theni": {
+   "state": "tamil-nadu",
+   "district": "Theni",
+   "candidates": 12,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 374,
+   "added": [
+    {
+     "name": "Kalahastiswamy Temple, Uthamapalayam",
+     "district": "Theni",
+     "category": "Temple",
+     "wikidata": "Q6350159",
+     "lat": 9.80257,
+     "lon": 77.33571,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mavoothu Vellappar Temple",
+     "district": "Theni",
+     "category": "Temple",
+     "wikidata": "Q16887483",
+     "lat": 9.85083,
+     "lon": 77.59833,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Mangala Devi Kannagi Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Theni district"
+    },
+    {
+     "title": "Kalahastiswamy Temple, Uthamapalayam",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Theni district"
+    },
+    {
+     "title": "Mavoothu Vellappar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Theni district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 158,
+ "written": 160,
  "merged": 159,
- "review": 798,
+ "review": 796,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11606,6 +11707,7 @@
   "tamil-nadu:Salem",
   "tamil-nadu:Sivaganga",
   "tamil-nadu:Tenkasi",
-  "tamil-nadu:Thanjavur"
+  "tamil-nadu:Thanjavur",
+  "tamil-nadu:Theni"
  ]
 }
