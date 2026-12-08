@@ -11315,11 +11315,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Ranga Reddy": {
+   "state": "telangana",
+   "district": "Ranga Reddy",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 109,
+   "added": [
+    {
+     "name": "Sanghi Temple",
+     "district": "Ranga Reddy",
+     "category": "Temple",
+     "wikidata": "Q7417988",
+     "lat": 17.2668,
+     "lon": 78.6758,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sanghi Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 153,
+ "written": 154,
  "merged": 161,
- "review": 767,
+ "review": 766,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11457,6 +11494,7 @@
   "telangana:Nirmal",
   "telangana:Nizamabad",
   "telangana:Peddapalli",
-  "telangana:Rajanna Sircilla"
+  "telangana:Rajanna Sircilla",
+  "telangana:Ranga Reddy"
  ]
 }
