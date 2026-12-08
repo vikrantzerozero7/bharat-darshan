@@ -10818,11 +10818,92 @@
      "category": "Bazaars in Hyderabad, India"
     }
    ]
+  },
+  "telangana:Khammam": {
+   "state": "telangana",
+   "district": "Khammam",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 104,
+   "added": [
+    {
+     "name": "Lakaram lake",
+     "district": "Khammam",
+     "category": "Lake",
+     "wikidata": "Q6474554",
+     "lat": 17.24822,
+     "lon": 80.15903,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Palair Lake",
+     "district": "Khammam",
+     "category": "Lake",
+     "wikidata": "Q7126583",
+     "lat": 17.22,
+     "lon": 79.9,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "nemtron: belongs to Maharashtra, not Telangana",
+     "category": "Hindu temples in Khammam district"
+    },
+    {
+     "title": "Nelakondapalli",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Khammam Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Kusumanchi",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Lakaram lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Palair Lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Wyra Reservoir",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Tourist attractions in Khammam district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 147,
+ "written": 149,
  "merged": 161,
- "review": 773,
+ "review": 771,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10945,6 +11026,7 @@
   "telangana:Jayashankar Bhupalpally",
   "telangana:Jogulamba Gadwal",
   "telangana:Kamareddy",
-  "telangana:Karimnagar"
+  "telangana:Karimnagar",
+  "telangana:Khammam"
  ]
 }
