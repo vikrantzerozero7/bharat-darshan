@@ -13264,11 +13264,137 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Virudhunagar": {
+   "state": "tamil-nadu",
+   "district": "Virudhunagar",
+   "candidates": 18,
+   "considered": 18,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 426,
+   "added": [
+    {
+     "name": "Srivilliputhur Andal Temple",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q7586539",
+     "lat": 9.50831,
+     "lon": 77.63039,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mariamman Temple, Irukkankudi",
+     "district": "Virudhunagar",
+     "category": "Temple",
+     "wikidata": "Q21072683",
+     "lat": 9.33167,
+     "lon": 77.98583,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Badrakali Amman temple, Sivakasi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Karunellinathar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Kasi Viswanathar Temple, Sivakasi",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Madavar Vilagam Vaidyanathar temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Ninra Narayana Perumal temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Singamadai Ayyanar Temple, Nalli",
+     "reason": "duplicate",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Mariamman Temple, Irukkankudi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Virudhunagar district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thirumeninathar temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Virudhunagar district"
+    }
+   ]
   }
  },
- "written": 210,
+ "written": 212,
  "merged": 165,
- "review": 791,
+ "review": 790,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -13380,6 +13506,7 @@
   "tamil-nadu:Tiruvannamalai",
   "tamil-nadu:Tiruvarur",
   "tamil-nadu:Vellore",
-  "tamil-nadu:Viluppuram"
+  "tamil-nadu:Viluppuram",
+  "tamil-nadu:Virudhunagar"
  ]
 }
