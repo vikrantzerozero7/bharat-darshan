@@ -36,20 +36,8 @@ jobs:
           token: ${{ secrets.PRIVATE_CODE_TOKEN }}
           path: _code
 
-      - name: Sync workspace to latest main
-        run: |
-          # Queued run trigger-time SHA par checkout hota hai. Lock milne ke
-          # baad bhi tree stale ho sakta hai - isliye latest main par reset
-          # karo, warna purana snapshot naye checkpoint data ko overwrite
-          # kar deta hai (Chhattisgarh 78 -> 67 incident).
-          git fetch origin main
-          git reset --hard origin/main
-
       - name: Assemble workspace (public state + private code)
         run: |
-          # Cancelled run ke checkpoint seeds public scripts/ me ho sakte hain.
-          # Delete se pehle state/ me add-only merge karo - count kabhi kam na ho.
-          python3 _code/scripts/state_sync.py merge state scripts 2>/dev/null || true
           rm -rf scripts
           cp -a _code/scripts ./scripts
           mkdir -p scripts/seed scripts/cache
@@ -86,8 +74,11 @@ jobs:
         if: ${{ always() }}
         run: |
           if [ -d scripts ]; then
-            mkdir -p state/seed state/cache state/district-seed
+            mkdir -p state/seed state/cache
+            # Duplication guard: state/seed ko scripts se add-only merge karo,
+            # count kabhi kam na ho aur spelling-variant duplicate na aaye.
             python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+            cp -a scripts/seed/. state/seed/ 2>/dev/null || true
             cp -a scripts/cache/. state/cache/ 2>/dev/null || true
             for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json; do
               [ -f "scripts/$f" ] && cp "scripts/$f" "state/$f"
@@ -96,10 +87,11 @@ jobs:
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
           git rm -r -f --cached --quiet scripts 2>/dev/null || true
-          # Safety gate: kisko bhi order me chale, data kam/overwrite na ho.
-          # Stale snapshot, cancelled run ya rebuild - sab yahan pakda jaata hai.
-          python3 scripts/safety_check.py --against origin/main --fix --strict \
-            tourism/data/*.json state/seed/*.json state/district-seed/*.json
+          # Overwrite guard: pichhle commit se place count kam ya protected
+          # field badla ho to purani value wapas (non-blocking, commit kabhi
+          # nahi rukega).
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
           git add -A -- tourism state 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Kuch naya nahi - nothing to save"

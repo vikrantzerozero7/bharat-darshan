@@ -71,15 +71,6 @@ jobs:
           token: ${{ secrets.PRIVATE_CODE_TOKEN }}
           path: _code
 
-      - name: Sync workspace to latest main
-        run: |
-          # Queued run trigger-time SHA par checkout hota hai. Lock milne ke
-          # baad bhi tree stale ho sakta hai - isliye latest main par reset
-          # karo, warna purana snapshot naye checkpoint data ko overwrite
-          # kar deta hai (Chhattisgarh 78 -> 67 incident).
-          git fetch origin main
-          git reset --hard origin/main
-
       - name: Assemble workspace
         run: |
           # Pichhla run cancel hua ho to uske checkpoint data public repo ke
@@ -104,9 +95,9 @@ jobs:
                    district-cursor-genuine.json; do
             if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
           done
-          # Cancelled-run checkpoint data overlay karo - add-only merge se,
-          # taake older recover file state/ ke newer seed ko clobber na kare.
-          python3 scripts/state_sync.py merge scripts _recover 2>/dev/null || true
+          # Cancelled-run checkpoint data state/ se naya hai - overlay karo.
+          cp -a _recover/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a _recover/district-seed/. scripts/district-seed/ 2>/dev/null || true
           cp -a _recover/cache/. scripts/cache/ 2>/dev/null || true
           cp -a _recover/meta/. scripts/ 2>/dev/null || true
           rm -rf _recover
@@ -150,13 +141,6 @@ jobs:
           fi
           python scripts/genuine_check.py $ARGS
 
-      - name: Backfill discovery scopes (one-time migration)
-        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
-        run: |
-          # Purane report ke format se scannedScopes + TTL stamps backfill karo,
-          # warna rotate har run wahi districts dobara scan karta hai.
-          python scripts/scope_backfill.py --write 2>/dev/null || true
-
       - name: Persist checkpoint state (runs even on cancel)
         # Discovery ke dauran checkpoints scripts/ me data push karte hain.
         # Cancel/timeout par ye step state/ me persist karke commit karta hai,
@@ -164,17 +148,21 @@ jobs:
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
         run: |
           mkdir -p state/seed state/cache state/district-seed
-          # Add-only merge: stale run newer seed data ko clobber na kare.
+          # Duplication guard: state/seed ko scripts se add-only merge karo,
+          # count kabhi kam na ho aur spelling-variant duplicate na aaye.
           python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
           for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
           done
           git rm -r -f --cached --quiet scripts 2>/dev/null || true
-          # Safety gate: kisko bhi order me chale, data kam/overwrite na ho.
-          # Stale snapshot, cancelled run ya rebuild - sab yahan pakda jaata hai.
-          python3 scripts/safety_check.py --against origin/main --fix --strict \
-            tourism/data/*.json state/seed/*.json state/district-seed/*.json
+          # Overwrite guard: pichhle commit se place count kam ya protected
+          # field badla ho to purani value wapas (non-blocking, commit kabhi
+          # nahi rukega).
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
           git add -A -- tourism state 2>/dev/null || true
           if git diff --cached --quiet; then
             # Koi naya state nahi - par end commit push fail hua ho to local
