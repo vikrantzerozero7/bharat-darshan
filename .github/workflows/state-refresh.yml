@@ -182,6 +182,13 @@ jobs:
           echo "checkpoint=$BD_CHECKPOINT"
           python scripts/refresh.py $ARGS
 
+      - name: Backfill discovery scopes (one-time migration)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          # Purane report ke format se scannedScopes + TTL stamps backfill karo,
+          # warna rotate har run wahi districts dobara scan karta hai.
+          python scripts/scope_backfill.py --write 2>/dev/null || true
+
       - name: Repair mojibake (safety net)
         if: ${{ always() }}
         env:
