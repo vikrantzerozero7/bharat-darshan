@@ -8197,11 +8197,271 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Pudukkottai": {
+   "state": "tamil-nadu",
+   "district": "Pudukkottai",
+   "candidates": 38,
+   "considered": 38,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 482,
+   "added": [
+    {
+     "name": "Tirupperunturai",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q7809399",
+     "lat": 10.07306,
+     "lon": 79.04,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vijayalaya Choleeswaram",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q7929272",
+     "lat": 10.50472,
+     "lon": 78.75778,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Anjaneya Temple, Azhiyanilai",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q61065955",
+     "lat": 10.1971,
+     "lon": 78.9727,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Aranthangi Fort",
+     "district": "Pudukkottai",
+     "category": "Fort",
+     "wikidata": "Q4784147",
+     "lat": 10.1631,
+     "lon": 78.9962,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Idangazhi Nayanar Temple, Kodumbalur",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q97224676",
+     "lat": 10.54331,
+     "lon": 78.51217,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kailasanathar Temple, Nedungudi",
+     "district": "Pudukkottai",
+     "category": "Temple",
+     "wikidata": "Q16311482",
+     "lat": 10.18083,
+     "lon": 78.83861,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-government-museum-pudukkottai",
+     "parentName": "Government Museum, Pudukkottai",
+     "name": "Muthumariamman Temple, Tiruvappur",
+     "lat": 10.38549,
+     "lon": 78.79772,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Muthumariamman_Temple,_Tiruvappur",
+     "wikidata": "Q25551286",
+     "source": "Hindu temples in Pudukkottai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sathyagirisvarar-temple",
+     "parentName": "Sathyagirisvarar Temple",
+     "name": "Thirumayam Fort",
+     "lat": 10.2471,
+     "lon": 78.7508,
+     "category": "Fort",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirumayam_Fort",
+     "wikidata": "Q7785352",
+     "source": "Buildings and structures in Pudukkottai district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-pallikonda-perumal-temple-malayadippatti",
+     "parentName": "Pallikonda Perumal Temple, Malayadippatti",
+     "name": "Vahisvaramudayar Temple, Malayadipatti",
+     "lat": 10.65389,
+     "lon": 78.89694,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vahisvaramudayar_Temple,_Malayadipatti",
+     "wikidata": "Q19809740",
+     "source": "Hindu temples in Pudukkottai district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 8,
+   "rejected": [
+    {
+     "title": "Adikesava Perumal Temple, Paramandur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Arangulanathar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Government Museum, Pudukkottai",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Kokarneswarar Temple, Thirukokarnam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Kunnandarkoil Cave Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Moovar Koil",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Muthumariamman Temple, Tiruvappur",
+     "reason": "merged into Government Museum, Pudukkottai",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Pallikonda Perumal Temple, Malayadippatti",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Periyanayagi Madha Shrine, Avur",
+     "reason": "duplicate",
+     "category": "Churches in Pudukkottai district"
+    },
+    {
+     "title": "Sathyagirisvarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Sathyamurthi Perumal Temple, Thirumayam",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Sikharagiriswara Temple, Kudumiyamalai",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Sri Perungaraiyadi Meenda Ayyanar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Thirumayam Fort",
+     "reason": "merged into Sathyagirisvarar Temple",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Anjaneya Temple, Azhiyanilai",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Aranthangi Fort",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Idangazhi Nayanar Temple, Kodumbalur",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Kailasanathar Temple, Nedungudi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Kattubava Mosque",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Theeyathur Sahasralakshmeeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Thiruppunavayil",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Vahisvaramudayar Temple, Malayadipatti",
+     "reason": "merged into Pallikonda Perumal Temple, Malayadippatti",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Veeramakaliamman Temple, Arantangi",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Panchavarnaswamy Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thanthondreeswarar Temple, Woraiyur",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 99,
- "merged": 131,
- "review": 771,
+ "written": 105,
+ "merged": 134,
+ "review": 774,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
