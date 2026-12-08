@@ -6937,9 +6937,103 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "west-bengal:Jalpaiguri": {
+   "state": "west-bengal",
+   "district": "Jalpaiguri",
+   "candidates": 13,
+   "considered": 10,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 135,
+   "added": [
+    {
+     "name": "Jalpesh Temple",
+     "district": "Jalpaiguri",
+     "category": "Temple",
+     "wikidata": "Q61985972",
+     "lat": 26.52565,
+     "lon": 88.86684,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jatileswar Temple",
+     "district": "Jalpaiguri",
+     "category": "Temple",
+     "wikidata": "Q66793721",
+     "lat": 26.54306,
+     "lon": 88.91861,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Baikunthapur Forest",
+     "district": "Jalpaiguri",
+     "category": "Wildlife",
+     "wikidata": "Q4843267",
+     "lat": 26.78,
+     "lon": 88.515,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Rangamati Tea Estate Cemetery",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Jalpaiguri district"
+    },
+    {
+     "title": "Baikunthapur Forest",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jalpaiguri district"
+    },
+    {
+     "title": "Ramsai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Jalpaiguri district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 54,
+ "written": 57,
  "merged": 162,
  "review": 771,
  "scannedScopes": [
@@ -7189,6 +7283,7 @@
   "west-bengal:Dakshin Dinajpur",
   "west-bengal:Darjeeling",
   "west-bengal:Hooghly",
-  "west-bengal:Howrah"
+  "west-bengal:Howrah",
+  "west-bengal:Jalpaiguri"
  ]
 }
