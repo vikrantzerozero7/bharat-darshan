@@ -10847,11 +10847,200 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "tamil-nadu:Salem": {
+   "state": "tamil-nadu",
+   "district": "Salem",
+   "candidates": 23,
+   "considered": 23,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 360,
+   "added": [
+    {
+     "name": "Servarayan Hills",
+     "district": "Salem",
+     "category": "Nature",
+     "wikidata": "Q3523808",
+     "lat": 11.83333,
+     "lon": 78.26667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Yercaud",
+     "district": "Salem",
+     "category": "Hill Station",
+     "wikidata": "Q9878",
+     "lat": 11.7794,
+     "lon": 78.2034,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Christ Church, Salem",
+     "district": "Salem",
+     "category": "Monument",
+     "wikidata": "Q22000685",
+     "lat": 11.65586,
+     "lon": 78.15546,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Karapuranathar Temple",
+     "district": "Salem",
+     "category": "Temple",
+     "wikidata": "Q60751333",
+     "lat": 11.61233,
+     "lon": 78.1034,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kodandaramaswamy Temple, Ayodhyapatinam",
+     "district": "Salem",
+     "category": "Temple",
+     "wikidata": "Q124408783",
+     "lat": 11.6748,
+     "lon": 78.2385,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thanthondreeswarar Temple, Belur",
+     "district": "Salem",
+     "category": "Temple",
+     "wikidata": "Q7710633",
+     "lat": 11.7077,
+     "lon": 78.4045,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Attur Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Government Museum, Salem",
+     "reason": "duplicate",
+     "category": "Museums in Salem"
+    },
+    {
+     "title": "Kiliyur Falls",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Kurumbapatti Zoological Park",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Mettur Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Mookaneri Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Sangagiri Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Salem district"
+    },
+    {
+     "title": "Karapuranathar Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Salem district"
+    },
+    {
+     "title": "Kodandaramaswamy Temple, Ayodhyapatinam",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Salem district"
+    },
+    {
+     "title": "Salem Central Prison",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Salem, Tamil Nadu"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 140,
+ "written": 146,
  "merged": 157,
- "review": 802,
+ "review": 800,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -10948,6 +11137,7 @@
   "tamil-nadu:Perambalur",
   "tamil-nadu:Pudukkottai",
   "tamil-nadu:Ramanathapuram",
-  "tamil-nadu:Ranipet"
+  "tamil-nadu:Ranipet",
+  "tamil-nadu:Salem"
  ]
 }
