@@ -12344,11 +12344,662 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Agra": {
+   "state": "uttar-pradesh",
+   "district": "Agra",
+   "candidates": 60,
+   "considered": 60,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 143,
+   "added": [
+    {
+     "name": "Guru Ka Tal",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q5620454",
+     "lat": 27.21167,
+     "lon": 77.9675,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Gyarah Sidhi",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q5624014",
+     "lat": 27.17947,
+     "lon": 78.03383,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Itmad Ud Daulah",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q1318766",
+     "lat": 27.1925,
+     "lon": 78.03194,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jaswant Ki Chhatri",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q16849742",
+     "lat": 27.21414,
+     "lon": 78.03394,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tomb of Firoz Khan",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q123367078",
+     "lat": 27.1379,
+     "lon": 78.002,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tomb of Mariam-uz-Zamani",
+     "district": "Agra",
+     "category": "Monument",
+     "wikidata": "Q7818627",
+     "lat": 27.2153,
+     "lon": 77.9427,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Akbari Mahal",
+     "lat": 27.177,
+     "lon": 78.0233,
+     "category": "Palace",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akbari_Mahal",
+     "wikidata": "Q97881897",
+     "source": "Agra Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-aram-bagh-agra",
+     "parentName": "Aram Bagh, Agra",
+     "name": "Battis Khamba",
+     "lat": 27.2095,
+     "lon": 78.038,
+     "category": "Monument",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Battis_Khamba",
+     "wikidata": "Q132528738",
+     "source": "Buildings and structures in Agra",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Buland Darwaza",
+     "lat": 27.09444,
+     "lon": 77.66278,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+     "wikidata": "Q3535264",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-aram-bagh-agra",
+     "parentName": "Aram Bagh, Agra",
+     "name": "Chini Ka Rauza",
+     "lat": 27.20083,
+     "lon": 78.03417,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chini_Ka_Rauza",
+     "wikidata": "Q5101062",
+     "source": "Buildings and structures in Agra",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Ibadat Khana",
+     "lat": 27.09563,
+     "lon": 77.66408,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ibadat_Khana",
+     "wikidata": "Q4021737",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jahangiri Mahal",
+     "lat": 27.17789,
+     "lon": 78.023,
+     "category": "Palace",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangiri_Mahal",
+     "wikidata": "Q3612475",
+     "source": "Agra Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Jama Masjid, Fatehpur Sikri",
+     "lat": 27.095,
+     "lon": 77.66278,
+     "category": "Monument",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Fatehpur_Sikri",
+     "wikidata": "Q6127154",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jama Mosque, Agra",
+     "lat": 27.18206,
+     "lon": 78.01619,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Agra",
+     "wikidata": "Q6127147",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Jodha Bai Mahal",
+     "lat": 27.0965,
+     "lon": 77.6648,
+     "category": "Palace",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jodha_Bai_Mahal",
+     "wikidata": "Q114608371",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Mankameshwar Temple",
+     "lat": 27.18368,
+     "lon": 78.0175,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mankameshwar_Temple",
+     "wikidata": "Q17058919",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-taj-mahal",
+     "parentName": "Taj Mahal",
+     "name": "Mehtab Bagh",
+     "lat": 27.17972,
+     "lon": 78.04194,
+     "category": "Garden",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mehtab_Bagh",
+     "wikidata": "Q12061618",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Mina Mosque",
+     "lat": 27.17883,
+     "lon": 78.02294,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mina_Mosque",
+     "wikidata": "Q16933896",
+     "source": "Agra Fort",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Musamman Burj",
+     "lat": 27.1789,
+     "lon": 78.0236,
+     "category": "Monument",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Musamman_Burj_(Agra_Fort)",
+     "wikidata": "Q6940101",
+     "source": "Agra Fort",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Nagina Masjid, Agra Fort",
+     "lat": 27.17944,
+     "lon": 78.0225,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Masjid,_Agra_Fort",
+     "wikidata": "Q6958835",
+     "source": "Agra Fort",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-akbar-s-church",
+     "parentName": "Akbar's Church",
+     "name": "Paliwal Park",
+     "lat": 27.20056,
+     "lon": 78.01417,
+     "category": "Garden",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paliwal_Park",
+     "wikidata": "Q7127640",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-anup-talao",
+     "parentName": "Anup Talao",
+     "name": "Panch Mahal, Fatehpur Sikri",
+     "lat": 27.09724,
+     "lon": 77.66566,
+     "category": "Palace",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panch_Mahal,_Fatehpur_Sikri",
+     "wikidata": "Q7130214",
+     "source": "Fatehpur Sikri",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Shah Jahani Mahal",
+     "lat": 27.17876,
+     "lon": 78.02314,
+     "category": "Palace",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shah_Jahani_Mahal",
+     "wikidata": "Q7461284",
+     "source": "Agra Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-anup-talao",
+     "parentName": "Anup Talao",
+     "name": "Sunehra Makan Mahal",
+     "lat": 27.09687,
+     "lon": 77.66544,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sunehra_Makan_Mahal",
+     "wikidata": "Q140026789",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Tomb of Salim Chishti",
+     "lat": 27.09515,
+     "lon": 77.66274,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Salim_Chishti",
+     "wikidata": "Q3180790",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-taj-mahal",
+     "parentName": "Taj Mahal",
+     "name": "Tomb of Sirhindi Begum",
+     "lat": 27.17561,
+     "lon": 78.04413,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Sirhindi_Begum",
+     "wikidata": "Q139923324",
+     "source": "Tourist attractions in Agra district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Mayo Memorial Hall",
+     "lat": 25.46016,
+     "lon": 81.84348,
+     "category": "Monument",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
+     "wikidata": "Q17045752",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-nagvasuki-temple",
+     "parentName": "Nagvasuki Temple",
+     "name": "Moti Mahal",
+     "lat": 25.4513,
+     "lon": 81.8845,
+     "category": "Palace",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+     "wikidata": "Q141475564",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Agra Bear Rescue Facility",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Agra Fort",
+     "reason": "duplicate",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Akbar's Church",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Akbar's tomb",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Akbari Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Anup Talao",
+     "reason": "duplicate",
+     "category": "Fatehpur Sikri"
+    },
+    {
+     "title": "Aram Bagh, Agra",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Bateshwar, Uttar Pradesh",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Agra district"
+    },
+    {
+     "title": "Battis Khamba",
+     "reason": "merged into Aram Bagh, Agra",
+     "category": "Buildings and structures in Agra"
+    },
+    {
+     "title": "Birbal Mahal",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Buland Darwaza",
+     "reason": "merged into Birbal Mahal",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Chauburji",
+     "reason": "nemtron: belongs to Punjab, not Uttar Pradesh",
+     "category": "Buildings and structures in Agra"
+    },
+    {
+     "title": "Chini Ka Rauza",
+     "reason": "merged into Aram Bagh, Agra",
+     "category": "Buildings and structures in Agra"
+    },
+    {
+     "title": "Fatehpur Sikri",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Ibadat Khana",
+     "reason": "merged into Birbal Mahal",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Jahangiri Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Jama Masjid, Fatehpur Sikri",
+     "reason": "merged into Birbal Mahal",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Jama Mosque, Agra",
+     "reason": "merged into Agra Fort",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Jodha Bai Mahal",
+     "reason": "merged into Birbal Mahal",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Mankameshwar Temple",
+     "reason": "merged into Agra Fort",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Mehtab Bagh",
+     "reason": "merged into Taj Mahal",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Mina Mosque",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Moti Masjid",
+     "reason": "nemtron: belongs to Punjab, not Uttar Pradesh",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Musamman Burj",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Nagina Masjid, Agra Fort",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Paliwal Park",
+     "reason": "merged into Akbar's Church",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Panch Mahal, Fatehpur Sikri",
+     "reason": "merged into Anup Talao",
+     "category": "Fatehpur Sikri"
+    },
+    {
+     "title": "Shah Jahani Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Sunehra Makan Mahal",
+     "reason": "merged into Anup Talao",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Taj Mahal",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Tomb of Salim Chishti",
+     "reason": "merged into Birbal Mahal",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Tomb of Sirhindi Begum",
+     "reason": "merged into Taj Mahal",
+     "category": "Tourist attractions in Agra district"
+    },
+    {
+     "title": "Allahabad Fort",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Allahabad Museum",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bagh-e-Khusrau",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mayo Memorial Hall",
+     "reason": "merged into Allahabad Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nagvasuki Temple",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shahi Masjid, Allahabad",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Humayun Mosque",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "Keetham Lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Agra district"
+    },
+    {
+     "title": "Alopibagh",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bai-Ka-Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moti Mahal",
+     "reason": "merged into Nagvasuki Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bakhira Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijethua Mahavir",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandra Prabha Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bakhira Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijethua Mahavir",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandra Prabha Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 159,
- "merged": 165,
- "review": 761,
+ "written": 165,
+ "merged": 187,
+ "review": 762,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12502,6 +13153,7 @@
   "tripura:Sipahijala",
   "tripura:South Tripura",
   "tripura:Unakoti",
-  "tripura:West Tripura"
+  "tripura:West Tripura",
+  "uttar-pradesh:Agra"
  ]
 }
