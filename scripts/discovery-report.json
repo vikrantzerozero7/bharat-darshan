@@ -8829,11 +8829,79 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Lalitpur": {
+   "state": "uttar-pradesh",
+   "district": "Lalitpur",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 161,
+   "added": [
+    {
+     "name": "Mahavir Swami Wildlife Sanctuary",
+     "district": "Lalitpur",
+     "category": "Wildlife",
+     "wikidata": "Q6733577",
+     "lat": 24.52,
+     "lon": 78.25,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Dashavatara Temple, Deogarh",
+     "reason": "duplicate of Dashavatara Temple, Deogarh (same wikidata)",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Matatila Dam",
+     "reason": "duplicate of Matatila Dam (same wikidata)",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Mahavir Swami Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Neelkantheshwar",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Neelkantheshwar",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Lalitpur district, India"
+    }
+   ]
   }
  },
- "written": 90,
+ "written": 91,
  "merged": 139,
- "review": 733,
+ "review": 732,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -9031,6 +9099,7 @@
   "uttar-pradesh:Kasganj",
   "uttar-pradesh:Kaushambi",
   "uttar-pradesh:Kushinagar",
-  "uttar-pradesh:Lakhimpur Kheri"
+  "uttar-pradesh:Lakhimpur Kheri",
+  "uttar-pradesh:Lalitpur"
  ]
 }
