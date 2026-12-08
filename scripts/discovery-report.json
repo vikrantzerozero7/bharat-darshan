@@ -5297,9 +5297,52 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Dehradun": {
+   "state": "uttarakhand",
+   "district": "Dehradun",
+   "candidates": 16,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 72,
+   "added": [
+    {
+     "name": "Doon Valley",
+     "district": "Dehradun",
+     "category": "Nature",
+     "wikidata": "Q5297155",
+     "lat": 30.361,
+     "lon": 77.992,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Uttara Museum of Contemporary Art",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Dehradun"
+    }
+   ]
   }
  },
- "written": 33,
+ "written": 34,
  "merged": 132,
  "review": 767,
  "scannedScopes": [
@@ -5532,6 +5575,7 @@
   "uttarakhand:Almora",
   "uttarakhand:Bageshwar",
   "uttarakhand:Chamoli",
-  "uttarakhand:Champawat"
+  "uttarakhand:Champawat",
+  "uttarakhand:Dehradun"
  ]
 }
