@@ -7620,6 +7620,45 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Bareilly": {
+   "state": "uttar-pradesh",
+   "district": "Bareilly",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 149,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bareilly Dargah",
+     "reason": "duplicate of Bareilly Dargah (same wikidata)",
+     "category": "Dargahs in Bareilly district"
+    },
+    {
+     "title": "Dargah Tajush Shariah",
+     "reason": "duplicate of Dargah Tajush Shariah (same wikidata)",
+     "category": "Dargahs in Bareilly district"
+    },
+    {
+     "title": "Noumahla Masjid",
+     "reason": "duplicate of Noumahla Masjid (same spot (<0.7 km))",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 82,
@@ -7790,6 +7829,7 @@
   "uttar-pradesh:Bagpat",
   "uttar-pradesh:Bahraich",
   "uttar-pradesh:Ballia",
-  "uttar-pradesh:Barabanki"
+  "uttar-pradesh:Barabanki",
+  "uttar-pradesh:Bareilly"
  ]
 }
