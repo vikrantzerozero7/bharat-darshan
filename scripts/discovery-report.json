@@ -7070,11 +7070,138 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Kalimpong": {
+   "state": "west-bengal",
+   "district": "Kalimpong",
+   "candidates": 16,
+   "considered": 11,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 139,
+   "added": [
+    {
+     "name": "Tharpa Choling Monastery",
+     "district": "Kalimpong",
+     "category": "Temple",
+     "wikidata": "Q7710811",
+     "lat": 27.079,
+     "lon": 88.482,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Zang Dhok Palri Phodang",
+     "district": "Kalimpong",
+     "category": "Temple",
+     "wikidata": "Q8066156",
+     "lat": 27.03814,
+     "lon": 88.46078,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Peshok Tea Garden",
+     "district": "Kalimpong",
+     "category": "Nature",
+     "wikidata": "Q60788816",
+     "lat": 27.06734,
+     "lon": 88.38667,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Teesta Valley Tea Garden",
+     "district": "Kalimpong",
+     "category": "Nature",
+     "wikidata": "Q60788884",
+     "lat": 27.01544,
+     "lon": 88.40367,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-lava-west-bengal",
+     "parentName": "Lava, West Bengal",
+     "name": "Kagyu Thekchen Ling Monastery",
+     "lat": 27.086,
+     "lon": 88.6638,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kagyu_Thekchen_Ling_Monastery",
+     "wikidata": "Q112119027",
+     "source": "Tourist attractions in Kalimpong district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Kagyu Thekchen Ling Monastery",
+     "reason": "merged into Lava, West Bengal",
+     "category": "Tourist attractions in Kalimpong district"
+    },
+    {
+     "title": "Morgan House, Kalimpong",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Kalimpong district"
+    },
+    {
+     "title": "Peshok Tea Garden",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Teesta Valley Tea Garden",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 57,
- "merged": 162,
- "review": 771,
+ "written": 61,
+ "merged": 163,
+ "review": 769,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -7324,6 +7451,7 @@
   "west-bengal:Hooghly",
   "west-bengal:Howrah",
   "west-bengal:Jalpaiguri",
-  "west-bengal:Jhargram"
+  "west-bengal:Jhargram",
+  "west-bengal:Kalimpong"
  ]
 }
