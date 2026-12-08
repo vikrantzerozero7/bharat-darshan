@@ -158,7 +158,7 @@ jobs:
         run: |
           mkdir -p state/seed state/cache state/district-seed
           # Add-only merge: stale run newer seed data ko clobber na kare.
-          python3 scripts/state_sync.py merge state scripts 2>/dev/null || true
+          python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
           for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
