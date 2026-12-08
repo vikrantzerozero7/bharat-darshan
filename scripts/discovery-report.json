@@ -12140,11 +12140,448 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Bankura": {
+   "state": "west-bengal",
+   "district": "Bankura",
+   "candidates": 42,
+   "considered": 42,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 106,
+   "added": [
+    {
+     "name": "Amarkanan",
+     "district": "Bankura",
+     "category": "Nature",
+     "wikidata": "Q28173475",
+     "lat": 23.39731,
+     "lon": 87.10889,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jhilimili",
+     "district": "Bankura",
+     "category": "Nature",
+     "wikidata": "Q6191068",
+     "lat": 22.8167,
+     "lon": 86.6167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mayurjharna Elephant Reserve",
+     "district": "Bankura",
+     "category": "Wildlife",
+     "wikidata": "Q16950997",
+     "lat": 22.72,
+     "lon": 86.6,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mukutmanipur",
+     "district": "Bankura",
+     "category": "Nature",
+     "wikidata": "Q6933681",
+     "lat": 22.94958,
+     "lon": 86.80465,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mukutmanipur Dam",
+     "district": "Bankura",
+     "category": "Nature",
+     "wikidata": "Q28180176",
+     "lat": 22.96395,
+     "lon": 86.7888,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Dalmadal Cannon",
+     "lat": 23.06324,
+     "lon": 87.32101,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dalmadal_Cannon",
+     "wikidata": "Q56153418",
+     "source": "Tourist attractions in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31188,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-murali-mohan-temple",
+     "parentName": "Murali Mohan Temple",
+     "name": "Malleswar Temple",
+     "lat": 23.07986,
+     "lon": 87.32018,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswar_Temple",
+     "wikidata": "Q20824311",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee Temple",
+     "lat": 23.07269,
+     "lon": 87.32596,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Temples in Bishnupur, Bankura",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Gobind Temple",
+     "lat": 23.06005,
+     "lon": 87.32318,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Gobind_Temple",
+     "wikidata": "Q56154579",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Temples in Bishnupur, Bankura",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-madan-mohan-temple-bishnupur",
+     "parentName": "Madan Mohan Temple, Bishnupur",
+     "name": "Radhabinod Temple",
+     "lat": 23.08079,
+     "lon": 87.32772,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radhabinod_Temple",
+     "wikidata": "Q56154493",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Rasmancha",
+     "lat": 23.07171,
+     "lon": 87.32679,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rasmancha",
+     "wikidata": "Q7295089",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Shyam Ray Temple",
+     "lat": 23.07111,
+     "lon": 87.32417,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyam_Ray_Temple",
+     "wikidata": "Q16346744",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Bahulara Ancient Temple",
+     "reason": "duplicate of Siddheshwar temple (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Biharinath",
+     "reason": "duplicate of Biharinath (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Bishnupur",
+     "reason": "duplicate of Bishnupur (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Dalmadal Cannon",
+     "reason": "merged into Jor Mandir",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Ekteswar temple",
+     "reason": "duplicate of Ekteswar temple (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Gokulchand temple",
+     "reason": "duplicate of Gokulchand temple (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Jayrambati",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Jor Bangla Temple",
+     "reason": "duplicate of Jor Bangla Temple (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Jor Mandir",
+     "reason": "duplicate of Jor Mandir (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Kotulpur Sridhar Temple",
+     "reason": "duplicate of Kotulpur Sridhar Temple (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Madan Mohan Temple, Bishnupur",
+     "reason": "duplicate of Madan Mohan Temple, Bishnupur (same wikidata)",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Malleswar Temple",
+     "reason": "merged into Murali Mohan Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Mrinmoyee Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Murali Mohan Temple",
+     "reason": "duplicate of Murali Mohan Temple (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Gobind Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Radhabinod Temple",
+     "reason": "merged into Madan Mohan Temple, Bishnupur",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Rasmancha",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Shyam Ray Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Sonatapal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Susunia",
+     "reason": "duplicate of Susunia (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Temples of Bishnupur",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Tridhara Milan mandir",
+     "reason": "duplicate of Tridhara Milan mandir (same wikidata)",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Amarkanan",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Dihar",
+     "reason": "duplicate of Dihar (same wikidata)",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Jhilimili",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Joypur, Bankura",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Mayurjharna Elephant Reserve",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Bankura district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyaneshwari Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 127,
- "merged": 183,
- "review": 713,
+ "written": 132,
+ "merged": 195,
+ "review": 710,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12385,6 +12822,7 @@
   "uttarakhand:Tehri Garhwal",
   "uttarakhand:Udham Singh Nagar",
   "uttarakhand:Uttarkashi",
-  "west-bengal:Alipurduar"
+  "west-bengal:Alipurduar",
+  "west-bengal:Bankura"
  ]
 }
