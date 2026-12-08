@@ -11842,11 +11842,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Gomati": {
+   "state": "tripura",
+   "district": "Gomati",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 17,
+   "added": [
+    {
+     "name": "Bijoy Sagar",
+     "district": "Gomati",
+     "category": "Lake",
+     "wikidata": "Q17049854",
+     "lat": 23.538,
+     "lon": 91.499,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijoy Sagar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 156,
+ "written": 157,
  "merged": 164,
- "review": 764,
+ "review": 763,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11993,6 +12065,7 @@
   "telangana:Wanaparthy",
   "telangana:Warangal",
   "telangana:Yadadri Bhuvanagiri",
-  "tripura:Dhalai"
+  "tripura:Dhalai",
+  "tripura:Gomati"
  ]
 }
