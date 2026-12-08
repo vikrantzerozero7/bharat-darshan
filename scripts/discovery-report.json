@@ -12995,9 +12995,107 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Aligarh": {
+   "state": "uttar-pradesh",
+   "district": "Aligarh",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 144,
+   "added": [
+    {
+     "name": "Aligarh Clock Tower",
+     "district": "Aligarh",
+     "category": "Monument",
+     "wikidata": "Q118903221",
+     "lat": 27.89553,
+     "lon": 78.07392,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Aligarh Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Aligarh"
+    },
+    {
+     "title": "Sir Syed Mosque",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Aligarh"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Chambal Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Chambal Sanctuary",
+     "reason": "outside state (Madhya Pradesh)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "district mismatch (Agra)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 165,
+ "written": 166,
  "merged": 187,
  "review": 762,
  "scannedScopes": [
@@ -13154,6 +13252,7 @@
   "tripura:South Tripura",
   "tripura:Unakoti",
   "tripura:West Tripura",
-  "uttar-pradesh:Agra"
+  "uttar-pradesh:Agra",
+  "uttar-pradesh:Aligarh"
  ]
 }
