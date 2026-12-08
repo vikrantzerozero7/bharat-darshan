@@ -11108,11 +11108,84 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Nalgonda": {
+   "state": "telangana",
+   "district": "Nalgonda",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 107,
+   "added": [
+    {
+     "name": "Panagal Museum",
+     "district": "Nalgonda",
+     "category": "Museum",
+     "wikidata": "Q7129810",
+     "lat": 17.08028,
+     "lon": 79.25328,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhuvanagiri Fort",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Chaya Someswara Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Nalgonda district"
+    },
+    {
+     "title": "Nagarjuna Sagar Dam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Pachala Someswara Temple",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Sri Lakshmi Narasimha Swamy Temple, Yadagirigutta",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Panagal Museum",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Peddamunigal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Nalgonda district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kulpakji",
+     "reason": "district mismatch (Yadadri Bhuvanagiri)",
+     "category": "Tourist attractions in Nalgonda district"
+    }
+   ]
   }
  },
- "written": 151,
+ "written": 152,
  "merged": 161,
- "review": 769,
+ "review": 768,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -11244,6 +11317,7 @@
   "telangana:Medak",
   "telangana:Medchal-Malkajgiri",
   "telangana:Mulugu",
-  "telangana:Nagarkurnool"
+  "telangana:Nagarkurnool",
+  "telangana:Nalgonda"
  ]
 }
