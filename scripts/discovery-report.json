@@ -12429,10 +12429,173 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Tiruvallur": {
+   "state": "tamil-nadu",
+   "district": "Tiruvallur",
+   "candidates": 34,
+   "considered": 34,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 402,
+   "added": [
+    {
+     "name": "Putlur Angala Parameshwari Amman Temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q122864393",
+     "lat": 13.11789,
+     "lon": 79.93905,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siruvapuri Sri Balasubrahmanyam temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q25553525",
+     "lat": 13.32128,
+     "lon": 80.11916,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Vadaranyeswarar Temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q16900462",
+     "lat": 13.13033,
+     "lon": 79.77464,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Subramaniya Swamy Temple, Tiruttani",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q7785451",
+     "lat": 13.17183,
+     "lon": 79.60377,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thyagaraja Temple, Tiruvottiyur",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q7799553",
+     "lat": 13.1609,
+     "lon": 80.2992,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tiruverkadu Devi Karumariamman Temple",
+     "district": "Tiruvallur",
+     "category": "Temple",
+     "wikidata": "Q19807826",
+     "lat": 13.072,
+     "lon": 80.124,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-jagannatha-perumal-temple",
+     "parentName": "Jagannatha Perumal temple",
+     "name": "Othandeeswarar Temple",
+     "lat": 13.055,
+     "lon": 80.06167,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Othandeeswarar_Temple",
+     "wikidata": "Q24937489",
+     "source": "Hindu temples in Tiruvallur district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    },
+    {
+     "parent": "tamil-nadu-araneri-achaleswarar-temple",
+     "parentName": "Araneri Achaleswarar Temple",
+     "name": "Thoovanayanar Thoovainathar Temple",
+     "lat": 10.775,
+     "lon": 79.63667,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thoovanayanar_Thoovainathar_Temple",
+     "wikidata": "Q16308983",
+     "source": "Hindu temples in Tiruvallur district",
+     "nemtron": true,
+     "addedAt": "2026-12-08"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhaktavatsala Perumal Temple, Thirunindravur",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Hridayaleeswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Jagannatha Perumal temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Mappedu Singeeswarar Temple",
+     "reason": "duplicate",
+     "category": "Shiva temples in Tiruvallur district"
+    },
+    {
+     "title": "Masilamaniswara Temple, Thirumullaivoyal",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Oondreswarar Temple",
+     "reason": "duplicate",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Othandeeswarar Temple",
+     "reason": "merged into Jagannatha Perumal temple",
+     "category": "Hindu temples in Tiruvallur district"
+    },
+    {
+     "title": "Thoovanayanar Thoovainathar Temple",
+     "reason": "merged into Araneri Achaleswarar Temple",
+     "category": "Hindu temples in Tiruvallur district"
+    }
+   ]
   }
  },
- "written": 182,
- "merged": 163,
+ "written": 188,
+ "merged": 165,
  "review": 797,
  "scannedScopes": [
   "chhattisgarh:Durg",
@@ -12540,6 +12703,7 @@
   "tamil-nadu:Tiruchirappalli",
   "tamil-nadu:Tirunelveli",
   "tamil-nadu:Tirupathur",
-  "tamil-nadu:Tiruppur"
+  "tamil-nadu:Tiruppur",
+  "tamil-nadu:Tiruvallur"
  ]
 }
