@@ -12242,11 +12242,113 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:West Tripura": {
+   "state": "tripura",
+   "district": "West Tripura",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 19,
+   "added": [
+    {
+     "name": "Pushbanta Palace",
+     "district": "West Tripura",
+     "category": "Palace",
+     "wikidata": "Q7285280",
+     "lat": 23.85352,
+     "lon": 91.28477,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kharampur Mazar Sharif",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kharampur Mazar Sharif",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Melarmath, Agartala",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Narsingarh, Tripura",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pushbanta Palace",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Trishna Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Trishna Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 158,
+ "written": 159,
  "merged": 165,
- "review": 762,
+ "review": 761,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -12399,6 +12501,7 @@
   "tripura:North Tripura",
   "tripura:Sipahijala",
   "tripura:South Tripura",
-  "tripura:Unakoti"
+  "tripura:Unakoti",
+  "tripura:West Tripura"
  ]
 }
