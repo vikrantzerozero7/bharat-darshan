@@ -1,12 +1,12 @@
 # Coverage report
 
-Generated: 2026-12-09T11:16:09
+Generated: 2026-12-09T12:11:55
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 153 | 144 | 25/28 | 11 | 37 | 46/238 |
+| Andhra Pradesh | 165 | 155 | 26/28 | 12 | 30 | 50/238 |
 | Arunachal Pradesh | 34 | 31 | 15/27 | 9 | 32 | 17/78 |
 | Assam | 68 | 65 | 18/35 | 8 | 11 | 20/153 |
 | Bihar | 112 | 96 | 27/34 | 12 | 10 | 31/84 |
@@ -16,10 +16,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Haryana | 61 | 59 | 18/23 | 13 | 37 | 18/56 |
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
 | Jharkhand | 52 | 50 | 15/24 | 9 | 7 | 19/54 |
-| Karnataka | 350 | 311 | 34/29 | 13 | 60 | 62/150 |
-| Kerala | 625 | 604 | 14/14 | 13 | 25 | 22/60 |
-| Madhya Pradesh | 219 | 196 | 45/56 | 13 | 20 | 70/247 |
-| Maharashtra | 506 | 387 | 39/35 | 14 | 57 | 102/221 |
+| Karnataka | 351 | 311 | 34/29 | 13 | 60 | 62/150 |
+| Kerala | 644 | 608 | 14/14 | 13 | 24 | 22/60 |
+| Madhya Pradesh | 229 | 202 | 47/56 | 13 | 21 | 70/247 |
+| Maharashtra | 539 | 401 | 39/35 | 14 | 54 | 105/221 |
 | Manipur | 27 | 24 | 9/16 | 8 | 26 | 7/35 |
 | Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -44,17 +44,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Andhra Pradesh
 
-**Districts with zero published places:** Konaseema, Nellore, Polavaram
+**Districts with zero published places:** Konaseema, Polavaram
 
-**Categories missing entirely:** Palace, Stepwell, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Palace, Stepwell, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Ameen Peer Dargah | Kadapa | Monument | category, geosearch, wikipedia |
-| Bhagwan Mahavir Government Museum | Kadapa | Monument | category, geosearch, wikipedia |
-| Sri Moolastaneswara Swamy Temple, Mulapeta | Nellore | Temple | category, geosearch, wikipedia |
+| Bhagwan Mahavir Government Museum | Kadapa | Monument | category, wikipedia |
 | Buckingham Canal | Kakinada | Monument | category, wikipedia |
 | Chalukya Kumararama Bhimeswara Temple | East Godavari | Temple | category, wikipedia |
 | Dr PVG Raju ACA Sports Complex | Vizianagaram | Monument | category, wikipedia |
@@ -64,6 +62,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | K. C. Canal | Kadapa | Monument | category, wikipedia |
 | Kadapa Ultra Mega Solar Park | Kadapa | Monument | category, wikipedia |
 | Kandaleru Dam | Nellore | Monument | category, wikipedia |
+| Koil Sagar | Krishna | Lake | category, wikipedia |
+| Krishnapatnam Port | Nellore | Monument | category, wikipedia |
 
 ## Arunachal Pradesh
 
@@ -273,12 +273,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Dhamane S.Belgaum | Belagavi | Temple | geosearch, wikipedia |
 | Dharmambudhi Lake | Bengaluru Urban | Lake | geosearch, wikipedia |
 | Gokarnanatheshwara Temple | Mangaluru | Temple | geosearch, wikipedia |
-| Kaalikaamba Kamatheshwara Temple | Bengaluru Urban | Temple | geosearch, wikipedia |
 | Kadri Manjunath Temple | Mangaluru | Temple | geosearch, wikipedia |
 | Kudroli Bhagavathi Temple | Mangaluru | Temple | geosearch, wikipedia |
 | Lalbagh metro station | Bengaluru Urban | Garden | geosearch, wikipedia |
 | Mahalakshmi Layout | Bengaluru Urban | Palace | geosearch, wikipedia |
 | Mahalakshmi metro station | Bengaluru Urban | Palace | geosearch, wikipedia |
+| Mariyamma Temple | Mangaluru | Temple | geosearch, wikipedia |
 
 ## Kerala
 
@@ -290,22 +290,22 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Kadamuri Narasimhaswamy Temple, Kadamuri | Kottayam | Temple | category, geosearch, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
 | Agasthyamala Biosphere Reserve | Kollam | Monument | category, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
-| Anicad Sree Bhagavathi Temple | Kottayam | Temple | category, wikipedia |
 | Archdiocese of Calicut | Kozhikode | Monument | category, wikipedia |
 | Arya Vaidya Sala | Malappuram | Monument | category, wikipedia |
 | Bekal Gokulam Goushala | Kasaragod | Monument | category, wikipedia |
 | Bethel Marthoma Church, Chengara | Pathanamthitta | Monument | category, wikipedia |
-| Carmelagiri Elephant Park | Idukki | Monument | category, wikipedia |
 | Centre Square Mall, Kochi | Ernakulam | Monument | category, wikipedia |
-| Chennamangalam Temple | Kozhikode | Temple | category, wikipedia |
+| Diocese of Alleppey | Alappuzha | Monument | category, wikipedia |
+| Diocese of Quilon | Kollam | Monument | category, wikipedia |
+| Diocese of Vijayapuram | Kottayam | Monument | category, wikipedia |
+| H&J Mall | Kollam | Monument | category, wikipedia |
 
 ## Madhya Pradesh
 
-**Districts with zero published places:** Alirajpur, Balaghat, Chachaura, Dindori, Harda, Mauganj, Nagda, Narsinghpur, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
+**Districts with zero published places:** Alirajpur, Balaghat, Chachaura, Harda, Mauganj, Nagda, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
 
 **Categories missing entirely:** Stepwell, Dargah, Desert
 
@@ -313,7 +313,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Bijasan Mata Temple, Salkanpur | Hoshangabad | Temple | category, geosearch, hiwiki, wikidata, wikipedia |
 | Avari Mata temple | — | Temple | hiwiki, wikidata, wikipedia |
 | Adhartal | Jabalpur | Lake | geosearch, wikipedia |
 | Barua Sagar | Jhansi | Lake | geosearch, wikipedia |
@@ -325,6 +324,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Bandhaji | Tikamgarh | Monument | category, wikipedia |
 | Bansatar Kheda | Damoh | Lake | category, wikipedia |
 | CHL Indore | Indore | Monument | category, wikipedia |
+| MIT Ground | Ujjain | Monument | category, wikipedia |
 
 ## Maharashtra
 
@@ -341,13 +341,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Katepurna Dam | Akola | Lake | category, geosearch, wikipedia |
 | 2004 Jalna Mosque bomb attack | Jalna | Monument | geosearch, wikipedia |
 | Cavel | Mumbai City | Cave | geosearch, wikipedia |
-| Kanheri Caves | Thane | Cave | geosearch, wikipedia |
 | Lake Shore Mall | Thane | Lake | geosearch, wikipedia |
 | Mahalaxmi, Mumbai | Mumbai Suburban | Palace | geosearch, wikipedia |
 | SS Fort Stikine | Mumbai City | Fort | geosearch, wikipedia |
 | Salsette Island | Thane | Hill Station | geosearch, wikipedia |
 | Sangam World Centre | Pune | Nature | geosearch, wikipedia |
 | Shitaladevi Mandir metro station | Mumbai Suburban | Temple | geosearch, wikipedia |
+| 2013 Thane building collapse | Thane | Monument | category, wikipedia |
 
 ## Manipur
 

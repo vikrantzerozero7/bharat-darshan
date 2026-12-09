@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T11:16:09",
+ "generatedAt": "2026-12-09T12:11:55",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
-   "places": 153,
-   "photos": 144,
-   "districtsCovered": 25,
+   "places": 165,
+   "photos": 155,
+   "districtsCovered": 26,
    "districtsReference": 28,
    "districts": {
     "Visakhapatnam": 37,
@@ -14,10 +14,12 @@
     "Anantapur": 9,
     "Kakinada": 9,
     "Eluru": 7,
+    "Kadapa": 7,
     "Palnadu": 7,
     "Guntur": 6,
     "Kurnool": 6,
     "NTR": 6,
+    "Nellore": 6,
     "Vizianagaram": 6,
     "Anakapalli": 5,
     "Bapatla": 4,
@@ -31,63 +33,44 @@
     "Krishna": 2,
     "Markapuram": 2,
     "Nandyal": 2,
-    "Kadapa": 1,
     "Parvathipuram Manyam": 1,
     "Sri Sathya Sai": 1
    },
    "missingDistricts": [
     "Konaseema",
-    "Nellore",
     "Polavaram"
    ],
    "extraDistricts": [],
    "categories": {
-    "Monument": 61,
-    "Temple": 58,
-    "Lake": 7,
+    "Temple": 64,
+    "Monument": 62,
+    "Lake": 9,
     "Fort": 6,
     "Garden": 6,
+    "Waterfall": 4,
     "Museum": 4,
-    "Waterfall": 3,
     "Hill Station": 2,
     "Cave": 2,
+    "Dargah": 2,
     "Wildlife": 2,
     "Nature": 2
    },
    "missingCategories": [
     "Palace",
     "Stepwell",
-    "Dargah",
     "Desert",
     "Heritage Town"
    ],
    "matrix": {
-    "Monument": {
-     "Visakhapatnam": 21,
-     "Tirupati": 7,
-     "Guntur": 5,
-     "Anantapur": 3,
-     "Bapatla": 3,
-     "Eluru": 3,
-     "Kurnool": 3,
-     "Palnadu": 3,
-     "Vizianagaram": 3,
-     "Anakapalli": 2,
-     "Prakasam": 2,
-     "Kakinada": 1,
-     "Krishna": 1,
-     "Markapuram": 1,
-     "NTR": 1,
-     "Parvathipuram Manyam": 1,
-     "Srikakulam": 1
-    },
     "Temple": {
      "Tirupati": 9,
      "Kakinada": 6,
      "Anantapur": 5,
      "Chittoor": 4,
      "Eluru": 3,
+     "Kadapa": 3,
      "NTR": 3,
+     "Nellore": 3,
      "Visakhapatnam": 3,
      "Vizianagaram": 3,
      "West Godavari": 3,
@@ -105,10 +88,32 @@
      "Prakasam": 1,
      "Sri Sathya Sai": 1
     },
+    "Monument": {
+     "Visakhapatnam": 21,
+     "Tirupati": 7,
+     "Guntur": 5,
+     "Anantapur": 3,
+     "Bapatla": 3,
+     "Eluru": 3,
+     "Kurnool": 3,
+     "Palnadu": 3,
+     "Vizianagaram": 3,
+     "Anakapalli": 2,
+     "Prakasam": 2,
+     "Kadapa": 1,
+     "Kakinada": 1,
+     "Krishna": 1,
+     "Markapuram": 1,
+     "NTR": 1,
+     "Parvathipuram Manyam": 1,
+     "Srikakulam": 1
+    },
     "Lake": {
      "Visakhapatnam": 4,
      "Anakapalli": 1,
      "Eluru": 1,
+     "Kadapa": 1,
+     "Nellore": 1,
      "Tirupati": 1
     },
     "Fort": {
@@ -122,15 +127,16 @@
     "Garden": {
      "Visakhapatnam": 6
     },
+    "Waterfall": {
+     "Alluri Sitharama Raju": 1,
+     "Nellore": 1,
+     "Palnadu": 1,
+     "Tirupati": 1
+    },
     "Museum": {
      "Visakhapatnam": 2,
      "NTR": 1,
      "Palnadu": 1
-    },
-    "Waterfall": {
-     "Alluri Sitharama Raju": 1,
-     "Palnadu": 1,
-     "Tirupati": 1
     },
     "Hill Station": {
      "Alluri Sitharama Raju": 1,
@@ -139,6 +145,10 @@
     "Cave": {
      "Alluri Sitharama Raju": 1,
      "Nandyal": 1
+    },
+    "Dargah": {
+     "Kadapa": 1,
+     "Nellore": 1
     },
     "Wildlife": {
      "Kakinada": 1,
@@ -152,28 +162,11 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 238,
-    "cellsWithPlaces": 46,
+    "cellsWithPlaces": 50,
     "cellsWithCandidates": 61
    },
-   "reviewQueue": 37,
+   "reviewQueue": 30,
    "famousGaps": [
-    {
-     "name": "Ameen Peer Dargah",
-     "district": "Kadapa",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ameen_Peer_Dargah",
-     "lat": 14.48502,
-     "lon": 78.82426
-    },
     {
      "name": "Bhagwan Mahavir Government Museum",
      "district": "Kadapa",
@@ -183,30 +176,12 @@
      ],
      "signals": [
       "category",
-      "geosearch",
       "wikipedia"
      ],
-     "score": 6,
+     "score": 4,
      "wikiUrl": "https://en.wikipedia.org/wiki/Bhagwan_Mahavir_Government_Museum",
      "lat": 14.46735,
      "lon": 78.82413
-    },
-    {
-     "name": "Sri Moolastaneswara Swamy Temple, Mulapeta",
-     "district": "Nellore",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Moolastaneswara_Swamy_Temple,_Mulapeta",
-     "lat": 14.4483,
-     "lon": 79.9695
     },
     {
      "name": "Buckingham Canal",
@@ -353,22 +328,6 @@
      "lon": 79.62472
     },
     {
-     "name": "Kodandarama Temple, Buchireddipalem",
-     "district": "Nellore",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Buchireddipalem",
-     "lat": 14.54556,
-     "lon": 79.88167
-    },
-    {
      "name": "Koil Sagar",
      "district": "Krishna",
      "category": "Lake",
@@ -447,22 +406,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Millennium_IT_Towers",
      "lat": 17.80878,
      "lon": 83.38758
-    },
-    {
-     "name": "Mylavaram Dam",
-     "district": "Kadapa",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mylavaram_Dam",
-     "lat": 14.84944,
-     "lon": 78.34
     },
     {
      "name": "Narapura Venkateswara Temple, Jammalamadugu",
@@ -545,55 +488,7 @@
      "lon": 80.1445
     },
     {
-     "name": "Siddalakona",
-     "district": "Nellore",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Siddalakona",
-     "lat": 14.20377,
-     "lon": 79.72673
-    },
-    {
-     "name": "Siddayya Gari Matham",
-     "district": "Kadapa",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Siddayya_Gari_Matham",
-     "lat": 14.90666,
-     "lon": 78.92745
-    },
-    {
-     "name": "Somasila Dam",
-     "district": "Nellore",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Somasila_Dam",
-     "lat": 14.48944,
-     "lon": 79.30528
-    },
-    {
-     "name": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+     "name": "Sri Moolastaneswara Swamy Temple, Mulapeta",
      "district": "Nellore",
      "category": "Temple",
      "reasons": [
@@ -604,9 +499,9 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Talpagiri_Ranganadha_Swamy_Temple,_Nellore",
-     "lat": 14.87885,
-     "lon": 79.29786
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Moolastaneswara_Swamy_Temple,_Mulapeta",
+     "lat": 14.4483,
+     "lon": 79.9695
     },
     {
      "name": "Srisailam Dam",
@@ -639,6 +534,114 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/St._Stephen%27s_Orthodox_Church,_Visakhapatnam",
      "lat": 17.71639,
      "lon": 83.30944
+    },
+    {
+     "name": "Veligallu Dam Reservoir",
+     "district": "Kadapa",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Veligallu_Dam_Reservoir",
+     "lat": 14.03139,
+     "lon": 78.47694
+    },
+    {
+     "name": "Venugopalaswami Temple, Kaliappettai",
+     "district": "Krishna",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Venugopalaswami_Temple,_Kaliappettai",
+     "lat": 12.72,
+     "lon": 79.92
+    },
+    {
+     "name": "Wyra Reservoir",
+     "district": "Krishna",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wyra_Reservoir",
+     "lat": 17.2,
+     "lon": 80.375
+    },
+    {
+     "name": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "district": "East Godavari",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Abaya_Hastha_Swayambu_Sri_Lakshmi_Narasimha_Swamy_Temple,_Agaram_Village,_Hosur",
+     "lat": 12.6,
+     "lon": 77.94
+    },
+    {
+     "name": "Dharmaraya Swamy Temple",
+     "district": "East Godavari",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dharmaraya_Swamy_Temple",
+     "lat": 12.96544,
+     "lon": 77.58339
+    },
+    {
+     "name": "Gupteswar Cave",
+     "district": "East Godavari",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gupteswar_Cave",
+     "lat": 18.82257,
+     "lon": 82.16733
+    },
+    {
+     "name": "Ravishwarar Temple",
+     "district": "East Godavari",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ravishwarar_Temple",
+     "lat": 13.1157,
+     "lon": 80.2617
     }
    ]
   },
@@ -4067,12 +4070,12 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 350,
+   "places": 351,
    "photos": 311,
    "districtsCovered": 34,
    "districtsReference": 29,
    "districts": {
-    "Bengaluru Urban": 45,
+    "Bengaluru Urban": 46,
     "Uttara Kannada": 28,
     "Hassan": 19,
     "Udupi": 18,
@@ -4119,7 +4122,7 @@
     "Uttara Kannada"
    ],
    "categories": {
-    "Temple": 172,
+    "Temple": 173,
     "Monument": 71,
     "Fort": 23,
     "Waterfall": 16,
@@ -4140,7 +4143,7 @@
    ],
    "matrix": {
     "Temple": {
-     "Bengaluru Urban": 18,
+     "Bengaluru Urban": 19,
      "Udupi": 15,
      "Hassan": 11,
      "Mandya": 11,
@@ -4391,22 +4394,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple",
      "lat": 12.87612,
      "lon": 74.83155
-    },
-    {
-     "name": "Kaalikaamba Kamatheshwara Temple",
-     "district": "Bengaluru Urban",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kaalikaamba_Kamatheshwara_Temple",
-     "lat": 12.9672,
-     "lon": 77.5792
     },
     {
      "name": "Kadri Manjunath Temple",
@@ -4775,27 +4762,43 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Diesel_%26_Electric_Loco_Shed,_Krishnarajapuram",
      "lat": 13.0024,
      "lon": 77.69284
+    },
+    {
+     "name": "Documentation Research and Training Centre",
+     "district": "Bengaluru",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Documentation_Research_and_Training_Centre",
+     "lat": 12.9326,
+     "lon": 77.50376
     }
    ]
   },
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 625,
-   "photos": 604,
+   "places": 644,
+   "photos": 608,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
-    "Thrissur": 62,
+    "Thrissur": 63,
+    "Ernakulam": 62,
     "Alappuzha": 61,
     "Pathanamthitta": 59,
-    "Ernakulam": 56,
-    "Thiruvananthapuram": 52,
+    "Thiruvananthapuram": 54,
+    "Kottayam": 53,
+    "Idukki": 52,
     "Kollam": 51,
-    "Idukki": 49,
-    "Kottayam": 47,
     "Palakkad": 44,
-    "Kozhikode": 37,
+    "Kozhikode": 38,
     "Kannur": 36,
     "Malappuram": 29,
     "Wayanad": 25,
@@ -4804,12 +4807,12 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 320,
+    "Temple": 337,
     "Monument": 129,
     "Nature": 53,
     "Lake": 29,
-    "Wildlife": 22,
-    "Waterfall": 19,
+    "Wildlife": 23,
+    "Waterfall": 20,
     "Museum": 13,
     "Palace": 11,
     "Hill Station": 11,
@@ -4827,18 +4830,18 @@
     "Temple": {
      "Pathanamthitta": 42,
      "Alappuzha": 41,
-     "Thrissur": 36,
-     "Kottayam": 35,
-     "Ernakulam": 32,
+     "Kottayam": 40,
+     "Ernakulam": 38,
+     "Thrissur": 37,
      "Kollam": 25,
      "Palakkad": 23,
+     "Thiruvananthapuram": 23,
      "Kannur": 21,
-     "Thiruvananthapuram": 21,
      "Malappuram": 14,
-     "Kozhikode": 12,
+     "Kozhikode": 13,
      "Kasaragod": 10,
-     "Wayanad": 5,
-     "Idukki": 3
+     "Idukki": 5,
+     "Wayanad": 5
     },
     "Monument": {
      "Alappuzha": 14,
@@ -4883,7 +4886,7 @@
      "Thrissur": 1
     },
     "Wildlife": {
-     "Idukki": 9,
+     "Idukki": 10,
      "Ernakulam": 2,
      "Palakkad": 2,
      "Wayanad": 2,
@@ -4899,8 +4902,8 @@
      "Idukki": 8,
      "Malappuram": 3,
      "Kollam": 2,
+     "Kottayam": 2,
      "Thrissur": 2,
-     "Kottayam": 1,
      "Kozhikode": 1,
      "Pathanamthitta": 1,
      "Wayanad": 1
@@ -4964,25 +4967,8 @@
     "cellsWithPlaces": 22,
     "cellsWithCandidates": 24
    },
-   "reviewQueue": 25,
+   "reviewQueue": 24,
    "famousGaps": [
-    {
-     "name": "Kadamuri Narasimhaswamy Temple, Kadamuri",
-     "district": "Kottayam",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kadamuri_Narasimhaswamy_Temple,_Kadamuri",
-     "lat": 9.5335,
-     "lon": 76.58322
-    },
     {
      "name": "Adi Annamalaiyar Temple, Adi Annamalai",
      "district": "",
@@ -5030,22 +5016,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Aluva_metro_station",
      "lat": 10.10967,
      "lon": 76.34964
-    },
-    {
-     "name": "Anicad Sree Bhagavathi Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Anicad_Sree_Bhagavathi_Temple",
-     "lat": 9.60261,
-     "lon": 76.68392
     },
     {
      "name": "Archdiocese of Calicut",
@@ -5112,22 +5082,6 @@
      "lon": 76.8537
     },
     {
-     "name": "Carmelagiri Elephant Park",
-     "district": "Idukki",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Carmelagiri_Elephant_Park",
-     "lat": 10.09517,
-     "lon": 77.09712
-    },
-    {
      "name": "Centre Square Mall, Kochi",
      "district": "Ernakulam",
      "category": "Monument",
@@ -5142,22 +5096,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Centre_Square_Mall,_Kochi",
      "lat": 9.97798,
      "lon": 76.28346
-    },
-    {
-     "name": "Chennamangalam Temple",
-     "district": "Kozhikode",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chennamangalam_Temple",
-     "lat": 11.6208,
-     "lon": 75.5849
     },
     {
      "name": "Diocese of Alleppey",
@@ -5240,22 +5178,6 @@
      "lon": 76.5747
     },
     {
-     "name": "Karikkode Bhagavathy Temple",
-     "district": "Idukki",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Karikkode_Bhagavathy_Temple",
-     "lat": 9.89978,
-     "lon": 76.72794
-    },
-    {
      "name": "Maramon Convention",
      "district": "Pathanamthitta",
      "category": "Monument",
@@ -5304,8 +5226,8 @@
      "lon": 75.98768
     },
     {
-     "name": "Nariampara Puthiyakavu Devikshethram",
-     "district": "Idukki",
+     "name": "Moozhayil Sankaranarayana Temple",
+     "district": "Kottayam",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -5315,9 +5237,25 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nariampara_Puthiyakavu_Devikshethram",
-     "lat": 9.7625,
-     "lon": 77.09639
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moozhayil_Sankaranarayana_Temple",
+     "lat": 9.59375,
+     "lon": 76.68697
+    },
+    {
+     "name": "Mulamkuzhi",
+     "district": "Ernakulam",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mulamkuzhi",
+     "lat": 9.93917,
+     "lon": 76.24861
     },
     {
      "name": "Nilgiri Biosphere Reserve",
@@ -5334,6 +5272,54 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Nilgiri_Biosphere_Reserve",
      "lat": 11.55,
      "lon": 76.625
+    },
+    {
+     "name": "Our Lady of Immaculate Conception Church, Manjummel",
+     "district": "Ernakulam",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Immaculate_Conception_Church,_Manjummel",
+     "lat": 10.05972,
+     "lon": 76.30472
+    },
+    {
+     "name": "Paippad Puthenkavu Bhagavathi Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paippad_Puthenkavu_Bhagavathi_Temple",
+     "lat": 9.42175,
+     "lon": 76.56733
+    },
+    {
+     "name": "Parthasarathy Temple, Mundakkayam",
+     "district": "Kottayam",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Mundakkayam",
+     "lat": 9.53931,
+     "lon": 76.88667
     },
     {
      "name": "Rajiv Gandhi Combined Cycle Power Plant",
@@ -5371,9 +5357,9 @@
   "madhya-pradesh": {
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
-   "places": 219,
-   "photos": 196,
-   "districtsCovered": 45,
+   "places": 229,
+   "photos": 202,
+   "districtsCovered": 47,
    "districtsReference": 56,
    "districts": {
     "Bhopal": 17,
@@ -5384,18 +5370,18 @@
     "Gwalior": 10,
     "Jabalpur": 9,
     "Mandsaur": 9,
+    "Raisen": 9,
     "Ujjain": 9,
     "Vidisha": 9,
-    "Raisen": 8,
+    "Dhar": 7,
     "Rewa": 7,
-    "Dhar": 6,
     "Morena": 6,
     "Narmadapuram": 6,
+    "Panna": 6,
     "Satna": 6,
     "Tikamgarh": 6,
     "Burhanpur": 5,
     "Hoshangabad": 5,
-    "Panna": 5,
     "Khargone": 4,
     "Niwari": 4,
     "Shivpuri": 4,
@@ -5405,32 +5391,32 @@
     "Khandwa": 3,
     "Agar Malwa": 2,
     "Chhindwara": 2,
+    "Jhabua": 2,
+    "Maihar": 2,
+    "Ratlam": 2,
+    "Sehore": 2,
+    "Singrauli": 2,
     "Ashoknagar": 1,
     "Barwani": 1,
     "Betul": 1,
     "Datia": 1,
     "Dewas": 1,
-    "Jhabua": 1,
+    "Dindori": 1,
     "Katni": 1,
-    "Maihar": 1,
     "Mandla": 1,
-    "Ratlam": 1,
-    "Sehore": 1,
+    "Narsinghpur": 1,
     "Seoni": 1,
     "Shahdol": 1,
     "Sheopur": 1,
-    "Singrauli": 1,
     "Umaria": 1
    },
    "missingDistricts": [
     "Alirajpur",
     "Balaghat",
     "Chachaura",
-    "Dindori",
     "Harda",
     "Mauganj",
     "Nagda",
-    "Narsinghpur",
     "Neemuch",
     "Pandhurna",
     "Rajgarh",
@@ -5443,17 +5429,17 @@
    ],
    "categories": {
     "Monument": 64,
-    "Temple": 56,
-    "Fort": 23,
-    "Lake": 16,
+    "Temple": 60,
+    "Fort": 25,
+    "Lake": 17,
     "Wildlife": 13,
+    "Waterfall": 12,
     "Palace": 12,
-    "Waterfall": 10,
     "Museum": 7,
     "Cave": 7,
     "Nature": 6,
+    "Hill Station": 3,
     "Heritage Town": 2,
-    "Hill Station": 2,
     "Garden": 1
    },
    "missingCategories": [
@@ -5494,21 +5480,23 @@
      "Niwari": 3,
      "Agar Malwa": 2,
      "Damoh": 2,
+     "Dhar": 2,
      "Jabalpur": 2,
      "Khandwa": 2,
+     "Maihar": 2,
      "Vidisha": 2,
      "Anuppur": 1,
      "Betul": 1,
      "Bhind": 1,
      "Bhopal": 1,
      "Dewas": 1,
-     "Dhar": 1,
      "Jhabua": 1,
      "Katni": 1,
-     "Maihar": 1,
      "Mandsaur": 1,
+     "Narsinghpur": 1,
      "Raisen": 1,
      "Sagar": 1,
+     "Sehore": 1,
      "Shahdol": 1,
      "Shivpuri": 1
     },
@@ -5518,6 +5506,7 @@
      "Burhanpur": 2,
      "Damoh": 2,
      "Sagar": 2,
+     "Singrauli": 2,
      "Chhatarpur": 1,
      "Chhindwara": 1,
      "Dhar": 1,
@@ -5525,10 +5514,10 @@
      "Jabalpur": 1,
      "Mandsaur": 1,
      "Niwari": 1,
+     "Raisen": 1,
      "Rewa": 1,
      "Sehore": 1,
      "Shivpuri": 1,
-     "Singrauli": 1,
      "Tikamgarh": 1
     },
     "Lake": {
@@ -5538,7 +5527,8 @@
      "Sagar": 2,
      "Hoshangabad": 1,
      "Mandsaur": 1,
-     "Raisen": 1
+     "Raisen": 1,
+     "Ratlam": 1
     },
     "Wildlife": {
      "Sagar": 2,
@@ -5553,6 +5543,18 @@
      "Sheopur": 1,
      "Umaria": 1
     },
+    "Waterfall": {
+     "Anuppur": 2,
+     "Rewa": 2,
+     "Chhatarpur": 1,
+     "Dindori": 1,
+     "Hoshangabad": 1,
+     "Indore": 1,
+     "Jabalpur": 1,
+     "Jhabua": 1,
+     "Narmadapuram": 1,
+     "Panna": 1
+    },
     "Palace": {
      "Indore": 4,
      "Bhopal": 3,
@@ -5561,16 +5563,6 @@
      "Gwalior": 1,
      "Ratlam": 1,
      "Ujjain": 1
-    },
-    "Waterfall": {
-     "Anuppur": 2,
-     "Rewa": 2,
-     "Chhatarpur": 1,
-     "Hoshangabad": 1,
-     "Indore": 1,
-     "Jabalpur": 1,
-     "Narmadapuram": 1,
-     "Panna": 1
     },
     "Museum": {
      "Bhopal": 5,
@@ -5594,12 +5586,13 @@
      "Narmadapuram": 1,
      "Panna": 1
     },
+    "Hill Station": {
+     "Narmadapuram": 2,
+     "Panna": 1
+    },
     "Heritage Town": {
      "Ashoknagar": 1,
      "Khargone": 1
-    },
-    "Hill Station": {
-     "Narmadapuram": 2
     },
     "Garden": {
      "Indore": 1
@@ -5611,27 +5604,8 @@
     "cellsWithPlaces": 70,
     "cellsWithCandidates": 75
    },
-   "reviewQueue": 20,
+   "reviewQueue": 21,
    "famousGaps": [
-    {
-     "name": "Bijasan Mata Temple, Salkanpur",
-     "district": "Hoshangabad",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "hiwiki",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 9,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bijasan_Mata_Temple,_Salkanpur",
-     "lat": 22.74517,
-     "lon": 77.47994
-    },
     {
      "name": "Avari Mata temple",
      "district": "",
@@ -5922,6 +5896,23 @@
      "lon": 75.88472
     },
     {
+     "name": "Kolar Dam",
+     "district": "Sehore",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "article",
+      "nemtron check",
+      "wikipedia"
+     ],
+     "score": 3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kolar_Dam_(Bhopal)",
+     "lat": 22.95952,
+     "lon": 77.34618
+    },
+    {
      "name": "Garh Ganesh Temple",
      "district": "Agar Malwa",
      "category": "Temple",
@@ -5935,42 +5926,57 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Garh_Ganesh_Temple",
      "lat": 26.94535,
      "lon": 75.82696
+    },
+    {
+     "name": "Nagda hills",
+     "district": "Ujjain",
+     "category": "Nature",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "",
+     "lat": null,
+     "lon": null
     }
    ]
   },
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 506,
-   "photos": 387,
+   "places": 539,
+   "photos": 401,
    "districtsCovered": 39,
    "districtsReference": 35,
    "districts": {
     "Pune": 63,
-    "Nashik": 36,
-    "Ratnagiri": 27,
-    "Satara": 27,
+    "Nashik": 42,
+    "Raigad": 32,
+    "Satara": 31,
+    "Ratnagiri": 29,
     "Nagpur": 26,
-    "Raigad": 26,
     "Ahmednagar": 23,
-    "Thane": 21,
-    "Kolhapur": 19,
-    "Mumbai": 17,
-    "Palghar": 17,
+    "Thane": 22,
+    "Kolhapur": 21,
+    "Mumbai": 19,
+    "Palghar": 19,
     "Dhule": 16,
     "Jalgaon": 16,
     "Mumbai City": 14,
-    "Sindhudurg": 13,
+    "Sindhudurg": 14,
     "Chandrapur": 12,
     "Ahilyanagar": 11,
+    "Mumbai Suburban": 11,
+    "Amravati": 10,
     "Beed": 10,
     "Gondia": 10,
-    "Mumbai Suburban": 10,
-    "Amravati": 8,
-    "Buldhana": 8,
-    "Latur": 8,
+    "Buldhana": 9,
+    "Latur": 9,
     "Nandurbar": 8,
-    "Yavatmal": 7,
+    "Yavatmal": 8,
     "Nanded": 6,
     "Sangli": 6,
     "Washim": 6,
@@ -5982,9 +5988,9 @@
     "Dharashiv": 3,
     "Osmanabad": 3,
     "Akola": 2,
+    "Hingoli": 2,
     "Jalna": 2,
-    "Bhandara": 1,
-    "Hingoli": 1
+    "Bhandara": 1
    },
    "missingDistricts": [],
    "extraDistricts": [
@@ -5994,15 +6000,15 @@
     "Mumbai"
    ],
    "categories": {
-    "Lake": 150,
-    "Fort": 137,
-    "Temple": 74,
-    "Monument": 67,
-    "Nature": 20,
-    "Wildlife": 15,
+    "Lake": 157,
+    "Fort": 151,
+    "Temple": 76,
+    "Monument": 68,
+    "Nature": 24,
+    "Wildlife": 17,
     "Museum": 11,
-    "Hill Station": 7,
-    "Cave": 7,
+    "Cave": 9,
+    "Hill Station": 8,
     "Garden": 7,
     "Dargah": 6,
     "Waterfall": 3,
@@ -6022,19 +6028,19 @@
      "Gondia": 9,
      "Jalgaon": 8,
      "Beed": 7,
+     "Buldhana": 7,
+     "Nashik": 7,
      "Yavatmal": 7,
-     "Buldhana": 6,
      "Latur": 6,
      "Nandurbar": 5,
      "Pune": 5,
+     "Satara": 5,
      "Thane": 5,
      "Wardha": 5,
-     "Nashik": 4,
+     "Kolhapur": 4,
      "Ratnagiri": 4,
-     "Satara": 4,
      "Washim": 4,
      "Gadchiroli": 3,
-     "Kolhapur": 3,
      "Parbhani": 3,
      "Sangli": 3,
      "Amravati": 2,
@@ -6045,29 +6051,30 @@
      "Bhandara": 1,
      "Hingoli": 1,
      "Mumbai": 1,
+     "Mumbai Suburban": 1,
      "Nanded": 1,
      "Raigad": 1,
      "Solapur": 1
     },
     "Fort": {
-     "Nashik": 21,
+     "Nashik": 24,
+     "Raigad": 22,
      "Pune": 21,
-     "Raigad": 18,
-     "Satara": 15,
-     "Ratnagiri": 14,
+     "Satara": 18,
+     "Ratnagiri": 16,
      "Palghar": 11,
      "Ahilyanagar": 7,
+     "Kolhapur": 5,
      "Thane": 5,
-     "Kolhapur": 4,
      "Sindhudurg": 4,
      "Dhule": 3,
      "Ahmednagar": 2,
      "Dharashiv": 2,
+     "Latur": 2,
      "Nanded": 2,
      "Akola": 1,
      "Jalgaon": 1,
      "Jalna": 1,
-     "Latur": 1,
      "Mumbai Suburban": 1,
      "Nagpur": 1,
      "Sangli": 1,
@@ -6082,8 +6089,8 @@
      "Thane": 5,
      "Ahilyanagar": 4,
      "Kolhapur": 4,
+     "Sindhudurg": 4,
      "Jalgaon": 3,
-     "Sindhudurg": 3,
      "Chhatrapati Sambhajinagar": 2,
      "Mumbai": 2,
      "Palghar": 2,
@@ -6093,6 +6100,7 @@
      "Buldhana": 1,
      "Dharashiv": 1,
      "Dhule": 1,
+     "Hingoli": 1,
      "Latur": 1,
      "Nagpur": 1,
      "Parbhani": 1,
@@ -6122,29 +6130,33 @@
      "Jalna": 1,
      "Mumbai Suburban": 1,
      "Parbhani": 1,
-     "Satara": 1
+     "Satara": 1,
+     "Yavatmal": 1
     },
     "Nature": {
      "Amravati": 5,
-     "Mumbai": 4,
+     "Mumbai": 5,
      "Pune": 4,
+     "Palghar": 2,
      "Thane": 2,
      "Ahmednagar": 1,
      "Kolhapur": 1,
      "Mumbai Suburban": 1,
      "Nagpur": 1,
+     "Raigad": 1,
      "Satara": 1
     },
     "Wildlife": {
+     "Amravati": 2,
      "Chandrapur": 2,
      "Nagpur": 2,
      "Pune": 2,
-     "Amravati": 1,
      "Buldhana": 1,
      "Gadchiroli": 1,
      "Gondia": 1,
      "Jalgaon": 1,
      "Kolhapur": 1,
+     "Raigad": 1,
      "Sangli": 1,
      "Satara": 1,
      "Thane": 1
@@ -6158,20 +6170,23 @@
      "Nagpur": 1,
      "Washim": 1
     },
+    "Cave": {
+     "Chhatrapati Sambhajinagar": 2,
+     "Ratnagiri": 2,
+     "Mumbai": 1,
+     "Nashik": 1,
+     "Osmanabad": 1,
+     "Pune": 1,
+     "Thane": 1
+    },
     "Hill Station": {
      "Ahmednagar": 2,
+     "Amravati": 1,
      "Mumbai City": 1,
      "Nandurbar": 1,
      "Pune": 1,
      "Raigad": 1,
      "Satara": 1
-    },
-    "Cave": {
-     "Chhatrapati Sambhajinagar": 2,
-     "Ratnagiri": 2,
-     "Nashik": 1,
-     "Osmanabad": 1,
-     "Pune": 1
     },
     "Garden": {
      "Pune": 4,
@@ -6198,10 +6213,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 221,
-    "cellsWithPlaces": 102,
-    "cellsWithCandidates": 109
+    "cellsWithPlaces": 105,
+    "cellsWithCandidates": 111
    },
-   "reviewQueue": 57,
+   "reviewQueue": 54,
    "famousGaps": [
     {
      "name": "Ashti Dam, Mohol",
@@ -6285,22 +6300,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Cavel",
      "lat": 18.9474,
      "lon": 72.8272
-    },
-    {
-     "name": "Kanheri Caves",
-     "district": "Thane",
-     "category": "Cave",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kanheri_Caves",
-     "lat": 19.20833333,
-     "lon": 72.90638889
     },
     {
      "name": "Lake Shore Mall",
@@ -6399,38 +6398,6 @@
      "lon": 72.8421
     },
     {
-     "name": "Tulsi Lake",
-     "district": "Thane",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Lake",
-     "lat": 19.1901,
-     "lon": 72.9179
-    },
-    {
-     "name": "Vihar Lake",
-     "district": "Thane",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Vihar_Lake",
-     "lat": 19.144,
-     "lon": 72.91
-    },
-    {
      "name": "2013 Thane building collapse",
      "district": "Thane",
      "category": "Monument",
@@ -6511,6 +6478,38 @@
      "lon": 75.53274
     },
     {
+     "name": "Darna Dam",
+     "district": "Nashik",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Darna_Dam",
+     "lat": 19.76198,
+     "lon": 73.73719
+    },
+    {
+     "name": "Dermal Fort",
+     "district": "Nashik",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dermal_Fort",
+     "lat": 20.85225,
+     "lon": 74.28492
+    },
+    {
      "name": "Dhamna Dam",
      "district": "Jalna",
      "category": "Lake",
@@ -6527,8 +6526,8 @@
      "lon": 75.88365
     },
     {
-     "name": "Dhamni Dam",
-     "district": "Palghar",
+     "name": "Dhaner Dam",
+     "district": "Nashik",
      "category": "Lake",
      "reasons": [
       "no reusable photo"
@@ -6538,9 +6537,25 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dhamni_Dam",
-     "lat": 19.92512,
-     "lon": 73.0608
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhaner_Dam",
+     "lat": 20.32932,
+     "lon": 74.5255
+    },
+    {
+     "name": "Dhunda fort",
+     "district": "Nashik",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhunda_fort",
+     "lat": 20.37208,
+     "lon": 73.97058
     },
     {
      "name": "Galhati Dam",
@@ -6639,22 +6654,6 @@
      "lon": 77.03728
     },
     {
-     "name": "Kalamb Beach",
-     "district": "Palghar",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kalamb_Beach",
-     "lat": 19.4034,
-     "lon": 72.7614
-    },
-    {
      "name": "Kalyan Dam",
      "district": "Jalna",
      "category": "Lake",
@@ -6685,6 +6684,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kalyangirija_Dam",
      "lat": 19.83309,
      "lon": 76.15695
+    },
+    {
+     "name": "Karadkhed Dam",
+     "district": "Nanded",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karadkhed_Dam",
+     "lat": 18.47648,
+     "lon": 77.48677
     }
    ]
   },
@@ -14083,10 +14098,10 @@
   }
  },
  "totals": {
-  "places": 4762,
-  "photos": 4309,
-  "reviewQueue": 656,
-  "districtsCovered": 618,
+  "places": 4837,
+  "photos": 4344,
+  "reviewQueue": 646,
+  "districtsCovered": 621,
   "districtsReference": 768
  }
 }
