@@ -3691,11 +3691,102 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "karnataka:Mangaluru": {
+   "state": "karnataka",
+   "district": "Mangaluru",
+   "candidates": 12,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 365,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-mariyamma-temple",
+     "parentName": "Mariyamma Temple",
+     "name": "Gokarnanatheshwara Temple",
+     "lat": 12.87612,
+     "lon": 74.83155,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple",
+     "wikidata": "Q5578047",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "karnataka-mariyamma-temple",
+     "parentName": "Mariyamma Temple",
+     "name": "Kudroli Bhagavathi Temple",
+     "lat": 12.8757,
+     "lon": 74.8378,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kudroli_Bhagavathi_Temple",
+     "wikidata": "Q17060126",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Gokarnanatheshwara Temple",
+     "reason": "merged into Mariyamma Temple",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kadri Manjunath Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kudroli Bhagavathi Temple",
+     "reason": "merged into Mariyamma Temple",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kadri Manjunath Temple",
+     "reason": "district mismatch (Dakshina Kannada)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 96,
- "review": 677,
+ "merged": 99,
+ "review": 675,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
