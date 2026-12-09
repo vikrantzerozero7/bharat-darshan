@@ -30656,6 +30656,40 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 9,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Birla Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nainital Forest Division",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 15,
@@ -31380,6 +31414,7 @@
   "uttarakhand:Chamoli",
   "uttarakhand:Champawat",
   "uttarakhand:Dehradun",
-  "uttarakhand:Haridwar"
+  "uttarakhand:Haridwar",
+  "uttarakhand:Nainital"
  ]
 }
