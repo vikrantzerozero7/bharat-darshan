@@ -8174,9 +8174,162 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:North 24 Parganas": {
+   "state": "west-bengal",
+   "district": "North 24 Parganas",
+   "candidates": 20,
+   "considered": 17,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 169,
+   "added": [
+    {
+     "name": "Annapurna Temple, Titagarh",
+     "district": "North 24 Parganas",
+     "category": "Temple",
+     "wikidata": "Q110916712",
+     "lat": 22.74923,
+     "lon": 88.36614,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Baranagar Math",
+     "district": "North 24 Parganas",
+     "category": "Temple",
+     "wikidata": "Q14947352",
+     "lat": 22.63186,
+     "lon": 88.3675,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nazrul Tirtha",
+     "district": "North 24 Parganas",
+     "category": "Museum",
+     "wikidata": "Q17118225",
+     "lat": 22.58199,
+     "lon": 88.44849,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nicco Park",
+     "district": "North 24 Parganas",
+     "category": "Garden",
+     "wikidata": "Q7024551",
+     "lat": 22.57111,
+     "lon": 88.42167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Rabindra Tirtha",
+     "district": "North 24 Parganas",
+     "category": "Museum",
+     "wikidata": "Q7278759",
+     "lat": 22.57919,
+     "lon": 88.47351,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Alambazar Math",
+     "district": "North 24 Parganas",
+     "category": "Temple",
+     "wikidata": "Q17001290",
+     "lat": 22.64735,
+     "lon": 88.36468,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Lake Terrace, Basirhat",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "New Town Plaza, Rajarhat",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Panihati",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Alambazar Math",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Talbandha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radhakanta Temple, Chetla",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Dakshineswar Kali Temple",
+     "reason": "district mismatch (Kolkata)",
+     "category": "Tourist attractions in North 24 Parganas district"
+    }
+   ]
   }
  },
- "written": 85,
+ "written": 91,
  "merged": 183,
  "review": 769,
  "scannedScopes": [
@@ -8433,6 +8586,7 @@
   "west-bengal:Kolkata",
   "west-bengal:Malda",
   "west-bengal:Murshidabad",
-  "west-bengal:Nadia"
+  "west-bengal:Nadia",
+  "west-bengal:North 24 Parganas"
  ]
 }
