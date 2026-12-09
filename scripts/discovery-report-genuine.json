@@ -17332,9 +17332,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Khowai": {
+   "state": "tripura",
+   "district": "Khowai",
+   "candidates": 11,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 22,
+   "added": [
+    {
+     "name": "Baramura Eco Park",
+     "district": "Khowai",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 23.9333,
+     "lon": 91.6,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Baramura Eco Park",
+     "reason": "no reusable photo",
+     "category": "Khowai district: tourism section"
+    },
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 59,
+ "written": 60,
  "merged": 261,
  "review": 720,
  "scannedScopes": [
@@ -17971,6 +18045,7 @@
   "telangana:Warangal",
   "telangana:Yadadri Bhuvanagiri",
   "tripura:Dhalai",
-  "tripura:Gomati"
+  "tripura:Gomati",
+  "tripura:Khowai"
  ]
 }
