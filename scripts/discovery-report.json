@@ -8434,11 +8434,150 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Paschim Medinipur": {
+   "state": "west-bengal",
+   "district": "Paschim Medinipur",
+   "candidates": 19,
+   "considered": 13,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 178,
+   "added": [
+    {
+     "name": "Medinipur Baptist Church",
+     "district": "Paschim Medinipur",
+     "category": "Monument",
+     "wikidata": "Q111891049",
+     "lat": 22.43527,
+     "lon": 87.32283,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nehru Museum of Science and Technology",
+     "district": "Paschim Medinipur",
+     "category": "Museum",
+     "wikidata": "Q6987892",
+     "lat": 22.31953,
+     "lon": 87.31549,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Parvatinatha Temple",
+     "district": "Paschim Medinipur",
+     "category": "Temple",
+     "wikidata": "Q98548330",
+     "lat": 22.7387,
+     "lon": 87.5098,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "St. John's Church, Midnapore",
+     "district": "Paschim Medinipur",
+     "category": "Monument",
+     "wikidata": "Q58685657",
+     "lat": 22.4264,
+     "lon": 87.3102,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Maa Manasa Temple, Jakpur",
+     "district": "Paschim Medinipur",
+     "category": "Temple",
+     "wikidata": "Q121832671",
+     "lat": 22.20347,
+     "lon": 87.41317,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-chandrakona-jorbangla-temple",
+     "parentName": "Chandrakona Jorbangla Temple",
+     "name": "Malleswara Shiva Temple",
+     "lat": 22.7225,
+     "lon": 87.5126,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswara_Shiva_Temple",
+     "wikidata": "Q98546200",
+     "source": "Tourist attractions in Paschim Medinipur district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Arabari",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "merged into Chandrakona Jorbangla Temple",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Maa Manasa Temple, Jakpur",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Vidyasagar Vidyapith",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 95,
- "merged": 183,
- "review": 768,
+ "written": 100,
+ "merged": 184,
+ "review": 766,
  "scannedScopes": [
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
@@ -8695,6 +8834,7 @@
   "west-bengal:Murshidabad",
   "west-bengal:Nadia",
   "west-bengal:North 24 Parganas",
-  "west-bengal:Paschim Bardhaman"
+  "west-bengal:Paschim Bardhaman",
+  "west-bengal:Paschim Medinipur"
  ]
 }
