@@ -7280,10 +7280,86 @@
      "category": "Tourist attractions in Navi Mumbai"
     }
    ]
+  },
+  "maharashtra:Ratnagiri": {
+   "state": "maharashtra",
+   "district": "Ratnagiri",
+   "candidates": 31,
+   "considered": 5,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 465,
+   "added": [
+    {
+     "name": "Purnagad",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "wikidata": "Q19809014",
+     "lat": 16.80803,
+     "lon": 73.31492,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Yeshwantgad",
+     "district": "Ratnagiri",
+     "category": "Fort",
+     "wikidata": "Q11955498",
+     "lat": 16.6297,
+     "lon": 73.35725,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-fattegad",
+     "parentName": "Fattegad",
+     "name": "Goa Fort",
+     "lat": 17.81553,
+     "lon": 73.09061,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Goa_Fort",
+     "wikidata": "Q13116997",
+     "source": "Forts in Ratnagiri district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Goa Fort",
+     "reason": "merged into Fattegad",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Guhagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    },
+    {
+     "title": "Yeshwantgad",
+     "reason": "no reusable photo",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
   }
  },
- "written": 66,
- "merged": 153,
+ "written": 68,
+ "merged": 154,
  "review": 735,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -7679,6 +7755,7 @@
   "maharashtra:Palghar",
   "maharashtra:Parbhani",
   "maharashtra:Pune",
-  "maharashtra:Raigad"
+  "maharashtra:Raigad",
+  "maharashtra:Ratnagiri"
  ]
 }
