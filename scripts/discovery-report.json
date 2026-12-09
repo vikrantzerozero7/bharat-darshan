@@ -36417,11 +36417,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "arunachal-pradesh:Dibang Valley": {
+   "state": "arunachal-pradesh",
+   "district": "Dibang Valley",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 99,
+   "added": [
+    {
+     "name": "Dibang Wildlife Sanctuary",
+     "district": "Dibang Valley",
+     "category": "Wildlife",
+     "wikidata": "Q5272213",
+     "lat": 29.047,
+     "lon": 95.79,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Dibang Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 111,
+ "written": 112,
  "merged": 856,
- "review": 717,
+ "review": 716,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -36458,6 +36490,7 @@
   "arunachal-pradesh:Anjaw",
   "arunachal-pradesh:Bichom",
   "arunachal-pradesh:Changlang",
+  "arunachal-pradesh:Dibang Valley",
   "assam:Bajali",
   "assam:Baksa",
   "assam:Barpeta",
