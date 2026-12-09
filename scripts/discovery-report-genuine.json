@@ -48816,9 +48816,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Chatra": {
+   "state": "jharkhand",
+   "district": "Chatra",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 56,
+   "added": [
+    {
+     "name": "Itkhori",
+     "district": "Chatra",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.29874,
+     "lon": 85.16243,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 29,
+ "written": 30,
  "merged": 1070,
  "review": 673,
  "scannedScopes": [
