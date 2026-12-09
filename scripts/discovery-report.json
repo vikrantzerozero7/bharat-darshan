@@ -8808,9 +8808,152 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Purulia": {
+   "state": "west-bengal",
+   "district": "Purulia",
+   "candidates": 18,
+   "considered": 16,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 194,
+   "added": [
+    {
+     "name": "Ajodhya Hills",
+     "district": "Purulia",
+     "category": "Hill Station",
+     "wikidata": "Q4699927",
+     "lat": 23.28667,
+     "lon": 86.11556,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Garh Panchkot",
+     "district": "Purulia",
+     "category": "Fort",
+     "wikidata": "Q5523223",
+     "lat": 23.6,
+     "lon": 86.76667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Joychandi Pahar",
+     "district": "Purulia",
+     "category": "Hill Station",
+     "wikidata": "Q6297677",
+     "lat": 23.55,
+     "lon": 86.67,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Murguma Dam",
+     "district": "Purulia",
+     "category": "Lake",
+     "wikidata": "Q104889869",
+     "lat": 23.314,
+     "lon": 86.05,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Murraburru Hill",
+     "district": "Purulia",
+     "category": "Nature",
+     "wikidata": "Q137572079",
+     "lat": 23.1195,
+     "lon": 86.1041,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Deulghata",
+     "district": "Purulia",
+     "category": "Temple",
+     "wikidata": "Q60293938",
+     "lat": 23.3796,
+     "lon": 86.1311,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baranti",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Telkupi",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Jungle Mahals",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pakbirra",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Suisa",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 110,
+ "written": 116,
  "merged": 184,
  "review": 766,
  "scannedScopes": [
@@ -9072,6 +9215,7 @@
   "west-bengal:Paschim Bardhaman",
   "west-bengal:Paschim Medinipur",
   "west-bengal:Purba Bardhaman",
-  "west-bengal:Purba Medinipur"
+  "west-bengal:Purba Medinipur",
+  "west-bengal:Purulia"
  ]
 }
