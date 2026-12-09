@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T10:40:30",
+ "generatedAt": "2026-12-09T11:02:48",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -9706,13 +9706,13 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 665,
-   "photos": 611,
+   "places": 666,
+   "photos": 612,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
+    "Thanjavur": 61,
     "Mayiladuthurai": 60,
-    "Thanjavur": 60,
     "Tiruvarur": 36,
     "Kanchipuram": 35,
     "Tiruchirappalli": 35,
@@ -9753,7 +9753,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 518,
+    "Temple": 519,
     "Monument": 63,
     "Nature": 13,
     "Lake": 12,
@@ -9774,7 +9774,7 @@
    ],
    "matrix": {
     "Temple": {
-     "Thanjavur": 58,
+     "Thanjavur": 59,
      "Mayiladuthurai": 56,
      "Tiruvarur": 36,
      "Kanchipuram": 33,
@@ -9928,7 +9928,7 @@
     "cellsWithPlaces": 58,
     "cellsWithCandidates": 63
    },
-   "reviewQueue": 25,
+   "reviewQueue": 24,
    "famousGaps": [
     {
      "name": "Sarada Mutt",
@@ -10237,22 +10237,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Nadir_Shah_Mosque",
      "lat": 11.13109,
      "lon": 78.5661
-    },
-    {
-     "name": "Pasupatheeswarar Temple, Aavoor",
-     "district": "Thanjavur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pasupatheeswarar_Temple,_Aavoor",
-     "lat": 10.48333,
-     "lon": 78.68333
     },
     {
      "name": "Shree Kailasha Nathar Temple",
@@ -14099,9 +14083,9 @@
   }
  },
  "totals": {
-  "places": 4761,
-  "photos": 4308,
-  "reviewQueue": 657,
+  "places": 4762,
+  "photos": 4309,
+  "reviewQueue": 656,
   "districtsCovered": 618,
   "districtsReference": 768
  }
