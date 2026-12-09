@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-09T09:46:38
+Generated: 2026-12-09T10:17:03
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -28,12 +28,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Punjab | 63 | 62 | 14/14 | 9 | 12 | 14/49 |
 | Rajasthan | 247 | 229 | 38/49 | 15 | 9 | 70/285 |
 | Sikkim | 31 | 27 | 6/6 | 8 | 15 | 8/6 |
-| Tamil Nadu | 647 | 602 | 38/38 | 14 | 24 | 58/99 |
+| Tamil Nadu | 659 | 607 | 38/38 | 14 | 30 | 58/99 |
 | Telangana | 116 | 113 | 24/31 | 11 | 9 | 31/81 |
 | Tripura | 19 | 18 | 7/8 | 7 | 26 | 6/12 |
 | Uttar Pradesh | 182 | 163 | 39/70 | 12 | 17 | 53/224 |
 | Uttarakhand | 71 | 69 | 12/13 | 7 | 10 | 19/56 |
-| West Bengal | 220 | 202 | 22/22 | 12 | 15 | 38/108 |
+| West Bengal | 221 | 203 | 22/22 | 12 | 15 | 38/108 |
 | Andaman and Nicobar Islands | 37 | 36 | 4/4 | 8 | 9 | 8/102 |
 | Chandigarh | 19 | 19 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 4 | 4 | 2/2 | 2 | 13 | 3/10 |

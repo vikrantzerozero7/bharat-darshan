@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T09:46:38",
+ "generatedAt": "2026-12-09T10:17:03",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -9706,13 +9706,13 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 647,
-   "photos": 602,
+   "places": 659,
+   "photos": 607,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
-    "Mayiladuthurai": 54,
-    "Thanjavur": 48,
+    "Mayiladuthurai": 60,
+    "Thanjavur": 54,
     "Tiruvarur": 36,
     "Kanchipuram": 35,
     "Tiruchirappalli": 35,
@@ -9753,7 +9753,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 500,
+    "Temple": 512,
     "Monument": 63,
     "Nature": 13,
     "Lake": 12,
@@ -9774,8 +9774,8 @@
    ],
    "matrix": {
     "Temple": {
-     "Mayiladuthurai": 50,
-     "Thanjavur": 46,
+     "Mayiladuthurai": 56,
+     "Thanjavur": 52,
      "Tiruvarur": 36,
      "Kanchipuram": 33,
      "Tiruchirappalli": 28,
@@ -9928,7 +9928,7 @@
     "cellsWithPlaces": 58,
     "cellsWithCandidates": 63
    },
-   "reviewQueue": 24,
+   "reviewQueue": 30,
    "famousGaps": [
     {
      "name": "Sarada Mutt",
@@ -10237,6 +10237,102 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Nadir_Shah_Mosque",
      "lat": 11.13109,
      "lon": 78.5661
+    },
+    {
+     "name": "Palaivananathar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Palaivananathar_Temple",
+     "lat": 10.93333,
+     "lon": 79.28333
+    },
+    {
+     "name": "Palunkanda Nathar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Palunkanda_Nathar_Temple",
+     "lat": 11.08283,
+     "lon": 79.4375
+    },
+    {
+     "name": "Panchavan Madeviyar Pallippadai Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panchavan_Madeviyar_Pallippadai_Temple",
+     "lat": 10.92352,
+     "lon": 79.33782
+    },
+    {
+     "name": "Parasunathar Temple, Muzhaiyur",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parasunathar_Temple,_Muzhaiyur",
+     "lat": 10.92522,
+     "lon": 79.35392
+    },
+    {
+     "name": "Paridiniyamam Parithiappar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paridiniyamam_Parithiappar_Temple",
+     "lat": 10.6772,
+     "lon": 79.2373
+    },
+    {
+     "name": "Pasupatheesvarar Temple, Pasupathikovil",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pasupatheesvarar_Temple,_Pasupathikovil",
+     "lat": 10.88391,
+     "lon": 79.1825
     },
     {
      "name": "Shree Kailasha Nathar Temple",
@@ -11876,13 +11972,13 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 220,
-   "photos": 202,
+   "places": 221,
+   "photos": 203,
    "districtsCovered": 22,
    "districtsReference": 22,
    "districts": {
     "Darjeeling": 33,
-    "Kolkata": 24,
+    "Kolkata": 25,
     "Bankura": 20,
     "Hooghly": 14,
     "Murshidabad": 13,
@@ -11909,7 +12005,7 @@
    "categories": {
     "Temple": 71,
     "Monument": 55,
-    "Nature": 29,
+    "Nature": 30,
     "Wildlife": 19,
     "Museum": 16,
     "Hill Station": 9,
@@ -11969,6 +12065,7 @@
      "Purba Medinipur": 5,
      "Bankura": 4,
      "Kalimpong": 2,
+     "Kolkata": 1,
      "Murshidabad": 1,
      "Paschim Bardhaman": 1,
      "Purba Bardhaman": 1,
@@ -14082,9 +14179,9 @@
   }
  },
  "totals": {
-  "places": 4742,
-  "photos": 4298,
-  "reviewQueue": 656,
+  "places": 4755,
+  "photos": 4304,
+  "reviewQueue": 662,
   "districtsCovered": 618,
   "districtsReference": 768
  }
