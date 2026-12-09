@@ -8706,9 +8706,111 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Purba Medinipur": {
+   "state": "west-bengal",
+   "district": "Purba Medinipur",
+   "candidates": 13,
+   "considered": 10,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 188,
+   "added": [
+    {
+     "name": "Mandarmani",
+     "district": "Purba Medinipur",
+     "category": "Nature",
+     "wikidata": "Q6747870",
+     "lat": 21.666,
+     "lon": 87.705,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shankarpur",
+     "district": "Purba Medinipur",
+     "category": "Nature",
+     "wikidata": "Q7488734",
+     "lat": 21.6344,
+     "lon": 87.5698,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tajpur, West Bengal",
+     "district": "Purba Medinipur",
+     "category": "Nature",
+     "wikidata": "Q7676887",
+     "lat": 21.64469,
+     "lon": 87.61012,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Dihibahiri",
+     "district": "Purba Medinipur",
+     "category": "Nature",
+     "wikidata": "Q60655129",
+     "lat": 21.8569,
+     "lon": 87.7755,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Dihibahiri",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Purba Medinipur district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jagannath Temple, Digha",
+     "reason": "duplicate of Digha (96% (name+desc))",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 106,
+ "written": 110,
  "merged": 184,
  "review": 766,
  "scannedScopes": [
@@ -8969,6 +9071,7 @@
   "west-bengal:North 24 Parganas",
   "west-bengal:Paschim Bardhaman",
   "west-bengal:Paschim Medinipur",
-  "west-bengal:Purba Bardhaman"
+  "west-bengal:Purba Bardhaman",
+  "west-bengal:Purba Medinipur"
  ]
 }
