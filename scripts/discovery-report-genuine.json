@@ -6864,11 +6864,89 @@
      "category": "Tourism in Maharashtra: Nature tourism"
     }
    ]
+  },
+  "maharashtra:Palghar": {
+   "state": "maharashtra",
+   "district": "Palghar",
+   "candidates": 22,
+   "considered": 5,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 457,
+   "added": [
+    {
+     "name": "Dhamni Dam",
+     "district": "Palghar",
+     "category": "Nature",
+     "wikidata": "Q5268866",
+     "lat": 19.92512,
+     "lon": 73.0608,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Kalamb Beach",
+     "district": "Palghar",
+     "category": "Nature",
+     "wikidata": "Q6350430",
+     "lat": 19.4034,
+     "lon": 72.7614,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-kelwa-beach",
+     "parentName": "Kelwa Beach",
+     "name": "Kelve Fort",
+     "lat": 19.61808,
+     "lon": 72.72828,
+     "category": "Fort",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kelve_Fort",
+     "wikidata": "Q19806079",
+     "source": "Forts in Palghar district",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Kelve Fort",
+     "reason": "merged into Kelwa Beach",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Vikramgad",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Palghar district"
+    },
+    {
+     "title": "Dhamni Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalamb Beach",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
   }
  },
- "written": 58,
- "merged": 145,
- "review": 736,
+ "written": 60,
+ "merged": 146,
+ "review": 734,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -7259,6 +7337,7 @@
   "maharashtra:Nanded",
   "maharashtra:Nandurbar",
   "maharashtra:Nashik",
-  "maharashtra:Osmanabad"
+  "maharashtra:Osmanabad",
+  "maharashtra:Palghar"
  ]
 }
