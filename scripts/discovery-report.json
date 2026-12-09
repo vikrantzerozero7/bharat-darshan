@@ -4472,6 +4472,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:Kushavati": {
+   "state": "goa",
+   "district": "Kushavati",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 90,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 20,
@@ -4600,6 +4624,7 @@
   "delhi:South East Delhi",
   "delhi:South West Delhi",
   "delhi:West Delhi",
+  "goa:Kushavati",
   "goa:North Goa",
   "goa:South Goa",
   "jammu-kashmir:Anantnag",
