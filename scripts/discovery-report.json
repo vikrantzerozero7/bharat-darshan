@@ -43730,9 +43730,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Dehradun": {
+   "state": "uttarakhand",
+   "district": "Dehradun",
+   "candidates": 16,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 73,
+   "added": [
+    {
+     "name": "Uttara Museum of Contemporary Art",
+     "district": "Dehradun",
+     "category": "Museum",
+     "wikidata": "Q109171431",
+     "lat": 30.32462,
+     "lon": 78.04277,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 123,
+ "written": 124,
  "merged": 871,
  "review": 706,
  "scannedScopes": [
