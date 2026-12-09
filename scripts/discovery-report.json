@@ -5449,11 +5449,163 @@
      "category": "Tourist attractions in Kutch district"
     }
    ]
+  },
+  "gujarat:Mehsana": {
+   "state": "gujarat",
+   "district": "Mehsana",
+   "candidates": 17,
+   "considered": 10,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 192,
+   "added": [
+    {
+     "name": "Taranga Jain temple",
+     "district": "Mehsana",
+     "category": "Temple",
+     "wikidata": "Q2723675",
+     "lat": 23.96639,
+     "lon": 72.75472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chimnabai Lake",
+     "district": "Mehsana",
+     "category": "Lake",
+     "wikidata": "Q119990292",
+     "lat": 23.93017,
+     "lon": 72.64285,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thol Wildlife Sanctuary",
+     "district": "Mehsana",
+     "category": "Wildlife",
+     "wikidata": "Q7786672",
+     "lat": 23.14,
+     "lon": 72.4,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vadnagar Archaeological Experiential Museum",
+     "district": "Mehsana",
+     "category": "Museum",
+     "wikidata": "Q131787260",
+     "lat": 23.7855,
+     "lon": 72.6455,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nagalpur Lake",
+     "district": "Mehsana",
+     "category": "Lake",
+     "wikidata": "Q83522741",
+     "lat": 23.57127,
+     "lon": 72.35218,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "gujarat-modhera-sun-temple",
+     "parentName": "Modhera Sun Temple",
+     "name": "Modhera Vav",
+     "lat": 23.58262,
+     "lon": 72.137,
+     "category": "Stepwell",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Modhera_Vav",
+     "wikidata": "Q98872738",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-boter-kothani-vav",
+     "parentName": "Boter Kothani Vav",
+     "name": "Para Lake",
+     "lat": 23.6046,
+     "lon": 72.3972,
+     "category": "Lake",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Para_Lake",
+     "wikidata": "Q73346112",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    }
+   ],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Dudhsagar Dairy plant",
+     "reason": "nemtron: organisation - Industrial plant, not a tourist attraction",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Modhera Vav",
+     "reason": "merged into Modhera Sun Temple",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Rajmahal, Mehsana",
+     "reason": "nemtron: village - No notable tourist attraction found",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Sun Temple, Modhera",
+     "reason": "duplicate of Modhera Sun Temple (same wikidata)",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Chimnabai Lake",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Para Lake",
+     "reason": "merged into Boter Kothani Vav",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Thol Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Vadnagar Archaeological Experiential Museum",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Nagalpur Lake",
+     "reason": "no reusable photo",
+     "category": "lake in Mehsana"
+    }
+   ]
   }
  },
- "written": 32,
- "merged": 123,
- "review": 727,
+ "written": 37,
+ "merged": 125,
+ "review": 726,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -5582,6 +5734,7 @@
   "goa:South Goa",
   "gujarat:Ahmedabad",
   "gujarat:Kutch",
+  "gujarat:Mehsana",
   "jammu-kashmir:Anantnag",
   "jammu-kashmir:Bandipore",
   "jammu-kashmir:Baramulla",
