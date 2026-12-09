@@ -1,0 +1,6772 @@
+{
+ "at": "2026-12-09T10:08:42",
+ "sources": [
+  "category"
+ ],
+ "target": {
+  "states": [
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "goa",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "kerala",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
+  ],
+  "districts": [],
+  "districtCategories": true
+ },
+ "states": {
+  "andhra-pradesh:Kadapa": {
+   "state": "andhra-pradesh",
+   "district": "Kadapa",
+   "candidates": 16,
+   "considered": 15,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 170,
+   "added": [
+    {
+     "name": "Kodandarama Temple, Vontimitta",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q17351083",
+     "lat": 14.3833,
+     "lon": 79.0333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mylavaram Dam",
+     "district": "Kadapa",
+     "category": "Lake",
+     "wikidata": "Q15260512",
+     "lat": 14.84944,
+     "lon": 78.34,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Pushpagiri Temple Complex",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q19895539",
+     "lat": 14.59475,
+     "lon": 78.763,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siddayya Gari Matham",
+     "district": "Kadapa",
+     "category": "Monument",
+     "wikidata": "Q7508057",
+     "lat": 14.90666,
+     "lon": 78.92745,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Soumyanatha Swamy Temple",
+     "district": "Kadapa",
+     "category": "Temple",
+     "wikidata": "Q130260013",
+     "lat": 14.25,
+     "lon": 79.1167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ameen Peer Dargah",
+     "district": "Kadapa",
+     "category": "Dargah",
+     "wikidata": "Q4742117",
+     "lat": 14.48502,
+     "lon": 78.82426,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-gandikota",
+     "parentName": "Gandikota",
+     "name": "Madhavaraya Temple, Gandikota",
+     "lat": 14.81306,
+     "lon": 78.28389,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhavaraya_Temple,_Gandikota",
+     "wikidata": "Q17351044",
+     "source": "Hindu temples in Kadapa district",
+     "nemtron": true
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "K. C. Canal",
+     "reason": "nemtron: place - Infrastructure, not a leisure destination",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Madhavaraya Temple, Gandikota",
+     "reason": "merged into Gandikota",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Siddayya Gari Matham",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kadapa district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Sri Venkateswara National Park (96% (name+desc))",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Ameen Peer Dargah",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kadapa district"
+    },
+    {
+     "title": "Bhagwan Mahavir Government Museum",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Kadapa Ultra Mega Solar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Narapura Venkateswara Temple, Jammalamadugu",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Veligallu Dam Reservoir",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "andhra-pradesh:Nellore": {
+   "state": "andhra-pradesh",
+   "district": "Nellore",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 176,
+   "added": [
+    {
+     "name": "Bara Shaheed Dargah",
+     "district": "Nellore",
+     "category": "Dargah",
+     "wikidata": "Q4858052",
+     "lat": 14.43747,
+     "lon": 79.96423,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Beeramgunta Poleramma Temple",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q48731043",
+     "lat": 14.62814,
+     "lon": 80.03513,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kodandarama Temple, Buchireddipalem",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q17069954",
+     "lat": 14.54556,
+     "lon": 79.88167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siddalakona",
+     "district": "Nellore",
+     "category": "Waterfall",
+     "wikidata": "Q19898356",
+     "lat": 14.20377,
+     "lon": 79.72673,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Somasila Dam",
+     "district": "Nellore",
+     "category": "Lake",
+     "wikidata": "Q21855118",
+     "lat": 14.48944,
+     "lon": 79.30528,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q133457454",
+     "lat": 14.87885,
+     "lon": 79.29786,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Krishnapatnam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Sri Venkateswara National Park (96% (name+desc))",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Kandaleru Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Meenakshi Power Plant Nellore",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Ramatheertam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Nellore district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
+  },
+  "karnataka:Bengaluru Urban": {
+   "state": "karnataka",
+   "district": "Bengaluru Urban",
+   "candidates": 96,
+   "considered": 41,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 362,
+   "added": [
+    {
+     "name": "Vasantha Vallabharaya Temple",
+     "district": "Bengaluru Urban",
+     "category": "Temple",
+     "wikidata": "Q13581719",
+     "lat": 12.89546,
+     "lon": 77.55187,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Bengaluru Aquarium",
+     "lat": 12.9765,
+     "lon": 77.5986,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bengaluru_Aquarium",
+     "wikidata": "Q31502",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Bugle Rock",
+     "lat": 12.94303,
+     "lon": 77.56947,
+     "category": "Garden",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bugle_Rock",
+     "wikidata": "Q4986214",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Government Museum, Bengaluru",
+     "lat": 12.9747,
+     "lon": 77.5958,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Bengaluru",
+     "wikidata": "Q372869",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Kadu Malleshwara Temple",
+     "lat": 13.00497,
+     "lon": 77.57145,
+     "category": "Temple",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kadu_Malleshwara_Temple",
+     "wikidata": "Q6345722",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Jalakantheshwara temple",
+     "lat": 12.96142,
+     "lon": 77.57649,
+     "category": "Temple",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Jalakantheshwara_temple",
+     "wikidata": "Q6433913",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Venkataramana Temple, Bengaluru",
+     "lat": 12.95952,
+     "lon": 77.5743,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Venkataramana_Temple,_Bengaluru",
+     "wikidata": "Q6433914",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Kumara Swamy Devasthana, Bengaluru",
+     "lat": 12.94047,
+     "lon": 77.56258,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumara_Swamy_Devasthana,_Bengaluru",
+     "wikidata": "Q17060179",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dwadasha-jyotirlinga-temple",
+     "parentName": "Dwadasha Jyotirlinga Temple",
+     "name": "Matsya Narayana Temple, Bengaluru",
+     "lat": 12.96667,
+     "lon": 77.63333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Matsya_Narayana_Temple,_Bengaluru",
+     "wikidata": "Q17061845",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "Plaza Theatre",
+     "lat": 12.9751,
+     "lon": 77.606,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Plaza_Theatre_(Bengaluru)",
+     "wikidata": "Q11121865",
+     "source": "Buildings and structures in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Ramakrishna Math, Ulsoor",
+     "lat": 12.98031,
+     "lon": 77.62731,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor",
+     "wikidata": "Q24041396",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dharmaraya-swamy-temple",
+     "parentName": "Dharmaraya Swamy Temple",
+     "name": "Ranganathaswamy Temple, Bengaluru",
+     "lat": 12.97026,
+     "lon": 77.57932,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Bengaluru",
+     "wikidata": "Q7292629",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Sankey tank",
+     "lat": 13.01,
+     "lon": 77.57,
+     "category": "Lake",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sankey_tank",
+     "wikidata": "Q7331115",
+     "source": "Buildings and structures in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra",
+     "lat": 13.00505,
+     "lon": 77.57316,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Dakshinamukha_Nandi_Tirtha_Kalyani_Kshetra",
+     "wikidata": "Q6963346",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Tipu Sultan's Summer Palace",
+     "lat": 12.95949,
+     "lon": 77.57357,
+     "category": "Palace",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan%27s_Summer_Palace",
+     "wikidata": "Q7809034",
+     "source": "Buildings and structures in Bengaluru Urban district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dwadasha-jyotirlinga-temple",
+     "parentName": "Dwadasha Jyotirlinga Temple",
+     "name": "Domlur Chokkanathaswamy temple",
+     "lat": 12.96222,
+     "lon": 77.635,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Domlur_Chokkanathaswamy_temple",
+     "wikidata": "Q17018267",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "karnataka-dharmaraya-swamy-temple",
+     "parentName": "Dharmaraya Swamy Temple",
+     "name": "Kaalikaamba Kamatheshwara Temple",
+     "lat": 12.9672,
+     "lon": 77.5792,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaalikaamba_Kamatheshwara_Temple",
+     "wikidata": "Q16851284",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "karnataka-gavi-gangadhareshwara-temple",
+     "parentName": "Gavi Gangadhareshwara Temple",
+     "name": "Sri Pralayakala Veerabadrar temple",
+     "lat": 12.94778,
+     "lon": 77.55806,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Pralayakala_Veerabadrar_temple",
+     "wikidata": "Q16884941",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Agaram Cemetery",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Atal Bihari Vajpayee TTMC",
+     "reason": "nemtron: organisation - Transport hub, not a leisure destination",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Banashankari TTMC",
+     "reason": "nemtron: organisation - Transport facility, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Bengaluru Aquarium",
+     "reason": "merged into UB City",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (same wikidata)",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Bugle Rock",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Diesel & Electric Loco Shed, Krishnarajapuram",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Dodda Basavana Gudi",
+     "reason": "duplicate of Dodda Ganeshana Gudi (same wikidata)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Gandhi Bazaar",
+     "reason": "nemtron: place - Commercial market, not leisure tourism",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Global Village Tech Park",
+     "reason": "nemtron: organisation - Office campus, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Government Museum, Bengaluru",
+     "reason": "merged into UB City",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Halasuru Someshwara Temple",
+     "reason": "duplicate of Halasuru Someshwara Temple, Bangalore (same wikidata)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kadu Malleshwara Temple",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kote Jalakantheshwara temple",
+     "reason": "merged into Bangalore Fort",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kote Venkataramana Temple, Bengaluru",
+     "reason": "merged into Bangalore Fort",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kumara Swamy Devasthana, Bengaluru",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Magadi",
+     "reason": "nemtron: town - Not a tourist destination",
+     "category": "Buildings and structures in Bengaluru Urban district"
+    },
+    {
+     "title": "Matsya Narayana Temple, Bengaluru",
+     "reason": "merged into Dwadasha Jyotirlinga Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Mayo Hall",
+     "reason": "nemtron: organisation - Government office, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Peninsular Gneiss",
+     "reason": "nemtron: generic name (Geological term, not a single place)",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Plaza Theatre",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Public Utility Building, Bengaluru",
+     "reason": "nemtron: organisation - Government office, not tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Ramakrishna Math, Ulsoor",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Ranganathaswamy Temple, Bengaluru",
+     "reason": "merged into Dharmaraya Swamy Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Sankey tank",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Shivoham Shiva Temple",
+     "reason": "duplicate of The RVM Foundation Shiv Temple (same wikidata)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Tipu Sultan's Summer Palace",
+     "reason": "merged into Bangalore Fort",
+     "category": "Buildings and structures in Bengaluru Urban district"
+    },
+    {
+     "title": "Vikasa Soudha",
+     "reason": "nemtron: organisation - Government office, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Visvesvaraya Centre",
+     "reason": "nemtron: organisation - Government office complex, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "World Trade Center Bengaluru",
+     "reason": "nemtron: organisation - Commercial office complex, not tourist site",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate of Durga temple, Aihole (96% (name+desc))",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Anugraha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Domlur Chokkanathaswamy temple",
+     "reason": "merged into Dwadasha Jyotirlinga Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kaalikaamba Kamatheshwara Temple",
+     "reason": "merged into Dharmaraya Swamy Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Karnataka High Court",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Karnataka Public Works Department",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Someshwara Swamy Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Sri Madduramma Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Sri Pralayakala Veerabadrar temple",
+     "reason": "merged into Gavi Gangadhareshwara Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Vasantha Vallabharaya Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Sri Madduramma Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Bengaluru"
+    }
+   ]
+  },
+  "kerala:Alappuzha": {
+   "state": "kerala",
+   "district": "Alappuzha",
+   "candidates": 70,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-chettikulangara-devi-temple",
+     "parentName": "Chettikulangara Devi Temple",
+     "name": "Chettikulangara Kumbha Bharani",
+     "lat": 9.227,
+     "lon": 76.517,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chettikulangara_Kumbha_Bharani",
+     "wikidata": "Q16890298",
+     "source": "Festivals in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-basilica-of-st-mary-champakulam",
+     "parentName": "Basilica of St. Mary, Champakulam",
+     "name": "St. Mary's Forane Church, Pulinkunnoo",
+     "lat": 9.412,
+     "lon": 76.41,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Forane_Church,_Pulinkunnoo",
+     "wikidata": "Q127502503",
+     "source": "Churches in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-old-syrian-church-chengannur",
+     "parentName": "Old Syrian Church, Chengannur",
+     "name": "Thrichittatt Maha Vishnu Temple",
+     "lat": 9.32667,
+     "lon": 76.60417,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thrichittatt_Maha_Vishnu_Temple",
+     "wikidata": "Q7798125",
+     "source": "Hindu temples in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavil-malika",
+     "parentName": "Kadavil Malika",
+     "name": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "lat": 9.33658,
+     "lon": 76.60939,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kallisseri_Azhakiyakavu_Devi_Temple,_Chengannur",
+     "wikidata": "Q24906300",
+     "source": "Hindu temples in Alappuzha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Alappuzha",
+     "reason": "duplicate of Alleppey Backwaters (same wikidata)",
+     "category": "Alappuzha"
+    },
+    {
+     "title": "Ambalappuzha Sree Krishna Swamy Temple",
+     "reason": "duplicate of Ambalappuzha Sri Krishna Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Chettikulangara Kumbha Bharani",
+     "reason": "merged into Chettikulangara Devi Temple",
+     "category": "Festivals in Alappuzha district"
+    },
+    {
+     "title": "Diocese of Alleppey",
+     "reason": "nemtron: organisation - Administrative office, not a tourist site",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Karthyayani Devi Temple, Cherthala",
+     "reason": "duplicate of Cherthala Karthyayani Temple (same wikidata)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Rajiv Gandhi Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Pulinkunnoo",
+     "reason": "merged into Basilica of St. Mary, Champakulam",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Thrichittatt Maha Vishnu Temple",
+     "reason": "merged into Old Syrian Church, Chengannur",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "reason": "merged into Kadavil Malika",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Maqam Masjid",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Religious buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "Marthoma Church, Cheppad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Ernakulam": {
+   "state": "kerala",
+   "district": "Ernakulam",
+   "candidates": 92,
+   "considered": 32,
+   "accepted": 8,
+   "picked": 6,
+   "seedTotal": 599,
+   "added": [
+    {
+     "name": "Thrikkariyoor Mahadeva Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q16137718",
+     "lat": 10.08476,
+     "lon": 76.61266,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Cherai Gowreeshwara Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q3531091",
+     "lat": 10.13279,
+     "lon": 76.19532,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Eravikulangara Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q5385065",
+     "lat": 10.16117,
+     "lon": 76.37411,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kalamassery Mahaganapathy Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q6350355",
+     "lat": 10.0638,
+     "lon": 76.3226,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kurumbakkavu Bhagavathy Temple Edathala",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q6447388",
+     "lat": 10.06722,
+     "lon": 76.365,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Makaliyam Sreeramaswamy Temple",
+     "district": "Ernakulam",
+     "category": "Temple",
+     "wikidata": "Q16966264",
+     "lat": 9.96294,
+     "lon": 76.35911,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-don-bosco-church-north-paravur",
+     "parentName": "Don Bosco Church, North Paravur",
+     "name": "Kottakkavu Mar Thoma Syro-Malabar Church, North Paravur",
+     "lat": 10.15087,
+     "lon": 76.21797,
+     "category": "Monument",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kottakkavu_Mar_Thoma_Syro-Malabar_Church,_North_Paravur",
+     "wikidata": "Q19892931",
+     "source": "Churches in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-basilica-of-our-lady-of-snows-pallippuram",
+     "parentName": "Basilica of Our Lady of Snows, Pallippuram",
+     "name": "Pallipuram Fort",
+     "lat": 10.17,
+     "lon": 76.18,
+     "category": "Fort",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pallipuram_Fort",
+     "wikidata": "Q3595357",
+     "source": "Buildings and structures in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavumbhagam-mattancherry-synagogue",
+     "parentName": "Kadavumbhagam Mattancherry Synagogue",
+     "name": "Paradesi Synagogue",
+     "lat": 9.95722,
+     "lon": 76.25944,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paradesi_Synagogue",
+     "wikidata": "Q3495970",
+     "source": "Religious buildings and structures in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-chakkamkulangara-siva-temple",
+     "parentName": "Chakkamkulangara Siva Temple",
+     "name": "Sree Poornathrayeesa Temple",
+     "lat": 9.94503,
+     "lon": 76.34222,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Poornathrayeesa_Temple",
+     "wikidata": "Q7585671",
+     "source": "Hindu temples in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-edappally-juma-mosque",
+     "parentName": "Edappally Juma Mosque",
+     "name": "St. George's Syro-Malabar Forane Church, Edappally",
+     "lat": 10.02194,
+     "lon": 76.30528,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._George%27s_Syro-Malabar_Forane_Church,_Edappally",
+     "wikidata": "Q13110366",
+     "source": "Churches in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavumbhagam-mattancherry-synagogue",
+     "parentName": "Kadavumbhagam Mattancherry Synagogue",
+     "name": "Chempittapally",
+     "lat": 9.9489,
+     "lon": 76.2595,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chempittapally",
+     "wikidata": "Q5090642",
+     "source": "Religious buildings and structures in Ernakulam district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "kerala-pazhoor-perumthrikkovil",
+     "parentName": "Pazhoor Perumthrikkovil",
+     "name": "Pazhoor Padipura",
+     "lat": 9.8858,
+     "lon": 76.4788,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pazhoor_Padipura",
+     "wikidata": "Q16312179",
+     "source": "Buildings and structures in Ernakulam district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 6,
+   "rejected": [
+    {
+     "title": "Aluva metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Centre Square Mall, Kochi",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Tourist attractions in Ernakulam district"
+    },
+    {
+     "title": "Diocese of Cochin",
+     "reason": "nemtron: organisation - Administrative office, not a tourist site",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Ernakulam Public Library",
+     "reason": "nemtron: organisation - Library is an institution, not a tourist spot",
+     "category": "Libraries in Ernakulam"
+    },
+    {
+     "title": "Iringole Kavu",
+     "reason": "duplicate of Iringol Kavu Temple (same wikidata)",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Kodanad Abhayaranyam animal shelter and elephant training centre",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Ernakulam district"
+    },
+    {
+     "title": "Kottakkavu Mar Thoma Syro-Malabar Church, North Paravur",
+     "reason": "merged into Don Bosco Church, North Paravur",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Kottoor",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Pallipuram Fort",
+     "reason": "merged into Basilica of Our Lady of Snows, Pallippuram",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Paradesi Synagogue",
+     "reason": "merged into Kadavumbhagam Mattancherry Synagogue",
+     "category": "Religious buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Sree Poornathrayeesa Temple",
+     "reason": "merged into Chakkamkulangara Siva Temple",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "St. George's Syro-Malabar Forane Church, Edappally",
+     "reason": "merged into Edappally Juma Mosque",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Joseph's Syro-Malabar Church, Meenkunnam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Church Thrikkunnathu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral Church, Karakunnam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral, Kuruppampady",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Thrippunithura Terminal metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Vadakkekotta metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Vyttila water metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Marine Drive, Kochi",
+     "reason": "duplicate of Fort Kochi (94% (name+desc))",
+     "category": "Ernakulam district: tourism section"
+    },
+    {
+     "title": "Archeparchy of Ernakulam-Angamaly",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Chempittapally",
+     "reason": "merged into Kadavumbhagam Mattancherry Synagogue",
+     "category": "Religious buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Cherai Gowreeshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Eravikulangara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Kalamassery Mahaganapathy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Makaliyam Sreeramaswamy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Malankara Syrian Orthodox Seminary",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Mulamkuzhi",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Ernakulam district"
+    },
+    {
+     "title": "Our Lady of Immaculate Conception Church, Manjummel",
+     "reason": "no reusable photo",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Pazhoor Padipura",
+     "reason": "merged into Pazhoor Perumthrikkovil",
+     "category": "Buildings and structures in Ernakulam district"
+    }
+   ]
+  },
+  "kerala:Idukki": {
+   "state": "kerala",
+   "district": "Idukki",
+   "candidates": 62,
+   "considered": 14,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 602,
+   "added": [
+    {
+     "name": "Carmelagiri Elephant Park",
+     "district": "Idukki",
+     "category": "Wildlife",
+     "wikidata": "Q43221560",
+     "lat": 10.09517,
+     "lon": 77.09712,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Karikkode Bhagavathy Temple",
+     "district": "Idukki",
+     "category": "Temple",
+     "wikidata": "Q27980368",
+     "lat": 9.89978,
+     "lon": 76.72794,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nariampara Puthiyakavu Devikshethram",
+     "district": "Idukki",
+     "category": "Temple",
+     "wikidata": "Q26830815",
+     "lat": 9.7625,
+     "lon": 77.09639,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-anamudi",
+     "parentName": "Anamudi",
+     "name": "Anaimalai Hills",
+     "lat": 10.17,
+     "lon": 77.06136,
+     "category": "Hill Station",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anaimalai_Hills",
+     "wikidata": "Q3519511",
+     "source": "Tourist attractions in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Mount Carmel Church, Munnar",
+     "lat": 10.08816,
+     "lon": 77.05903,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Carmel_Church,_Munnar",
+     "wikidata": "Q125447742",
+     "source": "Buildings and structures in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Subramanya Temple, Munnar",
+     "lat": 10.08922,
+     "lon": 77.06094,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Subramanya_Temple,_Munnar",
+     "wikidata": "Q27996483",
+     "source": "Hindu temples in Idukki district",
+     "nemtron": true
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Anaimalai Hills",
+     "reason": "merged into Anamudi",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Mount Carmel Church, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Pambla Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Ponmudi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "R. A. Headworks",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Sengulam Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Subramanya Temple, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Carmelagiri Elephant Park",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Karikkode Bhagavathy Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Kulamavu Saddle Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Nariampara Puthiyakavu Devikshethram",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Sathram Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kanjiramattam Sree Mahadeva Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Idukki district"
+    }
+   ]
+  },
+  "kerala:Kannur": {
+   "state": "kerala",
+   "district": "Kannur",
+   "candidates": 47,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-kallarkutty-dam",
+     "parentName": "Kallarkutty Dam",
+     "name": "Pazhassi Dam",
+     "lat": 11.97833,
+     "lon": 75.61194,
+     "category": "Nature",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pazhassi_Dam",
+     "wikidata": "Q16137945",
+     "source": "Buildings and structures in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-overbury-s-folly",
+     "parentName": "Overbury's Folly",
+     "name": "Tellicherry Fort",
+     "lat": 11.74829,
+     "lon": 75.48613,
+     "category": "Fort",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tellicherry_Fort",
+     "wikidata": "Q3523380",
+     "source": "Tourist attractions in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-rajarajeshwara-temple",
+     "parentName": "Rajarajeshwara Temple",
+     "name": "Kapalikulangara Sree Mahavishnu Temple",
+     "lat": 12.05241,
+     "lon": 75.35648,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapalikulangara_Sree_Mahavishnu_Temple",
+     "wikidata": "Q19459410",
+     "source": "Hindu temples in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sri-lakshmi-narasimha-temple-thalassery",
+     "parentName": "Sri Lakshmi Narasimha Temple, Thalassery",
+     "name": "Odathil Mosque",
+     "lat": 11.74861,
+     "lon": 75.49,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Odathil_Mosque",
+     "wikidata": "Q7077280",
+     "source": "Religious buildings and structures in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sri-lakshmi-narasimha-temple-thalassery",
+     "parentName": "Sri Lakshmi Narasimha Temple, Thalassery",
+     "name": "Sree Sundareswara Temple",
+     "lat": 11.74611,
+     "lon": 75.49194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Sundareswara_Temple",
+     "wikidata": "Q17027372",
+     "source": "Hindu temples in Kannur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ezhimala",
+     "reason": "outside state (Karnataka)",
+     "category": "Tourist attractions in Kannur district"
+    },
+    {
+     "title": "Pazhassi Dam",
+     "reason": "merged into Kallarkutty Dam",
+     "category": "Buildings and structures in Kannur district"
+    },
+    {
+     "title": "Roman Catholic Diocese of Kannur",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Kannur district"
+    },
+    {
+     "title": "Tellicherry Fort",
+     "reason": "merged into Overbury's Folly",
+     "category": "Tourist attractions in Kannur district"
+    },
+    {
+     "title": "Thavakkara Bus Terminal Kannur",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kannur"
+    },
+    {
+     "title": "Archeparchy of Tellicherry",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Kannur district"
+    },
+    {
+     "title": "Kapalikulangara Sree Mahavishnu Temple",
+     "reason": "merged into Rajarajeshwara Temple",
+     "category": "Hindu temples in Kannur district"
+    },
+    {
+     "title": "Odathil Mosque",
+     "reason": "merged into Sri Lakshmi Narasimha Temple, Thalassery",
+     "category": "Religious buildings and structures in Kannur district"
+    },
+    {
+     "title": "Sree Sundareswara Temple",
+     "reason": "merged into Sri Lakshmi Narasimha Temple, Thalassery",
+     "category": "Hindu temples in Kannur district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Kasaragod": {
+   "state": "kerala",
+   "district": "Kasaragod",
+   "candidates": 21,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-hosdurg-fort",
+     "parentName": "Hosdurg Fort",
+     "name": "Sri Laxmi Venkatesh Temple",
+     "lat": 12.30889,
+     "lon": 75.09611,
+     "category": "Temple",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Laxmi_Venkatesh_Temple",
+     "wikidata": "Q7586143",
+     "source": "Hindu temples in Kasaragod district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "kerala-sree-madiyan-koolom-temple",
+     "parentName": "Sree Madiyan Koolom Temple",
+     "name": "Madiyan Kulom temple",
+     "lat": 12.352,
+     "lon": 75.081,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madiyan_Kulom_temple",
+     "wikidata": "",
+     "source": "Hindu temples in Kasaragod district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ranipuram Hills",
+     "reason": "outside state (Karnataka)",
+     "category": "Tourist attractions in Kasaragod district"
+    },
+    {
+     "title": "Sri Laxmi Venkatesh Temple",
+     "reason": "merged into Hosdurg Fort",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Bekal Gokulam Goushala",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Madiyan Kulom temple",
+     "reason": "merged into Sree Madiyan Koolom Temple",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Kollam": {
+   "state": "kerala",
+   "district": "Kollam",
+   "candidates": 105,
+   "considered": 32,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-ashram-sree-krishna-swamy-temple",
+     "parentName": "Ashram Sree Krishna Swamy Temple",
+     "name": "8 Point Art Cafe",
+     "lat": 8.89646,
+     "lon": 76.58616,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/8_Point_Art_Cafe",
+     "wikidata": "Q21190539",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ashram-sree-krishna-swamy-temple",
+     "parentName": "Ashram Sree Krishna Swamy Temple",
+     "name": "Adventure Park, Kollam",
+     "lat": 8.89722,
+     "lon": 76.58492,
+     "category": "Garden",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adventure_Park,_Kollam",
+     "wikidata": "Q18350329",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ashram-sree-krishna-swamy-temple",
+     "parentName": "Ashram Sree Krishna Swamy Temple",
+     "name": "British Residency",
+     "lat": 8.8978,
+     "lon": 76.586,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/British_Residency",
+     "wikidata": "Q18379057",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ashram-sree-krishna-swamy-temple",
+     "parentName": "Ashram Sree Krishna Swamy Temple",
+     "name": "Children's Park, Kollam",
+     "lat": 8.89639,
+     "lon": 76.588,
+     "category": "Garden",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Children%27s_Park,_Kollam",
+     "wikidata": "Q19891172",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadakkal-devi-temple",
+     "parentName": "Kadakkal Devi Temple",
+     "name": "Kilimarathukavu Temple",
+     "lat": 8.82897,
+     "lon": 76.92072,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kilimarathukavu_Temple",
+     "wikidata": "Q24951825",
+     "source": "Hindu temples in Kollam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-anandavalleeswaram-temple-kollam",
+     "parentName": "Anandavalleeswaram Temple, Kollam",
+     "name": "Kollam Rameswaram Mahadeva Temple",
+     "lat": 8.89097,
+     "lon": 76.57061,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kollam_Rameswaram_Mahadeva_Temple",
+     "wikidata": "Q20577687",
+     "source": "Hindu temples in Kollam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-cashew-house",
+     "parentName": "Cashew House",
+     "name": "Mahatma Gandhi Park",
+     "lat": 8.8746,
+     "lon": 76.59333,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahatma_Gandhi_Park",
+     "wikidata": "Q19893505",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-infant-jesus-cathedral",
+     "parentName": "Infant Jesus Cathedral",
+     "name": "Port Kollam Church",
+     "lat": 8.88111,
+     "lon": 76.5675,
+     "category": "Monument",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Port_Kollam_Church",
+     "wikidata": "Q113480466",
+     "source": "Churches in Kollam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-chinnakada-clock-tower",
+     "parentName": "Chinnakada Clock Tower",
+     "name": "Sardar Vallabhbhai Patel Police Museum",
+     "lat": 8.8845,
+     "lon": 76.5938,
+     "category": "Museum",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_Police_Museum",
+     "wikidata": "Q18355287",
+     "source": "Museums in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-chinnakada-clock-tower",
+     "parentName": "Chinnakada Clock Tower",
+     "name": "Sri Moolam Thirunal Palace",
+     "lat": 8.88355,
+     "lon": 76.59243,
+     "category": "Palace",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Moolam_Thirunal_Palace",
+     "wikidata": "Q18392576",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-infant-jesus-cathedral",
+     "parentName": "Infant Jesus Cathedral",
+     "name": "St Thomas Fort",
+     "lat": 8.88161,
+     "lon": 76.56847,
+     "category": "Fort",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St_Thomas_Fort",
+     "wikidata": "Q7595554",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-infant-jesus-cathedral",
+     "parentName": "Infant Jesus Cathedral",
+     "name": "Tangasseri",
+     "lat": 8.88436,
+     "lon": 76.56363,
+     "category": "Heritage Town",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tangasseri",
+     "wikidata": "Q7682823",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-infant-jesus-cathedral",
+     "parentName": "Infant Jesus Cathedral",
+     "name": "Tangasseri Breakwater Tourism Park",
+     "lat": 8.88046,
+     "lon": 76.56751,
+     "category": "Nature",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tangasseri_Breakwater_Tourism_Park",
+     "wikidata": "Q121090795",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-infant-jesus-cathedral",
+     "parentName": "Infant Jesus Cathedral",
+     "name": "Tangasseri Lighthouse",
+     "lat": 8.88069,
+     "lon": 76.56596,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tangasseri_Lighthouse",
+     "wikidata": "Q18387881",
+     "source": "Buildings and structures in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-thenmala",
+     "parentName": "Thenmala",
+     "name": "Thenmala Dam",
+     "lat": 8.95389,
+     "lon": 77.06972,
+     "category": "Nature",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thenmala_Dam",
+     "wikidata": "Q7781386",
+     "source": "Dams in Kollam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-the-leela-ashtamudi",
+     "parentName": "The Leela Ashtamudi",
+     "name": "Thevally Palace",
+     "lat": 8.90291,
+     "lon": 76.57955,
+     "category": "Palace",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thevally_Palace",
+     "wikidata": "Q18619528",
+     "source": "Tourist attractions in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ashram-sree-krishna-swamy-temple",
+     "parentName": "Ashram Sree Krishna Swamy Temple",
+     "name": "A. Ramachandran Museum",
+     "lat": 8.8972,
+     "lon": 76.5885,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/A._Ramachandran_Museum",
+     "wikidata": "Q141352690",
+     "source": "Museums in Kollam",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-anandavaleeswaram-temple",
+     "parentName": "Anandavaleeswaram Temple",
+     "name": "Ammachiveedu Murti Temple",
+     "lat": 8.88833,
+     "lon": 76.57311,
+     "category": "Temple",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ammachiveedu_Murti_Temple",
+     "wikidata": "Q4747100",
+     "source": "Hindu temples in Kollam district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "8 Point Art Cafe",
+     "reason": "merged into Ashram Sree Krishna Swamy Temple",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Adventure Park, Kollam",
+     "reason": "merged into Ashram Sree Krishna Swamy Temple",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Anandavalleeshwaram Sri Mahadevar Temple",
+     "reason": "duplicate of Anandavaleeswaram Temple (same wikidata)",
+     "category": "Hindu temples in Kollam district"
+    },
+    {
+     "title": "Asramam Sree Krishna Swamy Temple",
+     "reason": "duplicate of Ashram Sree Krishna Swamy Temple (same wikidata)",
+     "category": "Hindu temples in Kollam district"
+    },
+    {
+     "title": "British Residency",
+     "reason": "merged into Ashram Sree Krishna Swamy Temple",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Changankulangara Mahadeva Temple",
+     "reason": "duplicate of Changankulangara Sri Mahadevar Temple (same wikidata)",
+     "category": "Hindu temples in Kollam district"
+    },
+    {
+     "title": "Children's Park, Kollam",
+     "reason": "merged into Ashram Sree Krishna Swamy Temple",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Diocese of Quilon",
+     "reason": "nemtron: organisation - Administrative office, not a tourist site",
+     "category": "Churches in Kollam district"
+    },
+    {
+     "title": "H&J Mall",
+     "reason": "nemtron: place - Shopping mall not tourist attraction",
+     "category": "Tourist attractions in Kollam district"
+    },
+    {
+     "title": "Islands of Kollam",
+     "reason": "nemtron: generic name (Generic term for multiple islands)",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Kilimarathukavu Temple",
+     "reason": "merged into Kadakkal Devi Temple",
+     "category": "Hindu temples in Kollam district"
+    },
+    {
+     "title": "Kollam MEMU Shed",
+     "reason": "nemtron: organisation - Railway maintenance facility, not tourist spot",
+     "category": "Buildings and structures in Kollam"
+    },
+    {
+     "title": "Kollam Port",
+     "reason": "nemtron: place - Commercial port not a leisure destination",
+     "category": "Buildings and structures in Kollam"
+    },
+    {
+     "title": "Kollam Rameswaram Mahadeva Temple",
+     "reason": "merged into Anandavalleeswaram Temple, Kollam",
+     "category": "Hindu temples in Kollam district"
+    },
+    {
+     "title": "Mahatma Gandhi Park",
+     "reason": "merged into Cashew House",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Malankara Pentecostalism",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Churches in Kollam district"
+    },
+    {
+     "title": "Port Kollam Church",
+     "reason": "merged into Infant Jesus Cathedral",
+     "category": "Churches in Kollam district"
+    },
+    {
+     "title": "Pothigai",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kollam district"
+    },
+    {
+     "title": "Pozhikara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Beaches of Kollam district"
+    },
+    {
+     "title": "RP Mall, Kollam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Sardar Vallabhbhai Patel Police Museum",
+     "reason": "merged into Chinnakada Clock Tower",
+     "category": "Museums in Kollam"
+    },
+    {
+     "title": "Sri Moolam Thirunal Palace",
+     "reason": "merged into Chinnakada Clock Tower",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "St Thomas Fort",
+     "reason": "merged into Infant Jesus Cathedral",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Tangasseri",
+     "reason": "merged into Infant Jesus Cathedral",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Tangasseri Breakwater Tourism Park",
+     "reason": "merged into Infant Jesus Cathedral",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "Tangasseri Lighthouse",
+     "reason": "merged into Infant Jesus Cathedral",
+     "category": "Buildings and structures in Kollam"
+    },
+    {
+     "title": "Thekkumbhagam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Beaches of Kollam district"
+    },
+    {
+     "title": "Thenmala Dam",
+     "reason": "merged into Thenmala",
+     "category": "Dams in Kollam district"
+    },
+    {
+     "title": "Thevally Palace",
+     "reason": "merged into The Leela Ashtamudi",
+     "category": "Tourist attractions in Kollam"
+    },
+    {
+     "title": "A. Ramachandran Museum",
+     "reason": "merged into Ashram Sree Krishna Swamy Temple",
+     "category": "Museums in Kollam"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kollam district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Kollam district"
+    },
+    {
+     "title": "Ammachiveedu Murti Temple",
+     "reason": "merged into Anandavaleeswaram Temple",
+     "category": "Hindu temples in Kollam district"
+    }
+   ]
+  },
+  "kerala:Kottayam": {
+   "state": "kerala",
+   "district": "Kottayam",
+   "candidates": 78,
+   "considered": 30,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 608,
+   "added": [
+    {
+     "name": "Velloor Perunthatta Siva Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q16138003",
+     "lat": 9.81881,
+     "lon": 76.46164,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Anicad Sree Bhagavathi Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q4764485",
+     "lat": 9.60261,
+     "lon": 76.68392,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Aruvikkuzhi Waterfalls",
+     "district": "Kottayam",
+     "category": "Waterfall",
+     "wikidata": "Q12414222",
+     "lat": 9.60333,
+     "lon": 76.66722,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kadamuri Narasimhaswamy Temple, Kadamuri",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q6345135",
+     "lat": 9.5335,
+     "lon": 76.58322,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kodungoor Devi Temple",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q6425473",
+     "lat": 9.56442,
+     "lon": 76.70661,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mar Aphrem Church",
+     "district": "Kottayam",
+     "category": "Temple",
+     "wikidata": "Q6754369",
+     "lat": 9.59212,
+     "lon": 76.56083,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Talikotta Mahadeva Temple",
+     "lat": 9.59633,
+     "lon": 76.5066,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Talikotta_Mahadeva_Temple",
+     "wikidata": "Q13112423",
+     "source": "Hindu temples in Kottayam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Thazhathangady Juma Mosque",
+     "lat": 9.59861,
+     "lon": 76.50556,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque",
+     "wikidata": "Q7711587",
+     "source": "Religious buildings and structures in Kottayam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-changanassery",
+     "parentName": "Changanassery",
+     "name": "Holy Family Syro-Malabar Church, Mannila",
+     "lat": 9.46667,
+     "lon": 76.55,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Family_Syro-Malabar_Church,_Mannila",
+     "wikidata": "Q5885456",
+     "source": "Churches in Kottayam district",
+     "nemtron": true
+    }
+   ],
+   "review": 7,
+   "rejected": [
+    {
+     "title": "Diocese of Vijayapuram",
+     "reason": "nemtron: organisation - Administrative office, not tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Shastha Temple",
+     "reason": "duplicate of Elamgulam Sree Dharma Sastha Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kottayam",
+     "reason": "nemtron: generic name (Administrative center, not a tourist attraction)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Pala, Kerala",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Maikavu",
+     "reason": "duplicate",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Talikotta Mahadeva Temple",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Thazhathangady Juma Mosque",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Religious buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Vaikom Sree Mahadeva Temple",
+     "reason": "duplicate of Vaikom Temple (same wikidata)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Anicad Sree Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Holy Family Syro-Malabar Church, Mannila",
+     "reason": "merged into Changanassery",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kadamuri Narasimhaswamy Temple, Kadamuri",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kodungoor Devi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kottayam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Mar Aphrem Church",
+     "reason": "no reusable photo",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Moozhayil Sankaranarayana Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Paippad Puthenkavu Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Parthasarathy Temple, Mundakkayam",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Statue of Parashurama",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Vagamon",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Kottayam district"
+    }
+   ]
+  },
+  "kerala:Kozhikode": {
+   "state": "kerala",
+   "district": "Kozhikode",
+   "candidates": 48,
+   "considered": 11,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 609,
+   "added": [
+    {
+     "name": "Chennamangalam Temple",
+     "district": "Kozhikode",
+     "category": "Temple",
+     "wikidata": "Q24950072",
+     "lat": 11.6208,
+     "lon": 75.5849,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-marine-cemetery",
+     "parentName": "Marine Cemetery",
+     "name": "Beypore Lighthouse",
+     "lat": 11.15827,
+     "lon": 75.80585,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Beypore_Lighthouse",
+     "wikidata": "Q16137790",
+     "source": "Buildings and structures in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kozhikkode-lighthouse",
+     "parentName": "Kozhikkode Lighthouse",
+     "name": "Kozhikode Beach",
+     "lat": 11.25607,
+     "lon": 75.7694,
+     "category": "Nature",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kozhikode_Beach",
+     "wikidata": "Q56240718",
+     "source": "Tourist attractions in Kozhikode",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-lulu-mall-kozhikode",
+     "parentName": "Lulu Mall, Kozhikode",
+     "name": "Valayanad Devi Temple",
+     "lat": 11.24385,
+     "lon": 75.8039,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Valayanad_Devi_Temple",
+     "wikidata": "Q7909295",
+     "source": "Hindu temples in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-muchundi-mosque",
+     "parentName": "Muchundi Mosque",
+     "name": "Kuttichira Beach",
+     "lat": 11.24289,
+     "lon": 75.77927,
+     "category": "Nature",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuttichira_Beach",
+     "wikidata": "Q7780984",
+     "source": "Kozhikode beach",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-mishkal-mosque",
+     "parentName": "Mishkal Mosque",
+     "name": "Samoothiri Tower",
+     "lat": 11.25,
+     "lon": 75.77,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samoothiri_Tower",
+     "wikidata": "Q7410024",
+     "source": "Buildings and structures in Kozhikode",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Archdiocese of Calicut",
+     "reason": "nemtron: organisation - Ecclesiastical jurisdiction, not a tourist site",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "Beypore Lighthouse",
+     "reason": "merged into Marine Cemetery",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Kozhikode Beach",
+     "reason": "merged into Kozhikkode Lighthouse",
+     "category": "Tourist attractions in Kozhikode"
+    },
+    {
+     "title": "Payyanakkal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Sree Kattayattu Bhagavathi Kshethram",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Urumi 2 Weir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Valayanad Devi Temple",
+     "reason": "merged into Lulu Mall, Kozhikode",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Chennamangalam Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Kuttichira Beach",
+     "reason": "merged into Muchundi Mosque",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Samoothiri Tower",
+     "reason": "merged into Mishkal Mosque",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Palakkad": {
+   "state": "kerala",
+   "district": "Palakkad",
+   "candidates": 69,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Malampuzha",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malampuzha",
+     "wikidata": "Q6741231",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-palakkad-fort",
+     "parentName": "Palakkad Fort",
+     "name": "Fort Maidan",
+     "lat": 10.76684,
+     "lon": 76.65691,
+     "category": "Monument",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Maidan",
+     "wikidata": "Q5471579",
+     "source": "Buildings and structures in Palakkad district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Jainamedu",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jainamedu",
+     "wikidata": "Q115804945",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-thunakkadavu-dam",
+     "parentName": "Thunakkadavu Dam",
+     "name": "Thoonakkadavu Dam",
+     "lat": 10.434,
+     "lon": 76.782,
+     "category": "Nature",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thoonakkadavu_Dam",
+     "wikidata": "Q107618752",
+     "source": "Dams in Palakkad district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Malampuzha",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Marutharode",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nilgiri Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Olavakkode",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Puthuppariyaram, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Puthur",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Thirumittakode Anchumoorthi Temple",
+     "reason": "duplicate of Abaya Pradhan Temple (same wikidata)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Thirunellai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Walayar Dam",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Yakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Akathethara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Diocese of Sultanpet",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Palakkad district"
+    },
+    {
+     "title": "Fort Maidan",
+     "reason": "merged into Palakkad Fort",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Jainamedu",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Kallekkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Melamuri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mepparamba",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mundur, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nurani",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad Industrial Smart City",
+     "reason": "non-tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad KSRTC bus terminal",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Pirayiri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Thoonakkadavu Dam",
+     "reason": "merged into Thunakkadavu Dam",
+     "category": "Dams in Palakkad district"
+    },
+    {
+     "title": "Vennakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Pathanamthitta": {
+   "state": "kerala",
+   "district": "Pathanamthitta",
+   "candidates": 77,
+   "considered": 19,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 631,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-sacred-heart-malankara-catholic-church-mylapra",
+     "parentName": "Sacred Heart Malankara Catholic Church, Mylapra",
+     "name": "St. George's Church, Mylapra",
+     "lat": 9.26361,
+     "lon": 76.79861,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._George%27s_Church,_Mylapra",
+     "wikidata": "Q18210384",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-mannar-thrikkuratti-mahadeva-temple",
+     "parentName": "Mannar Thrikkuratti Mahadeva Temple",
+     "name": "St. Peter and St. Paul's Church, Parumala",
+     "lat": 9.3247,
+     "lon": 76.5369,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Peter_and_St._Paul%27s_Church,_Parumala",
+     "wikidata": "Q7141209",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sreevallabha-temple",
+     "parentName": "Sreevallabha Temple",
+     "name": "Thiruvatta Mahadeva Temple",
+     "lat": 9.37452,
+     "lon": 76.56723,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvatta_Mahadeva_Temple",
+     "wikidata": "Q13112517",
+     "source": "Hindu temples in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-st-thomas-orthodox-cathedral-kadampanad",
+     "parentName": "St. Thomas Orthodox Cathedral, Kadampanad",
+     "name": "Kadampanad Bhagavathy Temple",
+     "lat": 9.09292,
+     "lon": 76.68256,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kadampanad_Bhagavathy_Temple",
+     "wikidata": "Q6345113",
+     "source": "Hindu temples in Pathanamthitta district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ranni-forest-division",
+     "parentName": "Ranni Forest Division",
+     "name": "St. Thomas Orthodox Cathedral, Thottamon",
+     "lat": 9.37028,
+     "lon": 76.77944,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Thomas_Orthodox_Cathedral,_Thottamon",
+     "wikidata": "Q7595569",
+     "source": "Churches in Pathanamthitta district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Aranmula Boat Race",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Festivals in Pathanamthitta district"
+    },
+    {
+     "title": "Arohana Marthoma Church, Anicadu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Bethel Marthoma Church, Chengara",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "KSRTC Terminal Complex Thiruvalla",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "Kaviyoor Mahadevar Temple",
+     "reason": "duplicate of Kaviyoor Mahadeva Temple, Kerala (same wikidata)",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Maramon Convention",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Meenar-1 Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Meenar-2 Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Moozhiyar Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Pathanamthitta district"
+    },
+    {
+     "title": "Pathanamthitta",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Sabarimala Temple",
+     "reason": "duplicate of Sabarimala temple complex (same wikidata)",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "St. George's Church, Mylapra",
+     "reason": "merged into Sacred Heart Malankara Catholic Church, Mylapra",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "St. Peter and St. Paul's Church, Parumala",
+     "reason": "merged into Mannar Thrikkuratti Mahadeva Temple",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Thiruvatta Mahadeva Temple",
+     "reason": "merged into Sreevallabha Temple",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Pathanamthitta district"
+    },
+    {
+     "title": "Kadampanad Bhagavathy Temple",
+     "reason": "merged into St. Thomas Orthodox Cathedral, Kadampanad",
+     "category": "Hindu temples in Pathanamthitta district"
+    },
+    {
+     "title": "Kakkad Hydro Electric Project",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Pathanamthitta district"
+    },
+    {
+     "title": "St. Thomas Orthodox Cathedral, Thottamon",
+     "reason": "merged into Ranni Forest Division",
+     "category": "Churches in Pathanamthitta district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "kerala:Thiruvananthapuram": {
+   "state": "kerala",
+   "district": "Thiruvananthapuram",
+   "candidates": 104,
+   "considered": 29,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 611,
+   "added": [
+    {
+     "name": "Konchiravila Devi Temple",
+     "district": "Thiruvananthapuram",
+     "category": "Temple",
+     "wikidata": "Q6428913",
+     "lat": 8.46236,
+     "lon": 76.95614,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kootayanimoodu Chamundi Temple",
+     "district": "Thiruvananthapuram",
+     "category": "Temple",
+     "wikidata": "Q17060074",
+     "lat": 8.56281,
+     "lon": 77.05489,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-gandhari-amman-kovil",
+     "parentName": "Gandhari Amman Kovil",
+     "name": "Beemapally",
+     "lat": 8.49595,
+     "lon": 76.95438,
+     "category": "Dargah",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Beemapally",
+     "wikidata": "Q13113661",
+     "source": "Tourist attractions in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kanakakkunnu-palace",
+     "parentName": "Kanakakkunnu Palace",
+     "name": "Keralam - Museum of History and Heritage",
+     "lat": 8.50818,
+     "lon": 76.95381,
+     "category": "Museum",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Keralam_-_Museum_of_History_and_Heritage",
+     "wikidata": "Q48727497",
+     "source": "Museums in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Kuthiramalika",
+     "lat": 8.4824,
+     "lon": 76.9455,
+     "category": "Palace",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuthiramalika",
+     "wikidata": "Q3525397",
+     "source": "Palaces in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kerala-science-and-technology-museum",
+     "parentName": "Kerala Science and Technology Museum",
+     "name": "Mateer Memorial Church",
+     "lat": 8.5091,
+     "lon": 76.9522,
+     "category": "Monument",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mateer_Memorial_Church",
+     "wikidata": "Q6786368",
+     "source": "Churches in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Methan mani",
+     "lat": 8.48272,
+     "lon": 76.94608,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Methan_mani",
+     "wikidata": "Q4166646",
+     "source": "Buildings and structures in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kanakakkunnu-palace",
+     "parentName": "Kanakakkunnu Palace",
+     "name": "Napier Museum",
+     "lat": 8.5089,
+     "lon": 76.9551,
+     "category": "Museum",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Napier_Museum",
+     "wikidata": "Q3530048",
+     "source": "Museums in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Palm Leaf Manuscript Museum, Thiruvananthapuram",
+     "lat": 8.4862,
+     "lon": 76.9403,
+     "category": "Museum",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Palm_Leaf_Manuscript_Museum,_Thiruvananthapuram",
+     "wikidata": "Q131546107",
+     "source": "Museums in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-morkulangara-devi-temple",
+     "parentName": "Morkulangara Devi Temple",
+     "name": "Parassala Mahadeva Temple",
+     "lat": 9.50139,
+     "lon": 76.58472,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parassala_Mahadeva_Temple",
+     "wikidata": "Q19573581",
+     "source": "Hindu temples in Thiruvananthapuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Pazhavangadi Ganapathy Temple",
+     "lat": 8.48461,
+     "lon": 76.94731,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pazhavangadi_Ganapathy_Temple",
+     "wikidata": "Q95470098",
+     "source": "Hindu temples in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Pazhaya Sreekanteswaram Temple",
+     "lat": 8.4875,
+     "lon": 76.94333,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pazhaya_Sreekanteswaram_Temple",
+     "wikidata": "Q7156991",
+     "source": "Hindu temples in Thiruvananthapuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-padmanabhaswamy-temple",
+     "parentName": "Padmanabhaswamy Temple",
+     "name": "Sreevaraham Lakshmi Varaha Temple, Thiruvananthapuram",
+     "lat": 8.47739,
+     "lon": 76.94239,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sreevaraham_Lakshmi_Varaha_Temple,_Thiruvananthapuram",
+     "wikidata": "Q24906292",
+     "source": "Hindu temples in Thiruvananthapuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-palayam-juma-mosque",
+     "parentName": "Palayam Juma Mosque",
+     "name": "State Central Library, Kerala",
+     "lat": 8.50639,
+     "lon": 76.95224,
+     "category": "Museum",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/State_Central_Library,_Kerala",
+     "wikidata": "Q7603106",
+     "source": "Libraries in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kanakakkunnu-palace",
+     "parentName": "Kanakakkunnu Palace",
+     "name": "Thiruvananthapuram Zoo",
+     "lat": 8.512,
+     "lon": 76.955,
+     "category": "Wildlife",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvananthapuram_Zoo",
+     "wikidata": "Q7785508",
+     "source": "Tourist attractions in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-janardanaswamy-temple",
+     "parentName": "Janardanaswamy Temple",
+     "name": "Varkala Beach",
+     "lat": 8.7337,
+     "lon": 76.7048,
+     "category": "Nature",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varkala_Beach",
+     "wikidata": "Q7915960",
+     "source": "Tourist attractions in Thiruvananthapuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sarada-mutt",
+     "parentName": "Sarada Mutt",
+     "name": "Varkala Tunnel",
+     "lat": 8.7365,
+     "lon": 76.73,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varkala_Tunnel",
+     "wikidata": "Q60743758",
+     "source": "Buildings and structures in Thiruvananthapuram",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-neyyar-dam",
+     "parentName": "Neyyar Dam",
+     "name": "Crocodile Rehabilitation and Research Centre",
+     "lat": 8.5345,
+     "lon": 77.1497,
+     "category": "Wildlife",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Crocodile_Rehabilitation_and_Research_Centre",
+     "wikidata": "Q5187389",
+     "source": "Tourist attractions in Thiruvananthapuram",
+     "nemtron": true
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Agastya Mala",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Thiruvananthapuram district"
+    },
+    {
+     "title": "Beemapally",
+     "reason": "merged into Gandhari Amman Kovil",
+     "category": "Tourist attractions in Thiruvananthapuram"
+    },
+    {
+     "title": "Kerala Government Secretariat",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Thiruvananthapuram"
+    },
+    {
+     "title": "Keralam - Museum of History and Heritage",
+     "reason": "merged into Kanakakkunnu Palace",
+     "category": "Museums in Thiruvananthapuram"
+    },
+    {
+     "title": "Kovalam",
+     "reason": "duplicate of Kovalam Beach (same wikidata)",
+     "category": "Tourist attractions in Thiruvananthapuram"
+    },
+    {
+     "title": "Kuthiramalika",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Palaces in Thiruvananthapuram"
+    },
+    {
+     "title": "Mascot Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Thiruvananthapuram"
+    },
+    {
+     "title": "Mateer Memorial Church",
+     "reason": "merged into Kerala Science and Technology Museum",
+     "category": "Churches in Thiruvananthapuram"
+    },
+    {
+     "title": "Methan mani",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Buildings and structures in Thiruvananthapuram"
+    },
+    {
+     "title": "Napier Museum",
+     "reason": "merged into Kanakakkunnu Palace",
+     "category": "Museums in Thiruvananthapuram"
+    },
+    {
+     "title": "Niyamasabha Mandiram",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Thiruvananthapuram"
+    },
+    {
+     "title": "Palm Leaf Manuscript Museum, Thiruvananthapuram",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Museums in Thiruvananthapuram"
+    },
+    {
+     "title": "Parassala Mahadeva Temple",
+     "reason": "merged into Morkulangara Devi Temple",
+     "category": "Hindu temples in Thiruvananthapuram district"
+    },
+    {
+     "title": "Pazhavangadi Ganapathy Temple",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Hindu temples in Thiruvananthapuram"
+    },
+    {
+     "title": "Pazhaya Sreekanteswaram Temple",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Hindu temples in Thiruvananthapuram district"
+    },
+    {
+     "title": "Pothigai",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Thiruvananthapuram district"
+    },
+    {
+     "title": "Sreevaraham Lakshmi Varaha Temple, Thiruvananthapuram",
+     "reason": "merged into Padmanabhaswamy Temple",
+     "category": "Hindu temples in Thiruvananthapuram district"
+    },
+    {
+     "title": "State Central Library, Kerala",
+     "reason": "merged into Palayam Juma Mosque",
+     "category": "Libraries in Thiruvananthapuram"
+    },
+    {
+     "title": "Thiruvananthapuram Zoo",
+     "reason": "merged into Kanakakkunnu Palace",
+     "category": "Tourist attractions in Thiruvananthapuram"
+    },
+    {
+     "title": "Varkala Beach",
+     "reason": "merged into Janardanaswamy Temple",
+     "category": "Tourist attractions in Thiruvananthapuram district"
+    },
+    {
+     "title": "Varkala Tunnel",
+     "reason": "merged into Sarada Mutt",
+     "category": "Buildings and structures in Thiruvananthapuram"
+    },
+    {
+     "title": "Vikram Sarabhai Space Centre",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Thiruvananthapuram"
+    },
+    {
+     "title": "Vizhinjam International Seaport Thiruvananthapuram",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Thiruvananthapuram"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Thiruvananthapuram district"
+    },
+    {
+     "title": "Agasthyamala Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Thiruvananthapuram district"
+    },
+    {
+     "title": "Crocodile Rehabilitation and Research Centre",
+     "reason": "merged into Neyyar Dam",
+     "category": "Tourist attractions in Thiruvananthapuram"
+    },
+    {
+     "title": "International Film Festival of Kerala",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Festivals in Thiruvananthapuram district"
+    },
+    {
+     "title": "Konchiravila Devi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Thiruvananthapuram district"
+    },
+    {
+     "title": "Kootayanimoodu Chamundi Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Thiruvananthapuram district"
+    },
+    {
+     "title": "Amritapuri",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Thiruvananthapuram district"
+    }
+   ]
+  },
+  "kerala:Thrissur": {
+   "state": "kerala",
+   "district": "Thrissur",
+   "candidates": 152,
+   "considered": 20,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 612,
+   "added": [
+    {
+     "name": "Sree Maheswara Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q7585647",
+     "lat": 10.5026,
+     "lon": 76.2125,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-marth-mariam-cathedral",
+     "parentName": "Marth Mariam Cathedral",
+     "name": "Basilica of Our Lady of Dolours, Thrissur",
+     "lat": 10.521,
+     "lon": 76.218,
+     "category": "Monument",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Dolours,_Thrissur",
+     "wikidata": "Q3595219",
+     "source": "Tourist attractions in Thrissur",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-poonkunnam-siva-temple",
+     "parentName": "Poonkunnam Siva Temple",
+     "name": "Kuttankulangara Sri Krishna Temple",
+     "lat": 10.53729,
+     "lon": 76.207,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuttankulangara_Sri_Krishna_Temple",
+     "wikidata": "Q15240904",
+     "source": "Hindu temples in Thrissur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-chendamangalam-synagogue",
+     "parentName": "Chendamangalam Synagogue",
+     "name": "Mala Synagogue",
+     "lat": 10.1797,
+     "lon": 76.2097,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mala_Synagogue",
+     "wikidata": "Q6740705",
+     "source": "Tourist attractions in Thrissur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-guruvayur-temple",
+     "parentName": "Guruvayur Temple",
+     "name": "Mammiyoor Temple",
+     "lat": 10.59905,
+     "lon": 76.03607,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mammiyoor_Temple",
+     "wikidata": "Q3595343",
+     "source": "Hindu temples in Thrissur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-vadakkunnathan-temple-thrissur",
+     "parentName": "Vadakkunnathan Temple, Thrissur",
+     "name": "Nehru Park, Thrissur",
+     "lat": 10.52736,
+     "lon": 76.21518,
+     "category": "Garden",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nehru_Park,_Thrissur",
+     "wikidata": "Q6987898",
+     "source": "Parks in Thrissur",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-archeparchy-of-trichur",
+     "parentName": "Archeparchy of Trichur",
+     "name": "Our Lady of Lourdes Metropolitan Cathedral",
+     "lat": 10.52311,
+     "lon": 76.22771,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Metropolitan_Cathedral",
+     "wikidata": "Q7110871",
+     "source": "Tourist attractions in Thrissur",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kottappuram-siva-temple",
+     "parentName": "Kottappuram Siva Temple",
+     "name": "Padinjarechira",
+     "lat": 10.52194,
+     "lon": 76.20917,
+     "category": "Lake",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Padinjarechira",
+     "wikidata": "Q16259534",
+     "source": "Parks in Thrissur",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-vadakkunnathan-temple-thrissur",
+     "parentName": "Vadakkunnathan Temple, Thrissur",
+     "name": "Paramekkavu Bagavathi Temple",
+     "lat": 10.5247,
+     "lon": 76.2178,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paramekkavu_Bagavathi_Temple",
+     "wikidata": "Q7135186",
+     "source": "Tourist attractions in Thrissur",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kodungallur-bhagavathy-temple",
+     "parentName": "Kodungallur Bhagavathy Temple",
+     "name": "Raviswarapuram Siva Temple",
+     "lat": 10.22354,
+     "lon": 76.20077,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raviswarapuram_Siva_Temple",
+     "wikidata": "Q13114330",
+     "source": "Hindu temples in Thrissur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Basilica of Our Lady of Dolours, Thrissur",
+     "reason": "merged into Marth Mariam Cathedral",
+     "category": "Tourist attractions in Thrissur"
+    },
+    {
+     "title": "Diocese of Kottapuram",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Thrissur district"
+    },
+    {
+     "title": "Iranikulam Sree Mahadeva Temple",
+     "reason": "duplicate of Iranikulam Mahadeva Temple (same wikidata)",
+     "category": "Hindu temples in Thrissur district"
+    },
+    {
+     "title": "Kodungallur Sree Kurumba Bhagavathy Temple",
+     "reason": "duplicate of Kodungallur Bhagavathy Temple (same wikidata)",
+     "category": "Hindu temples in Thrissur district"
+    },
+    {
+     "title": "Kuttankulangara Sri Krishna Temple",
+     "reason": "merged into Poonkunnam Siva Temple",
+     "category": "Hindu temples in Thrissur district"
+    },
+    {
+     "title": "Machad Mamangam",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Festivals in Thrissur district"
+    },
+    {
+     "title": "Mala Synagogue",
+     "reason": "merged into Chendamangalam Synagogue",
+     "category": "Tourist attractions in Thrissur district"
+    },
+    {
+     "title": "Mammiyoor Temple",
+     "reason": "merged into Guruvayur Temple",
+     "category": "Hindu temples in Thrissur district"
+    },
+    {
+     "title": "Nalambalam",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Hindu temples in Thrissur district"
+    },
+    {
+     "title": "Nehru Park, Thrissur",
+     "reason": "merged into Vadakkunnathan Temple, Thrissur",
+     "category": "Parks in Thrissur"
+    },
+    {
+     "title": "Our Lady of Lourdes Metropolitan Cathedral",
+     "reason": "merged into Archeparchy of Trichur",
+     "category": "Tourist attractions in Thrissur"
+    },
+    {
+     "title": "Padinjarechira",
+     "reason": "merged into Kottappuram Siva Temple",
+     "category": "Parks in Thrissur"
+    },
+    {
+     "title": "Paramekkavu Bagavathi Temple",
+     "reason": "merged into Vadakkunnathan Temple, Thrissur",
+     "category": "Tourist attractions in Thrissur"
+    },
+    {
+     "title": "Pazhanji",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Thrissur district"
+    },
+    {
+     "title": "Raviswarapuram Siva Temple",
+     "reason": "merged into Kodungallur Bhagavathy Temple",
+     "category": "Hindu temples in Thrissur"
+    },
+    {
+     "title": "Sobha City Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Thrissur"
+    },
+    {
+     "title": "Sreeraman Chira",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Thrissur district"
+    },
+    {
+     "title": "Kollengode Palace",
+     "reason": "nemtron: different district",
+     "category": "Palaces in Thrissur"
+    },
+    {
+     "title": "Mathur Shiva Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Thrissur district"
+    }
+   ]
+  },
+  "madhya-pradesh:Dewas": {
+   "state": "madhya-pradesh",
+   "district": "Dewas",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Dhar": {
+   "state": "madhya-pradesh",
+   "district": "Dhar",
+   "candidates": 13,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 220,
+   "added": [
+    {
+     "name": "Bhopawar Jain Tirth",
+     "district": "Dhar",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-jahaz-mahal",
+     "parentName": "Jahaz Mahal",
+     "name": "Hindola Mahal",
+     "lat": 22.3568,
+     "lon": 75.39293,
+     "category": "Palace",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hindola_Mahal",
+     "wikidata": "Q5766147",
+     "source": "Tourist attractions in Dhar district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-mandu",
+     "parentName": "Mandu",
+     "name": "Mandav",
+     "lat": 22.33639,
+     "lon": 75.41556,
+     "category": "Heritage Town",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandav",
+     "wikidata": "Q2552214",
+     "source": "Tourist attractions in Dhar district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Hindola Mahal",
+     "reason": "merged into Jahaz Mahal",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Mandav",
+     "reason": "merged into Mandu",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Mandu, Madhya Pradesh",
+     "reason": "duplicate of Mandu (same wikidata)",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Bhopawar Jain Tirth",
+     "reason": "no reusable photo",
+     "category": "Dhar district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Dindori": {
+   "state": "madhya-pradesh",
+   "district": "Dindori",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 221,
+   "added": [
+    {
+     "name": "Jhir jhira Waterfall",
+     "district": "Dindori",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Jhir jhira Waterfall",
+     "reason": "no reusable photo",
+     "category": "Dindori district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Guna": {
+   "state": "madhya-pradesh",
+   "district": "Guna",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Tekri Sarkar",
+     "reason": "non-tourist place",
+     "category": "Guna district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Gwalior": {
+   "state": "madhya-pradesh",
+   "district": "Gwalior",
+   "candidates": 18,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-gwalior-fort",
+     "parentName": "Gwalior Fort",
+     "name": "Chaturbhuj Temple, Gwalior",
+     "lat": 26.23078,
+     "lon": 78.17003,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior",
+     "wikidata": "Q44545847",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-teli-ka-mandir",
+     "parentName": "Teli ka Mandir",
+     "name": "Gopachal rock-cut Jain monuments",
+     "lat": 26.21531,
+     "lon": 78.16747,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gopachal_rock-cut_Jain_monuments",
+     "wikidata": "Q12424488",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-teli-ka-mandir",
+     "parentName": "Teli ka Mandir",
+     "name": "Siddhachal Caves",
+     "lat": 26.22397,
+     "lon": 78.16517,
+     "category": "Cave",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Siddhachal_Caves",
+     "wikidata": "Q48730548",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-jai-vilas-palace",
+     "parentName": "Jai Vilas Palace",
+     "name": "Usha Kiran Palace",
+     "lat": 26.204,
+     "lon": 78.166,
+     "category": "Palace",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Usha_Kiran_Palace",
+     "wikidata": "Q17141350",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chaturbhuj Temple, Gwalior",
+     "reason": "merged into Gwalior Fort",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Gopachal rock-cut Jain monuments",
+     "reason": "merged into Teli ka Mandir",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Gujari Mahal Archaeological Museum",
+     "reason": "duplicate of Gujari Mahal (96% (name+desc))",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Jai Vilas Mahal",
+     "reason": "duplicate of Jai Vilas Palace (same wikidata)",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Siddhachal Caves",
+     "reason": "merged into Teli ka Mandir",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Usha Kiran Palace",
+     "reason": "merged into Jai Vilas Palace",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Mahadji Scindia Sports Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Gwalior"
+    },
+    {
+     "title": "Rail Spring Karkhana",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Gwalior"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Harda": {
+   "state": "madhya-pradesh",
+   "district": "Harda",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Handia, Madhya Pradesh",
+     "reason": "list-model: not a tourist place",
+     "category": "Harda district: tourism section"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Hoshangabad": {
+   "state": "madhya-pradesh",
+   "district": "Hoshangabad",
+   "candidates": 14,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-jata-shankar",
+     "parentName": "Jata Shankar",
+     "name": "Jatashankar",
+     "lat": 22.482,
+     "lon": 78.439,
+     "category": "Cave",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jatashankar",
+     "wikidata": "Q6164506",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-pachmarhi",
+     "parentName": "Pachmarhi",
+     "name": "Pachmarhi Biosphere Reserve",
+     "lat": 22.47,
+     "lon": 78.41,
+     "category": "Wildlife",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pachmarhi_Biosphere_Reserve",
+     "wikidata": "Q7122045",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jatashankar",
+     "reason": "merged into Jata Shankar",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Pachmarhi Biosphere Reserve",
+     "reason": "merged into Pachmarhi",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Satpura Tiger Reserve",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijasan Mata Temple, Salkanpur",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijasan Mata Temple, Salkanpur",
+     "reason": "district mismatch (Sehore)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Indore": {
+   "state": "madhya-pradesh",
+   "district": "Indore",
+   "candidates": 26,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-rajwada-palace",
+     "parentName": "Rajwada Palace",
+     "name": "Krishnapura Chhatri",
+     "lat": 22.71864,
+     "lon": 75.858,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Krishnapura_Chhatri",
+     "wikidata": "Q60751126",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-indore-museum",
+     "parentName": "Indore Museum",
+     "name": "Kamla Nehru Prani Sangrahalay",
+     "lat": 22.702,
+     "lon": 75.88,
+     "category": "Wildlife",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamla_Nehru_Prani_Sangrahalay",
+     "wikidata": "Q24038908",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-rajwada-palace",
+     "parentName": "Rajwada Palace",
+     "name": "Sarafa Bazaar",
+     "lat": 22.71805,
+     "lon": 75.85196,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarafa_Bazaar",
+     "wikidata": "Q28154826",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Krishnapura Chhatri",
+     "reason": "merged into Rajwada Palace",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Lalbagh Palace",
+     "reason": "duplicate of Lal Bagh Palace (98% (name+desc))",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Patalpani Waterfall",
+     "reason": "duplicate of Patalpani Falls (100% (name+desc))",
+     "category": "Tourist attractions in Indore district"
+    },
+    {
+     "title": "Rajwada",
+     "reason": "duplicate of Rajwada Palace (same wikidata)",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "CHL Indore",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Indore"
+    },
+    {
+     "title": "Kamla Nehru Prani Sangrahalay",
+     "reason": "merged into Indore Museum",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Ravindra Natya Grah",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Indore"
+    },
+    {
+     "title": "Sarafa Bazaar",
+     "reason": "merged into Rajwada Palace",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "B. R. Ambedkar",
+     "reason": "list-model: not a tourist place",
+     "category": "Indore district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Jabalpur": {
+   "state": "madhya-pradesh",
+   "district": "Jabalpur",
+   "candidates": 16,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-rani-durgavati-museum",
+     "parentName": "Rani Durgavati Museum",
+     "name": "Hanumantal Bada Jain Mandir",
+     "lat": 23.16667,
+     "lon": 79.93333,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hanumantal_Bada_Jain_Mandir",
+     "wikidata": "Q16892069",
+     "source": "Tourist attractions in Jabalpur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhedaghat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jabalpur district"
+    },
+    {
+     "title": "Hanumantal Bada Jain Mandir",
+     "reason": "merged into Rani Durgavati Museum",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Madan Mahal, Jabalpur",
+     "reason": "duplicate of Madan Mahal Fort (same wikidata)",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Marble Rocks",
+     "reason": "duplicate of Marble Rocks, Bhedaghat (same wikidata)",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Rani Durgawati Museum",
+     "reason": "duplicate of Rani Durgavati Museum (97% (name+desc))",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Adhartal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Jhabua": {
+   "state": "madhya-pradesh",
+   "district": "Jhabua",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 222,
+   "added": [
+    {
+     "name": "Devjhiri",
+     "district": "Jhabua",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Devjhiri",
+     "reason": "no reusable photo",
+     "category": "Jhabua district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Katni": {
+   "state": "madhya-pradesh",
+   "district": "Katni",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Pushpawati Dham Bilahri",
+     "reason": "non-tourist place",
+     "category": "Katni district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Khandwa": {
+   "state": "madhya-pradesh",
+   "district": "Khandwa",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Omkareshwar Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Omkareshwar Temple",
+     "reason": "duplicate of Omkareshwar (same wikidata)",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Narmada Nagar",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Khargone": {
+   "state": "madhya-pradesh",
+   "district": "Khargone",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Maihar": {
+   "state": "madhya-pradesh",
+   "district": "Maihar",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 223,
+   "added": [
+    {
+     "name": "Sharda Devi Temple",
+     "district": "Maihar",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.27,
+     "lon": 80.75,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Mandla": {
+   "state": "madhya-pradesh",
+   "district": "Mandla",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Mandsaur": {
+   "state": "madhya-pradesh",
+   "district": "Mandsaur",
+   "candidates": 12,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Mauganj": {
+   "state": "madhya-pradesh",
+   "district": "Mauganj",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Morena": {
+   "state": "madhya-pradesh",
+   "district": "Morena",
+   "candidates": 10,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kakanmath",
+     "reason": "duplicate of Kakanmath Temple (same wikidata)",
+     "category": "Tourist attractions in Morena district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Nagda": {
+   "state": "madhya-pradesh",
+   "district": "Nagda",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Nagda hills",
+     "reason": "no reusable photo",
+     "category": "Nagda district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nagda hills",
+     "reason": "district mismatch (Ujjain)",
+     "category": "Nagda district: tourism section"
+    }
+   ]
+  },
+  "madhya-pradesh:Narmadapuram": {
+   "state": "madhya-pradesh",
+   "district": "Narmadapuram",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Narsinghpur": {
+   "state": "madhya-pradesh",
+   "district": "Narsinghpur",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 224,
+   "added": [
+    {
+     "name": "Narsingh Temple",
+     "district": "Narsinghpur",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Neemuch": {
+   "state": "madhya-pradesh",
+   "district": "Neemuch",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Niwari": {
+   "state": "madhya-pradesh",
+   "district": "Niwari",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Orchha– The ancient town of Orchha seems frozen in time",
+     "reason": "duplicate of Orchha Fort Complex (93% (name+desc))",
+     "category": "Niwari district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Pandhurna": {
+   "state": "madhya-pradesh",
+   "district": "Pandhurna",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Panna": {
+   "state": "madhya-pradesh",
+   "district": "Panna",
+   "candidates": 10,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 225,
+   "added": [
+    {
+     "name": "Shreyansh Giri",
+     "district": "Panna",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 24.393,
+     "lon": 80.449,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Raisen": {
+   "state": "madhya-pradesh",
+   "district": "Raisen",
+   "candidates": 16,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 226,
+   "added": [
+    {
+     "name": "Raisen",
+     "district": "Raisen",
+     "category": "Fort",
+     "wikidata": "",
+     "lat": 23.33,
+     "lon": 77.8,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sanchi Stupa",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Raisen district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Rajgarh": {
+   "state": "madhya-pradesh",
+   "district": "Rajgarh",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Malhargarh",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Ratlam": {
+   "state": "madhya-pradesh",
+   "district": "Ratlam",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 227,
+   "added": [
+    {
+     "name": "Dholawad Dam",
+     "district": "Ratlam",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": 23.3333,
+     "lon": 75.0333,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Dholawad Dam",
+     "reason": "no reusable photo",
+     "category": "Ratlam district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Rewa": {
+   "state": "madhya-pradesh",
+   "district": "Rewa",
+   "candidates": 11,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Sagar": {
+   "state": "madhya-pradesh",
+   "district": "Sagar",
+   "candidates": 20,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-garhakota",
+     "parentName": "Garhakota",
+     "name": "Pateriya Ji",
+     "lat": 23.77028,
+     "lon": 79.14533,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pateriya_Ji",
+     "wikidata": "Q29947730",
+     "source": "Tourist attractions in Sagar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Pateriya Ji",
+     "reason": "merged into Garhakota",
+     "category": "Tourist attractions in Sagar district"
+    },
+    {
+     "title": "Rahatgarh Waterfall",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sagar district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sagar Cantonment",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Satna": {
+   "state": "madhya-pradesh",
+   "district": "Satna",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chitrakoot, Madhya Pradesh",
+     "reason": "duplicate of Chitrakoot (94% (name+desc))",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Sehore": {
+   "state": "madhya-pradesh",
+   "district": "Sehore",
+   "candidates": 7,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 228,
+   "added": [
+    {
+     "name": "Bijasan Mata Temple, Salkanpur",
+     "district": "Sehore",
+     "category": "Temple",
+     "wikidata": "Q97738134",
+     "lat": 22.74517,
+     "lon": 77.47994,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Kolar Dam",
+     "reason": "no reusable photo",
+     "category": "Sehore district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bijasan Mata Temple, Salkanpur",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kolar Dam",
+     "reason": "nemtron: different district",
+     "category": "Sehore district: tourism section"
+    }
+   ]
+  },
+  "madhya-pradesh:Seoni": {
+   "state": "madhya-pradesh",
+   "district": "Seoni",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Dhanora, Seoni",
+     "reason": "list-model: not a tourist place",
+     "category": "Seoni district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Shahdol": {
+   "state": "madhya-pradesh",
+   "district": "Shahdol",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Shajapur": {
+   "state": "madhya-pradesh",
+   "district": "Shajapur",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Sheopur": {
+   "state": "madhya-pradesh",
+   "district": "Sheopur",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Shivpuri": {
+   "state": "madhya-pradesh",
+   "district": "Shivpuri",
+   "candidates": 8,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Sidhi": {
+   "state": "madhya-pradesh",
+   "district": "Sidhi",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Sanjay National Park",
+     "reason": "nemtron: belongs to Chhattisgarh, not Madhya Pradesh",
+     "category": "Sidhi district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Singrauli": {
+   "state": "madhya-pradesh",
+   "district": "Singrauli",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 229,
+   "added": [
+    {
+     "name": "Vardi Fort",
+     "district": "Singrauli",
+     "category": "Fort",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Vardi Fort",
+     "reason": "no reusable photo",
+     "category": "Singrauli district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Tikamgarh": {
+   "state": "madhya-pradesh",
+   "district": "Tikamgarh",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-orchha-fort-complex",
+     "parentName": "Orchha Fort Complex",
+     "name": "Jahangir Mahal, Orchha",
+     "lat": 25.3507,
+     "lon": 78.64422,
+     "category": "Palace",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangir_Mahal,_Orchha",
+     "wikidata": "Q6123161",
+     "source": "Tourist attractions in Tikamgarh district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-orchha-fort-complex",
+     "parentName": "Orchha Fort Complex",
+     "name": "Pravin Rai Mahal",
+     "lat": 25.35167,
+     "lon": 78.64472,
+     "category": "Palace",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pravin_Rai_Mahal",
+     "wikidata": "Q85794292",
+     "source": "Tourist attractions in Tikamgarh district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jahangir Mahal, Orchha",
+     "reason": "merged into Orchha Fort Complex",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Pravin Rai Mahal",
+     "reason": "merged into Orchha Fort Complex",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Bandhaji",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Paporaji",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Ujjain": {
+   "state": "madhya-pradesh",
+   "district": "Ujjain",
+   "candidates": 18,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-mahakaleshwar-jyotirlinga",
+     "parentName": "Mahakaleshwar Jyotirlinga",
+     "name": "Vikramaditya Statue",
+     "lat": 23.1825,
+     "lon": 75.76556,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vikramaditya_Statue",
+     "wikidata": "Q22330298",
+     "source": "Tourist attractions in Ujjain",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kal Bhairav Temple, Ujjain",
+     "reason": "duplicate of Kal Bhairav Temple (same wikidata)",
+     "category": "Hindu temples in Ujjain"
+    },
+    {
+     "title": "Vikramaditya Statue",
+     "reason": "merged into Mahakaleshwar Jyotirlinga",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Ancient monuments in Ujjain",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "MIT Ground",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Ujjain Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nagda hills",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Umaria": {
+   "state": "madhya-pradesh",
+   "district": "Umaria",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "madhya-pradesh:Vidisha": {
+   "state": "madhya-pradesh",
+   "district": "Vidisha",
+   "candidates": 16,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 220,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-lat-mosque",
+     "parentName": "Lat Mosque",
+     "name": "Tughluq Shāhī Mosque",
+     "lat": 22.584,
+     "lon": 75.298,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tughluq_Sh%C4%81h%C4%AB_Mosque",
+     "wikidata": "Q124607416",
+     "source": "Tourist attractions in Vidisha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jain temples, Vidisha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate of Adinatha temple, Khajuraho (96% (name+desc))",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Udaypur, Madhya Pradesh",
+     "reason": "list-model: not a tourist place",
+     "category": "Vidisha district: tourism section"
+    },
+    {
+     "title": "Tughluq Shāhī Mosque",
+     "reason": "merged into Lat Mosque",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "maharashtra:Ahilyanagar": {
+   "state": "maharashtra",
+   "district": "Ahilyanagar",
+   "candidates": 4,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "outside state (Telangana)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Ahmednagar": {
+   "state": "maharashtra",
+   "district": "Ahmednagar",
+   "candidates": 29,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Akola": {
+   "state": "maharashtra",
+   "district": "Akola",
+   "candidates": 10,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Januna Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Katepurna Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Nirguna Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Popatkhed Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Uma Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Vishwamitri Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Akola district"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Amravati": {
+   "state": "maharashtra",
+   "district": "Amravati",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 441,
+   "added": [
+    {
+     "name": "Melghat",
+     "district": "Amravati",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 21.44583,
+     "lon": 77.19722,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Chikhaldara",
+     "district": "Amravati",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 21.21,
+     "lon": 77.72,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "maharashtra:Beed": {
+   "state": "maharashtra",
+   "district": "Beed",
+   "candidates": 11,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Bhandara": {
+   "state": "maharashtra",
+   "district": "Bhandara",
+   "candidates": 3,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Buldhana": {
+   "state": "maharashtra",
+   "district": "Buldhana",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 442,
+   "added": [
+    {
+     "name": "Koradi Dam",
+     "district": "Buldhana",
+     "category": "Lake",
+     "wikidata": "Q6431325",
+     "lat": 20.21102,
+     "lon": 76.50438,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Koradi Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Buldhana district"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Chandrapur": {
+   "state": "maharashtra",
+   "district": "Chandrapur",
+   "candidates": 11,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Chhatrapati Sambhajinagar": {
+   "state": "maharashtra",
+   "district": "Chhatrapati Sambhajinagar",
+   "candidates": 3,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Dharashiv": {
+   "state": "maharashtra",
+   "district": "Dharashiv",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Dhule": {
+   "state": "maharashtra",
+   "district": "Dhule",
+   "candidates": 17,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Gadchiroli": {
+   "state": "maharashtra",
+   "district": "Gadchiroli",
+   "candidates": 5,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Gondia": {
+   "state": "maharashtra",
+   "district": "Gondia",
+   "candidates": 13,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Sirpur Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Sirpur Dam",
+     "reason": "outside state (Chhattisgarh)",
+     "category": "Dams in Gondia district"
+    },
+    {
+     "title": "Navegaon-Nagzira Tiger Reserve",
+     "reason": "duplicate of Nagzira (94% (name+desc))",
+     "category": "Gondia district: tourism section"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Hingoli": {
+   "state": "maharashtra",
+   "district": "Hingoli",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 443,
+   "added": [
+    {
+     "name": "Mallinath Digambar Jain Temple",
+     "district": "Hingoli",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Narsi, Hingoli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Hingoli district"
+    },
+    {
+     "title": "Mallinath Digambar Jain Temple",
+     "reason": "no reusable photo",
+     "category": "Hingoli district: tourism section"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Jalgaon": {
+   "state": "maharashtra",
+   "district": "Jalgaon",
+   "candidates": 18,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Jalna": {
+   "state": "maharashtra",
+   "district": "Jalna",
+   "candidates": 9,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dhamna Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Galhati Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Ghanewadi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Kalyan Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Kalyangirija Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "Upper Dudhana Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jalna district"
+    },
+    {
+     "title": "2004 Jalna Mosque bomb attack",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Kolhapur": {
+   "state": "maharashtra",
+   "district": "Kolhapur",
+   "candidates": 24,
+   "considered": 4,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 445,
+   "added": [
+    {
+     "name": "Shivgad",
+     "district": "Kolhapur",
+     "category": "Fort",
+     "wikidata": "Q61361674",
+     "lat": 16.413,
+     "lon": 73.84231,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tillari (Forebay) Dam",
+     "district": "Kolhapur",
+     "category": "Lake",
+     "wikidata": "Q7802055",
+     "lat": 15.75987,
+     "lon": 74.12132,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-mahalakshmi-temple-kolhapur",
+     "parentName": "Mahalakshmi Temple, Kolhapur",
+     "name": "Chhatrapati Shahu Maharaj Terminus",
+     "lat": 16.7027,
+     "lon": 74.2377,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shahu_Maharaj_Terminus",
+     "wikidata": "Q15209228",
+     "source": "Buildings and structures in Kolhapur",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Chhatrapati Shahu Maharaj Terminus",
+     "reason": "merged into Mahalakshmi Temple, Kolhapur",
+     "category": "Buildings and structures in Kolhapur"
+    },
+    {
+     "title": "Tillari (Forebay) Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Kolhapur district"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Latur": {
+   "state": "maharashtra",
+   "district": "Latur",
+   "candidates": 11,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 446,
+   "added": [
+    {
+     "name": "Ausa",
+     "district": "Latur",
+     "category": "Fort",
+     "wikidata": "",
+     "lat": 18.25,
+     "lon": 76.5,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
+  },
+  "maharashtra:Mumbai": {
+   "state": "maharashtra",
+   "district": "Mumbai",
+   "candidates": 222,
+   "considered": 52,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 448,
+   "added": [
+    {
+     "name": "Jogeshwari Caves",
+     "district": "Mumbai",
+     "category": "Cave",
+     "wikidata": "Q6214734",
+     "lat": 19.1391,
+     "lon": 72.8568,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Juhu",
+     "district": "Mumbai",
+     "category": "Nature",
+     "wikidata": "Q674362",
+     "lat": 19.1,
+     "lon": 72.83,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-ballard-bunder-gatehouse",
+     "parentName": "Ballard Bunder Gatehouse",
+     "name": "Bomanjee Hormarjee Wadia Clock Tower",
+     "lat": 18.93431,
+     "lon": 72.83585,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bomanjee_Hormarjee_Wadia_Clock_Tower",
+     "wikidata": "Q97188937",
+     "source": "Monuments and memorials in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-ballard-bunder-gatehouse",
+     "parentName": "Ballard Bunder Gatehouse",
+     "name": "Bombay Castle",
+     "lat": 18.93194,
+     "lon": 72.83778,
+     "category": "Fort",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bombay_Castle",
+     "wikidata": "Q4940545",
+     "source": "Forts around Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-kadeshwari-devi-temple",
+     "parentName": "Kadeshwari Devi Temple",
+     "name": "Castella de Aguada",
+     "lat": 19.04177,
+     "lon": 72.81858,
+     "category": "Fort",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Castella_de_Aguada",
+     "wikidata": "Q5049681",
+     "source": "Forts around Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Cathedral of the Holy Name, Mumbai",
+     "lat": 18.92336,
+     "lon": 72.83067,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Name,_Mumbai",
+     "wikidata": "Q855497",
+     "source": "Churches in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+     "lat": 18.92667,
+     "lon": 72.83222,
+     "category": "Museum",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya",
+     "wikidata": "Q1071500",
+     "source": "Museums in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-saifee-masjid",
+     "parentName": "Saifee Masjid",
+     "name": "Chor Bazaar, Mumbai",
+     "lat": 18.96032,
+     "lon": 72.82718,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chor_Bazaar,_Mumbai",
+     "wikidata": "Q4596883",
+     "source": "Retail markets in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Church of St Andrew and St Columba",
+     "lat": 18.92695,
+     "lon": 72.83109,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_St_Andrew_and_St_Columba",
+     "wikidata": "Q97193605",
+     "source": "Churches in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Cowasji Jehangir Hall",
+     "lat": 18.92858,
+     "lon": 72.82846,
+     "category": "Museum",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cowasji_Jehangir_Hall",
+     "wikidata": "Q5179489",
+     "source": "Museums in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-mumba-devi-temple",
+     "parentName": "Mumba Devi Temple",
+     "name": "Crawford Market",
+     "lat": 18.94741,
+     "lon": 72.83471,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Crawford_Market",
+     "wikidata": "Q5182895",
+     "source": "Buildings and structures in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-mumba-devi-temple",
+     "parentName": "Mumba Devi Temple",
+     "name": "Crawford Market Fountain",
+     "lat": 18.94741,
+     "lon": 72.83471,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Crawford_Market_Fountain",
+     "wikidata": "Q97184925",
+     "source": "Fountains in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "David Sassoon Library",
+     "lat": 18.92798,
+     "lon": 72.8311,
+     "category": "Monument",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/David_Sassoon_Library",
+     "wikidata": "Q4120540",
+     "source": "Libraries in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Eros Cinema",
+     "lat": 18.93213,
+     "lon": 72.82787,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eros_Cinema",
+     "wikidata": "Q5395341",
+     "source": "Cinemas in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Fashion Street",
+     "lat": 18.93798,
+     "lon": 72.8303,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fashion_Street",
+     "wikidata": "Q5436756",
+     "source": "Retail markets in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Flora Fountain",
+     "lat": 18.9325,
+     "lon": 72.8317,
+     "category": "Monument",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Flora_Fountain",
+     "wikidata": "Q5460296",
+     "source": "Fountains in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
+     "parentName": "Chhatrapati Shivaji Maharaj Terminus",
+     "name": "Fort George, Mumbai",
+     "lat": 18.9409,
+     "lon": 72.83759,
+     "category": "Fort",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_George,_Mumbai",
+     "wikidata": "Q5471207",
+     "source": "Forts around Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-sat-tad-masjid",
+     "parentName": "Sat Tad Masjid",
+     "name": "Gate of Mercy Synagogue",
+     "lat": 18.95226,
+     "lon": 72.83637,
+     "category": "Monument",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gate_of_Mercy_Synagogue",
+     "wikidata": "Q5527023",
+     "source": "Synagogues in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-esselworld",
+     "parentName": "EsselWorld",
+     "name": "Global Vipassana Pagoda",
+     "lat": 19.22806,
+     "lon": 72.80605,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Global_Vipassana_Pagoda",
+     "wikidata": "Q768339",
+     "source": "Religious buildings and structures in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-emmanuel-church-mumbai",
+     "parentName": "Emmanuel Church, Mumbai",
+     "name": "Gowalia Tank",
+     "lat": 18.96245,
+     "lon": 72.8097,
+     "category": "Monument",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gowalia_Tank",
+     "wikidata": "Q5589979",
+     "source": "Parks in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-all-saints-church-malabar-hill",
+     "parentName": "All Saints' Church, Malabar Hill",
+     "name": "Hanging Gardens of Mumbai",
+     "lat": 18.95672,
+     "lon": 72.80494,
+     "category": "Garden",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Mumbai",
+     "wikidata": "Q5647995",
+     "source": "Parks in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Horniman Circle Gardens",
+     "lat": 18.93194,
+     "lon": 72.835,
+     "category": "Garden",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Horniman_Circle_Gardens",
+     "wikidata": "Q5904402",
+     "source": "Parks in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-mumba-devi-temple",
+     "parentName": "Mumba Devi Temple",
+     "name": "Jama Mosque, Mumbai",
+     "lat": 18.9491,
+     "lon": 72.8322,
+     "category": "Dargah",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Mumbai",
+     "wikidata": "Q4159791",
+     "source": "Mosques in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Jehangir Art Gallery",
+     "lat": 18.92746,
+     "lon": 72.8317,
+     "category": "Museum",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jehangir_Art_Gallery",
+     "wikidata": "Q6176452",
+     "source": "Art museums and galleries in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Jehangir Nicholson Art Foundation",
+     "lat": 18.9265,
+     "lon": 72.83317,
+     "category": "Museum",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jehangir_Nicholson_Art_Foundation",
+     "wikidata": "Q74430855",
+     "source": "Art museums and galleries in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-dr-bhau-daji-lad-museum",
+     "parentName": "Dr. Bhau Daji Lad Museum",
+     "name": "Jijamata Udyaan",
+     "lat": 18.97812,
+     "lon": 72.83675,
+     "category": "Garden",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jijamata_Udyaan",
+     "wikidata": "Q647766",
+     "source": "Parks in Mumbai",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Kala Ghoda",
+     "lat": 18.9307,
+     "lon": 72.8331,
+     "category": "Heritage Town",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kala_Ghoda",
+     "wikidata": "Q6349947",
+     "source": "Public art in Mumbai",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Al Sa'adah Towers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Antilia",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Asiatic Society of Mumbai Town Hall",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Mumbai"
+    },
+    {
+     "title": "Babulnath Temple",
+     "reason": "duplicate of Babulnath (same wikidata)",
+     "category": "Hindu temples in Mumbai"
+    },
+    {
+     "title": "Bhendi Bazaar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Retail markets in Mumbai"
+    },
+    {
+     "title": "Bomanjee Hormarjee Wadia Clock Tower",
+     "reason": "merged into Ballard Bunder Gatehouse",
+     "category": "Monuments and memorials in Mumbai"
+    },
+    {
+     "title": "Bombay Castle",
+     "reason": "merged into Ballard Bunder Gatehouse",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Bombay High Court",
+     "reason": "non-tourist place",
+     "category": "Victorian Gothic and Art Deco Ensembles of Mumbai"
+    },
+    {
+     "title": "Bombay House",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Office buildings in Mumbai"
+    },
+    {
+     "title": "Bombay Talkies",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Film studios in Mumbai"
+    },
+    {
+     "title": "Capitol Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Mumbai"
+    },
+    {
+     "title": "Castella de Aguada",
+     "reason": "merged into Kadeshwari Devi Temple",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Cathedral of the Holy Name, Mumbai",
+     "reason": "merged into Gateway of India",
+     "category": "Churches in Mumbai"
+    },
+    {
+     "title": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+     "reason": "merged into Gateway of India",
+     "category": "Museums in Mumbai"
+    },
+    {
+     "title": "Chhatrapati Shivaji Terminus",
+     "reason": "duplicate of Chhatrapati Shivaji Maharaj Terminus (same wikidata)",
+     "category": "Tourist attractions in Mumbai"
+    },
+    {
+     "title": "Chor Bazaar, Mumbai",
+     "reason": "merged into Saifee Masjid",
+     "category": "Retail markets in Mumbai"
+    },
+    {
+     "title": "Church of St Andrew and St Columba",
+     "reason": "merged into Gateway of India",
+     "category": "Churches in Mumbai"
+    },
+    {
+     "title": "Consulate General of the United States, Mumbai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in Mumbai"
+    },
+    {
+     "title": "Cowasji Jehangir Hall",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Museums in Mumbai"
+    },
+    {
+     "title": "Crawford Market",
+     "reason": "merged into Mumba Devi Temple",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Crawford Market Fountain",
+     "reason": "merged into Mumba Devi Temple",
+     "category": "Fountains in Mumbai"
+    },
+    {
+     "title": "Cross Maidan",
+     "reason": "non-tourist place",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Cusrow Baug",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "David Sassoon Library",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Libraries in Mumbai"
+    },
+    {
+     "title": "Eros Cinema",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Cinemas in Mumbai"
+    },
+    {
+     "title": "Fashion Street",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Retail markets in Mumbai"
+    },
+    {
+     "title": "Flora Fountain",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Fountains in Mumbai"
+    },
+    {
+     "title": "Fort",
+     "reason": "generic place name",
+     "category": "Fort, Mumbai"
+    },
+    {
+     "title": "Fort George, Mumbai",
+     "reason": "merged into Chhatrapati Shivaji Maharaj Terminus",
+     "category": "Forts around Mumbai"
+    },
+    {
+     "title": "Gate of Mercy Synagogue",
+     "reason": "merged into Sat Tad Masjid",
+     "category": "Synagogues in Mumbai"
+    },
+    {
+     "title": "Global Vipassana Pagoda",
+     "reason": "merged into EsselWorld",
+     "category": "Religious buildings and structures in Mumbai"
+    },
+    {
+     "title": "Gowalia Tank",
+     "reason": "merged into Emmanuel Church, Mumbai",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Great Western Building",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Haj House",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Hanging Gardens of Mumbai",
+     "reason": "merged into All Saints' Church, Malabar Hill",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Horniman Circle Gardens",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Hutatma Chowk",
+     "reason": "non-tourist place",
+     "category": "Monuments and memorials in Mumbai"
+    },
+    {
+     "title": "INHS Asvini",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "INS Angre",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Infiniti Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Mumbai"
+    },
+    {
+     "title": "Jama Mosque, Mumbai",
+     "reason": "merged into Mumba Devi Temple",
+     "category": "Mosques in Mumbai"
+    },
+    {
+     "title": "Jehangir Art Gallery",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Art museums and galleries in Mumbai"
+    },
+    {
+     "title": "Jehangir Nicholson Art Foundation",
+     "reason": "merged into Gateway of India",
+     "category": "Art museums and galleries in Mumbai"
+    },
+    {
+     "title": "Jijamata Udyaan",
+     "reason": "merged into Dr. Bhau Daji Lad Museum",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Jogger's Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Joseph Baptista Gardens",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Parks in Mumbai"
+    },
+    {
+     "title": "Juhu Aerodrome",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Airports in Mumbai"
+    },
+    {
+     "title": "Kala Ghoda",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Public art in Mumbai"
+    },
+    {
+     "title": "Kala Ghoda Arts Festival",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Tourist attractions in Mumbai"
+    },
+    {
+     "title": "Kalyan Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Airports in Mumbai"
+    }
+   ]
+  }
+ },
+ "written": 51,
+ "merged": 142,
+ "review": 733,
+ "scannedScopes": [
+  "andhra-pradesh:Alluri Sitharama Raju",
+  "andhra-pradesh:Anakapalli",
+  "andhra-pradesh:Anantapur",
+  "andhra-pradesh:Annamayya",
+  "andhra-pradesh:Bapatla",
+  "andhra-pradesh:Chittoor",
+  "andhra-pradesh:East Godavari",
+  "andhra-pradesh:Eluru",
+  "andhra-pradesh:Guntur",
+  "andhra-pradesh:Kadapa",
+  "andhra-pradesh:Kakinada",
+  "andhra-pradesh:Konaseema",
+  "andhra-pradesh:Krishna",
+  "andhra-pradesh:Kurnool",
+  "andhra-pradesh:Markapuram",
+  "andhra-pradesh:NTR",
+  "andhra-pradesh:Nandyal",
+  "andhra-pradesh:Nellore",
+  "andhra-pradesh:Palnadu",
+  "andhra-pradesh:Parvathipuram Manyam",
+  "andhra-pradesh:Polavaram",
+  "andhra-pradesh:Prakasam",
+  "andhra-pradesh:Sri Sathya Sai",
+  "andhra-pradesh:Srikakulam",
+  "andhra-pradesh:Tirupati",
+  "andhra-pradesh:Visakhapatnam",
+  "andhra-pradesh:Vizianagaram",
+  "andhra-pradesh:West Godavari",
+  "arunachal-pradesh:Anjaw",
+  "arunachal-pradesh:Bichom",
+  "arunachal-pradesh:Changlang",
+  "arunachal-pradesh:Dibang Valley",
+  "arunachal-pradesh:East Kameng",
+  "arunachal-pradesh:East Siang",
+  "arunachal-pradesh:Kamle",
+  "arunachal-pradesh:Keyi Panyor",
+  "arunachal-pradesh:Kra Daadi",
+  "arunachal-pradesh:Kurung Kumey",
+  "arunachal-pradesh:Lepa Rada",
+  "arunachal-pradesh:Lohit",
+  "arunachal-pradesh:Longding",
+  "arunachal-pradesh:Lower Dibang Valley",
+  "arunachal-pradesh:Lower Siang",
+  "arunachal-pradesh:Lower Subansiri",
+  "arunachal-pradesh:Namsai",
+  "arunachal-pradesh:Pakke-Kessang",
+  "arunachal-pradesh:Papum Pare",
+  "arunachal-pradesh:Shi Yomi",
+  "arunachal-pradesh:Siang",
+  "arunachal-pradesh:Tawang",
+  "arunachal-pradesh:Tirap",
+  "arunachal-pradesh:Upper Siang",
+  "arunachal-pradesh:Upper Subansiri",
+  "arunachal-pradesh:West Kameng",
+  "arunachal-pradesh:West Siang",
+  "assam:Bajali",
+  "assam:Baksa",
+  "assam:Barpeta",
+  "assam:Biswanath",
+  "assam:Bongaigaon",
+  "assam:Cachar",
+  "assam:Charaideo",
+  "assam:Chirang",
+  "assam:Darrang",
+  "assam:Dhemaji",
+  "assam:Dhubri",
+  "assam:Dibrugarh",
+  "assam:Dima Hasao",
+  "assam:Goalpara",
+  "assam:Golaghat",
+  "assam:Guwahati",
+  "assam:Hailakandi",
+  "assam:Hojai",
+  "assam:Jorhat",
+  "assam:Kamrup",
+  "assam:Kamrup Metropolitan",
+  "assam:Karbi Anglong",
+  "assam:Karimganj",
+  "assam:Kokrajhar",
+  "assam:Lakhimpur",
+  "assam:Majuli",
+  "assam:Morigaon",
+  "assam:Nagaon",
+  "assam:Nalbari",
+  "assam:Sivasagar",
+  "assam:Sonitpur",
+  "assam:South Salmara-Mankachar",
+  "assam:Tamulpur",
+  "assam:Tinsukia",
+  "assam:Udalguri",
+  "assam:West Karbi Anglong",
+  "bihar:Araria",
+  "bihar:Arwal",
+  "bihar:Aurangabad",
+  "bihar:Banka",
+  "bihar:Begusarai",
+  "bihar:Bhagalpur",
+  "bihar:Bhojpur",
+  "bihar:Buxar",
+  "bihar:Darbhanga",
+  "bihar:East Champaran",
+  "bihar:Gaya",
+  "bihar:Jamui",
+  "bihar:Jehanabad",
+  "bihar:Kaimur",
+  "bihar:Katihar",
+  "bihar:Khagaria",
+  "bihar:Kishanganj",
+  "bihar:Lakhisarai",
+  "bihar:Madhepura",
+  "bihar:Madhubani",
+  "bihar:Munger",
+  "bihar:Muzaffarpur",
+  "bihar:Nalanda",
+  "bihar:Nawada",
+  "bihar:Patna",
+  "bihar:Purnia",
+  "bihar:Rohtas",
+  "bihar:Saharsa",
+  "bihar:Samastipur",
+  "bihar:Saran",
+  "bihar:Sheikhpura",
+  "bihar:Sitamarhi",
+  "bihar:Siwan",
+  "bihar:Supaul",
+  "bihar:Vaishali",
+  "bihar:West Champaran",
+  "chhattisgarh:Balod",
+  "chhattisgarh:Baloda Bazar",
+  "chhattisgarh:Baloda Bazar-Bhatapara",
+  "chhattisgarh:Bastar",
+  "chhattisgarh:Bemetara",
+  "chhattisgarh:Bijapur",
+  "chhattisgarh:Bilaspur",
+  "chhattisgarh:Dantewada",
+  "chhattisgarh:Dhamtari",
+  "chhattisgarh:Durg",
+  "chhattisgarh:Gariaband",
+  "chhattisgarh:Gaurela-Pendra-Marwahi",
+  "chhattisgarh:Janjgir–Champa",
+  "chhattisgarh:Jashpur",
+  "chhattisgarh:Kabirdham",
+  "chhattisgarh:Kanker",
+  "chhattisgarh:Khairagarh-Chhuikhadan-Gandai",
+  "chhattisgarh:Kondagaon",
+  "chhattisgarh:Korba",
+  "chhattisgarh:Koriya",
+  "chhattisgarh:Mahasamund",
+  "chhattisgarh:Manendragarh-Chirmiri-Bharatpur",
+  "chhattisgarh:Mohla-Manpur-Ambagarh Chowki",
+  "chhattisgarh:Mungeli",
+  "chhattisgarh:Narayanpur",
+  "chhattisgarh:Raigarh",
+  "chhattisgarh:Raipur",
+  "chhattisgarh:Rajnandgaon",
+  "chhattisgarh:Sakti",
+  "chhattisgarh:Sarangarh-Bilaigarh",
+  "chhattisgarh:Sukma",
+  "chhattisgarh:Surajpur",
+  "chhattisgarh:Surguja",
+  "goa:Kushavati",
+  "goa:North Goa",
+  "goa:South Goa",
+  "gujarat:Ahmedabad",
+  "gujarat:Amreli",
+  "gujarat:Anand",
+  "gujarat:Aravalli",
+  "gujarat:Banaskantha",
+  "gujarat:Bharuch",
+  "gujarat:Bhavnagar",
+  "gujarat:Botad",
+  "gujarat:Chhota Udaipur",
+  "gujarat:Dahod",
+  "gujarat:Dang",
+  "gujarat:Devbhumi Dwarka",
+  "gujarat:Gandhinagar",
+  "gujarat:Gir Somnath",
+  "gujarat:Jamnagar",
+  "gujarat:Junagadh",
+  "gujarat:Kachchh",
+  "gujarat:Kheda",
+  "gujarat:Kutch",
+  "gujarat:Mahesana",
+  "gujarat:Mahisagar",
+  "gujarat:Mehsana",
+  "gujarat:Morbi",
+  "gujarat:Narmada",
+  "gujarat:Navsari",
+  "gujarat:Panchmahal",
+  "gujarat:Patan",
+  "gujarat:Porbandar",
+  "gujarat:Rajkot",
+  "gujarat:Sabarkantha",
+  "gujarat:Surat",
+  "gujarat:Surendranagar",
+  "gujarat:Tapi",
+  "gujarat:Vadodara",
+  "gujarat:Valsad",
+  "gujarat:Vav-Tharad",
+  "haryana:Ambala",
+  "haryana:Bhiwani",
+  "haryana:Charkhi Dadri",
+  "haryana:Faridabad",
+  "haryana:Fatehabad",
+  "haryana:Gurgaon",
+  "haryana:Gurugram",
+  "haryana:Hansi",
+  "haryana:Hisar",
+  "haryana:Jhajjar",
+  "haryana:Jind",
+  "haryana:Kaithal",
+  "haryana:Karnal",
+  "haryana:Kurukshetra",
+  "haryana:Mahendragarh",
+  "haryana:Nuh",
+  "haryana:Palwal",
+  "haryana:Panchkula",
+  "haryana:Panipat",
+  "haryana:Rewari",
+  "haryana:Rohtak",
+  "haryana:Sirsa",
+  "haryana:Sonipat",
+  "haryana:Yamunanagar",
+  "himachal-pradesh:Chamba",
+  "himachal-pradesh:Kangra",
+  "himachal-pradesh:Kinnaur",
+  "himachal-pradesh:Kullu",
+  "himachal-pradesh:Lahaul and Spiti",
+  "himachal-pradesh:Mandi",
+  "himachal-pradesh:Shimla",
+  "himachal-pradesh:Sirmaur",
+  "himachal-pradesh:Solan",
+  "himachal-pradesh:Una",
+  "jharkhand:Bokaro",
+  "jharkhand:Chatra",
+  "jharkhand:Deoghar",
+  "jharkhand:Dhanbad",
+  "jharkhand:Dumka",
+  "jharkhand:East Singhbhum",
+  "jharkhand:Garhwa",
+  "jharkhand:Giridih",
+  "jharkhand:Godda",
+  "jharkhand:Gumla",
+  "jharkhand:Hazaribagh",
+  "jharkhand:Jamtara",
+  "jharkhand:Khunti",
+  "jharkhand:Koderma",
+  "jharkhand:Latehar",
+  "jharkhand:Lohardaga",
+  "jharkhand:Pakur",
+  "jharkhand:Palamu",
+  "jharkhand:Ramgarh",
+  "jharkhand:Ranchi",
+  "jharkhand:Sahebganj",
+  "jharkhand:Seraikela Kharsawan",
+  "jharkhand:Simdega",
+  "jharkhand:West Singhbhum",
+  "karnataka:Bagalkot",
+  "karnataka:Ballari",
+  "karnataka:Belagavi",
+  "karnataka:Bengaluru",
+  "karnataka:Bengaluru North",
+  "karnataka:Bengaluru South",
+  "karnataka:Bengaluru Urban",
+  "karnataka:Bidar",
+  "karnataka:Chamarajanagar",
+  "karnataka:Chikkaballapura",
+  "karnataka:Chikmagalur",
+  "karnataka:Chitradurga",
+  "karnataka:Coorg",
+  "karnataka:Dakshina Kannada",
+  "karnataka:Davanagere",
+  "karnataka:Dharwad",
+  "karnataka:Gadag",
+  "karnataka:Hassan",
+  "karnataka:Haveri",
+  "karnataka:Kalaburagi",
+  "karnataka:Kodagu",
+  "karnataka:Kolar",
+  "karnataka:Koppal",
+  "karnataka:Mandya",
+  "karnataka:Mangaluru",
+  "karnataka:Mysore",
+  "karnataka:Mysuru",
+  "karnataka:Raichur",
+  "karnataka:Shimoga",
+  "karnataka:Shivamogga",
+  "karnataka:Tumakuru",
+  "karnataka:Udupi",
+  "karnataka:Uttara Kannada",
+  "karnataka:Vijayanagara",
+  "karnataka:Yadgir",
+  "kerala:Alappuzha",
+  "kerala:Ernakulam",
+  "kerala:Idukki",
+  "kerala:Kannur",
+  "kerala:Kasaragod",
+  "kerala:Kollam",
+  "kerala:Kottayam",
+  "kerala:Kozhikode",
+  "kerala:Malappuram",
+  "kerala:Palakkad",
+  "kerala:Pathanamthitta",
+  "kerala:Thiruvananthapuram",
+  "kerala:Thrissur",
+  "kerala:Wayanad",
+  "madhya-pradesh:Agar Malwa",
+  "madhya-pradesh:Alirajpur",
+  "madhya-pradesh:Anuppur",
+  "madhya-pradesh:Ashoknagar",
+  "madhya-pradesh:Balaghat",
+  "madhya-pradesh:Barwani",
+  "madhya-pradesh:Betul",
+  "madhya-pradesh:Bhind",
+  "madhya-pradesh:Bhopal",
+  "madhya-pradesh:Burhanpur",
+  "madhya-pradesh:Chachaura",
+  "madhya-pradesh:Chhatarpur",
+  "madhya-pradesh:Chhindwara",
+  "madhya-pradesh:Damoh",
+  "madhya-pradesh:Datia",
+  "madhya-pradesh:Dewas",
+  "madhya-pradesh:Dhar",
+  "madhya-pradesh:Dindori",
+  "madhya-pradesh:Guna",
+  "madhya-pradesh:Gwalior",
+  "madhya-pradesh:Harda",
+  "madhya-pradesh:Hoshangabad",
+  "madhya-pradesh:Indore",
+  "madhya-pradesh:Jabalpur",
+  "madhya-pradesh:Jhabua",
+  "madhya-pradesh:Katni",
+  "madhya-pradesh:Khandwa",
+  "madhya-pradesh:Khargone",
+  "madhya-pradesh:Maihar",
+  "madhya-pradesh:Mandla",
+  "madhya-pradesh:Mandsaur",
+  "madhya-pradesh:Mauganj",
+  "madhya-pradesh:Morena",
+  "madhya-pradesh:Nagda",
+  "madhya-pradesh:Narmadapuram",
+  "madhya-pradesh:Narsinghpur",
+  "madhya-pradesh:Neemuch",
+  "madhya-pradesh:Niwari",
+  "madhya-pradesh:Pandhurna",
+  "madhya-pradesh:Panna",
+  "madhya-pradesh:Raisen",
+  "madhya-pradesh:Rajgarh",
+  "madhya-pradesh:Ratlam",
+  "madhya-pradesh:Rewa",
+  "madhya-pradesh:Sagar",
+  "madhya-pradesh:Satna",
+  "madhya-pradesh:Sehore",
+  "madhya-pradesh:Seoni",
+  "madhya-pradesh:Shahdol",
+  "madhya-pradesh:Shajapur",
+  "madhya-pradesh:Sheopur",
+  "madhya-pradesh:Shivpuri",
+  "madhya-pradesh:Sidhi",
+  "madhya-pradesh:Singrauli",
+  "madhya-pradesh:Tikamgarh",
+  "madhya-pradesh:Ujjain",
+  "madhya-pradesh:Umaria",
+  "madhya-pradesh:Vidisha",
+  "maharashtra:Ahilyanagar",
+  "maharashtra:Ahmednagar",
+  "maharashtra:Akola",
+  "maharashtra:Amravati",
+  "maharashtra:Beed",
+  "maharashtra:Bhandara",
+  "maharashtra:Buldhana",
+  "maharashtra:Chandrapur",
+  "maharashtra:Chhatrapati Sambhajinagar",
+  "maharashtra:Dharashiv",
+  "maharashtra:Dhule",
+  "maharashtra:Gadchiroli",
+  "maharashtra:Gondia",
+  "maharashtra:Hingoli",
+  "maharashtra:Jalgaon",
+  "maharashtra:Jalna",
+  "maharashtra:Kolhapur",
+  "maharashtra:Latur",
+  "maharashtra:Mumbai"
+ ]
+}
