@@ -8573,9 +8573,142 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Purba Bardhaman": {
+   "state": "west-bengal",
+   "district": "Purba Bardhaman",
+   "candidates": 18,
+   "considered": 14,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 184,
+   "added": [
+    {
+     "name": "Christ Church Bardhaman",
+     "district": "Purba Bardhaman",
+     "category": "Monument",
+     "wikidata": "Q96743177",
+     "lat": 23.2409,
+     "lon": 87.8673,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Curzon Gate, Bardhaman",
+     "district": "Purba Bardhaman",
+     "category": "Monument",
+     "wikidata": "Q30623575",
+     "lat": 23.2404,
+     "lon": 87.8675,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kalikapur Rajbari",
+     "district": "Purba Bardhaman",
+     "category": "Palace",
+     "wikidata": "Q67366053",
+     "lat": 23.582,
+     "lon": 87.5394,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sat Deul",
+     "district": "Purba Bardhaman",
+     "category": "Temple",
+     "wikidata": "Q56425457",
+     "lat": 23.1536,
+     "lon": 88.0441,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Siddheshwari Kali Mandir",
+     "district": "Purba Bardhaman",
+     "category": "Temple",
+     "wikidata": "Q18989156",
+     "lat": 23.22634,
+     "lon": 88.35901,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Naba Kailash Mandir",
+     "district": "Purba Bardhaman",
+     "category": "Temple",
+     "wikidata": "Q31727758",
+     "lat": 23.22028,
+     "lon": 88.36472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Guskhara Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Purba Bardhaman district"
+    },
+    {
+     "title": "Naba Kailash Mandir",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Purba Bardhaman district"
+    },
+    {
+     "title": "Arra, Purba Bardhaman",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 100,
+ "written": 106,
  "merged": 184,
  "review": 766,
  "scannedScopes": [
@@ -8835,6 +8968,7 @@
   "west-bengal:Nadia",
   "west-bengal:North 24 Parganas",
   "west-bengal:Paschim Bardhaman",
-  "west-bengal:Paschim Medinipur"
+  "west-bengal:Paschim Medinipur",
+  "west-bengal:Purba Bardhaman"
  ]
 }
