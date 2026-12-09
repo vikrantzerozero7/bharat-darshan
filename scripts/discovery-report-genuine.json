@@ -51108,10 +51108,55 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Satna": {
+   "state": "madhya-pradesh",
+   "district": "Satna",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 232,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-chitrakoot",
+     "parentName": "Chitrakoot",
+     "name": "Chitrakoot, Madhya Pradesh",
+     "lat": 25,
+     "lon": 80.83,
+     "category": "Heritage Town",
+     "distanceKm": 19.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chitrakoot,_Madhya_Pradesh",
+     "wikidata": "",
+     "source": "Satna district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chitrakoot, Madhya Pradesh",
+     "reason": "similar 71% merged into Chitrakoot",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 32,
- "merged": 1095,
+ "merged": 1096,
  "review": 674,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
