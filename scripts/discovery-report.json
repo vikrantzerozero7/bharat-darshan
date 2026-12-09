@@ -11345,10 +11345,264 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Srinagar": {
+   "state": "jammu-kashmir",
+   "district": "Srinagar",
+   "candidates": 61,
+   "considered": 44,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 87,
+   "added": [
+    {
+     "name": "All Saints Church, Srinagar",
+     "district": "Srinagar",
+     "category": "Monument",
+     "wikidata": "Q24945997",
+     "lat": 34.07229,
+     "lon": 74.83233,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Badamwari Park",
+     "district": "Srinagar",
+     "category": "Garden",
+     "wikidata": "Q108415059",
+     "lat": 34.11139,
+     "lon": 74.82167,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Holy Family Catholic Church",
+     "district": "Srinagar",
+     "category": "Monument",
+     "wikidata": "Q15410511",
+     "lat": 34.07455,
+     "lon": 74.819,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Khanqah-e-Mu'alla",
+     "district": "Srinagar",
+     "category": "Dargah",
+     "wikidata": "Q19459653",
+     "lat": 34.09125,
+     "lon": 74.80777,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Madin Sahib",
+     "district": "Srinagar",
+     "category": "Monument",
+     "wikidata": "Q17009144",
+     "lat": 34.11697,
+     "lon": 74.81009,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Naseem Bagh",
+     "district": "Srinagar",
+     "category": "Garden",
+     "wikidata": "Q104864939",
+     "lat": 34.138,
+     "lon": 74.838,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Mosques in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
+     "parentName": "Indira Gandhi Memorial Tulip Garden",
+     "name": "Jawaharlal Nehru Memorial Botanical Garden",
+     "lat": 34.093,
+     "lon": 74.882,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
+     "wikidata": "Q17495732",
+     "source": "Tourist attractions in Srinagar district",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Kathi Darwaza",
+     "lat": 34.10375,
+     "lon": 74.82151,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
+     "wikidata": "Q59657912",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-jamia-masjid-shopian",
+     "parentName": "Jamia Masjid, Shopian",
+     "name": "Mazar-i-Salatin",
+     "lat": 34.09498,
+     "lon": 74.80613,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
+     "wikidata": "Q141949978",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-salim-ali-national-park",
+     "parentName": "Salim Ali National Park",
+     "name": "Raghunath Temple, Srinagar",
+     "lat": 34.08568,
+     "lon": 74.80545,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
+     "wikidata": "Q110912713",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-dastgeer-sahib",
+     "parentName": "Dastgeer Sahib",
+     "name": "Roza Bal",
+     "lat": 34.09417,
+     "lon": 74.81639,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Roza_Bal",
+     "wikidata": "Q1572188",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Mosques in Srinagar"
+    },
+    {
+     "title": "Amira Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Srinagar"
+    },
+    {
+     "title": "Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Hari Parbat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Srinagar"
+    },
+    {
+     "title": "Jawaharlal Nehru Memorial Botanical Garden",
+     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
+     "category": "Tourist attractions in Srinagar district"
+    },
+    {
+     "title": "Kathi Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Lal Chowk",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Srinagar"
+    },
+    {
+     "title": "Makhdoom Sahib Shrine",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Mazar-i-Salatin",
+     "reason": "merged into Jamia Masjid, Shopian",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "New Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Raghunath Temple, Srinagar",
+     "reason": "merged into Salim Ali National Park",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Roza Bal",
+     "reason": "merged into Dastgeer Sahib",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "St Mary's Church, Gulmarg",
+     "reason": "nemtron: different district",
+     "category": "Churches in Srinagar"
+    }
+   ]
   }
  },
- "written": 86,
- "merged": 369,
+ "written": 92,
+ "merged": 376,
  "review": 759,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -11390,6 +11644,7 @@
   "jammu-kashmir:Reasi",
   "jammu-kashmir:Samba",
   "jammu-kashmir:Shopian",
+  "jammu-kashmir:Srinagar",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
