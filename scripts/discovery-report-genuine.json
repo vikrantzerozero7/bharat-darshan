@@ -17069,11 +17069,220 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Dhalai": {
+   "state": "tripura",
+   "district": "Dhalai",
+   "candidates": 23,
+   "considered": 21,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 21,
+   "added": [
+    {
+     "name": "Chaturdasha Temple",
+     "district": "Dhalai",
+     "category": "Temple",
+     "wikidata": "Q5087990",
+     "lat": 23.84139,
+     "lon": 91.34519,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Rajbari National Park",
+     "district": "Dhalai",
+     "category": "Wildlife",
+     "wikidata": "Q7285897",
+     "lat": 23.28,
+     "lon": 91.4,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tripura-bijoy-sagar",
+     "parentName": "Bijoy Sagar",
+     "name": "Gunavati Group of Temples",
+     "lat": 23.53811,
+     "lon": 91.50266,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "",
+     "wikidata": "Q56205595",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 12,
+   "rejected": [
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Charpatra Mura",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Charpatra Mura",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chaturdasha Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Colonel Mura",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Colonel Mura",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Comilla Zoo and Botanical Garden",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Comilla Zoo and Botanical Garden",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Goyghor Mosque",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Goyghor Mosque",
+     "reason": "outside state (Sylhet Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gunavati Group of Temples",
+     "reason": "merged into Bijoy Sagar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyandi Durga Mondir",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalyandi Durga Mondir",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kasbeswari Kali Mata",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kasbeswari Kali Mata",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lalmai Chandi Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lalmai Chandi Temple",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pittachhara Forest",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pittachhara Forest",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Qutub Mosque",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Qutub Mosque",
+     "reason": "outside state (Dhaka Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rajbari National Park",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shilua Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shilua Temple",
+     "reason": "outside state (Chattogram Division)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 57,
- "merged": 260,
- "review": 723,
+ "written": 59,
+ "merged": 261,
+ "review": 720,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -17706,6 +17915,7 @@
   "telangana:Vikarabad",
   "telangana:Wanaparthy",
   "telangana:Warangal",
-  "telangana:Yadadri Bhuvanagiri"
+  "telangana:Yadadri Bhuvanagiri",
+  "tripura:Dhalai"
  ]
 }
