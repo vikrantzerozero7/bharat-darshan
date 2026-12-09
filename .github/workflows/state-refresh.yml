@@ -38,7 +38,7 @@ permissions:
 
 
 concurrency:
-  group: bd-refresh
+  group: bd-refresh-state
   cancel-in-progress: false
 
 jobs:

@@ -63,7 +63,7 @@ on:
         required: false
 
 concurrency:
-  group: bd-refresh
+  group: bd-refresh-tourism
   cancel-in-progress: false
 
 permissions:

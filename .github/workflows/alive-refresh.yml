@@ -19,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: bd-refresh
+  group: bd-refresh-alive
   cancel-in-progress: false
 
 jobs:

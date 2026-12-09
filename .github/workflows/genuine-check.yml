@@ -3,8 +3,10 @@ name: Genuine check (Nemtron)
 # ALAG SYSTEM: Tourism-in-<State> / <District> article ki lists se places
 # nikaalo -> Nemtron se verify -> seed -> BUILD -> site par deploy.
 #
-# Baaki discovery workflows se alag rakha gaya hai (same concurrency group
-# isliye ek waqt me sirf ek discovery run chalega).
+# Baaki discovery workflows se alag concurrency group (bd-refresh-genuine).
+# Pehle sab bd-refresh me the - scheduled run ke trigger par GitHub purana
+# run cancel kar deta tha (schedule + same group). Ab koi auto-cancel nahi;
+# sab apne group me chalte hain aur data safety gate overwrite rokta hai.
 
 on:
   workflow_dispatch:
@@ -39,7 +41,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: bd-refresh
+  group: bd-refresh-genuine
   cancel-in-progress: false
 
 jobs:
