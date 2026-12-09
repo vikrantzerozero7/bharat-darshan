@@ -15212,10 +15212,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Ujjain": {
+   "state": "madhya-pradesh",
+   "district": "Ujjain",
+   "candidates": 14,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 231,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-mahakaleshwar-jyotirlinga",
+     "parentName": "Mahakaleshwar Jyotirlinga",
+     "name": "Vikramaditya Statue",
+     "lat": 23.1825,
+     "lon": 75.76556,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vikramaditya_Statue",
+     "wikidata": "Q22330298",
+     "source": "Tourist attractions in Ujjain",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kal Bhairav Temple, Ujjain",
+     "reason": "duplicate of Kal Bhairav Temple (same wikidata)",
+     "category": "Hindu temples in Ujjain"
+    },
+    {
+     "title": "Vikramaditya Statue",
+     "reason": "merged into Mahakaleshwar Jyotirlinga",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "Ancient monuments in Ujjain",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "MIT Ground",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Ujjain Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nagda hills",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 56,
- "merged": 364,
+ "merged": 365,
  "review": 724,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -15544,6 +15612,7 @@
   "madhya-pradesh:Sidhi",
   "madhya-pradesh:Singrauli",
   "madhya-pradesh:Tikamgarh",
+  "madhya-pradesh:Ujjain",
   "maharashtra:Ahilyanagar",
   "maharashtra:Amravati",
   "maharashtra:Beed",
