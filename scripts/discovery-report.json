@@ -8056,9 +8056,127 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Nadia": {
+   "state": "west-bengal",
+   "district": "Nadia",
+   "candidates": 16,
+   "considered": 11,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 163,
+   "added": [
+    {
+     "name": "Ghurni",
+     "district": "Nadia",
+     "category": "Monument",
+     "wikidata": "Q5557742",
+     "lat": 23.4286,
+     "lon": 88.5063,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Juranpur Satipith",
+     "district": "Nadia",
+     "category": "Temple",
+     "wikidata": "Q40887921",
+     "lat": 23.70917,
+     "lon": 88.19807,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mayapur",
+     "district": "Nadia",
+     "category": "Temple",
+     "wikidata": "Q2606609",
+     "lat": 23.43828,
+     "lon": 88.39287,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nabadwip",
+     "district": "Nadia",
+     "category": "Heritage Town",
+     "wikidata": "Q1006330",
+     "lat": 23.42,
+     "lon": 88.37,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Palashi Monument",
+     "district": "Nadia",
+     "category": "Monument",
+     "wikidata": "Q49269128",
+     "lat": 23.79506,
+     "lon": 88.24885,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Debalgarh",
+     "district": "Nadia",
+     "category": "Monument",
+     "wikidata": "Q123597888",
+     "lat": 23.15844,
+     "lon": 88.65892,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 79,
+ "written": 85,
  "merged": 183,
  "review": 769,
  "scannedScopes": [
@@ -8314,6 +8432,7 @@
   "west-bengal:Kalimpong",
   "west-bengal:Kolkata",
   "west-bengal:Malda",
-  "west-bengal:Murshidabad"
+  "west-bengal:Murshidabad",
+  "west-bengal:Nadia"
  ]
 }
