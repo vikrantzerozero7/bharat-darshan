@@ -7505,6 +7505,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Rewari": {
+   "state": "haryana",
+   "district": "Rewari",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 61,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 39,
@@ -7691,6 +7715,7 @@
   "haryana:Palwal",
   "haryana:Panchkula",
   "haryana:Panipat",
+  "haryana:Rewari",
   "haryana:Sonipat",
   "jammu-kashmir:Anantnag",
   "jammu-kashmir:Bandipore",
