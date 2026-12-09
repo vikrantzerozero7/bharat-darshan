@@ -31255,10 +31255,75 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Birbhum": {
+   "state": "west-bengal",
+   "district": "Birbhum",
+   "candidates": 13,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 238,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tarapith",
+     "reason": "duplicate",
+     "category": "Hindu temples in Birbhum district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 15,
- "merged": 738,
+ "merged": 739,
  "review": 673,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -31988,6 +32053,7 @@
   "uttarakhand:Udham Singh Nagar",
   "uttarakhand:Uttarkashi",
   "west-bengal:Alipurduar",
-  "west-bengal:Bankura"
+  "west-bengal:Bankura",
+  "west-bengal:Birbhum"
  ]
 }
