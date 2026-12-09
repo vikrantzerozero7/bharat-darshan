@@ -26827,10 +26827,89 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Gorakhpur": {
+   "state": "uttar-pradesh",
+   "district": "Gorakhpur",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 203,
+   "added": [
+    {
+     "name": "Gita Press",
+     "district": "Gorakhpur",
+     "category": "Monument",
+     "wikidata": "Q2722580",
+     "lat": 26.74903,
+     "lon": 83.35349,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Jain religious sites",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Sarnath",
+     "lat": 25.378,
+     "lon": 83.0251,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourism in Uttar Pradesh: Jain religious sites"
+    },
+    {
+     "title": "Sarnath",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 12,
- "merged": 596,
+ "written": 13,
+ "merged": 598,
  "review": 673,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -27502,6 +27581,7 @@
   "uttar-pradesh:Gautam Buddha Nagar",
   "uttar-pradesh:Ghaziabad",
   "uttar-pradesh:Ghazipur",
-  "uttar-pradesh:Gonda"
+  "uttar-pradesh:Gonda",
+  "uttar-pradesh:Gorakhpur"
  ]
 }
