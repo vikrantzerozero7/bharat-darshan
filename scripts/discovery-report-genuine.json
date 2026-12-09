@@ -16467,11 +16467,49 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Karimnagar": {
+   "state": "telangana",
+   "district": "Karimnagar",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 122,
+   "added": [
+    {
+     "name": "Trilinga Sanghameshwara Temple",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q19898462",
+     "lat": 18.53694,
+     "lon": 79.02417,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 54,
+ "written": 55,
  "merged": 257,
- "review": 724,
+ "review": 723,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -17080,6 +17118,7 @@
   "telangana:Jangaon",
   "telangana:Jayashankar Bhupalpally",
   "telangana:Jogulamba Gadwal",
-  "telangana:Kamareddy"
+  "telangana:Kamareddy",
+  "telangana:Karimnagar"
  ]
 }
