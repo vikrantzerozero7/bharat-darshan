@@ -6408,11 +6408,58 @@
      "category": "Tourism in Maharashtra: Nature tourism"
     }
    ]
+  },
+  "maharashtra:Mumbai Suburban": {
+   "state": "maharashtra",
+   "district": "Mumbai Suburban",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 449,
+   "added": [
+    {
+     "name": "Vihar Dam",
+     "district": "Mumbai Suburban",
+     "category": "Lake",
+     "wikidata": "Q7929035",
+     "lat": 19.15145,
+     "lon": 72.91055,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Mahalaxmi, Mumbai",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shitaladevi Mandir metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vihar Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
   }
  },
- "written": 51,
+ "written": 52,
  "merged": 142,
- "review": 733,
+ "review": 732,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -6797,6 +6844,7 @@
   "maharashtra:Kolhapur",
   "maharashtra:Latur",
   "maharashtra:Mumbai",
-  "maharashtra:Mumbai City"
+  "maharashtra:Mumbai City",
+  "maharashtra:Mumbai Suburban"
  ]
 }
