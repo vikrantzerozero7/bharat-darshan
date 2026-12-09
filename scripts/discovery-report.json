@@ -36559,11 +36559,77 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "arunachal-pradesh:Lohit": {
+   "state": "arunachal-pradesh",
+   "district": "Lohit",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 103,
+   "added": [
+    {
+     "name": "Kamala Wildlife Sanctuary",
+     "district": "Lohit",
+     "category": "Wildlife",
+     "wikidata": "Q131007942",
+     "lat": 27.64167,
+     "lon": 96.62917,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Tamresari Temple",
+     "district": "Lohit",
+     "category": "Temple",
+     "wikidata": "Q24906737",
+     "lat": 27.94852,
+     "lon": 96.0155,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Tezu Jama Mosque, Arunachal Pradesh",
+     "district": "Lohit",
+     "category": "Dargah",
+     "wikidata": "Q24882961",
+     "lat": 27.9126,
+     "lon": 96.1642,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Kamala Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tamresari Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tezu Jama Mosque, Arunachal Pradesh",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 113,
+ "written": 116,
  "merged": 856,
- "review": 715,
+ "review": 712,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -36608,6 +36674,7 @@
   "arunachal-pradesh:Kra Daadi",
   "arunachal-pradesh:Kurung Kumey",
   "arunachal-pradesh:Lepa Rada",
+  "arunachal-pradesh:Lohit",
   "assam:Bajali",
   "assam:Baksa",
   "assam:Barpeta",
