@@ -27999,9 +27999,52 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Karimnagar": {
+   "state": "telangana",
+   "district": "Karimnagar",
+   "candidates": 10,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 121,
+   "added": [
+    {
+     "name": "Kaleshwara Mukteswara Swamy Temple",
+     "district": "Karimnagar",
+     "category": "Temple",
+     "wikidata": "Q48733857",
+     "lat": 18.81182,
+     "lon": 79.90403,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Karimnagar district"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Trilinga Sanghameshwara Temple",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Karimnagar district"
+    }
+   ]
   }
  },
- "written": 97,
+ "written": 98,
  "merged": 674,
  "review": 720,
  "scannedScopes": [
