@@ -36784,11 +36784,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "arunachal-pradesh:Upper Siang": {
+   "state": "arunachal-pradesh",
+   "district": "Upper Siang",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 104,
+   "added": [
+    {
+     "name": "Yordi Rabe Supse Wildlife Sanctuary",
+     "district": "Upper Siang",
+     "category": "Wildlife",
+     "wikidata": "Q130974183",
+     "lat": 29.01639,
+     "lon": 95.20861,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Yordi Rabe Supse Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 116,
+ "written": 117,
  "merged": 856,
- "review": 712,
+ "review": 711,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -36845,6 +36877,7 @@
   "arunachal-pradesh:Siang",
   "arunachal-pradesh:Tawang",
   "arunachal-pradesh:Tirap",
+  "arunachal-pradesh:Upper Siang",
   "assam:Bajali",
   "assam:Baksa",
   "assam:Barpeta",
