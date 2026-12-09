@@ -9951,10 +9951,48 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Kolar": {
+   "state": "karnataka",
+   "district": "Kolar",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 359,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-kolaramma-temple",
+     "parentName": "Kolaramma Temple",
+     "name": "Someshwara Temple, Kolar",
+     "lat": 13.13747,
+     "lon": 78.13815,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple,_Kolar",
+     "wikidata": "Q7559998",
+     "source": "Hindu temples in Kolar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Someshwara Temple, Kolar",
+     "reason": "merged into Kolaramma Temple",
+     "category": "Hindu temples in Kolar district"
+    },
+    {
+     "title": "King George Hall, Kolar Gold Fields",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kolar district"
+    }
+   ]
   }
  },
  "written": 44,
- "merged": 231,
+ "merged": 232,
  "review": 725,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -10189,6 +10227,7 @@
   "karnataka:Haveri",
   "karnataka:Kalaburagi",
   "karnataka:Kodagu",
+  "karnataka:Kolar",
   "karnataka:Mandya",
   "karnataka:Mysore",
   "karnataka:Tumakuru",
