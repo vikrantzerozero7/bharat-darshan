@@ -35234,9 +35234,62 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "jammu-kashmir:Anantnag": {
+   "state": "jammu-kashmir",
+   "district": "Anantnag",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 92,
+   "added": [
+    {
+     "name": "Baisaran Valley",
+     "district": "Anantnag",
+     "category": "Nature",
+     "wikidata": "Q134070359",
+     "lat": 34.00306,
+     "lon": 75.33389,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 107,
+ "written": 108,
  "merged": 846,
  "review": 718,
  "scannedScopes": [
