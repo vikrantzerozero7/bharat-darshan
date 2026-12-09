@@ -6379,6 +6379,35 @@
      "category": "Airports in Mumbai"
     }
    ]
+  },
+  "maharashtra:Mumbai City": {
+   "state": "maharashtra",
+   "district": "Mumbai City",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 515,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Cavel",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "SS Fort Stikine",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "district mismatch (Amravati)",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
   }
  },
  "written": 51,
@@ -6767,6 +6796,7 @@
   "maharashtra:Jalna",
   "maharashtra:Kolhapur",
   "maharashtra:Latur",
-  "maharashtra:Mumbai"
+  "maharashtra:Mumbai",
+  "maharashtra:Mumbai City"
  ]
 }
