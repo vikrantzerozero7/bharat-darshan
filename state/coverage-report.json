@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:10:57",
+ "generatedAt": "2026-12-09T20:10:41",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -3825,8 +3825,8 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 363,
-   "photos": 318,
+   "places": 364,
+   "photos": 319,
    "districtsCovered": 34,
    "districtsReference": 29,
    "districts": {
@@ -3841,7 +3841,7 @@
     "Belagavi": 15,
     "Mysore": 13,
     "Bidar": 11,
-    "Dakshina Kannada": 10,
+    "Dakshina Kannada": 11,
     "Kalaburagi": 10,
     "Ballari": 9,
     "Chamarajanagar": 9,
@@ -3877,7 +3877,7 @@
     "Uttara Kannada"
    ],
    "categories": {
-    "Temple": 182,
+    "Temple": 183,
     "Monument": 73,
     "Fort": 23,
     "Lake": 17,
@@ -3904,7 +3904,7 @@
      "Tumakuru": 12,
      "Mandya": 11,
      "Uttara Kannada": 11,
-     "Dakshina Kannada": 7,
+     "Dakshina Kannada": 8,
      "Gadag": 7,
      "Bagalkot": 6,
      "Bidar": 6,
@@ -4050,7 +4050,7 @@
     "cellsWithPlaces": 62,
     "cellsWithCandidates": 67
    },
-   "reviewQueue": 60,
+   "reviewQueue": 59,
    "famousGaps": [
     {
      "name": "Sarakki lake",
@@ -4230,22 +4230,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Mahalakshmi_metro_station",
      "lat": 13.00822,
      "lon": 77.54882
-    },
-    {
-     "name": "Mariyamma Temple",
-     "district": "Dakshina Kannada",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mariyamma_Temple",
-     "lat": 12.87612,
-     "lon": 74.83155
     },
     {
      "name": "Masjid-e-Bilal",
@@ -4534,20 +4518,36 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Documentation_Research_and_Training_Centre",
      "lat": 12.9326,
      "lon": 77.50376
+    },
+    {
+     "name": "East Parade Church",
+     "district": "Bengaluru",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/East_Parade_Church",
+     "lat": 12.974,
+     "lon": 77.61456
     }
    ]
   },
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 662,
-   "photos": 616,
+   "places": 663,
+   "photos": 617,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
     "Thrissur": 65,
     "Ernakulam": 64,
-    "Kottayam": 62,
+    "Kottayam": 63,
     "Alappuzha": 61,
     "Pathanamthitta": 59,
     "Thiruvananthapuram": 55,
@@ -4570,8 +4570,8 @@
     "Wildlife": 23,
     "Waterfall": 20,
     "Museum": 13,
+    "Hill Station": 12,
     "Palace": 11,
-    "Hill Station": 11,
     "Fort": 7,
     "Dargah": 5,
     "Heritage Town": 4,
@@ -4675,6 +4675,16 @@
      "Thrissur": 1,
      "Wayanad": 1
     },
+    "Hill Station": {
+     "Idukki": 3,
+     "Kollam": 2,
+     "Thiruvananthapuram": 2,
+     "Kannur": 1,
+     "Kottayam": 1,
+     "Kozhikode": 1,
+     "Palakkad": 1,
+     "Wayanad": 1
+    },
     "Palace": {
      "Thiruvananthapuram": 6,
      "Alappuzha": 1,
@@ -4682,15 +4692,6 @@
      "Kottayam": 1,
      "Pathanamthitta": 1,
      "Thrissur": 1
-    },
-    "Hill Station": {
-     "Idukki": 3,
-     "Kollam": 2,
-     "Thiruvananthapuram": 2,
-     "Kannur": 1,
-     "Kozhikode": 1,
-     "Palakkad": 1,
-     "Wayanad": 1
     },
     "Fort": {
      "Kasaragod": 2,
@@ -5607,14 +5608,14 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 568,
-   "photos": 414,
+   "places": 575,
+   "photos": 417,
    "districtsCovered": 39,
    "districtsReference": 35,
    "districts": {
     "Pune": 63,
-    "Nashik": 55,
-    "Raigad": 42,
+    "Nashik": 61,
+    "Raigad": 43,
     "Satara": 31,
     "Ratnagiri": 30,
     "Nagpur": 26,
@@ -5660,12 +5661,12 @@
     "Mumbai"
    ],
    "categories": {
-    "Lake": 167,
-    "Fort": 161,
+    "Lake": 169,
+    "Fort": 165,
     "Temple": 82,
     "Monument": 68,
     "Nature": 24,
-    "Wildlife": 17,
+    "Wildlife": 18,
     "Museum": 11,
     "Cave": 10,
     "Hill Station": 8,
@@ -5681,8 +5682,8 @@
    ],
    "matrix": {
     "Lake": {
+     "Nashik": 16,
      "Ahmednagar": 14,
-     "Nashik": 14,
      "Nagpur": 11,
      "Dhule": 10,
      "Chandrapur": 9,
@@ -5717,7 +5718,7 @@
      "Solapur": 1
     },
     "Fort": {
-     "Nashik": 29,
+     "Nashik": 33,
      "Raigad": 27,
      "Pune": 21,
      "Satara": 18,
@@ -5811,12 +5812,12 @@
      "Chandrapur": 2,
      "Nagpur": 2,
      "Pune": 2,
+     "Raigad": 2,
      "Buldhana": 1,
      "Gadchiroli": 1,
      "Gondia": 1,
      "Jalgaon": 1,
      "Kolhapur": 1,
-     "Raigad": 1,
      "Sangli": 1,
      "Satara": 1,
      "Thane": 1
@@ -5881,7 +5882,7 @@
     "cellsWithPlaces": 105,
     "cellsWithCandidates": 111
    },
-   "reviewQueue": 53,
+   "reviewQueue": 51,
    "famousGaps": [
     {
      "name": "Ashti Dam, Mohol",
@@ -6287,22 +6288,6 @@
      "lon": 76.15695
     },
     {
-     "name": "Kanoli Dam",
-     "district": "Nashik",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kanoli_Dam",
-     "lat": 20.65586,
-     "lon": 74.78383
-    },
-    {
      "name": "Karadkhed Dam",
      "district": "Nanded",
      "category": "Lake",
@@ -6317,22 +6302,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Karadkhed_Dam",
      "lat": 18.47648,
      "lon": 77.48677
-    },
-    {
-     "name": "Karanja Sohol Wildlife Sanctuary",
-     "district": "Raigad",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Karanja_Sohol_Wildlife_Sanctuary",
-     "lat": 20.4,
-     "lon": 77.5
     },
     {
      "name": "Khandeshar Dam",
@@ -6365,6 +6334,38 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Khasapur_Dam",
      "lat": 18.30582,
      "lon": 75.4809
+    },
+    {
+     "name": "Kundrala Dam",
+     "district": "Nanded",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kundrala_Dam",
+     "lat": 18.599,
+     "lon": 77.31485
+    },
+    {
+     "name": "Kurnur Dam",
+     "district": "Osmanabad",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kurnur_Dam",
+     "lat": 17.61683,
+     "lon": 76.21556
     }
    ]
   },
@@ -9278,14 +9279,14 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 708,
-   "photos": 647,
+   "places": 709,
+   "photos": 648,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
     "Thanjavur": 65,
     "Mayiladuthurai": 60,
-    "Tiruvarur": 50,
+    "Tiruvarur": 51,
     "Tiruchirappalli": 39,
     "Kanchipuram": 36,
     "Chennai": 34,
@@ -9325,7 +9326,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 550,
+    "Temple": 551,
     "Monument": 69,
     "Nature": 15,
     "Lake": 13,
@@ -9348,7 +9349,7 @@
     "Temple": {
      "Thanjavur": 62,
      "Mayiladuthurai": 56,
-     "Tiruvarur": 50,
+     "Tiruvarur": 51,
      "Kanchipuram": 34,
      "Tiruchirappalli": 31,
      "Cuddalore": 23,
@@ -12063,15 +12064,15 @@
   "jammu-kashmir": {
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
-   "places": 100,
-   "photos": 95,
+   "places": 101,
+   "photos": 96,
    "districtsCovered": 16,
    "districtsReference": 19,
    "districts": {
     "Srinagar": 31,
     "Anantnag": 16,
     "Ganderbal": 10,
-    "Jammu": 9,
+    "Jammu": 10,
     "Doda": 7,
     "Bandipore": 5,
     "Baramulla": 5,
@@ -12098,7 +12099,7 @@
     "Garden": 9,
     "Hill Station": 9,
     "Monument": 9,
-    "Wildlife": 7,
+    "Wildlife": 8,
     "Fort": 5,
     "Palace": 3,
     "Dargah": 2,
@@ -12155,10 +12156,10 @@
      "Baramulla": 1
     },
     "Wildlife": {
+     "Jammu": 2,
      "Srinagar": 2,
      "Anantnag": 1,
      "Baramulla": 1,
-     "Jammu": 1,
      "Kishtwar": 1,
      "Kulgam": 1
     },
@@ -12190,7 +12191,7 @@
     "cellsWithPlaces": 17,
     "cellsWithCandidates": 19
    },
-   "reviewQueue": 7,
+   "reviewQueue": 6,
    "famousGaps": [
     {
      "name": "Gil Sar",
@@ -12292,21 +12293,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kendriya_Vidyalaya,_Bantalab",
      "lat": 32.77,
      "lon": 74.82
-    },
-    {
-     "name": "Mansar-Surinsar Lakes Wildlife Sanctuary",
-     "district": "Jammu",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mansar-Surinsar_Lakes_Wildlife_Sanctuary",
-     "lat": 32.75,
-     "lon": 75.2
     }
    ]
   },
@@ -13123,9 +13109,9 @@
   }
  },
  "totals": {
-  "places": 5080,
-  "photos": 4510,
-  "reviewQueue": 576,
+  "places": 5091,
+  "photos": 4517,
+  "reviewQueue": 572,
   "districtsCovered": 629,
   "districtsReference": 768
  }
