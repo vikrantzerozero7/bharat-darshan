@@ -9004,12 +9004,264 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "andaman-nicobar:Nicobar": {
+   "state": "andaman-nicobar",
+   "district": "Nicobar",
+   "candidates": 153,
+   "considered": 62,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 29,
+   "added": [
+    {
+     "name": "Campbell Bay, Great Nicobar",
+     "district": "Nicobar",
+     "category": "Nature",
+     "wikidata": "Q5027998",
+     "lat": 7.00756,
+     "lon": 93.90478,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Car Nicobar",
+     "district": "Nicobar",
+     "category": "Nature",
+     "wikidata": "Q1035273",
+     "lat": 9.17,
+     "lon": 92.78,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-mount-harriet-national-park",
+     "parentName": "Mount Harriet National Park",
+     "name": "Mount Manipur",
+     "lat": 11.72222,
+     "lon": 92.73278,
+     "category": "Nature",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Manipur",
+     "wikidata": "Q108917796",
+     "source": "Mountains of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Andaman Islands",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Bompuka Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Button Islands",
+     "reason": "duplicate",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Car Nicobar Air Force Station",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Airports in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Diocese of Port Blair",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Christianity in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Duncan Passage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Evacuation of Ny Sjælland",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Henry Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "INS Baaz",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Inglis Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "John Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Kaplong Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Little Nicobar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Mount Manipur",
+     "reason": "merged into Mount Harriet National Park",
+     "category": "Mountains of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Nancowry Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Narcondam Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Nicholson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Plunder of Nancowry",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Port Cornwallis",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Rutland Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Saddle Peak",
+     "reason": "duplicate",
+     "category": "Mountains of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Sir William Peel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Ten Degree Channel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Wilson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "1881 Nicobar Islands earthquake",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "1941 Andaman Islands earthquake",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "2014 Andaman boat disaster",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "2010s in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Baratang Island",
+     "reason": "nemtron: different district",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Barren Island",
+     "reason": "nemtron: different district",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Cinque Islands",
+     "reason": "nemtron: different district",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Little Andaman",
+     "reason": "nemtron: different district",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Middle Andaman Island",
+     "reason": "nemtron: different district",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "North Andaman Island",
+     "reason": "nemtron: different district",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Port Blair",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Radhanagar Beach",
+     "reason": "nemtron: different district",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Ritchie's Archipelago",
+     "reason": "nemtron: different district",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Aerial Bay Islands",
+     "reason": "nemtron: different district",
+     "category": "North and Middle Andaman district"
+    }
+   ]
   }
  },
- "written": 117,
- "merged": 184,
+ "written": 119,
+ "merged": 185,
  "review": 766,
  "scannedScopes": [
+  "andaman-nicobar:Nicobar",
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
