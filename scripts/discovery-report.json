@@ -10264,11 +10264,80 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Bandipore": {
+   "state": "jammu-kashmir",
+   "district": "Bandipore",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 67,
+   "added": [
+    {
+     "name": "Krishansar Lake",
+     "district": "Bandipore",
+     "category": "Lake",
+     "wikidata": "Q5010587",
+     "lat": 34.39707,
+     "lon": 75.10045,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Vishansar Lake",
+     "district": "Bandipore",
+     "category": "Lake",
+     "wikidata": "Q4991443",
+     "lat": 34.38812,
+     "lon": 75.11875,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Krishansar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vishansar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 70,
+ "written": 72,
  "merged": 362,
- "review": 762,
+ "review": 760,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10293,6 +10362,7 @@
   "delhi:South West Delhi",
   "delhi:West Delhi",
   "jammu-kashmir:Anantnag",
+  "jammu-kashmir:Bandipore",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
