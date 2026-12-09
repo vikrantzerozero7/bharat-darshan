@@ -5633,6 +5633,35 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Gandhinagar": {
+   "state": "gujarat",
+   "district": "Gandhinagar",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 175,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Akshardham Temple attack",
+     "reason": "nemtron: generic name (Historical event, not a tourist place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kadi Sarva Vishwavidyalaya",
+     "reason": "nemtron: organisation - University campus, not a tourist attraction",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Lok Bhavan, Gandhinagar",
+     "reason": "nemtron: organisation - Government residence, not a tourist site.",
+     "category": "Buildings and structures in Gandhinagar"
+    }
+   ]
   }
  },
  "written": 37,
@@ -5767,6 +5796,7 @@
   "gujarat:Ahmedabad",
   "gujarat:Banaskantha",
   "gujarat:Bhavnagar",
+  "gujarat:Gandhinagar",
   "gujarat:Kutch",
   "gujarat:Mehsana",
   "jammu-kashmir:Anantnag",
