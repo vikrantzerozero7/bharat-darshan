@@ -49901,10 +49901,54 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Datia": {
+   "state": "madhya-pradesh",
+   "district": "Datia",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 232,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-datia-palace",
+     "parentName": "Datia Palace",
+     "name": "Pitambara Peeth",
+     "lat": 25.67,
+     "lon": 78.45,
+     "category": "Temple",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pitambara_Peeth",
+     "wikidata": "",
+     "source": "Datia district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Pitambara Peeth",
+     "reason": "merged into Datia Palace",
+     "category": "Datia district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 30,
- "merged": 1079,
+ "merged": 1080,
  "review": 674,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
