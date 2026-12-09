@@ -1479,11 +1479,231 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "puducherry:Karaikal": {
+   "state": "puducherry",
+   "district": "Karaikal",
+   "candidates": 23,
+   "considered": 23,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 18,
+   "added": [
+    {
+     "name": "Nallambal Lake",
+     "district": "Karaikal",
+     "category": "Lake",
+     "wikidata": "Q64825312",
+     "lat": 10.944,
+     "lon": 79.736,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Sengazhuneer Amman Temple",
+     "district": "Karaikal",
+     "category": "Temple",
+     "wikidata": "Q24907956",
+     "lat": 11.89424,
+     "lon": 79.82424,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Tiruttelicheri Parvatheeswarar Temple",
+     "district": "Karaikal",
+     "category": "Temple",
+     "wikidata": "Q12984118",
+     "lat": 10.93278,
+     "lon": 79.82944,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Aayiram Kaliamman Temple",
+     "lat": 10.92373,
+     "lon": 79.8299,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aayiram_Kaliamman_Temple",
+     "wikidata": "Q48731807",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Nithyakalyana Perumal Temple, Karaikal",
+     "lat": 10.9231,
+     "lon": 79.8324,
+     "category": "Temple",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_Temple,_Karaikal",
+     "wikidata": "Q26258394",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 8,
+   "rejected": [
+    {
+     "title": "Amritaghateswarar-Abirami Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Subramaniya Swamy Temple, Thiruvidaikazhi",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Aayiram Kaliamman Temple",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Agatheeswarar Temple, Karur",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Agatheeswarar Temple, Karur",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amirthakadeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ampal Brahmapureeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ampal Brahmapureeswarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Andankoil Swarnapureewarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Andankoil Swarnapureewarar Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Agnipureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Araneri Achaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aridwaramangalam Padaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arulmigu Munthi Vinayagar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhagavadh Vinayaga Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhagavadh Vinayaga Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chathuranga Vallabhanathar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nallambal Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nithyakalyana Perumal Temple, Karaikal",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panchavatee Hanuman Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sengazhuneer Amman Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tiruttelicheri Parvatheeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Varadharajaperumal temple, Thirubuvanai",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Varadharajaperumal temple, Thirubuvanai",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 27,
- "merged": 29,
- "review": 742,
+ "written": 30,
+ "merged": 31,
+ "review": 737,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -1565,6 +1785,7 @@
   "odisha:Puri",
   "odisha:Rayagada",
   "odisha:Sambalpur",
+  "puducherry:Karaikal",
   "punjab:Amritsar",
   "punjab:Firozpur",
   "punjab:Gurdaspur",
