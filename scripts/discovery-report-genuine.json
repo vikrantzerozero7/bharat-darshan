@@ -46709,9 +46709,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "gujarat:Narmada": {
+   "state": "gujarat",
+   "district": "Narmada",
+   "candidates": 4,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 195,
+   "added": [
+    {
+     "name": "Ninai Falls",
+     "district": "Narmada",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": 21.66667,
+     "lon": 73.82222,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhadbhut barrage",
+     "reason": "nemtron: place - Barrage is infrastructure, not a leisure destination.",
+     "category": "Dams on the Narmada River"
+    },
+    {
+     "title": "Ninai Falls",
+     "reason": "no reusable photo",
+     "category": "Narmada district: tourism section"
+    }
+   ]
   }
  },
- "written": 28,
+ "written": 29,
  "merged": 1037,
  "review": 673,
  "scannedScopes": [
