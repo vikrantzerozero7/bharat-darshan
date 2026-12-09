@@ -37028,9 +37028,52 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Ranchi": {
+   "state": "jharkhand",
+   "district": "Ranchi",
+   "candidates": 10,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 55,
+   "added": [
+    {
+     "name": "Jharkhand War Memorial",
+     "district": "Ranchi",
+     "category": "Monument",
+     "wikidata": "Q6190962",
+     "lat": 23.397,
+     "lon": 85.387,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jharkhand War Memorial",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Ranchi"
+    },
+    {
+     "title": "Mega Sports Complex, Ranchi",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ranchi"
+    },
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 120,
+ "written": 121,
  "merged": 856,
  "review": 709,
  "scannedScopes": [
@@ -37280,6 +37323,7 @@
   "jharkhand:Koderma",
   "jharkhand:Latehar",
   "jharkhand:Ramgarh",
+  "jharkhand:Ranchi",
   "karnataka:Bagalkot",
   "karnataka:Ballari",
   "karnataka:Belagavi",
