@@ -5232,10 +5232,227 @@
      "category": "Tourist attractions in Ahmedabad district"
     }
    ]
+  },
+  "gujarat:Kutch": {
+   "state": "gujarat",
+   "district": "Kutch",
+   "candidates": 30,
+   "considered": 13,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 187,
+   "added": [
+    {
+     "name": "Narayan Sarovar Sanctuary",
+     "district": "Kutch",
+     "category": "Wildlife",
+     "wikidata": "Q6965495",
+     "lat": 23.61667,
+     "lon": 68.68333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Roha Fort",
+     "district": "Kutch",
+     "category": "Fort",
+     "wikidata": "Q7359650",
+     "lat": 23.20056,
+     "lon": 69.26972,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vijaya Vilas Palace",
+     "district": "Kutch",
+     "category": "Palace",
+     "wikidata": "Q7929248",
+     "lat": 22.83408,
+     "lon": 69.2848,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shantinath Jain temple, Kothara",
+     "district": "Kutch",
+     "category": "Temple",
+     "wikidata": "Q28173811",
+     "lat": 23.13561,
+     "lon": 68.93425,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Banni Grasslands Reserve",
+     "district": "Kutch",
+     "category": "Wildlife",
+     "wikidata": "Q1747332",
+     "lat": 23.55,
+     "lon": 69.26667,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chadva Rakhal",
+     "district": "Kutch",
+     "category": "Wildlife",
+     "wikidata": "Q22712225",
+     "lat": 23.1522,
+     "lon": 69.4766,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Bhujia Hill",
+     "lat": 23.24655,
+     "lon": 69.69074,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhujia_Hill",
+     "wikidata": "Q24950052",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "New Swaminarayan temple, Bhuj",
+     "lat": 23.24611,
+     "lon": 69.66444,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Swaminarayan_temple,_Bhuj",
+     "wikidata": "Q7503874",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-aina-mahal",
+     "parentName": "Aina Mahal",
+     "name": "Prag Mahal",
+     "lat": 23.25479,
+     "lon": 69.66833,
+     "category": "Palace",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prag_Mahal",
+     "wikidata": "Q2764994",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Swaminarayan Mandir, Bhuj",
+     "lat": 23.24635,
+     "lon": 69.66432,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Swaminarayan_Mandir,_Bhuj",
+     "wikidata": "Q7503875",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Hamirsar Lake",
+     "lat": 23.25139,
+     "lon": 69.66417,
+     "category": "Lake",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hamirsar_Lake",
+     "wikidata": "Q5645334",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Smritivan Earthquake Memorial and Museum",
+     "lat": 23.24206,
+     "lon": 69.69134,
+     "category": "Museum",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Smritivan_Earthquake_Memorial_and_Museum",
+     "wikidata": "Q113649401",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhujia Hill",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "New Swaminarayan temple, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Prag Mahal",
+     "reason": "merged into Aina Mahal",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Swaminarayan Mandir, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Banni Grasslands Reserve",
+     "reason": "no reusable photo",
+     "category": "Protected areas of Kutch district"
+    },
+    {
+     "title": "Chadva Rakhal",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Hamirsar Lake",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Smritivan Earthquake Memorial and Museum",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Tuna Port",
+     "reason": "nemtron: place - Commercial port, not a tourist attraction",
+     "category": "Tourist attractions in Kutch district"
+    }
+   ]
   }
  },
- "written": 26,
- "merged": 117,
+ "written": 32,
+ "merged": 123,
  "review": 727,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -5364,6 +5581,7 @@
   "goa:North Goa",
   "goa:South Goa",
   "gujarat:Ahmedabad",
+  "gujarat:Kutch",
   "jammu-kashmir:Anantnag",
   "jammu-kashmir:Bandipore",
   "jammu-kashmir:Baramulla",
