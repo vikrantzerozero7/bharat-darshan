@@ -14575,6 +14575,40 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "punjab:Gujrat Division": {
+   "state": "punjab",
+   "district": "Gujrat Division",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 67,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 7,
@@ -15077,6 +15111,7 @@
   "punjab:Bathinda",
   "punjab:Fatehgarh Sahib",
   "punjab:Firozpur",
-  "punjab:Gujranwala Division"
+  "punjab:Gujranwala Division",
+  "punjab:Gujrat Division"
  ]
 }
