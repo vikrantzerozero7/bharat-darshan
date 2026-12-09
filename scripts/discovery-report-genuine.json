@@ -50059,9 +50059,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Guna": {
+   "state": "madhya-pradesh",
+   "district": "Guna",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 231,
+   "added": [
+    {
+     "name": "Tekri Sarkar",
+     "district": "Guna",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 30,
+ "written": 31,
  "merged": 1082,
  "review": 674,
  "scannedScopes": [
