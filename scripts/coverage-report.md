@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-09T13:15:53
+Generated: 2026-12-09T13:27:36
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
