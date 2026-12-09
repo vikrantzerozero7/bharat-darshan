@@ -3001,6 +3001,35 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Rohtas": {
+   "state": "bihar",
+   "district": "Rohtas",
+   "candidates": 9,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 121,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 15,
@@ -3086,6 +3115,7 @@
   "bihar:Muzaffarpur",
   "bihar:Nalanda",
   "bihar:Patna",
+  "bihar:Rohtas",
   "bihar:Sitamarhi",
   "chandigarh:Chandigarh",
   "chhattisgarh:Durg",
