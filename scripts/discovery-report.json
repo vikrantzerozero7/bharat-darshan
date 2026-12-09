@@ -10728,11 +10728,123 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Ganderbal": {
+   "state": "jammu-kashmir",
+   "district": "Ganderbal",
+   "candidates": 17,
+   "considered": 12,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 80,
+   "added": [
+    {
+     "name": "Harmukh",
+     "district": "Ganderbal",
+     "category": "Nature",
+     "wikidata": "Q5054992",
+     "lat": 34.40389,
+     "lon": 74.90194,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sonamarg",
+     "district": "Ganderbal",
+     "category": "Hill Station",
+     "wikidata": "Q4379433",
+     "lat": 34.30146,
+     "lon": 75.29252,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Wangath temple complex",
+     "district": "Ganderbal",
+     "category": "Temple",
+     "wikidata": "Q18394457",
+     "lat": 34.3528,
+     "lon": 74.9761,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Nundkol Lake",
+     "district": "Ganderbal",
+     "category": "Lake",
+     "wikidata": "Q15262983",
+     "lat": 34.41786,
+     "lon": 74.93566,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "1998 Wandhama massacre",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Anchar Lake",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anchar Lake",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Krishansar Lake",
+     "reason": "district mismatch (Bandipore)",
+     "category": "Tourist attractions in Ganderbal district"
+    },
+    {
+     "title": "Vishansar Lake",
+     "reason": "district mismatch (Bandipore)",
+     "category": "Tourist attractions in Ganderbal district"
+    }
+   ]
   }
  },
- "written": 81,
+ "written": 85,
  "merged": 367,
- "review": 759,
+ "review": 758,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10761,6 +10873,7 @@
   "jammu-kashmir:Baramulla",
   "jammu-kashmir:Budgam",
   "jammu-kashmir:Doda",
+  "jammu-kashmir:Ganderbal",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
