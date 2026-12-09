@@ -8093,11 +8093,62 @@
      "category": "Buildings and structures in Chikmagalur district"
     }
    ]
+  },
+  "karnataka:Dakshina Kannada": {
+   "state": "karnataka",
+   "district": "Dakshina Kannada",
+   "candidates": 12,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 368,
+   "added": [
+    {
+     "name": "Mariyamma Temple",
+     "district": "Dakshina Kannada",
+     "category": "Temple",
+     "wikidata": "Q16903347",
+     "lat": 12.87612,
+     "lon": 74.83155,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-annapoorneshwari-temple",
+     "parentName": "Annapoorneshwari Temple",
+     "name": "Sri Parashakthi Kshetra",
+     "lat": 13.2705,
+     "lon": 75.3414,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Parashakthi_Kshetra",
+     "wikidata": "Q24935422",
+     "source": "Hindu temples in Dakshina Kannada district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Sri Parashakthi Kshetra",
+     "reason": "merged into Annapoorneshwari Temple",
+     "category": "Hindu temples in Dakshina Kannada district"
+    },
+    {
+     "title": "Mariyamma Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 0,
- "merged": 196,
- "review": 681,
+ "written": 1,
+ "merged": 197,
+ "review": 680,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
