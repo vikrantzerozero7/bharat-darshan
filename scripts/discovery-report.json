@@ -27726,11 +27726,85 @@
      "category": "Demolished buildings and structures in Hyderabad"
     }
    ]
+  },
+  "telangana:Adilabad": {
+   "state": "telangana",
+   "district": "Adilabad",
+   "candidates": 7,
+   "considered": 5,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 119,
+   "added": [
+    {
+     "name": "Pocharam Lake",
+     "district": "Adilabad",
+     "category": "Lake",
+     "wikidata": "Q7206320",
+     "lat": 18.1333,
+     "lon": 78.1806,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Ranganathaswamy Temple, Jiyaguda",
+     "district": "Adilabad",
+     "category": "Temple",
+     "wikidata": "Q7586226",
+     "lat": 17.36953,
+     "lon": 78.45111,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pocharam Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ranganathaswamy Temple, Jiyaguda",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Saroornagar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shamirpet Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Saroornagar Lake",
+     "reason": "district mismatch (Hyderabad)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shamirpet Lake",
+     "reason": "district mismatch (Medchal-Malkajgiri)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 94,
+ "written": 96,
  "merged": 672,
- "review": 723,
+ "review": 721,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
