@@ -13434,11 +13434,64 @@
      "category": "Palaces in Thrissur"
     }
    ]
+  },
+  "kerala:Wayanad": {
+   "state": "kerala",
+   "district": "Wayanad",
+   "candidates": 30,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 623,
+   "added": [
+    {
+     "name": "Mazhuvannur Maha Siva Kshethram",
+     "district": "Wayanad",
+     "category": "Temple",
+     "wikidata": "Q6798530",
+     "lat": 11.73129,
+     "lon": 75.98768,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kosani Saddle Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Wayanad district"
+    },
+    {
+     "title": "Manjoora Saddle Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Wayanad district"
+    },
+    {
+     "title": "Mazhuvannur Maha Siva Kshethram",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Wayanad district"
+    },
+    {
+     "title": "Nilgiri Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Wayanad district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 54,
+ "written": 55,
  "merged": 340,
- "review": 726,
+ "review": 725,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -13702,6 +13755,7 @@
   "kerala:Pathanamthitta",
   "kerala:Thiruvananthapuram",
   "kerala:Thrissur",
+  "kerala:Wayanad",
   "ladakh:Changthang",
   "ladakh:Drass",
   "ladakh:Kargil",
