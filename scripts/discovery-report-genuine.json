@@ -36535,10 +36535,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "delhi:North Delhi": {
+   "state": "delhi",
+   "district": "North Delhi",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Qutb Minar",
+     "lat": 28.52435,
+     "lon": 77.18525,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Historic sites",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Qutb Minar",
+     "reason": "merged into Qutub Minar",
+     "category": "Tourism in Delhi: Historic sites"
+    },
+    {
+     "title": "Swaminarayan Akshardham",
+     "reason": "nemtron: belongs to Gujarat, not Delhi",
+     "category": "Tourism in Delhi: Places of worship"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 17,
- "merged": 900,
+ "merged": 901,
  "review": 673,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -36713,6 +36756,7 @@
   "delhi:Delhi",
   "delhi:East Delhi",
   "delhi:New Delhi",
+  "delhi:North Delhi",
   "goa:Kushavati",
   "goa:North Goa",
   "goa:South Goa",
