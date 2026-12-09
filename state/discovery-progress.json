@@ -386,7 +386,8 @@
    "Hooghly",
    "Howrah",
    "Malda",
-   "Purba Bardhaman"
+   "Purba Bardhaman",
+   "Darjeeling"
   ],
   "andaman-nicobar": [
    "Nicobar",
@@ -415,11 +416,17 @@
    "Budgam",
    "Ganderbal",
    "Jammu",
-   "Udhampur"
+   "Udhampur",
+   "Doda",
+   "Srinagar"
   ],
   "ladakh": [
    "Kargil",
    "Zanskar"
+  ],
+  "puducherry": [
+   "Karaikal",
+   "Mahe"
   ]
  },
  "district_empty": {
@@ -955,7 +962,8 @@
    "Kanyakumari",
    "Pudukkottai",
    "Kanchipuram",
-   "Tiruvallur"
+   "Tiruvallur",
+   "Tiruvarur"
   ],
   "kerala": [
    "Kannur",
@@ -1082,7 +1090,8 @@
    "Jhargram",
    "Nadia",
    "North 24 Parganas",
-   "Purulia"
+   "Purulia",
+   "Murshidabad"
   ],
   "andaman-nicobar": [
    "Port Blair"
@@ -1119,6 +1128,10 @@
    "Nubra",
    "Sankoo",
    "Sham"
+  ],
+  "puducherry": [
+   "Puducherry",
+   "Yanam"
   ]
  },
  "district_partial": {
@@ -1267,60 +1280,17 @@
  },
  "started": "2026-12-02T21:06:51",
  "district_checked_at": {
-  "tamil-nadu:Mayiladuthurai": "2026-12-09T03:14:08",
-  "tamil-nadu:Thanjavur": "2026-12-09T03:27:35",
-  "tamil-nadu:Tiruvarur": "2026-12-09T03:35:33",
-  "uttar-pradesh:Lucknow": "2026-12-09T03:35:39",
-  "west-bengal:Darjeeling": "2026-12-09T03:41:39",
-  "west-bengal:Hooghly": "2026-12-09T03:50:23",
-  "west-bengal:Howrah": "2026-12-09T03:57:30",
-  "west-bengal:Kolkata": "2026-12-09T04:05:23",
-  "west-bengal:Malda": "2026-12-09T04:12:22",
-  "west-bengal:Murshidabad": "2026-12-09T04:19:24",
-  "west-bengal:Nadia": "2026-12-09T04:19:26",
-  "west-bengal:North 24 Parganas": "2026-12-09T04:19:31",
-  "west-bengal:Purba Bardhaman": "2026-12-09T04:27:23",
-  "west-bengal:Purulia": "2026-12-09T04:27:26",
-  "dadra-nagar-haveli-daman-diu:Diu": "2026-12-09T04:35:26",
-  "delhi:Central Delhi": "2026-12-09T04:44:35",
-  "delhi:Delhi": "2026-12-09T04:58:21",
-  "delhi:East Delhi": "2026-12-09T05:02:23",
-  "delhi:New Delhi": "2026-12-09T05:11:20",
-  "delhi:North Delhi": "2026-12-09T05:20:22",
-  "delhi:North East Delhi": "2026-12-09T05:23:12",
-  "delhi:North West Delhi": "2026-12-09T05:27:16",
-  "delhi:Old Delhi": "2026-12-09T05:32:01",
-  "delhi:Shahdara": "2026-12-09T05:35:03",
-  "delhi:South Delhi": "2026-12-09T05:46:21",
-  "delhi:South East Delhi": "2026-12-09T05:55:19",
-  "delhi:South West Delhi": "2026-12-09T06:04:23",
-  "delhi:West Delhi": "2026-12-09T06:13:20",
-  "jammu-kashmir:Anantnag": "2026-12-09T06:20:47",
-  "jammu-kashmir:Bandipore": "2026-12-09T06:29:24",
-  "jammu-kashmir:Baramulla": "2026-12-09T06:37:21",
-  "jammu-kashmir:Budgam": "2026-12-09T06:46:23",
-  "jammu-kashmir:Doda": "2026-12-09T06:54:25",
-  "jammu-kashmir:Ganderbal": "2026-12-09T07:02:21",
-  "jammu-kashmir:Jammu": "2026-12-09T07:15:22",
-  "jammu-kashmir:Kathua": "2026-12-09T07:18:07",
-  "jammu-kashmir:Kishtwar": "2026-12-09T07:22:03",
-  "jammu-kashmir:Kulgam": "2026-12-09T07:25:04",
-  "jammu-kashmir:Kupwara": "2026-12-09T07:29:01",
-  "jammu-kashmir:Pulwama": "2026-12-09T07:32:06",
-  "jammu-kashmir:Rajouri": "2026-12-09T07:36:01",
-  "jammu-kashmir:Ramban": "2026-12-09T07:39:03",
-  "jammu-kashmir:Reasi": "2026-12-09T07:43:01",
-  "jammu-kashmir:Samba": "2026-12-09T07:46:07",
-  "jammu-kashmir:Shopian": "2026-12-09T07:50:01",
-  "jammu-kashmir:Srinagar": "2026-12-09T08:00:27",
-  "jammu-kashmir:Udhampur": "2026-12-09T08:08:26",
-  "ladakh:Changthang": "2026-12-09T08:11:20",
-  "ladakh:Drass": "2026-12-09T08:15:09",
-  "ladakh:Kargil": "2026-12-09T08:24:22",
-  "ladakh:Leh": "2026-12-09T08:28:00",
-  "ladakh:Nubra": "2026-12-09T08:31:03",
-  "ladakh:Sankoo": "2026-12-09T08:35:07",
-  "ladakh:Sham": "2026-12-09T08:38:04",
-  "ladakh:Zanskar": "2026-12-09T08:49:21"
+  "tamil-nadu:Mayiladuthurai": "2026-12-09T09:03:42",
+  "tamil-nadu:Thanjavur": "2026-12-09T09:04:01",
+  "tamil-nadu:Tiruvarur": "2026-12-09T09:04:08",
+  "west-bengal:Darjeeling": "2026-12-09T09:04:19",
+  "west-bengal:Kolkata": "2026-12-09T09:05:08",
+  "west-bengal:Murshidabad": "2026-12-09T09:05:12",
+  "jammu-kashmir:Doda": "2026-12-09T09:05:17",
+  "jammu-kashmir:Srinagar": "2026-12-09T09:05:22",
+  "puducherry:Karaikal": "2026-12-09T09:06:18",
+  "puducherry:Mahe": "2026-12-09T09:06:31",
+  "puducherry:Puducherry": "2026-12-09T09:06:48",
+  "puducherry:Yanam": "2026-12-09T09:07:01"
  }
 }

@@ -303,22 +303,30 @@
    "state": "Delhi",
    "slug": "delhi",
    "kind": "UT",
-   "count": 50,
+   "count": 65,
    "center": [
     28.65,
     77.05
    ],
    "districts": [
+    "Central Delhi",
     "Delhi",
     "New Delhi",
-    "Old Delhi"
+    "North Delhi",
+    "Old Delhi",
+    "South Delhi",
+    "South East Delhi",
+    "South West Delhi",
+    "West Delhi"
    ],
    "categories": [
+    "Dargah",
     "Fort",
     "Garden",
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
     "Palace",
     "Stepwell",
     "Temple",
@@ -494,7 +502,7 @@
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
    "kind": "UT",
-   "count": 60,
+   "count": 87,
    "center": [
     34.1,
     76.5
@@ -504,6 +512,7 @@
     "Bandipore",
     "Baramulla",
     "Budgam",
+    "Doda",
     "Ganderbal",
     "Jammu",
     "Kathua",
@@ -517,12 +526,14 @@
     "Udhampur"
    ],
    "categories": [
+    "Dargah",
     "Fort",
     "Garden",
     "Hill Station",
     "Lake",
     "Monument",
     "Museum",
+    "Nature",
     "Palace",
     "Temple",
     "Waterfall",
@@ -673,7 +684,7 @@
    "state": "Ladakh",
    "slug": "ladakh",
    "kind": "UT",
-   "count": 15,
+   "count": 17,
    "center": [
     34.3,
     77.6
@@ -681,7 +692,8 @@
    "districts": [
     "Drass",
     "Kargil",
-    "Leh"
+    "Leh",
+    "Zanskar"
    ],
    "categories": [
     "Heritage Town",
@@ -1161,7 +1173,7 @@
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
    "kind": "State",
-   "count": 618,
+   "count": 635,
    "center": [
     10.75,
     78.15
@@ -1402,7 +1414,7 @@
    "state": "West Bengal",
    "slug": "west-bengal",
    "kind": "State",
-   "count": 187,
+   "count": 210,
    "center": [
     24.35,
     87.85
@@ -1447,5 +1459,5 @@
    ]
   }
  ],
- "total": 4604
+ "total": 4688
 }
