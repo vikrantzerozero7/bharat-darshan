@@ -1581,11 +1581,89 @@
      "category": "Buildings and structures in Darjeeling district"
     }
    ]
+  },
+  "west-bengal:Hooghly": {
+   "state": "west-bengal",
+   "district": "Hooghly",
+   "candidates": 25,
+   "considered": 10,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 202,
+   "added": [
+    {
+     "name": "Ghanteshwar Temple",
+     "district": "Hooghly",
+     "category": "Temple",
+     "wikidata": "Q38251555",
+     "lat": 22.71056,
+     "lon": 87.85417,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ishwar Gupta Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Hooghly district"
+    },
+    {
+     "title": "Krishna Bhabini Nari Siksha Mandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ghanteshwar Temple",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Hooghly district"
+    },
+    {
+     "title": "Hooghly Gour Hari Harijan Vidya Mandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kanailal Vidyamandir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 24,
+ "written": 25,
  "merged": 47,
- "review": 770,
+ "review": 769,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
