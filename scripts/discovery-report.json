@@ -10840,11 +10840,151 @@
      "category": "Tourist attractions in Ganderbal district"
     }
    ]
+  },
+  "jammu-kashmir:Jammu": {
+   "state": "jammu-kashmir",
+   "district": "Jammu",
+   "candidates": 177,
+   "considered": 50,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 81,
+   "added": [
+    {
+     "name": "Bahu Fort",
+     "district": "Jammu",
+     "category": "Fort",
+     "wikidata": "Q4492015",
+     "lat": 32.7261,
+     "lon": 74.8803,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Monuments of National Importance in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-niwas-palace",
+     "parentName": "Hari Niwas Palace",
+     "name": "Amar Mahal Palace",
+     "lat": 32.748,
+     "lon": 74.872,
+     "category": "Palace",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Mahal_Palace",
+     "wikidata": "Q4740023",
+     "source": "Palaces in Jammu and Kashmir",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "1986 Kashmir riots",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Aga Sahib Shrine",
+     "reason": "no reusable photo",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Monuments of National Importance in Jammu and Kashmir"
+    },
+    {
+     "title": "Amar Mahal Palace",
+     "reason": "merged into Hari Niwas Palace",
+     "category": "Palaces in Jammu and Kashmir"
+    },
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Banihal–Qazigund Railway Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aasar-i-Shareef Pethmakhama",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aga Sahib Shrine",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aharbal",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "All Saints Church, Srinagar",
+     "reason": "nemtron: different district",
+     "category": "Churches in Jammu and Kashmir"
+    },
+    {
+     "title": "Apharwat Peak",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Ardhkuwari",
+     "reason": "nemtron: different district",
+     "category": "Caves of Jammu and Kashmir"
+    },
+    {
+     "title": "Badamwari Park",
+     "reason": "nemtron: different district",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Baisaran Valley",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Betaab Valley",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Baba Dhansar",
+     "reason": "district mismatch (Reasi)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Baglihar Dam",
+     "reason": "district mismatch (Doda)",
+     "category": "Dams in Jammu and Kashmir"
+    }
+   ]
   }
  },
- "written": 85,
- "merged": 367,
- "review": 758,
+ "written": 86,
+ "merged": 369,
+ "review": 759,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10874,6 +11014,7 @@
   "jammu-kashmir:Budgam",
   "jammu-kashmir:Doda",
   "jammu-kashmir:Ganderbal",
+  "jammu-kashmir:Jammu",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
