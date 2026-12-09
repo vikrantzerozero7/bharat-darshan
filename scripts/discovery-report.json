@@ -16562,10 +16562,48 @@
      "category": "Forts in Nashik district"
     }
    ]
+  },
+  "maharashtra:Palghar": {
+   "state": "maharashtra",
+   "district": "Palghar",
+   "candidates": 20,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 548,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-kelwa-beach",
+     "parentName": "Kelwa Beach",
+     "name": "Kelve Fort",
+     "lat": 19.61808,
+     "lon": 72.72828,
+     "category": "Fort",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kelve_Fort",
+     "wikidata": "Q19806079",
+     "source": "Forts in Palghar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kelve Fort",
+     "reason": "merged into Kelwa Beach",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Vikramgad",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Palghar district"
+    }
+   ]
   }
  },
  "written": 62,
- "merged": 403,
+ "merged": 404,
  "review": 724,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
@@ -16914,6 +16952,7 @@
   "maharashtra:Nagpur",
   "maharashtra:Nanded",
   "maharashtra:Nashik",
+  "maharashtra:Palghar",
   "maharashtra:Pune",
   "manipur:Bishnupur",
   "mizoram:Aizawl",
