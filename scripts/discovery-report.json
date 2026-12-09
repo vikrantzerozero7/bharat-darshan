@@ -227,11 +227,244 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Thanjavur": {
+   "state": "tamil-nadu",
+   "district": "Thanjavur",
+   "candidates": 24,
+   "considered": 21,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 231,
+   "added": [
+    {
+     "name": "Adisvaraswamy Jain Temple, Thanjavur",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q19805154",
+     "lat": 10.8042,
+     "lon": 79.135,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Rajagopalaswamy Temple, Kumbakonam",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q24931759",
+     "lat": 10.87174,
+     "lon": 79.10767,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vedapuriswarar Temple, Thiruvedhikudi",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q7917926",
+     "lat": 10.85639,
+     "lon": 79.13722,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Abhaya Varadeeswarar Temple, Adirampattinam",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q31368455",
+     "lat": 10.33481,
+     "lon": 79.3799,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Akasapureeswarar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q130403831",
+     "lat": 10.88007,
+     "lon": 79.06728,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Arunachalesvarar Temple, Ammapettai",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q112386401",
+     "lat": 10.7992,
+     "lon": 79.3236,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Brihadisvara Temple",
+     "lat": 10.78278,
+     "lon": 79.13167,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+     "wikidata": "Q916943",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-hara-saabha-vimocchana-perumal-temple",
+     "parentName": "Hara Saabha Vimocchana Perumal Temple",
+     "name": "Kandeeswarar Temple, Kandiyur",
+     "lat": 10.86,
+     "lon": 79.10833,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kandeeswarar_Temple,_Kandiyur",
+     "wikidata": "Q7785284",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-punnainallur-kailasanathar-temple",
+     "parentName": "Punnainallur Kailasanathar Temple",
+     "name": "Punnainallur Kothandaramar Temple",
+     "lat": 10.78645,
+     "lon": 79.18758,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Kothandaramar_Temple",
+     "wikidata": "Q20559087",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-punnainallur-kailasanathar-temple",
+     "parentName": "Punnainallur Kailasanathar Temple",
+     "name": "Punnainallur Mariamman Temple",
+     "lat": 10.78536,
+     "lon": 79.18952,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Mariamman_Temple",
+     "wikidata": "Q7260454",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Brihadeeswarar temple fire",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Brihadisvara Temple",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Great Living Chola Temples",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kandeeswarar Temple, Kandiyur",
+     "reason": "merged into Hara Saabha Vimocchana Perumal Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punnainallur Kothandaramar Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punnainallur Mariamman Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Abhaya Varadeeswarar Temple, Adirampattinam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Akasapureeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arunachalesvarar Temple, Ammapettai",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 6,
- "merged": 1,
- "review": 752,
+ "written": 12,
+ "merged": 5,
+ "review": 749,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
