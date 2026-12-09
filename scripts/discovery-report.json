@@ -9692,16 +9692,149 @@
      "category": "South Andaman district"
     }
    ]
+  },
+  "chandigarh:Chandigarh": {
+   "state": "chandigarh",
+   "district": "Chandigarh",
+   "candidates": 23,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 20,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chandigarh-government-museum-and-art-gallery",
+     "parentName": "Government Museum and Art Gallery",
+     "name": "Leisure Valley, Chandigarh",
+     "lat": 30.75306,
+     "lon": 76.79194,
+     "category": "Garden",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Leisure_Valley,_Chandigarh",
+     "wikidata": "Q130223599",
+     "source": "Parks in Chandigarh",
+     "nemtron": true
+    },
+    {
+     "parent": "chandigarh-capitol-complex",
+     "parentName": "Capitol Complex",
+     "name": "Open Hand Monument",
+     "lat": 30.75897,
+     "lon": 76.80735,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Open_Hand_Monument",
+     "wikidata": "Q16854086",
+     "source": "Tourist attractions in Chandigarh",
+     "nemtron": true
+    },
+    {
+     "parent": "chandigarh-sukhna-lake",
+     "parentName": "Sukhna Lake",
+     "name": "Sukhna Interpretation Centre",
+     "lat": 30.7387,
+     "lon": 76.81336,
+     "category": "Nature",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sukhna_Interpretation_Centre",
+     "wikidata": "Q96406676",
+     "source": "Museums in Chandigarh",
+     "nemtron": true
+    },
+    {
+     "parent": "chandigarh-politics-of-chandigarh",
+     "parentName": "Politics of Chandigarh",
+     "name": "Zakir Husain Rose Garden",
+     "lat": 30.74611,
+     "lon": 76.78194,
+     "category": "Garden",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Zakir_Husain_Rose_Garden",
+     "wikidata": "Q8065112",
+     "source": "Tourist attractions in Chandigarh",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Chandigarh",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Chandigarh Capitol Complex",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Government Museum and Art Gallery, Chandigarh",
+     "reason": "duplicate of Government Museum and Art Gallery (same wikidata)",
+     "category": "Museums in Chandigarh"
+    },
+    {
+     "title": "Leisure Valley, Chandigarh",
+     "reason": "merged into Government Museum and Art Gallery",
+     "category": "Parks in Chandigarh"
+    },
+    {
+     "title": "Lok Bhavan, Punjab",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Open Hand Monument",
+     "reason": "merged into Capitol Complex",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Punjab and Haryana High Court",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Rock Garden of Chandigarh",
+     "reason": "duplicate of Rock Garden (same wikidata)",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Secretariat Building, Chandigarh",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Sukhna Interpretation Centre",
+     "reason": "merged into Sukhna Lake",
+     "category": "Museums in Chandigarh"
+    },
+    {
+     "title": "Zakir Husain Rose Garden",
+     "reason": "merged into Politics of Chandigarh",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Lok Bhavan, Haryana",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Model Jail, Chandigarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    }
+   ]
   }
  },
  "written": 127,
- "merged": 185,
+ "merged": 189,
  "review": 767,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
   "andaman-nicobar:Port Blair",
   "andaman-nicobar:South Andaman",
+  "chandigarh:Chandigarh",
   "chhattisgarh:Durg",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
