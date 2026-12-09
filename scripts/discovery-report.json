@@ -10333,11 +10333,116 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Baramulla": {
+   "state": "jammu-kashmir",
+   "district": "Baramulla",
+   "candidates": 10,
+   "considered": 10,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 69,
+   "added": [
+    {
+     "name": "Kazinag National Park",
+     "district": "Baramulla",
+     "category": "Wildlife",
+     "wikidata": "Q4208325",
+     "lat": 34.16667,
+     "lon": 74.03333,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Parihaspore",
+     "district": "Baramulla",
+     "category": "Monument",
+     "wikidata": "Q17047837",
+     "lat": 34.13333,
+     "lon": 74.63333,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Gulmarg Golf Club",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Gondola",
+     "reason": "merged into Gulmarg",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Kazinag National Park",
+     "reason": "no reusable photo",
+     "category": "national park in Baramulla"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Parihaspore",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Apharwat Peak",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Baramulla district"
+    }
+   ]
   }
  },
- "written": 72,
- "merged": 362,
- "review": 760,
+ "written": 74,
+ "merged": 363,
+ "review": 759,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10363,6 +10468,7 @@
   "delhi:West Delhi",
   "jammu-kashmir:Anantnag",
   "jammu-kashmir:Bandipore",
+  "jammu-kashmir:Baramulla",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
