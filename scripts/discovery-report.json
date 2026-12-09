@@ -566,11 +566,144 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "west-bengal:Darjeeling": {
+   "state": "west-bengal",
+   "district": "Darjeeling",
+   "candidates": 15,
+   "considered": 14,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 104,
+   "added": [
+    {
+     "name": "Margaret's Hope Tea Estate",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q96391950",
+     "lat": 26.92348,
+     "lon": 88.27265,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "North Tukvar Tea Estate",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q96396408",
+     "lat": 27.0962,
+     "lon": 88.2675,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Okayti Tea Estate",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q96397216",
+     "lat": 26.90244,
+     "lon": 88.16061,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Phoobsering Tea Estate",
+     "district": "Darjeeling",
+     "category": "Nature",
+     "wikidata": "Q17038040",
+     "lat": 27.0801,
+     "lon": 88.2726,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Longview Tea Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Monteviot Tea Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rohini Tea Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Simulbari Tea Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Singbulli Tea Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Margaret's Hope Tea Estate",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "North Tukvar Tea Estate",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Okayti Tea Estate",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Phoobsering Tea Estate",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 12,
+ "written": 16,
  "merged": 7,
- "review": 749,
+ "review": 745,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
