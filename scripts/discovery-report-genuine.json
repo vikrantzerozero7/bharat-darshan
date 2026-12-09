@@ -16908,10 +16908,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Suryapet": {
+   "state": "telangana",
+   "district": "Suryapet",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 121,
+   "added": [],
+   "merged": [
+    {
+     "parent": "telangana-erakeswara-temple-pillalamarri",
+     "parentName": "Erakeswara Temple, Pillalamarri",
+     "name": "Nameswara Temple, Pillalamarri",
+     "lat": 17.16916,
+     "lon": 79.58476,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nameswara_Temple,_Pillalamarri",
+     "wikidata": "Q104867203",
+     "source": "Hindu temples in Suryapet district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nameswara Temple, Pillalamarri",
+     "reason": "merged into Erakeswara Temple, Pillalamarri",
+     "category": "Hindu temples in Suryapet district"
+    },
+    {
+     "title": "Suryapet",
+     "reason": "list-model: not a tourist place",
+     "category": "Suryapet district: tourism section"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 57,
- "merged": 257,
+ "merged": 258,
  "review": 723,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -17540,6 +17583,7 @@
   "telangana:Rajanna Sircilla",
   "telangana:Ranga Reddy",
   "telangana:Sangareddy",
-  "telangana:Siddipet"
+  "telangana:Siddipet",
+  "telangana:Suryapet"
  ]
 }
