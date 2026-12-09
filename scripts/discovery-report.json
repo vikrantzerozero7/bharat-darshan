@@ -36462,11 +36462,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "arunachal-pradesh:East Siang": {
+   "state": "arunachal-pradesh",
+   "district": "East Siang",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 100,
+   "added": [
+    {
+     "name": "D'Ering Memorial Wildlife Sanctuary",
+     "district": "East Siang",
+     "category": "Wildlife",
+     "wikidata": "Q85755050",
+     "lat": 27.93778,
+     "lon": 95.44583,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "D'Ering Memorial Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 112,
+ "written": 113,
  "merged": 856,
- "review": 716,
+ "review": 715,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -36505,6 +36537,7 @@
   "arunachal-pradesh:Changlang",
   "arunachal-pradesh:Dibang Valley",
   "arunachal-pradesh:East Kameng",
+  "arunachal-pradesh:East Siang",
   "assam:Bajali",
   "assam:Baksa",
   "assam:Barpeta",
