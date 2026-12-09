@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T09:03:07",
+ "at": "2026-12-09T09:54:48",
  "sources": [
   "category",
   "geo",
@@ -44,92 +44,111 @@
    "puducherry"
   ],
   "districts": [],
-  "districtCategories": false
+  "districtCategories": true
  },
  "states": {
   "tamil-nadu:Mayiladuthurai": {
    "state": "tamil-nadu",
    "district": "Mayiladuthurai",
-   "candidates": 27,
-   "considered": 16,
+   "candidates": 85,
+   "considered": 26,
    "accepted": 6,
    "picked": 6,
-   "seedTotal": 225,
+   "seedTotal": 650,
    "added": [
     {
-     "name": "Therazhundur Vedapureeswarar Temple",
+     "name": "Uma Maheswarar Temple, Konerirajapuram",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q16309280",
-     "lat": 11.04,
-     "lon": 79.58,
+     "wikidata": "Q7881018",
+     "lat": 10.97,
+     "lon": 79.53,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Tirumanancheri Udhvaganathar Temple",
+     "name": "Uthavedeeswarar Temple",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q12984209",
-     "lat": 11.10689,
-     "lon": 79.56989,
+     "wikidata": "Q12984124",
+     "lat": 11.0785,
+     "lon": 79.5636,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Tirumayanam Brahmapureeswarar Temple",
+     "name": "Vaigalnathar Temple",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q4955577",
-     "lat": 11.02,
-     "lon": 78.46,
+     "wikidata": "Q7908723",
+     "lat": 10.98461,
+     "lon": 79.51619,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Tirunallam Umamaheswarar Temple",
+     "name": "Valampurinathar Temple",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q16308607",
-     "lat": 11.0069,
-     "lon": 79.5808,
+     "wikidata": "Q7909236",
+     "lat": 11.13816,
+     "lon": 79.80934,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Tiruvalaputhur Manickavannar Temple",
+     "name": "Vatavaranyeswarar Temple",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q16308432",
-     "lat": 11.20028,
-     "lon": 79.62,
+     "wikidata": "Q7917095",
+     "lat": 10.99417,
+     "lon": 79.28639,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Tiruvilanagar Uchiravaneswarar Temple",
+     "name": "Veerateeswarar Temple, Thiruvirkudi",
      "district": "Mayiladuthurai",
      "category": "Temple",
-     "wikidata": "Q16308516",
-     "lat": 11.1057,
-     "lon": 79.70748,
+     "wikidata": "Q96413684",
+     "lat": 10.8313,
+     "lon": 79.66374,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     }
    ],
    "merged": [
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "Maritime Museum, Tranquebar",
+     "lat": 11.02589,
+     "lon": 79.85492,
+     "category": "Museum",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maritime_Museum,_Tranquebar",
+     "wikidata": "Q63993718",
+     "source": "Museums in Mayiladuthurai",
+     "nemtron": true
+    },
     {
      "parent": "tamil-nadu-kumarakattalai-subramaniya-swamy-temple",
      "parentName": "Kumarakattalai Subramaniya Swamy Temple",
@@ -140,16 +159,264 @@
      "distanceKm": 0.0,
      "wikiUrl": "https://en.wikipedia.org/wiki/Mayuranathaswami_Temple,_Mayiladuthurai",
      "wikidata": "Q6798115",
-     "source": "Wikipedia geosearch",
+     "source": "Hindu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "New Jerusalem Church, Tranquebar",
+     "lat": 11.02717,
+     "lon": 79.85428,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Jerusalem_Church,_Tranquebar",
+     "wikidata": "Q20990690",
+     "source": "Buildings and structures in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-marine-archaeological-museum-poompuhar",
+     "parentName": "Marine Archaeological Museum, Poompuhar",
+     "name": "Poombuhar",
+     "lat": 11.144,
+     "lon": 79.855,
+     "category": "Heritage Town",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Poombuhar",
+     "wikidata": "Q19895332",
+     "source": "Tourist attractions in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Thirukkavalampadi",
+     "lat": 11.1775,
+     "lon": 79.7792,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirukkavalampadi",
+     "wikidata": "Q13219110",
+     "source": "Vishnu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Thirumanimadam",
+     "lat": 11.1775,
+     "lon": 79.77917,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirumanimadam",
+     "wikidata": "Q7785342",
+     "source": "Vishnu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruarimeya-vinnagaram",
+     "parentName": "Thiruarimeya Vinnagaram",
+     "name": "Thiruthetriyambalam",
+     "lat": 11.17639,
+     "lon": 79.77722,
+     "category": "Temple",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruthetriyambalam",
+     "wikidata": "Q7785453",
+     "source": "Vishnu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Thiruvaikunda Vinnagaram",
+     "lat": 11.1775,
+     "lon": 79.77917,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvaikunda_Vinnagaram",
+     "wikidata": "Q7785466",
+     "source": "Vishnu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Thiruvanpurushothamam",
+     "lat": 11.1775,
+     "lon": 79.77917,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvanpurushothamam",
+     "wikidata": "Q7785519",
+     "source": "Vishnu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "Zion Church, Tharangambadi",
+     "lat": 11.02583,
+     "lon": 79.85472,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Zion_Church,_Tharangambadi",
+     "wikidata": "Q24939314",
+     "source": "Buildings and structures in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-danish-governor-bungalow",
+     "parentName": "Danish Governor Bungalow",
+     "name": "Masilamaninathar Temple, Tharangambadi",
+     "lat": 11.02656,
+     "lon": 79.85647,
+     "category": "Temple",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Masilamaninathar_Temple,_Tharangambadi",
+     "wikidata": "Q31368248",
+     "source": "Hindu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ponsei-natrunaiyappar-temple",
+     "parentName": "Ponsei Natrunaiyappar Temple",
+     "name": "Punjai Siva Temple",
+     "lat": 11.12682,
+     "lon": 79.75739,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punjai_Siva_Temple",
+     "wikidata": "Q7260360",
+     "source": "Hindu temples in Mayiladuthurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sattainathar-temple-sirkazhi",
+     "parentName": "Sattainathar Temple, Sirkazhi",
+     "name": "Thirukolakka Sapthapureeswarar Temple",
+     "lat": 11.23472,
+     "lon": 79.72806,
+     "category": "Temple",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirukolakka_Sapthapureeswarar_Temple",
+     "wikidata": "Q16313526",
+     "source": "Shiva temples in Mayiladuthurai district",
      "nemtron": true
     }
    ],
    "review": 6,
    "rejected": [
     {
+     "title": "Kambarmedu, Mayiladuthurai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Kodiyampalayam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Maritime Museum, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Museums in Mayiladuthurai"
+    },
+    {
      "title": "Mayuranathaswami Temple, Mayiladuthurai",
      "reason": "merged into Kumarakattalai Subramaniya Swamy Temple",
-     "category": "Wikipedia geosearch"
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "New Jerusalem Church, Tranquebar",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Buildings and structures in Mayiladuthurai district"
+    },
+    {
+     "title": "Poombuhar",
+     "reason": "merged into Marine Archaeological Museum, Poompuhar",
+     "category": "Tourist attractions in Mayiladuthurai district"
+    },
+    {
+     "title": "Thalai Sanga Nanmathiyam",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thirukkavalampadi",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thirumanimadam",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thiruthetriyambalam",
+     "reason": "merged into Thiruarimeya Vinnagaram",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thiruvaikunda Vinnagaram",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thiruvanpurushothamam",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Vishnu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Zion Church, Tharangambadi",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Buildings and structures in Mayiladuthurai district"
+    },
+    {
+     "title": "Masilamaninathar Temple, Tharangambadi",
+     "reason": "merged into Danish Governor Bungalow",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Punjai Siva Temple",
+     "reason": "merged into Ponsei Natrunaiyappar Temple",
+     "category": "Hindu temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Thirukolakka Sapthapureeswarar Temple",
+     "reason": "merged into Sattainathar Temple, Sirkazhi",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Uma Maheswarar Temple, Konerirajapuram",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Uthavedeeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Vaigalnathar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Valampurinathar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Vatavaranyeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
+    },
+    {
+     "title": "Veerateeswarar Temple, Thiruvirkudi",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Mayiladuthurai district"
     },
     {
      "title": "Adithyapuram Sun Temple",
@@ -170,146 +437,94 @@
      "title": "Avanangattilkalari Vishnumaya Temple",
      "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
      "category": "Review queue retry"
-    },
-    {
-     "title": "Chitlapakkam Lake",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gandhari Amman Kovil",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sarada Mutt",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thrippara Shiva Kshetram",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Therazhundur Vedapureeswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tirumanancheri Udhvaganathar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tirumayanam Brahmapureeswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tirunallam Umamaheswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tiruvalaputhur Manickavannar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tiruvilanagar Uchiravaneswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
     }
    ]
   },
   "tamil-nadu:Thanjavur": {
    "state": "tamil-nadu",
    "district": "Thanjavur",
-   "candidates": 24,
-   "considered": 21,
-   "accepted": 6,
+   "candidates": 126,
+   "considered": 31,
+   "accepted": 12,
    "picked": 6,
-   "seedTotal": 231,
+   "seedTotal": 656,
    "added": [
     {
-     "name": "Adisvaraswamy Jain Temple, Thanjavur",
+     "name": "Bhairavesvarar Temple, Cholapuram",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q19805154",
-     "lat": 10.8042,
-     "lon": 79.135,
+     "wikidata": "Q98539360",
+     "lat": 11.0551,
+     "lon": 79.41285,
      "sources": [
-      "geosearch",
+      "category",
       "wikipedia",
       "nemtron check"
      ]
     },
     {
-     "name": "Rajagopalaswamy Temple, Kumbakonam",
+     "name": "Harimukteesvarar Temple, Ariyamangai",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q24931759",
-     "lat": 10.87174,
-     "lon": 79.10767,
+     "wikidata": "Q95993653",
+     "lat": 10.891,
+     "lon": 79.20181,
      "sources": [
-      "geosearch",
+      "category",
       "wikipedia",
       "nemtron check"
      ]
     },
     {
-     "name": "Vedapuriswarar Temple, Thiruvedhikudi",
+     "name": "Iravathesvarar Temple, Nemam",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q7917926",
-     "lat": 10.85639,
-     "lon": 79.13722,
+     "wikidata": "Q61066042",
+     "lat": 10.8489,
+     "lon": 78.9305,
      "sources": [
-      "geosearch",
+      "category",
       "wikipedia",
       "nemtron check"
      ]
     },
     {
-     "name": "Abhaya Varadeeswarar Temple, Adirampattinam",
+     "name": "Jambukesvarar Temple, Nallichery",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q31368455",
-     "lat": 10.33481,
-     "lon": 79.3799,
+     "wikidata": "Q95994392",
+     "lat": 10.8736,
+     "lon": 79.1774,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Akasapureeswarar Temple",
+     "name": "Kiruthivakesvarar Temple, Sulamangalam",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q130403831",
-     "lat": 10.88007,
-     "lon": 79.06728,
+     "wikidata": "Q31368388",
+     "lat": 10.8818,
+     "lon": 79.1922,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     },
     {
-     "name": "Arunachalesvarar Temple, Ammapettai",
+     "name": "Korukkai Brahma Gnana Pureeswarar Temple",
      "district": "Thanjavur",
      "category": "Temple",
-     "wikidata": "Q112386401",
-     "lat": 10.7992,
-     "lon": 79.3236,
+     "wikidata": "Q130384743",
+     "lat": 10.92885,
+     "lon": 79.38295,
      "sources": [
-      "nemtron check",
-      "review-retry"
+      "category",
+      "wikipedia",
+      "nemtron check"
      ]
     }
    ],
@@ -324,7 +539,59 @@
      "distanceKm": 0.04,
      "wikiUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
      "wikidata": "Q916943",
-     "source": "Wikipedia geosearch",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Ekambeswarar Temple, Kumbakonam",
+     "lat": 10.95845,
+     "lon": 79.38083,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ekambeswarar_Temple,_Kumbakonam",
+     "wikidata": "Q24931655",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Gauthameswarar Temple",
+     "lat": 10.95485,
+     "lon": 79.3798,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gauthameswarar_Temple",
+     "wikidata": "Q24931353",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-banapuriswarar-temple",
+     "parentName": "Banapuriswarar Temple",
+     "name": "Kalahasteeswarar Temple",
+     "lat": 10.96632,
+     "lon": 79.3776,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalahasteeswarar_Temple",
+     "wikidata": "Q19805726",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adi-kumbeswarar-temple-kumbakonam",
+     "parentName": "Adi Kumbeswarar Temple, Kumbakonam",
+     "name": "Kambatta Viswanathar Temple",
+     "lat": 10.95621,
+     "lon": 79.36647,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kambatta_Viswanathar_Temple",
+     "wikidata": "Q24931582",
+     "source": "Shiva temples in Thanjavur district",
      "nemtron": true
     },
     {
@@ -337,7 +604,33 @@
      "distanceKm": 0.0,
      "wikiUrl": "https://en.wikipedia.org/wiki/Kandeeswarar_Temple,_Kandiyur",
      "wikidata": "Q7785284",
-     "source": "Wikipedia geosearch",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Kasi Viswanathar Temple, Kumbakonam",
+     "lat": 10.95663,
+     "lon": 79.3822,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasi_Viswanathar_Temple,_Kumbakonam",
+     "wikidata": "Q6374500",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thiruchsemponsey",
+     "parentName": "Thiruchsemponsey",
+     "name": "Nathan Kovil",
+     "lat": 11.1775,
+     "lon": 79.77917,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nathan_Kovil",
+     "wikidata": "Q7785389",
+     "source": "Hindu temples in Thanjavur district",
      "nemtron": true
     },
     {
@@ -350,7 +643,7 @@
      "distanceKm": 0.27,
      "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Kothandaramar_Temple",
      "wikidata": "Q20559087",
-     "source": "Wikipedia geosearch",
+     "source": "Hindu temples in Thanjavur district",
      "nemtron": true
     },
     {
@@ -363,20 +656,157 @@
      "distanceKm": 0.13,
      "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Mariamman_Temple",
      "wikidata": "Q7260454",
-     "source": "Wikipedia geosearch",
+     "source": "Hindu temples in Thanjavur district",
      "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adi-kumbeswarar-temple-kumbakonam",
+     "parentName": "Adi Kumbeswarar Temple, Kumbakonam",
+     "name": "Ramaswamy Temple, Kumbakonam",
+     "lat": 10.95721,
+     "lon": 79.37366,
+     "category": "Temple",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramaswamy_Temple,_Kumbakonam",
+     "wikidata": "Q15271554",
+     "source": "Hindu temples in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Schwartz Church",
+     "lat": 10.78556,
+     "lon": 79.13111,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Schwartz_Church",
+     "wikidata": "Q7433162",
+     "source": "Churches in Thanjavur district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-appakkudathaan-perumal-temple",
+     "parentName": "Appakkudathaan Perumal Temple",
+     "name": "Divyagnanesvarar Temple, Koviladi",
+     "lat": 10.84075,
+     "lon": 78.88912,
+     "category": "Temple",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Divyagnanesvarar_Temple,_Koviladi",
+     "wikidata": "Q61066023",
+     "source": "Hindu temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "tamil-nadu-abimukeswarar-temple",
+     "parentName": "Abimukeswarar Temple",
+     "name": "Nageswaraswamy Temple",
+     "lat": 10.95875,
+     "lon": 79.37866,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nageswaraswamy_Temple",
+     "wikidata": "Q6958787",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "tamil-nadu-aiyarappar-temple",
+     "parentName": "Aiyarappar Temple",
+     "name": "Neyyadiappar Temple, Tillaistanam",
+     "lat": 10.88333,
+     "lon": 79.1,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Neyyadiappar_Temple,_Tillaistanam",
+     "wikidata": "Q7021492",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "tamil-nadu-andarkoil-swarnapureewarar-temple",
+     "parentName": "Andarkoil Swarnapureewarar Temple",
+     "name": "Padikasu Nathar Temple",
+     "lat": 10.93026,
+     "lon": 79.42952,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Padikasu_Nathar_Temple",
+     "wikidata": "Q7123745",
+     "source": "Shiva temples in Thanjavur district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
     }
    ],
-   "review": 3,
+   "review": 12,
    "rejected": [
-    {
-     "title": "Brihadeeswarar temple fire",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Wikipedia geosearch"
-    },
     {
      "title": "Brihadisvara Temple",
      "reason": "merged into Brihadeeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Ekambeswarar Temple, Kumbakonam",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Gauthameswarar Temple",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kalahasteeswarar Temple",
+     "reason": "merged into Banapuriswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kambatta Viswanathar Temple",
+     "reason": "merged into Adi Kumbeswarar Temple, Kumbakonam",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kandeeswarar Temple, Kandiyur",
+     "reason": "merged into Hara Saabha Vimocchana Perumal Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Kasi Viswanathar Temple, Kumbakonam",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Nathan Kovil",
+     "reason": "merged into Thiruchsemponsey",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Punnainallur Kothandaramar Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Punnainallur Mariamman Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Ramaswamy Temple, Kumbakonam",
+     "reason": "merged into Adi Kumbeswarar Temple, Kumbakonam",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Schwartz Church",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Churches in Thanjavur district"
+    },
+    {
+     "title": "Brihadeeswarar temple fire",
+     "reason": "nemtron: generic name (not a specific place)",
      "category": "Wikipedia geosearch"
     },
     {
@@ -385,409 +815,208 @@
      "category": "Wikipedia geosearch"
     },
     {
-     "title": "Kandeeswarar Temple, Kandiyur",
-     "reason": "merged into Hara Saabha Vimocchana Perumal Temple",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Punnainallur Kothandaramar Temple",
-     "reason": "merged into Punnainallur Kailasanathar Temple",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Punnainallur Mariamman Temple",
-     "reason": "merged into Punnainallur Kailasanathar Temple",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Adithyapuram Sun Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amaramkavu",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Avanangattilkalari Vishnumaya Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chitlapakkam Lake",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gandhari Amman Kovil",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sarada Mutt",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thrippara Shiva Kshetram",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Abhaya Varadeeswarar Temple, Adirampattinam",
+     "title": "Bhairavesvarar Temple, Cholapuram",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Hindu temples in Thanjavur district"
     },
     {
-     "title": "Akasapureeswarar Temple",
+     "title": "Divyagnanesvarar Temple, Koviladi",
+     "reason": "merged into Appakkudathaan Perumal Temple",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Harimukteesvarar Temple, Ariyamangai",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Shiva temples in Thanjavur district"
     },
     {
-     "title": "Arunachalesvarar Temple, Ammapettai",
+     "title": "Iravathesvarar Temple, Nemam",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "tamil-nadu:Tiruvarur": {
-   "state": "tamil-nadu",
-   "district": "Tiruvarur",
-   "candidates": 16,
-   "considered": 13,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 641,
-   "added": [],
-   "merged": [
-    {
-     "parent": "tamil-nadu-araneri-achaleswarar-temple",
-     "parentName": "Araneri Achaleswarar Temple",
-     "name": "Thyagaraja Temple, Tiruvarur",
-     "lat": 10.7761,
-     "lon": 79.6335,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Tiruvarur",
-     "wikidata": "Q7799552",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
+     "category": "Hindu temples in Thanjavur district"
     },
     {
-     "parent": "tamil-nadu-bhaktavatsala-perumal-temple-tirukannamangai",
-     "parentName": "Bhaktavatsala Perumal temple, Tirukannamangai",
-     "name": "Dharmapureesvarar Temple, Vadakandam",
-     "lat": 10.8043,
-     "lon": 79.5862,
-     "category": "Temple",
-     "distanceKm": 0.55,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dharmapureesvarar_Temple,_Vadakandam",
-     "wikidata": "Q61066049",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Thyagaraja Temple, Tiruvarur",
-     "reason": "merged into Araneri Achaleswarar Temple",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Dharmapureesvarar Temple, Vadakandam",
-     "reason": "merged into Bhaktavatsala Perumal temple, Tirukannamangai",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Adithyapuram Sun Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amaramkavu",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Avanangattilkalari Vishnumaya Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chitlapakkam Lake",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gandhari Amman Kovil",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sarada Mutt",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thrippara Shiva Kshetram",
-     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tirupalli Mukkudal Tirunethranathar Temple",
-     "reason": "nemtron: different district",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Veerateeswarar Temple, Thiruvirkudi",
-     "reason": "district mismatch (Mayiladuthurai)",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "west-bengal:Darjeeling": {
-   "state": "west-bengal",
-   "district": "Darjeeling",
-   "candidates": 15,
-   "considered": 14,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 104,
-   "added": [
-    {
-     "name": "Margaret's Hope Tea Estate",
-     "district": "Darjeeling",
-     "category": "Nature",
-     "wikidata": "Q96391950",
-     "lat": 26.92348,
-     "lon": 88.27265,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    },
-    {
-     "name": "North Tukvar Tea Estate",
-     "district": "Darjeeling",
-     "category": "Nature",
-     "wikidata": "Q96396408",
-     "lat": 27.0962,
-     "lon": 88.2675,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    },
-    {
-     "name": "Okayti Tea Estate",
-     "district": "Darjeeling",
-     "category": "Nature",
-     "wikidata": "Q96397216",
-     "lat": 26.90244,
-     "lon": 88.16061,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    },
-    {
-     "name": "Phoobsering Tea Estate",
-     "district": "Darjeeling",
-     "category": "Nature",
-     "wikidata": "Q17038040",
-     "lat": 27.0801,
-     "lon": 88.2726,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 4,
-   "rejected": [
-    {
-     "title": "Longview Tea Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Monteviot Tea Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Rohini Tea Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Simulbari Tea Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Singbulli Tea Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ahalya Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Baidyanath Dham",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Basuki Nath Mahadev Mandir",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chandika Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Rishyap",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Margaret's Hope Tea Estate",
+     "title": "Jambukesvarar Temple, Nallichery",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Shiva temples in Thanjavur district"
     },
     {
-     "title": "North Tukvar Tea Estate",
+     "title": "Kiruthivakesvarar Temple, Sulamangalam",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Hindu temples in Thanjavur district"
     },
     {
-     "title": "Okayti Tea Estate",
+     "title": "Korukkai Brahma Gnana Pureeswarar Temple",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Hindu temples in Thanjavur district"
     },
     {
-     "title": "Phoobsering Tea Estate",
+     "title": "Nageswaraswamy Temple",
+     "reason": "merged into Abimukeswarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Neyyadiappar Temple, Tillaistanam",
+     "reason": "merged into Aiyarappar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Padikasu Nathar Temple",
+     "reason": "merged into Andarkoil Swarnapureewarar Temple",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Palaivananathar Temple",
      "reason": "no reusable photo",
-     "category": "Review queue retry"
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Palunkanda Nathar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Panchavan Madeviyar Pallippadai Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Thanjavur district"
+    },
+    {
+     "title": "Parasunathar Temple, Muzhaiyur",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Paridiniyamam Parithiappar Temple",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Thanjavur district"
+    },
+    {
+     "title": "Pasupatheesvarar Temple, Pasupathikovil",
+     "reason": "no reusable photo",
+     "category": "Shiva temples in Thanjavur district"
     }
    ]
   },
   "west-bengal:Kolkata": {
    "state": "west-bengal",
    "district": "Kolkata",
-   "candidates": 40,
-   "considered": 30,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 110,
+   "candidates": 150,
+   "considered": 60,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 222,
    "added": [
     {
-     "name": "Balaram Mandir",
+     "name": "Nature Park of India",
      "district": "Kolkata",
-     "category": "Temple",
-     "wikidata": "Q24943336",
-     "lat": 22.60199,
-     "lon": 88.36702,
+     "category": "Nature",
+     "wikidata": "Q85788029",
+     "lat": 22.52389,
+     "lon": 88.29306,
      "sources": [
-      "geosearch",
+      "category",
       "wikipedia",
       "nemtron check"
-     ]
-    },
-    {
-     "name": "Lascar War Memorial",
-     "district": "Kolkata",
-     "category": "Monument",
-     "wikidata": "Q15241748",
-     "lat": 22.55,
-     "lon": 88.33,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Tipu Sultan Mosque",
-     "district": "Kolkata",
-     "category": "Monument",
-     "wikidata": "Q3349172",
-     "lat": 22.5653,
-     "lon": 88.3518,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Asutosh Museum of Indian Art",
-     "district": "Kolkata",
-     "category": "Museum",
-     "wikidata": "Q4811954",
-     "lat": 22.5698,
-     "lon": 88.3608,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Boat Museum, Kolkata",
-     "district": "Kolkata",
-     "category": "Museum",
-     "wikidata": "Q56682439",
-     "lat": 22.582,
-     "lon": 88.391,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Radhakanta Temple, Chetla",
-     "district": "Kolkata",
-     "category": "Temple",
-     "wikidata": "Q58693169",
-     "lat": 22.50612,
-     "lon": 88.3398,
-     "sources": [
-      "nemtron check",
-      "review-retry"
      ]
     }
    ],
    "merged": [
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Currency Building",
+     "lat": 22.57056,
+     "lon": 88.35028,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Currency_Building",
+     "wikidata": "Q56245193",
+     "source": "Art museums and galleries in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Dakshineswar Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple",
+     "wikidata": "Q1157765",
+     "source": "Hindu temples in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-mother-s-wax-museum",
+     "parentName": "Mother's Wax Museum",
+     "name": "Eco Park, New Town",
+     "lat": 22.59889,
+     "lon": 88.46694,
+     "category": "Garden",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eco_Park,_New_Town",
+     "wikidata": "Q7012129",
+     "source": "Parks in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Esplanade, Kolkata",
+     "lat": 22.56496,
+     "lon": 88.34635,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Esplanade,_Kolkata",
+     "wikidata": "Q12057280",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-birla-mandir-kolkata",
+     "parentName": "Birla Mandir, Kolkata",
+     "name": "Experimenter Gallery",
+     "lat": 22.5275,
+     "lon": 88.37028,
+     "category": "Museum",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Experimenter_Gallery",
+     "wikidata": "Q107185814",
+     "source": "Art museums and galleries in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "General Post Office, Kolkata",
+     "lat": 22.57306,
+     "lon": 88.34558,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Post_Office,_Kolkata",
+     "wikidata": "Q3350712",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Great Eastern Hotel, Kolkata",
+     "lat": 22.5684,
+     "lon": 88.3495,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Great_Eastern_Hotel,_Kolkata",
+     "wikidata": "Q15217311",
+     "source": "Hotels in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
     {
      "parent": "west-bengal-fort-william-west-bengal",
      "parentName": "Fort William, West Bengal",
@@ -798,8 +1027,117 @@
      "distanceKm": 0.54,
      "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
      "wikidata": "Q17054319",
-     "source": "Wikipedia geosearch",
+     "source": "Monuments and memorials in Kolkata",
      "nemtron": true
+    },
+    {
+     "parent": "west-bengal-lascar-war-memorial",
+     "parentName": "Lascar War Memorial",
+     "name": "Hastings Chapel, Kolkata",
+     "lat": 22.54794,
+     "lon": 88.32947,
+     "category": "Monument",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hastings_Chapel,_Kolkata",
+     "wikidata": "Q69392103",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Kalighat",
+     "lat": 22.518,
+     "lon": 88.346,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalighat",
+     "wikidata": "Q960803",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Kolkata Race Course",
+     "lat": 22.54431,
+     "lon": 88.33648,
+     "category": "Monument",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kolkata_Race_Course",
+     "wikidata": "Q5455830",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Hindu temples in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-balaram-mandir",
+     "parentName": "Balaram Mandir",
+     "name": "Kumortuli",
+     "lat": 22.6,
+     "lon": 88.3614,
+     "category": "Heritage Town",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumortuli",
+     "wikidata": "Q3200363",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "M.P. Birla Planetarium, Kolkata",
+     "lat": 22.54553,
+     "lon": 88.34519,
+     "category": "Museum",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/M.P._Birla_Planetarium,_Kolkata",
+     "wikidata": "Q4916536",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-armenian-church-of-the-holy-nazareth",
+     "parentName": "Armenian Church of the Holy Nazareth",
+     "name": "Magen David Synagogue",
+     "lat": 22.57769,
+     "lon": 88.35194,
+     "category": "Monument",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Magen_David_Synagogue_(Kolkata)",
+     "wikidata": "Q6730097",
+     "source": "Religious buildings and structures in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Mahajati Sadan",
+     "lat": 22.58115,
+     "lon": 88.36189,
+     "category": "Monument",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahajati_Sadan",
+     "wikidata": "Q6732833",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
     },
     {
      "parent": "west-bengal-jorasanko-thakur-bari",
@@ -811,7 +1149,7 @@
      "distanceKm": 0.31,
      "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)",
      "wikidata": "Q6755210",
-     "source": "Wikipedia geosearch",
+     "source": "Museums in Kolkata",
      "nemtron": true
     },
     {
@@ -824,8 +1162,64 @@
      "distanceKm": 0.34,
      "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_Zoo",
      "wikidata": "Q6755206",
-     "source": "Wikipedia geosearch",
+     "source": "Tourist attractions in Kolkata",
      "nemtron": true
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "Metcalfe Hall",
+     "lat": 22.57153,
+     "lon": 88.34472,
+     "category": "Monument",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Metcalfe_Hall",
+     "wikidata": "Q6823351",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Metropolitan Building",
+     "lat": 22.5637,
+     "lon": 88.3516,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Metropolitan_Building_(Kolkata)",
+     "wikidata": "Q6825020",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "Millennium Park",
+     "lat": 22.57445,
+     "lon": 88.34532,
+     "category": "Garden",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Millennium_Park_(Kolkata)",
+     "wikidata": "Q6858910",
+     "source": "Parks in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Mohor Kunja",
+     "lat": 22.5449,
+     "lon": 88.3425,
+     "category": "Garden",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mohor_Kunja",
+     "wikidata": "Q6894297",
+     "source": "Parks in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
     },
     {
      "parent": "west-bengal-armenian-church-of-the-holy-nazareth",
@@ -837,8 +1231,64 @@
      "distanceKm": 0.58,
      "wikiUrl": "https://en.wikipedia.org/wiki/Nakhoda_Mosque",
      "wikidata": "Q12062296",
-     "source": "Wikipedia geosearch",
+     "source": "Tourist attractions in Kolkata",
      "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Nandan",
+     "lat": 22.54232,
+     "lon": 88.34561,
+     "category": "Monument",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nandan_(Kolkata)",
+     "wikidata": "Q6963179",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-alipore-central-jail",
+     "parentName": "Alipore Central Jail",
+     "name": "National Library of India",
+     "lat": 22.53321,
+     "lon": 88.33332,
+     "category": "Monument",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Library_of_India",
+     "wikidata": "Q619913",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-indian-museum",
+     "parentName": "Indian Museum",
+     "name": "New Market, Kolkata",
+     "lat": 22.5603,
+     "lon": 88.3531,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Market,_Kolkata",
+     "wikidata": "Q7010004",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Old Mission Church, Kolkata",
+     "lat": 22.5717,
+     "lon": 88.35147,
+     "category": "Monument",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Old_Mission_Church,_Kolkata",
+     "wikidata": "Q19950963",
+     "source": "Churches in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
     },
     {
      "parent": "west-bengal-church-of-the-lord-jesus-kolkata",
@@ -850,7 +1300,7 @@
      "distanceKm": 0.29,
      "wikiUrl": "https://en.wikipedia.org/wiki/Osmond_Memorial_Church",
      "wikidata": "Q7107209",
-     "source": "Wikipedia geosearch",
+     "source": "Tourist attractions in Kolkata",
      "nemtron": true
     },
     {
@@ -863,1252 +1313,327 @@
      "distanceKm": 0.28,
      "wikiUrl": "https://en.wikipedia.org/wiki/Outram_Ghat",
      "wikidata": "Q7112897",
-     "source": "Wikipedia geosearch",
+     "source": "Ghats in Kolkata",
      "nemtron": true
     },
     {
-     "parent": "west-bengal-kalighat-kali-temple",
-     "parentName": "Kalighat Kali Temple",
-     "name": "Pathrakaliamman Temple",
-     "lat": 22.52,
-     "lon": 88.34194,
-     "category": "Temple",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
-     "wikidata": "Q15265664",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "west-bengal-vidyasagar-setu",
-     "parentName": "Vidyasagar Setu",
-     "name": "Prinsep Ghat",
-     "lat": 22.55678,
-     "lon": 88.3316,
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Panioty Fountain",
+     "lat": 22.5659,
+     "lon": 88.3486,
      "category": "Monument",
-     "distanceKm": 0.4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Prinsep_Ghat",
-     "wikidata": "Q7245233",
-     "source": "Wikipedia geosearch",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "west-bengal-alipore-central-jail",
-     "parentName": "Alipore Central Jail",
-     "name": "Zoological Garden, Alipore",
-     "lat": 22.53591,
-     "lon": 88.33205,
-     "category": "Wildlife",
-     "distanceKm": 0.69,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Zoological_Garden,_Alipore",
-     "wikidata": "Q3346440",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "west-bengal-birla-mandir-kolkata",
-     "parentName": "Birla Mandir, Kolkata",
-     "name": "Kolkata Museum of Modern Art",
-     "lat": 22.5255,
-     "lon": 88.3665,
-     "category": "Museum",
-     "distanceKm": 0.58,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kolkata_Museum_of_Modern_Art",
-     "wikidata": "Q16893599",
-     "source": "Wikipedia geosearch",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "west-bengal-netaji-bhawan",
-     "parentName": "Netaji Bhawan",
-     "name": "Shri Laxminarayan Temple, Kolkata",
-     "lat": 22.53332,
-     "lon": 88.35378,
-     "category": "Temple",
-     "distanceKm": 0.54,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Laxminarayan_Temple,_Kolkata",
-     "wikidata": "Q131605727",
-     "source": "Wikipedia geosearch",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "west-bengal-babu-ghat",
-     "parentName": "Babu Ghat",
-     "name": "State Bank Archives and Museum",
-     "lat": 22.569,
-     "lon": 88.343,
-     "category": "Museum",
-     "distanceKm": 0.44,
-     "wikiUrl": "https://en.wikipedia.org/wiki/State_Bank_Archives_and_Museum",
-     "wikidata": "Q120883508",
-     "source": "Wikipedia geosearch",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panioty_Fountain",
+     "wikidata": "Q140606249",
+     "source": "Buildings and structures in Kolkata",
      "nemtron": true,
      "addedAt": "2026-12-09"
     }
    ],
-   "review": 3,
+   "review": 0,
    "rejected": [
     {
-     "title": "Bhavan's Gangabux Kanoria Vidyamandir",
-     "reason": "nemtron: organisation - not a tourist place",
-     "category": "Wikipedia geosearch"
+     "title": "Academy of Fine Arts, Kolkata",
+     "reason": "non-tourist place",
+     "category": "Museums in Kolkata"
     },
     {
-     "title": "Dinabandhu Institution",
-     "reason": "nemtron: organisation - not a tourist place",
-     "category": "Wikipedia geosearch"
+     "title": "Basusree Cinema, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Beliaghata",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Calcutta High Court",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Chaplin Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Currency Building",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Art museums and galleries in Kolkata"
+    },
+    {
+     "title": "Dakshineswar Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Hindu temples in Kolkata"
+    },
+    {
+     "title": "Dhanadhanya Auditorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Auditoriums in Kolkata"
+    },
+    {
+     "title": "Eco Park, New Town",
+     "reason": "merged into Mother's Wax Museum",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Elgin Fairlawn, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Elite Cinema Hall, Calcutta",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Esplanade Mansions, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Esplanade, Kolkata",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Experimenter Gallery",
+     "reason": "merged into Birla Mandir, Kolkata",
+     "category": "Art museums and galleries in Kolkata"
+    },
+    {
+     "title": "Futnani Chambers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Garden Reach Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "General Post Office, Kolkata",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Girish Mancha",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Globe Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Grand Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Great Eastern Hotel, Kolkata",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Hotels in Kolkata"
     },
     {
      "title": "Gwalior Monument",
      "reason": "merged into Fort William, West Bengal",
-     "category": "Wikipedia geosearch"
+     "category": "Monuments and memorials in Kolkata"
+    },
+    {
+     "title": "Hastings Chapel, Kolkata",
+     "reason": "merged into Lascar War Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "INS Netaji Subhas",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "ITC Royal Bengal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "India Government Mint, Kolkata",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Jyoti Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Kalighat",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Tourist attractions in Kolkata"
     },
     {
      "title": "Kalighat Temple",
      "reason": "duplicate of Kalighat Kali Temple (same wikidata)",
-     "category": "Wikipedia geosearch"
+     "category": "Hindu temples in Kolkata"
     },
     {
-     "title": "Lake Town, Kolkata",
+     "title": "Kolkata Leather Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Kolkata Municipal Corporation",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Kolkata Race Course",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Hindu temples in Kolkata"
+    },
+    {
+     "title": "Kumortuli",
+     "reason": "merged into Balaram Mandir",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Lok Bhavan, Kolkata",
      "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
+     "category": "Palaces in Kolkata"
+    },
+    {
+     "title": "M.P. Birla Planetarium, Kolkata",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Maa Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "Magen David Synagogue",
+     "reason": "merged into Armenian Church of the Holy Nazareth",
+     "category": "Religious buildings and structures in Kolkata"
+    },
+    {
+     "title": "Mahajati Sadan",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Maidan",
+     "reason": "non-tourist place",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Maniktala",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kolkata"
     },
     {
      "title": "Marble Palace",
      "reason": "merged into Jorasanko Thakur Bari",
-     "category": "Wikipedia geosearch"
+     "category": "Museums in Kolkata"
     },
     {
      "title": "Marble Palace Zoo",
      "reason": "merged into Jorasanko Thakur Bari",
-     "category": "Wikipedia geosearch"
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Metcalfe Hall",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Metro Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Metropolitan Building",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Millennium Park",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Mohor Kunja",
+     "reason": "merged into Victoria Memorial",
+     "category": "Parks in Kolkata"
     },
     {
      "title": "Nakhoda Mosque",
      "reason": "merged into Armenian Church of the Holy Nazareth",
-     "category": "Wikipedia geosearch"
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Nandan",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "National Library of India",
+     "reason": "merged into Alipore Central Jail",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "New Market, Kolkata",
+     "reason": "merged into Indian Museum",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Nimtala Crematorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Ghats in Kolkata"
+    },
+    {
+     "title": "Nivedita Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "Old Mission Church, Kolkata",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Churches in Kolkata"
     },
     {
      "title": "Osmond Memorial Church",
      "reason": "merged into Church of the Lord Jesus, Kolkata",
-     "category": "Wikipedia geosearch"
+     "category": "Tourist attractions in Kolkata"
     },
     {
      "title": "Outram Ghat",
      "reason": "merged into Babu Ghat",
-     "category": "Wikipedia geosearch"
+     "category": "Ghats in Kolkata"
     },
     {
-     "title": "Pathrakaliamman Temple",
-     "reason": "merged into Kalighat Kali Temple",
-     "category": "Wikipedia geosearch"
+     "title": "Panioty Fountain",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Buildings and structures in Kolkata"
     },
     {
-     "title": "Prinsep Ghat",
-     "reason": "merged into Vidyasagar Setu",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Victoria Memorial, Kolkata",
-     "reason": "duplicate of Victoria Memorial (same wikidata)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Wellesley Gol Talab",
+     "title": "Port of Kolkata",
      "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Zoological Garden, Alipore",
-     "reason": "merged into Alipore Central Jail",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Asutosh Museum of Indian Art",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Boat Museum, Kolkata",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Kolkata Museum of Modern Art",
-     "reason": "merged into Birla Mandir, Kolkata",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Picnic Garden",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Shri Laxminarayan Temple, Kolkata",
-     "reason": "merged into Netaji Bhawan",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "State Bank Archives and Museum",
-     "reason": "merged into Babu Ghat",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ahalya Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Baidyanath Dham",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Basuki Nath Mahadev Mandir",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chandika Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Rishyap",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Radhakanta Temple, Chetla",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "west-bengal:Murshidabad": {
-   "state": "west-bengal",
-   "district": "Murshidabad",
-   "candidates": 18,
-   "considered": 9,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 221,
-   "added": [],
-   "merged": [
-    {
-     "parent": "west-bengal-bhavaniswar-mandir",
-     "parentName": "Bhavaniswar Mandir",
-     "name": "Char Bangla Temples",
-     "lat": 24.2521,
-     "lon": 88.2436,
-     "category": "Temple",
-     "distanceKm": 0.09,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Char_Bangla_Temples",
-     "wikidata": "Q56378952",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "west-bengal-hazarduari-palace",
-     "parentName": "Hazarduari Palace",
-     "name": "Madina Mosque",
-     "lat": 24.18744,
-     "lon": 88.26827,
-     "category": "Temple",
-     "distanceKm": 0.12,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Madina_Mosque_(Bengal)",
-     "wikidata": "Q6727776",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "west-bengal-hazarduari-palace",
-     "parentName": "Hazarduari Palace",
-     "name": "Yellow Mosque",
-     "lat": 24.1873,
-     "lon": 88.2679,
-     "category": "Monument",
-     "distanceKm": 0.13,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Yellow_Mosque",
-     "wikidata": "Q56380183",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "west-bengal-jafarganj-cemetery",
-     "parentName": "Jafarganj Cemetery",
-     "name": "Tomb of Azimunissa Begum",
-     "lat": 24.1987,
-     "lon": 88.2647,
-     "category": "Monument",
-     "distanceKm": 0.33,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Azimunissa_Begum",
-     "wikidata": "Q56374510",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Char Bangla Temples",
-     "reason": "merged into Bhavaniswar Mandir",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Madina Mosque",
-     "reason": "merged into Hazarduari Palace",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Yellow Mosque",
-     "reason": "merged into Hazarduari Palace",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Tomb of Azimunissa Begum",
-     "reason": "merged into Jafarganj Cemetery",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ahalya Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Baidyanath Dham",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Basuki Nath Mahadev Mandir",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chandika Sthan",
-     "reason": "nemtron: belongs to Bihar, not West Bengal",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Rishyap",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Doda": {
-   "state": "jammu-kashmir",
-   "district": "Doda",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 61,
-   "added": [
-    {
-     "name": "Lal Draman",
-     "district": "Doda",
-     "category": "Nature",
-     "wikidata": "Q97189151",
-     "lat": 33.18944,
-     "lon": 75.51306,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Lal Draman",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Srinagar": {
-   "state": "jammu-kashmir",
-   "district": "Srinagar",
-   "candidates": 33,
-   "considered": 19,
-   "accepted": 4,
-   "picked": 4,
-   "seedTotal": 65,
-   "added": [
-    {
-     "name": "Pandrethan Shiva Temple",
-     "district": "Srinagar",
-     "category": "Temple",
-     "wikidata": "Q133289587",
-     "lat": 34.05639,
-     "lon": 74.86083,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Pari Mahal",
-     "district": "Srinagar",
-     "category": "Monument",
-     "wikidata": "Q7136985",
-     "lat": 34.08098,
-     "lon": 74.87714,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "SPS Museum",
-     "district": "Srinagar",
-     "category": "Museum",
-     "wikidata": "Q60753609",
-     "lat": 34.06678,
-     "lon": 74.81312,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    },
-    {
-     "name": "Zeashta Devi Shrine",
-     "district": "Srinagar",
-     "category": "Temple",
-     "wikidata": "Q55638214",
-     "lat": 34.07823,
-     "lon": 74.87265,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Akhund Mullah Shah Mosque",
-     "lat": 34.10359,
-     "lon": 74.81736,
-     "category": "Monument",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
-     "wikidata": "Q104862860",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
-     "parentName": "Indira Gandhi Memorial Tulip Garden",
-     "name": "Jawaharlal Nehru Memorial Botanical Garden",
-     "lat": 34.093,
-     "lon": 74.882,
-     "category": "Garden",
-     "distanceKm": 0.39,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
-     "wikidata": "Q17495732",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Makhdoom Sahib Shrine",
-     "lat": 34.10355,
-     "lon": 74.8152,
-     "category": "Dargah",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
-     "wikidata": "Q141893442",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-khanqah-e-mu-alla",
-     "parentName": "Khanqah-e-Mu'alla",
-     "name": "Mazar-i-Salatin",
-     "lat": 34.09498,
-     "lon": 74.80613,
-     "category": "Monument",
-     "distanceKm": 0.44,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
-     "wikidata": "Q141949978",
-     "source": "Wikipedia geosearch",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "jammu-kashmir-khanqah-e-mu-alla",
-     "parentName": "Khanqah-e-Mu'alla",
-     "name": "Pathar Mosque",
-     "lat": 34.09194,
-     "lon": 74.80583,
-     "category": "Monument",
-     "distanceKm": 0.19,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
-     "wikidata": "Q24911545",
-     "source": "Wikipedia geosearch",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "jammu-kashmir-salim-ali-national-park",
-     "parentName": "Salim Ali National Park",
-     "name": "Raghunath Temple, Srinagar",
-     "lat": 34.08568,
-     "lon": 74.80545,
-     "category": "Temple",
-     "distanceKm": 0.54,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
-     "wikidata": "Q110912713",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    }
-   ],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Akhund Mullah Shah Mosque",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Jawaharlal Nehru Memorial Botanical Garden",
-     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Makhdoom Sahib Shrine",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Mazar-i-Salatin",
-     "reason": "merged into Khanqah-e-Mu'alla",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Pathar Mosque",
-     "reason": "merged into Khanqah-e-Mu'alla",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Raghunath Temple, Srinagar",
-     "reason": "merged into Salim Ali National Park",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Rajbagh",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sheikh bagh cemetery",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Anchar Lake",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Badami Bagh",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sonwar Bagh",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anchar Lake",
-     "reason": "district mismatch (Ganderbal)",
-     "category": "Wikipedia geosearch"
-    }
-   ]
-  },
-  "puducherry:Karaikal": {
-   "state": "puducherry",
-   "district": "Karaikal",
-   "candidates": 23,
-   "considered": 23,
-   "accepted": 3,
-   "picked": 3,
-   "seedTotal": 18,
-   "added": [
-    {
-     "name": "Nallambal Lake",
-     "district": "Karaikal",
-     "category": "Lake",
-     "wikidata": "Q64825312",
-     "lat": 10.944,
-     "lon": 79.736,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    },
-    {
-     "name": "Sengazhuneer Amman Temple",
-     "district": "Karaikal",
-     "category": "Temple",
-     "wikidata": "Q24907956",
-     "lat": 11.89424,
-     "lon": 79.82424,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    },
-    {
-     "name": "Tiruttelicheri Parvatheeswarar Temple",
-     "district": "Karaikal",
-     "category": "Temple",
-     "wikidata": "Q12984118",
-     "lat": 10.93278,
-     "lon": 79.82944,
-     "sources": [
-      "nemtron check",
-      "review-retry"
-     ]
-    }
-   ],
-   "merged": [
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Aayiram Kaliamman Temple",
-     "lat": 10.92373,
-     "lon": 79.8299,
-     "category": "Temple",
-     "distanceKm": 0.25,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Aayiram_Kaliamman_Temple",
-     "wikidata": "Q48731807",
-     "source": "Review queue retry",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    },
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Nithyakalyana Perumal Temple, Karaikal",
-     "lat": 10.9231,
-     "lon": 79.8324,
-     "category": "Temple",
-     "distanceKm": 0.08,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_Temple,_Karaikal",
-     "wikidata": "Q26258394",
-     "source": "Review queue retry",
-     "nemtron": true,
-     "addedAt": "2026-12-09"
-    }
-   ],
-   "review": 8,
-   "rejected": [
-    {
-     "title": "Amritaghateswarar-Abirami Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Subramaniya Swamy Temple, Thiruvidaikazhi",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Aayiram Kaliamman Temple",
-     "reason": "merged into Karaikal Ammaiyar Temple",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Agatheeswarar Temple, Karur",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Agatheeswarar Temple, Karur",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Ampal Brahmapureeswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Ampal Brahmapureeswarar Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Andankoil Swarnapureewarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Andankoil Swarnapureewarar Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Bhagavadh Vinayaga Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Bhagavadh Vinayaga Temple",
-     "reason": "outside state (Tamil Nadu)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Nallambal Lake",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Nithyakalyana Perumal Temple, Karaikal",
-     "reason": "merged into Karaikal Ammaiyar Temple",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sengazhuneer Amman Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tiruttelicheri Parvatheeswarar Temple",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Varadharajaperumal temple, Thirubuvanai",
-     "reason": "no reusable photo",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Varadharajaperumal temple, Thirubuvanai",
-     "reason": "nemtron: different district",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Mahe": {
-   "state": "puducherry",
-   "district": "Mahe",
-   "candidates": 20,
-   "considered": 20,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 19,
-   "added": [
-    {
-     "name": "St. Teresa's Shrine, Mahé",
-     "district": "Mahe",
-     "category": "Temple",
-     "wikidata": "Q25242944",
-     "lat": 11.70111,
-     "lon": 75.53667,
-     "sources": [
-      "geosearch",
-      "wikipedia",
-      "nemtron check"
-     ]
-    }
-   ],
-   "merged": [],
-   "review": 1,
-   "rejected": [
-    {
-     "title": "Gundert Museum",
-     "reason": "outside state (Kerala)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Nadapuram Iringannur Siva Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sri Lakshmi Narasimha Temple, Thalassery",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "St. Teresa's Shrine, Mahé",
-     "reason": "no reusable photo",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Tellicherry Fort",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Thalassery Jagannatha Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Thiruvangad Sree Ramaswami Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Odathil Mosque",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Sree Sundareswara Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Puducherry": {
-   "state": "puducherry",
-   "district": "Puducherry",
-   "candidates": 31,
-   "considered": 23,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 15,
-   "added": [],
-   "merged": [
-    {
-     "parent": "puducherry-promenade-beach",
-     "parentName": "Promenade Beach",
-     "name": "Fort Louis",
-     "lat": 11.9318,
-     "lon": 79.8331,
-     "category": "Fort",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Louis_(Pondicherry)",
-     "wikidata": "Q17006679",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-promenade-beach",
-     "parentName": "Promenade Beach",
-     "name": "French War Memorial",
-     "lat": 11.93192,
-     "lon": 79.83539,
-     "category": "Monument",
-     "distanceKm": 0.08,
-     "wikiUrl": "https://en.wikipedia.org/wiki/French_War_Memorial_(Puducherry)",
-     "wikidata": "Q18750135",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-pondicherry-museum",
-     "parentName": "Pondicherry Museum",
-     "name": "Immaculate Conception Cathedral, Pondicherry",
-     "lat": 11.93299,
-     "lon": 79.83055,
-     "category": "Temple",
-     "distanceKm": 0.43,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Pondicherry",
-     "wikidata": "Q1659902",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-auroville",
-     "parentName": "Auroville",
-     "name": "Matrimandir",
-     "lat": 12.00721,
-     "lon": 79.81066,
-     "category": "Monument",
-     "distanceKm": 0.03,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Matrimandir",
-     "wikidata": "Q505286",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-sri-aurobindo-ashram",
-     "parentName": "Sri Aurobindo Ashram",
-     "name": "Varadharaja Perumal Temple, Puducherry",
-     "lat": 11.94083,
-     "lon": 79.83,
-     "category": "Temple",
-     "distanceKm": 0.63,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry",
-     "wikidata": "Q24938746",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-sri-aurobindo-ashram",
-     "parentName": "Sri Aurobindo Ashram",
-     "name": "Vedapureeswarar Temple, Pondicherry",
-     "lat": 11.93986,
-     "lon": 79.82978,
-     "category": "Temple",
-     "distanceKm": 0.58,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Vedapureeswarar_Temple,_Pondicherry",
-     "wikidata": "Q24938843",
-     "source": "Wikipedia geosearch",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Battle of Pondicherry",
-     "reason": "nemtron: generic - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Fort Louis",
-     "reason": "merged into Promenade Beach",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "French War Memorial",
-     "reason": "merged into Promenade Beach",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Immaculate Conception Cathedral, Pondicherry",
-     "reason": "merged into Pondicherry Museum",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Lok Niwas, Pondicherry",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Lycée français de Pondichéry",
-     "reason": "nemtron: organisation - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Matrimandir",
-     "reason": "merged into Auroville",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Pondicherry",
-     "reason": "nemtron: generic name (not a specific place)",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Siege of Pondicherry",
-     "reason": "nemtron: generic - not a tourist place",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Varadharaja Perumal Temple, Puducherry",
-     "reason": "merged into Sri Aurobindo Ashram",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Vedapureeswarar Temple, Pondicherry",
-     "reason": "merged into Sri Aurobindo Ashram",
-     "category": "Wikipedia geosearch"
-    },
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arasaleeswarar temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Yanam": {
-   "state": "puducherry",
-   "district": "Yanam",
-   "candidates": 11,
-   "considered": 11,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 15,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
+     "category": "Buildings and structures in Kolkata"
     }
    ]
   }
  },
- "written": 31,
- "merged": 37,
- "review": 736,
+ "written": 13,
+ "merged": 59,
+ "review": 742,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
