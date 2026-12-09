@@ -1012,11 +1012,83 @@
      "category": "Buildings and structures in Nandyal district"
     }
    ]
+  },
+  "andhra-pradesh:Nellore": {
+   "state": "andhra-pradesh",
+   "district": "Nellore",
+   "candidates": 11,
+   "considered": 5,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 188,
+   "added": [
+    {
+     "name": "Kandaleru Dam",
+     "district": "Nellore",
+     "category": "Lake",
+     "wikidata": "Q6361260",
+     "lat": 14.33528,
+     "lon": 79.62472,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+     "district": "Nellore",
+     "category": "Temple",
+     "wikidata": "Q16338809",
+     "lat": 14.4483,
+     "lon": 79.9695,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Krishnapatnam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Kandaleru Dam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Meenakshi Power Plant Nellore",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Ramatheertam",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Nellore district"
+    },
+    {
+     "title": "Ramatheertam",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Nellore district"
+    }
+   ]
   }
  },
- "written": 10,
+ "written": 12,
  "merged": 14,
- "review": 731,
+ "review": 729,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -1039,6 +1111,7 @@
   "andhra-pradesh:Markapuram",
   "andhra-pradesh:NTR",
   "andhra-pradesh:Nandyal",
+  "andhra-pradesh:Nellore",
   "andhra-pradesh:Palnadu",
   "andhra-pradesh:Parvathipuram Manyam",
   "andhra-pradesh:Prakasam",
