@@ -14976,11 +14976,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Sehore": {
+   "state": "madhya-pradesh",
+   "district": "Sehore",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 230,
+   "added": [
+    {
+     "name": "Kolar Dam",
+     "district": "Sehore",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": 22.95952,
+     "lon": 77.34618,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kolar Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 55,
+ "written": 56,
  "merged": 362,
- "review": 725,
+ "review": 724,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -15299,6 +15336,7 @@
   "madhya-pradesh:Rewa",
   "madhya-pradesh:Sagar",
   "madhya-pradesh:Satna",
+  "madhya-pradesh:Sehore",
   "maharashtra:Ahilyanagar",
   "maharashtra:Amravati",
   "maharashtra:Beed",
