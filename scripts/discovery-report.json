@@ -2017,10 +2017,234 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "west-bengal:Kolkata": {
+   "state": "west-bengal",
+   "district": "Kolkata",
+   "candidates": 150,
+   "considered": 67,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 211,
+   "added": [
+    {
+     "name": "B. B. D. Bagh",
+     "district": "Kolkata",
+     "category": "Monument",
+     "wikidata": "Q3349530",
+     "lat": 22.572,
+     "lon": 88.349,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Basri Shah Mosque",
+     "district": "Kolkata",
+     "category": "Monument",
+     "wikidata": "Q13059169",
+     "lat": 22.60847,
+     "lon": 88.36965,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Birla Industrial & Technological Museum",
+     "district": "Kolkata",
+     "category": "Museum",
+     "wikidata": "Q3532605",
+     "lat": 22.53444,
+     "lon": 88.36361,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Birla Mandir, Kolkata",
+     "district": "Kolkata",
+     "category": "Temple",
+     "wikidata": "Q4916530",
+     "lat": 22.53056,
+     "lon": 88.365,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Black Hole of Calcutta",
+     "district": "Kolkata",
+     "category": "Monument",
+     "wikidata": "Q1202492",
+     "lat": 22.57336,
+     "lon": 88.34798,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Calcutta Jain Temple",
+     "district": "Kolkata",
+     "category": "Temple",
+     "wikidata": "Q5018937",
+     "lat": 22.59162,
+     "lon": 88.37784,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-mother-s-wax-museum",
+     "parentName": "Mother's Wax Museum",
+     "name": "Eco Park, New Town",
+     "lat": 22.59889,
+     "lon": 88.46694,
+     "category": "Garden",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eco_Park,_New_Town",
+     "wikidata": "Q7012129",
+     "source": "Parks in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-babu-ghat",
+     "parentName": "Babu Ghat",
+     "name": "Esplanade, Kolkata",
+     "lat": 22.56496,
+     "lon": 88.34635,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Esplanade,_Kolkata",
+     "wikidata": "Q12057280",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-fort-william-west-bengal",
+     "parentName": "Fort William, West Bengal",
+     "name": "Gwalior Monument",
+     "lat": 22.56068,
+     "lon": 88.33385,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
+     "wikidata": "Q17054319",
+     "source": "Monuments and memorials in Kolkata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Academy of Fine Arts, Kolkata",
+     "reason": "non-tourist place",
+     "category": "Museums in Kolkata"
+    },
+    {
+     "title": "Basusree Cinema, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Beliaghata",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Calcutta High Court",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Chaplin Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Dhanadhanya Auditorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Auditoriums in Kolkata"
+    },
+    {
+     "title": "Eco Park, New Town",
+     "reason": "merged into Mother's Wax Museum",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Elgin Fairlawn, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Elite Cinema Hall, Calcutta",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Esplanade Mansions, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Esplanade, Kolkata",
+     "reason": "merged into Babu Ghat",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Futnani Chambers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Garden Reach Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "Girish Mancha",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Globe Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Grand Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Gwalior Monument",
+     "reason": "merged into Fort William, West Bengal",
+     "category": "Monuments and memorials in Kolkata"
+    }
+   ]
   }
  },
- "written": 28,
- "merged": 57,
+ "written": 34,
+ "merged": 60,
  "review": 770,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
