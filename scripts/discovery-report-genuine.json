@@ -7608,10 +7608,140 @@
      "category": "Tourism in Maharashtra: Nature tourism"
     }
    ]
+  },
+  "maharashtra:Thane": {
+   "state": "maharashtra",
+   "district": "Thane",
+   "candidates": 29,
+   "considered": 12,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 471,
+   "added": [
+    {
+     "name": "Kanheri Caves",
+     "district": "Thane",
+     "category": "Cave",
+     "wikidata": "Q1356198",
+     "lat": 19.20833333,
+     "lon": 72.90638889,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-kopineshwar-mandir-thane",
+     "parentName": "Kopineshwar Mandir, Thane",
+     "name": "Masunda Lake",
+     "lat": 19.193,
+     "lon": 72.974,
+     "category": "Lake",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Masunda_Lake",
+     "wikidata": "Q60754378",
+     "source": "Lakes of Thane",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-tulshi-dam",
+     "parentName": "Tulshi Dam",
+     "name": "Tulsi Lake",
+     "lat": 19.1901,
+     "lon": 72.9179,
+     "category": "Lake",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Lake",
+     "wikidata": "Q3630420",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Masunda Lake",
+     "reason": "merged into Kopineshwar Mandir, Thane",
+     "category": "Lakes of Thane"
+    },
+    {
+     "title": "2013 Thane building collapse",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Buildings and structures in Thane"
+    },
+    {
+     "title": "Dhamni Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Thane district"
+    },
+    {
+     "title": "Kalamb Beach",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Panchpakhadi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Thane"
+    },
+    {
+     "title": "Kanheri Caves",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lake Shore Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Salsette Island",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tulsi Lake",
+     "reason": "merged into Tulshi Dam",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vihar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    },
+    {
+     "title": "Pandavkada Falls",
+     "reason": "district mismatch (Raigad)",
+     "category": "Tourist attractions in Navi Mumbai"
+    },
+    {
+     "title": "Dhamni Dam",
+     "reason": "district mismatch (Palghar)",
+     "category": "Dams in Thane district"
+    },
+    {
+     "title": "Kalamb Beach",
+     "reason": "district mismatch (Palghar)",
+     "category": "Tourist attractions in Thane district"
+    },
+    {
+     "title": "Vihar Lake",
+     "reason": "district mismatch (Mumbai Suburban)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 73,
- "merged": 155,
+ "written": 74,
+ "merged": 157,
  "review": 734,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -8012,6 +8142,7 @@
   "maharashtra:Sangli",
   "maharashtra:Satara",
   "maharashtra:Sindhudurg",
-  "maharashtra:Solapur"
+  "maharashtra:Solapur",
+  "maharashtra:Thane"
  ]
 }
