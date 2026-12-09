@@ -33783,10 +33783,90 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Uttar Dinajpur": {
+   "state": "west-bengal",
+   "district": "Uttar Dinajpur",
+   "candidates": 8,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 229,
+   "added": [
+    {
+     "name": "Swaminath Temple at Swaminath",
+     "district": "Uttar Dinajpur",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Swaminath Temple at Swaminath",
+     "reason": "no reusable photo",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 15,
- "merged": 815,
+ "written": 16,
+ "merged": 816,
  "review": 673,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -34535,6 +34615,7 @@
   "west-bengal:Paschim Medinipur",
   "west-bengal:Purba Bardhaman",
   "west-bengal:Purba Medinipur",
-  "west-bengal:Purulia"
+  "west-bengal:Purulia",
+  "west-bengal:Uttar Dinajpur"
  ]
 }
