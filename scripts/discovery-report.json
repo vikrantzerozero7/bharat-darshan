@@ -7332,6 +7332,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Fatehabad": {
+   "state": "haryana",
+   "district": "Fatehabad",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 61,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 39,
@@ -7503,6 +7527,7 @@
   "haryana:Bhiwani",
   "haryana:Charkhi Dadri",
   "haryana:Faridabad",
+  "haryana:Fatehabad",
   "haryana:Gurgaon",
   "haryana:Gurugram",
   "haryana:Hisar",
