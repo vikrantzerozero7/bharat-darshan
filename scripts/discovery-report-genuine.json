@@ -7375,11 +7375,123 @@
      "category": "Tourism in Maharashtra: Nature tourism"
     }
    ]
+  },
+  "maharashtra:Satara": {
+   "state": "maharashtra",
+   "district": "Satara",
+   "candidates": 38,
+   "considered": 10,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 469,
+   "added": [
+    {
+     "name": "Mhaswad Dam",
+     "district": "Satara",
+     "category": "Lake",
+     "wikidata": "Q6826865",
+     "lat": 17.59113,
+     "lon": 74.87346,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Santoshgad",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q13121689",
+     "lat": 17.858,
+     "lon": 74.321,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vairatgad Fort",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q13121299",
+     "lat": 17.878,
+     "lon": 73.91676,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Varugad",
+     "district": "Satara",
+     "category": "Fort",
+     "wikidata": "Q19814062",
+     "lat": 17.8531,
+     "lon": 74.44165,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Vandan Fort",
+     "reason": "duplicate",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Mhaswad Dam",
+     "reason": "no reusable photo",
+     "category": "Dams in Satara district"
+    },
+    {
+     "title": "Morana Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Satara district"
+    },
+    {
+     "title": "Morna Gureghar Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Satara district"
+    },
+    {
+     "title": "Santoshgad",
+     "reason": "no reusable photo",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Uttarmand Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Satara district"
+    },
+    {
+     "title": "Vairatgad Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Satara district"
+    },
+    {
+     "title": "Yeralwadi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Satara district"
+    },
+    {
+     "title": "Chikhaldara",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Maharashtra: Nature tourism"
+    }
+   ]
   }
  },
- "written": 68,
+ "written": 72,
  "merged": 154,
- "review": 735,
+ "review": 734,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -7776,6 +7888,7 @@
   "maharashtra:Pune",
   "maharashtra:Raigad",
   "maharashtra:Ratnagiri",
-  "maharashtra:Sangli"
+  "maharashtra:Sangli",
+  "maharashtra:Satara"
  ]
 }
