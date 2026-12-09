@@ -10144,11 +10144,131 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "jammu-kashmir:Anantnag": {
+   "state": "jammu-kashmir",
+   "district": "Anantnag",
+   "candidates": 18,
+   "considered": 12,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 65,
+   "added": [
+    {
+     "name": "Betaab Valley",
+     "district": "Anantnag",
+     "category": "Nature",
+     "wikidata": "Q4897311",
+     "lat": 34.05041,
+     "lon": 75.36381,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sinthan Top",
+     "district": "Anantnag",
+     "category": "Hill Station",
+     "wikidata": "Q16878902",
+     "lat": 33.58139,
+     "lon": 75.51083,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tarsar Lake",
+     "district": "Anantnag",
+     "category": "Lake",
+     "wikidata": "Q7376008",
+     "lat": 34.14056,
+     "lon": 75.14833,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Tulian Lake",
+     "district": "Anantnag",
+     "category": "Lake",
+     "wikidata": "Q7375322",
+     "lat": 33.99,
+     "lon": 75.39,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Verinag",
+     "district": "Anantnag",
+     "category": "Nature",
+     "wikidata": "Q1525544",
+     "lat": 33.55,
+     "lon": 75.25,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Parihaspore",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baisaran Valley",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Parihaspore",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 65,
+ "written": 70,
  "merged": 362,
- "review": 763,
+ "review": 762,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10172,6 +10292,7 @@
   "delhi:South East Delhi",
   "delhi:South West Delhi",
   "delhi:West Delhi",
+  "jammu-kashmir:Anantnag",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
