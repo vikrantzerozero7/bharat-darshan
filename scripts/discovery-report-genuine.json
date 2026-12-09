@@ -40826,10 +40826,63 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Kamrup": {
+   "state": "assam",
+   "district": "Kamrup",
+   "candidates": 6,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 70,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-hajo",
+     "parentName": "Hajo",
+     "name": "Hayagriva Madhava Temple",
+     "lat": 26.2427,
+     "lon": 91.5265,
+     "category": "Temple",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple",
+     "wikidata": "Q6512504",
+     "source": "Hindu temples in Kamrup district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Hayagriva Madhava Temple",
+     "reason": "merged into Hajo",
+     "category": "Hindu temples in Kamrup district"
+    },
+    {
+     "title": "Baghdoba",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bagheswari Temple, Bongaigaon",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bagheswari Temple, Bongaigaon",
+     "reason": "district mismatch (Bongaigaon)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 24,
- "merged": 944,
+ "merged": 945,
  "review": 673,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
