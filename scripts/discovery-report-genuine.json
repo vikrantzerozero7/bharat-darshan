@@ -8942,10 +8942,48 @@
      "category": "Hindu temples in Pune"
     }
    ]
+  },
+  "maharashtra:Ratnagiri": {
+   "state": "maharashtra",
+   "district": "Ratnagiri",
+   "candidates": 31,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 578,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-fattegad",
+     "parentName": "Fattegad",
+     "name": "Goa Fort",
+     "lat": 17.81553,
+     "lon": 73.09061,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Goa_Fort",
+     "wikidata": "Q13116997",
+     "source": "Forts in Ratnagiri district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Goa Fort",
+     "reason": "merged into Fattegad",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Guhagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    }
+   ]
   }
  },
  "written": 7,
- "merged": 259,
+ "merged": 260,
  "review": 673,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
