@@ -19451,11 +19451,159 @@
      "category": "Tourist attractions in Lahore"
     }
    ]
+  },
+  "punjab:Amritsar": {
+   "state": "punjab",
+   "district": "Amritsar",
+   "candidates": 18,
+   "considered": 11,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 70,
+   "added": [
+    {
+     "name": "Hujra of Mir Mahdi",
+     "district": "Amritsar",
+     "category": "Monument",
+     "wikidata": "Q137739245",
+     "lat": 31.59306,
+     "lon": 74.355,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Akal Takht",
+     "lat": 31.62056,
+     "lon": 74.87528,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akal_Takht",
+     "wikidata": "Q118893",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-wagah-border",
+     "parentName": "Wagah Border",
+     "name": "Attari–Wagah border ceremony",
+     "lat": 31.60464,
+     "lon": 74.5731,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Attari%E2%80%93Wagah_border_ceremony",
+     "wikidata": "Q7959468",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Gurdwara Baba Atal",
+     "lat": 31.61722,
+     "lon": 74.87722,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Baba_Atal",
+     "wikidata": "Q924374",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-jallianwala-bagh",
+     "parentName": "Jallianwala Bagh",
+     "name": "Partition Museum",
+     "lat": 31.62581,
+     "lon": 74.87869,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Partition_Museum",
+     "wikidata": "Q30595186",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Ramgarhia Bunga",
+     "lat": 31.62012,
+     "lon": 74.87773,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramgarhia_Bunga",
+     "wikidata": "Q7289508",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Akal Takht",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Attari–Wagah border ceremony",
+     "reason": "merged into Wagah Border",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Bhagwan Valmiki Tirath Sthal",
+     "reason": "duplicate of Ram Teerath (same wikidata)",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Gurdwara Baba Atal",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Partition Museum",
+     "reason": "merged into Jallianwala Bagh",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Ramgarhia Bunga",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Hujra of Mir Mahdi",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 70,
- "merged": 478,
- "review": 727,
+ "written": 71,
+ "merged": 483,
+ "review": 726,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
