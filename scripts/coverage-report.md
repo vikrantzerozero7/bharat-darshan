@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-09T08:54:42
+Generated: 2026-12-09T09:46:38
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -13,13 +13,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chhattisgarh | 78 | 62 | 26/30 | 12 | 18 | 31/126 |
 | Goa | 89 | 86 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 172 | 151 | 32/33 | 13 | 15 | 60/130 |
-| Haryana | 61 | 59 | 18/23 | 13 | 37 | 17/56 |
+| Haryana | 61 | 59 | 18/23 | 13 | 37 | 18/56 |
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
 | Jharkhand | 52 | 50 | 15/24 | 9 | 7 | 19/54 |
 | Karnataka | 350 | 311 | 34/29 | 13 | 60 | 62/150 |
-| Kerala | 607 | 594 | 14/14 | 13 | 33 | 22/60 |
+| Kerala | 625 | 604 | 14/14 | 13 | 25 | 22/60 |
 | Madhya Pradesh | 219 | 196 | 45/56 | 13 | 20 | 70/247 |
-| Maharashtra | 501 | 382 | 39/35 | 14 | 57 | 102/221 |
+| Maharashtra | 506 | 387 | 39/35 | 14 | 57 | 102/221 |
 | Manipur | 27 | 24 | 9/16 | 8 | 26 | 7/35 |
 | Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -28,19 +28,19 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Punjab | 63 | 62 | 14/14 | 9 | 12 | 14/49 |
 | Rajasthan | 247 | 229 | 38/49 | 15 | 9 | 70/285 |
 | Sikkim | 31 | 27 | 6/6 | 8 | 15 | 8/6 |
-| Tamil Nadu | 635 | 593 | 38/38 | 14 | 33 | 58/99 |
+| Tamil Nadu | 647 | 602 | 38/38 | 14 | 24 | 58/99 |
 | Telangana | 116 | 113 | 24/31 | 11 | 9 | 31/81 |
 | Tripura | 19 | 18 | 7/8 | 7 | 26 | 6/12 |
 | Uttar Pradesh | 182 | 163 | 39/70 | 12 | 17 | 53/224 |
 | Uttarakhand | 71 | 69 | 12/13 | 7 | 10 | 19/56 |
-| West Bengal | 210 | 196 | 22/22 | 12 | 21 | 38/108 |
+| West Bengal | 220 | 202 | 22/22 | 12 | 15 | 38/108 |
 | Andaman and Nicobar Islands | 37 | 36 | 4/4 | 8 | 9 | 8/102 |
 | Chandigarh | 19 | 19 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 4 | 4 | 2/2 | 2 | 13 | 3/10 |
 | Delhi | 65 | 62 | 9/11 | 11 | 3 | 3/4 |
-| Jammu and Kashmir | 87 | 83 | 16/19 | 12 | 10 | 17/126 |
+| Jammu and Kashmir | 92 | 87 | 16/19 | 12 | 9 | 17/126 |
 | Ladakh | 17 | 16 | 4/8 | 8 | 16 | 10/88 |
-| Puducherry | 15 | 15 | 2/4 | 5 | 32 | 3/60 |
+| Puducherry | 19 | 16 | 3/4 | 5 | 26 | 5/60 |
 
 ## Andhra Pradesh
 
@@ -292,8 +292,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Kadamuri Narasimhaswamy Temple, Kadamuri | Kottayam | Temple | category, geosearch, wikipedia |
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
-| Kalarickal Manikanda Swami Temple | Alappuzha | Temple | geosearch, wikipedia |
-| Marth Mariam Immaculate Conception Shrine Basilica | Alappuzha | Temple | geosearch, wikipedia |
 | Agasthyamala Biosphere Reserve | Kollam | Monument | category, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
 | Anicad Sree Bhagavathi Temple | Kottayam | Temple | category, wikipedia |
@@ -302,6 +300,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Bekal Gokulam Goushala | Kasaragod | Monument | category, wikipedia |
 | Bethel Marthoma Church, Chengara | Pathanamthitta | Monument | category, wikipedia |
 | Carmelagiri Elephant Park | Idukki | Monument | category, wikipedia |
+| Centre Square Mall, Kochi | Ernakulam | Monument | category, wikipedia |
+| Chennamangalam Temple | Kozhikode | Temple | category, wikipedia |
 
 ## Madhya Pradesh
 
@@ -546,7 +546,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 | Govindhampalayam | Karur | Temple | geosearch, wikipedia |
 | Mahatma Gandhi Memorial | Coimbatore | Monument | article, geosearch, wikipedia |
-| Abhaya Varadeeswarar Temple, Adirampattinam | Thanjavur | Temple | category, wikipedia |
+| Alanduraiyar Temple | Ariyalur | Temple | category, wikipedia |
 
 ## Telangana
 
@@ -647,16 +647,16 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Ahalya Sthan | — | Temple | hiwiki, wikidata, wikipedia |
 | Jagannath Temple, Digha | Purba Medinipur | Temple | category, geosearch, wikipedia |
-| Radhakanta Temple, Chetla | Kolkata | Temple | category, geosearch, wikipedia |
 | Arra, Purba Bardhaman | Purba Bardhaman | Temple | geosearch, wikipedia |
-| Asutosh Museum of Indian Art | Kolkata | Museum | geosearch, wikipedia |
 | Baidyanath Dham | — | Temple | wikidata, wikipedia |
 | Basuki Nath Mahadev Mandir | — | Temple | wikidata, wikipedia |
 | Chandika Sthan | — | Temple | wikidata, wikipedia |
 | Talbandha | North 24 Parganas | Lake | geosearch, wikipedia |
 | Vidyasagar Vidyapith | Paschim Medinipur | Lake | geosearch, wikipedia |
 | Aryaman Tea Estate | Alipurduar | Monument | category, wikipedia |
-| Margaret's Hope Tea Estate | Darjeeling | Monument | category, wikipedia |
+| Rishyap | — | Hill Station | category, wikipedia |
+| Baba Mukteshwarnath Dham | Alipurduar | Temple | review-retry |
+| Gopinath Temple, Pabna | Alipurduar | Temple | review-retry |
 
 ## Andaman and Nicobar Islands
 
@@ -744,7 +744,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | 1998 Wandhama massacre | Ganderbal | Temple | geosearch, wikipedia |
 | Anchar Lake | Ganderbal | Lake | geosearch, wikipedia |
 | Kendriya Vidyalaya, Bantalab | Jammu | Lake | geosearch, wikipedia |
-| Lal Draman | Doda | Monument | category, wikipedia |
 | Jwala Ji Temple | Jammu | Temple | review-retry |
 | Mansar-Surinsar Lakes Wildlife Sanctuary | Jammu | Wildlife | review-retry |
 
@@ -773,7 +772,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Puducherry
 
-**Districts with zero published places:** Mahe, Yanam
+**Districts with zero published places:** Yanam
 
 **Categories missing entirely:** Fort, Palace, Waterfall, Wildlife, Cave, Stepwell, Monument, Garden, Hill Station, Dargah, Desert
 
@@ -782,14 +781,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Panchavatee Hanuman Temple | — | Temple | category, hiwiki, wikidata, wikipedia |
-| Tiruttelicheri Parvatheeswarar Temple | — | Temple | category, wikidata, wikipedia |
-| Agatheeswarar Temple, Karur | — | Temple | wikidata, wikipedia |
 | Ambal Brahmapureeswarar Temple | — | Temple | wikidata, wikipedia |
 | Amirthakadeswarar Temple | — | Temple | wikidata, wikipedia |
-| Ampal Brahmapureeswarar Temple | — | Temple | wikidata, wikipedia |
 | Amritaghateswarar-Abirami Temple | Karaikal | Temple | geosearch, wikipedia |
-| Andankoil Swarnapureewarar Temple | — | Temple | wikidata, wikipedia |
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
 | Anniyur Abathsahayeswarar Temple | — | Temple | wikidata, wikipedia |
 | Anniyur Agnipureeswarar Temple | — | Temple | wikidata, wikipedia |
 | Araneri Achaleswarar Temple | — | Temple | wikidata, wikipedia |
+| Arasaleeswarar temple | Puducherry | Temple | geosearch, wikipedia |
+| Aridwaramangalam Padaleswarar Temple | — | Temple | wikidata, wikipedia |
+| Arulmigu Munthi Vinayagar Temple | — | Temple | wikidata, wikipedia |
+| Chathuranga Vallabhanathar Temple | — | Temple | wikidata, wikipedia |
