@@ -34710,11 +34710,68 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Purba Medinipur": {
+   "state": "west-bengal",
+   "district": "Purba Medinipur",
+   "candidates": 13,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 228,
+   "added": [
+    {
+     "name": "Jagannath Temple, Digha",
+     "district": "Purba Medinipur",
+     "category": "Temple",
+     "wikidata": "Q117430196",
+     "lat": 21.62301,
+     "lon": 87.49236,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jagannath Temple, Digha",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 103,
+ "written": 104,
  "merged": 833,
- "review": 719,
+ "review": 718,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
