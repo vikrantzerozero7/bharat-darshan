@@ -1659,11 +1659,369 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Howrah": {
+   "state": "west-bengal",
+   "district": "Howrah",
+   "candidates": 57,
+   "considered": 45,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 205,
+   "added": [
+    {
+     "name": "Sarat Chandra Kuthi",
+     "district": "Howrah",
+     "category": "Monument",
+     "wikidata": "Q7423303",
+     "lat": 22.47514,
+     "lon": 87.90699,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vidyasagar Setu",
+     "district": "Howrah",
+     "category": "Monument",
+     "wikidata": "Q1145433",
+     "lat": 22.5571,
+     "lon": 88.32776,
+     "sources": [
+      "category",
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vivekananda Setu",
+     "district": "Howrah",
+     "category": "Monument",
+     "wikidata": "Q844900",
+     "lat": 22.65319,
+     "lon": 88.35326,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "west-bengal-acharya-jagadish-chandra-bose-indian-botanic-garden",
+     "parentName": "Acharya Jagadish Chandra Bose Indian Botanic Garden",
+     "name": "The Great Banyan",
+     "lat": 22.5608,
+     "lon": 88.2868,
+     "category": "Nature",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/The_Great_Banyan",
+     "wikidata": "Q2509765",
+     "source": "Tourist attractions in Howrah district",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-fort-william-west-bengal",
+     "parentName": "Fort William, West Bengal",
+     "name": "Gwalior Monument",
+     "lat": 22.56068,
+     "lon": 88.33385,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
+     "wikidata": "Q17054319",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Marble Palace",
+     "lat": 22.58238,
+     "lon": 88.36014,
+     "category": "Palace",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)",
+     "wikidata": "Q6755210",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Marble Palace Zoo",
+     "lat": 22.582,
+     "lon": 88.3595,
+     "category": "Wildlife",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_Zoo",
+     "wikidata": "Q6755206",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-armenian-church-of-the-holy-nazareth",
+     "parentName": "Armenian Church of the Holy Nazareth",
+     "name": "Nakhoda Mosque",
+     "lat": 22.57639,
+     "lon": 88.35583,
+     "category": "Dargah",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nakhoda_Mosque",
+     "wikidata": "Q12062296",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-church-of-the-lord-jesus-kolkata",
+     "parentName": "Church of the Lord Jesus, Kolkata",
+     "name": "Osmond Memorial Church",
+     "lat": 22.56,
+     "lon": 88.36,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Osmond_Memorial_Church",
+     "wikidata": "Q7107209",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-babu-ghat",
+     "parentName": "Babu Ghat",
+     "name": "Outram Ghat",
+     "lat": 22.56439,
+     "lon": 88.33799,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Outram_Ghat",
+     "wikidata": "Q7112897",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-fort-william-west-bengal",
+     "parentName": "Fort William, West Bengal",
+     "name": "Prinsep Ghat",
+     "lat": 22.55678,
+     "lon": 88.3316,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prinsep_Ghat",
+     "wikidata": "Q7245233",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    },
+    {
+     "parent": "west-bengal-alipore-central-jail",
+     "parentName": "Alipore Central Jail",
+     "name": "Zoological Garden, Alipore",
+     "lat": 22.53591,
+     "lon": 88.33205,
+     "category": "Wildlife",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Zoological_Garden,_Alipore",
+     "wikidata": "Q3346440",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-09"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Avani Riverside Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah district"
+    },
+    {
+     "title": "Gadiara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Nabanna",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah"
+    },
+    {
+     "title": "Nivedita Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Ramakrishna Mission",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Samta, India",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "The Great Banyan",
+     "reason": "merged into Acharya Jagadish Chandra Bose Indian Botanic Garden",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Dinabandhu Institution",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Garden Reach",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Garden Reach Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Garden Reach Shipbuilders & Engineers",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gwalior Monument",
+     "reason": "merged into Fort William, West Bengal",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalighat Temple",
+     "reason": "duplicate of Kalighat Kali Temple (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Marble Palace",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Marble Palace Zoo",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nakhoda Mosque",
+     "reason": "merged into Armenian Church of the Holy Nazareth",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Osmond Memorial Church",
+     "reason": "merged into Church of the Lord Jesus, Kolkata",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Outram Ghat",
+     "reason": "merged into Babu Ghat",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Prinsep Ghat",
+     "reason": "merged into Fort William, West Bengal",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Victoria Memorial, Kolkata",
+     "reason": "duplicate of Victoria Memorial (same wikidata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Wellesley Gol Talab",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Zoological Garden, Alipore",
+     "reason": "merged into Alipore Central Jail",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asutosh Museum of Indian Art",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "B. B. D. Bagh",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Birla Industrial & Technological Museum",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Birla Mandir, Kolkata",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Calcutta Jain Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lascar War Memorial",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asutosh Museum of Indian Art",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Balaram Mandir",
+     "reason": "district mismatch (Kolkata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Basri Shah Mosque",
+     "reason": "district mismatch (Kolkata)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tipu Sultan Mosque",
+     "reason": "district mismatch (Kolkata)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 25,
- "merged": 47,
- "review": 769,
+ "written": 28,
+ "merged": 57,
+ "review": 770,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
