@@ -35543,11 +35543,69 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Ganderbal": {
+   "state": "jammu-kashmir",
+   "district": "Ganderbal",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 94,
+   "added": [
+    {
+     "name": "Anchar Lake",
+     "district": "Ganderbal",
+     "category": "Lake",
+     "wikidata": "Q15180386",
+     "lat": 34.15,
+     "lon": 74.78333,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "1998 Wandhama massacre",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Anchar Lake",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 109,
+ "written": 110,
  "merged": 852,
- "review": 718,
+ "review": 717,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
