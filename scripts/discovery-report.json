@@ -10605,11 +10605,134 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "jammu-kashmir:Doda": {
+   "state": "jammu-kashmir",
+   "district": "Doda",
+   "candidates": 11,
+   "considered": 11,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 76,
+   "added": [
+    {
+     "name": "Baglihar Dam",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q460350",
+     "lat": 33.16194,
+     "lon": 75.32778,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Bhal Padri",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q97353743",
+     "lat": 32.9439,
+     "lon": 75.84158,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Bhalessa",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q104845465",
+     "lat": 33.03,
+     "lon": 75.9,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jai Valley",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q97355788",
+     "lat": 33.02798,
+     "lon": 75.77283,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jantroon Dhar",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q85770815",
+     "lat": 33.09388,
+     "lon": 75.77301,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chinta Valley",
+     "district": "Doda",
+     "category": "Nature",
+     "wikidata": "Q97354003",
+     "lat": 33.01736,
+     "lon": 75.72716,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Chinta Valley",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Doda district"
+    },
+    {
+     "title": "Lal Draman",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Doda district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 75,
+ "written": 81,
  "merged": 367,
- "review": 758,
+ "review": 759,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -10637,6 +10760,7 @@
   "jammu-kashmir:Bandipore",
   "jammu-kashmir:Baramulla",
   "jammu-kashmir:Budgam",
+  "jammu-kashmir:Doda",
   "kerala:Alappuzha",
   "kerala:Ernakulam",
   "kerala:Idukki",
