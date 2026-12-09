@@ -30490,6 +30490,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Chamoli": {
+   "state": "uttarakhand",
+   "district": "Chamoli",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 15,
@@ -31210,6 +31234,7 @@
   "uttar-pradesh:Unnao",
   "uttar-pradesh:Varanasi",
   "uttarakhand:Almora",
-  "uttarakhand:Bageshwar"
+  "uttarakhand:Bageshwar",
+  "uttarakhand:Chamoli"
  ]
 }
