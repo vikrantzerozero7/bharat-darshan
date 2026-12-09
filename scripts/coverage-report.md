@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-09T19:10:57
+Generated: 2026-12-09T20:10:41
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -16,10 +16,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Haryana | 62 | 59 | 18/23 | 13 | 37 | 18/56 |
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
 | Jharkhand | 54 | 51 | 15/24 | 9 | 7 | 19/54 |
-| Karnataka | 363 | 318 | 34/29 | 13 | 60 | 62/150 |
-| Kerala | 662 | 616 | 14/14 | 13 | 19 | 22/60 |
+| Karnataka | 364 | 319 | 34/29 | 13 | 59 | 62/150 |
+| Kerala | 663 | 617 | 14/14 | 13 | 19 | 22/60 |
 | Madhya Pradesh | 231 | 204 | 47/56 | 13 | 20 | 70/247 |
-| Maharashtra | 568 | 414 | 39/35 | 15 | 53 | 105/221 |
+| Maharashtra | 575 | 417 | 39/35 | 15 | 51 | 105/221 |
 | Manipur | 28 | 25 | 9/16 | 8 | 25 | 7/35 |
 | Meghalaya | 34 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -28,7 +28,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Punjab | 65 | 64 | 14/14 | 9 | 11 | 14/49 |
 | Rajasthan | 256 | 235 | 38/49 | 15 | 8 | 70/285 |
 | Sikkim | 37 | 32 | 6/6 | 10 | 10 | 8/6 |
-| Tamil Nadu | 708 | 647 | 38/38 | 14 | 12 | 58/99 |
+| Tamil Nadu | 709 | 648 | 38/38 | 14 | 12 | 58/99 |
 | Telangana | 124 | 119 | 24/31 | 12 | 5 | 33/81 |
 | Tripura | 23 | 22 | 8/8 | 8 | 22 | 6/12 |
 | Uttar Pradesh | 190 | 171 | 41/70 | 12 | 14 | 54/224 |
@@ -38,7 +38,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/2 | 4 | 12 | 3/10 |
 | Delhi | 71 | 68 | 10/11 | 11 | 2 | 3/4 |
-| Jammu and Kashmir | 100 | 95 | 16/19 | 12 | 7 | 17/126 |
+| Jammu and Kashmir | 101 | 96 | 16/19 | 12 | 6 | 17/126 |
 | Ladakh | 17 | 16 | 4/8 | 8 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
@@ -275,7 +275,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Lalbagh metro station | Bengaluru Urban | Garden | geosearch, wikipedia |
 | Mahalakshmi Layout | Bengaluru Urban | Palace | geosearch, wikipedia |
 | Mahalakshmi metro station | Bengaluru Urban | Palace | geosearch, wikipedia |
-| Mariyamma Temple | Dakshina Kannada | Temple | geosearch, wikipedia |
+| Masjid-e-Bilal | Bengaluru Urban | Monument | geosearch, wikipedia |
 
 ## Kerala
 
@@ -723,7 +723,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kareri Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | 1998 Wandhama massacre | Ganderbal | Temple | geosearch, wikipedia |
 | Kendriya Vidyalaya, Bantalab | Jammu | Lake | geosearch, wikipedia |
-| Mansar-Surinsar Lakes Wildlife Sanctuary | Jammu | Wildlife | review-retry |
 
 ## Ladakh
 
