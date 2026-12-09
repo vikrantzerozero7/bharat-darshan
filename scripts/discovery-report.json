@@ -1954,11 +1954,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Nagaon": {
+   "state": "assam",
+   "district": "Nagaon",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 75,
+   "added": [
+    {
+     "name": "Laokhowa Wildlife Sanctuary",
+     "district": "Nagaon",
+     "category": "Wildlife",
+     "wikidata": "Q3217688",
+     "lat": 26.50667,
+     "lon": 92.71056,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Laokhowa Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 13,
+ "written": 14,
  "merged": 29,
- "review": 728,
+ "review": 727,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -2019,6 +2051,7 @@
   "assam:Lakhimpur",
   "assam:Majuli",
   "assam:Morigaon",
+  "assam:Nagaon",
   "assam:Nalbari",
   "assam:Sivasagar",
   "assam:Sonitpur",
