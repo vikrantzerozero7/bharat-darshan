@@ -36971,9 +36971,42 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Latehar": {
+   "state": "jharkhand",
+   "district": "Latehar",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 54,
+   "added": [
+    {
+     "name": "Lodh Falls",
+     "district": "Latehar",
+     "category": "Waterfall",
+     "wikidata": "Q37423",
+     "lat": 23.48056,
+     "lon": 84.01944,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 119,
+ "written": 120,
  "merged": 856,
  "review": 709,
  "scannedScopes": [
@@ -37221,6 +37254,7 @@
   "jharkhand:Bokaro",
   "jharkhand:Deoghar",
   "jharkhand:Koderma",
+  "jharkhand:Latehar",
   "karnataka:Bagalkot",
   "karnataka:Ballari",
   "karnataka:Belagavi",
