@@ -45,7 +45,7 @@ concurrency:
 jobs:
   genuine:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 359
     env:
       PYTHONIOENCODING: utf-8
       BD_NEMTRON: "1"
@@ -55,7 +55,7 @@ jobs:
       BD_NEMTRON_GAP: "8.0"
       BD_NEMTRON_CONCURRENCY: "1"
       # 5h job timeout se pehle discovery stop -> build/commit ho jaaye.
-      BD_DEADLINE_MIN: "240"
+      BD_DEADLINE_MIN: "330"
       # Har district ke baad seed/progress push (cancel par bhi data safe).
       # Genuine apna progress/report rakhta hai (script env se set karta hai).
       BD_CHECKPOINT: "1"
