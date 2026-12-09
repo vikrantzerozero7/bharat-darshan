@@ -1,46 +1,46 @@
 # Coverage report
 
-Generated: 2026-12-09T14:16:26
+Generated: 2026-12-09T17:42:49
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 165 | 155 | 26/28 | 12 | 30 | 50/238 |
-| Arunachal Pradesh | 34 | 31 | 15/27 | 9 | 32 | 17/78 |
-| Assam | 68 | 65 | 18/35 | 8 | 11 | 20/153 |
-| Bihar | 112 | 96 | 27/34 | 12 | 10 | 31/84 |
+| Andhra Pradesh | 177 | 162 | 26/28 | 12 | 25 | 52/238 |
+| Arunachal Pradesh | 42 | 32 | 17/27 | 10 | 24 | 20/78 |
+| Assam | 70 | 67 | 19/35 | 8 | 9 | 20/153 |
+| Bihar | 113 | 96 | 27/34 | 12 | 10 | 31/84 |
 | Chhattisgarh | 78 | 62 | 26/30 | 12 | 18 | 31/126 |
-| Goa | 89 | 86 | 3/3 | 10 | 8 | 5/6 |
-| Gujarat | 172 | 151 | 32/33 | 13 | 15 | 60/130 |
-| Haryana | 61 | 59 | 18/23 | 13 | 37 | 18/56 |
+| Goa | 94 | 90 | 3/3 | 10 | 8 | 5/6 |
+| Gujarat | 187 | 160 | 32/33 | 13 | 14 | 61/130 |
+| Haryana | 62 | 59 | 18/23 | 13 | 37 | 18/56 |
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
-| Jharkhand | 52 | 50 | 15/24 | 9 | 7 | 19/54 |
-| Karnataka | 351 | 311 | 34/29 | 13 | 60 | 62/150 |
-| Kerala | 644 | 608 | 14/14 | 13 | 24 | 22/60 |
-| Madhya Pradesh | 229 | 202 | 47/56 | 13 | 21 | 70/247 |
-| Maharashtra | 539 | 401 | 39/35 | 14 | 54 | 105/221 |
-| Manipur | 27 | 24 | 9/16 | 8 | 26 | 7/35 |
-| Meghalaya | 33 | 29 | 8/12 | 9 | 22 | 11/28 |
+| Jharkhand | 54 | 51 | 15/24 | 9 | 7 | 19/54 |
+| Karnataka | 356 | 313 | 34/29 | 13 | 60 | 62/150 |
+| Kerala | 656 | 613 | 14/14 | 13 | 22 | 22/60 |
+| Madhya Pradesh | 230 | 203 | 47/56 | 13 | 20 | 70/247 |
+| Maharashtra | 552 | 408 | 39/35 | 14 | 57 | 105/221 |
+| Manipur | 28 | 25 | 9/16 | 8 | 25 | 7/35 |
+| Meghalaya | 34 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 157 | 138 | 29/30 | 12 | 7 | 47/130 |
-| Punjab | 63 | 62 | 14/14 | 9 | 12 | 14/49 |
-| Rajasthan | 247 | 229 | 38/49 | 15 | 9 | 70/285 |
-| Sikkim | 31 | 27 | 6/6 | 8 | 15 | 8/6 |
-| Tamil Nadu | 666 | 612 | 38/38 | 14 | 24 | 58/99 |
-| Telangana | 116 | 113 | 24/31 | 11 | 9 | 31/81 |
-| Tripura | 19 | 18 | 7/8 | 7 | 26 | 6/12 |
+| Odisha | 161 | 140 | 29/30 | 12 | 7 | 47/130 |
+| Punjab | 64 | 63 | 14/14 | 9 | 11 | 14/49 |
+| Rajasthan | 252 | 233 | 38/49 | 15 | 9 | 70/285 |
+| Sikkim | 37 | 32 | 6/6 | 10 | 10 | 8/6 |
+| Tamil Nadu | 695 | 637 | 38/38 | 14 | 16 | 58/99 |
+| Telangana | 123 | 118 | 24/31 | 12 | 5 | 33/81 |
+| Tripura | 23 | 22 | 8/8 | 8 | 22 | 6/12 |
 | Uttar Pradesh | 182 | 163 | 39/70 | 12 | 17 | 53/224 |
-| Uttarakhand | 71 | 69 | 12/13 | 7 | 10 | 19/56 |
-| West Bengal | 221 | 203 | 22/22 | 12 | 15 | 38/108 |
-| Andaman and Nicobar Islands | 37 | 36 | 4/4 | 8 | 9 | 8/102 |
-| Chandigarh | 19 | 19 | 1/1 | 6 | 1 | 3/1 |
-| Dadra and Nagar Haveli and Daman and Diu | 4 | 4 | 2/2 | 2 | 13 | 3/10 |
-| Delhi | 65 | 62 | 9/11 | 11 | 3 | 3/4 |
-| Jammu and Kashmir | 92 | 87 | 16/19 | 12 | 9 | 17/126 |
+| Uttarakhand | 72 | 70 | 12/13 | 8 | 10 | 19/56 |
+| West Bengal | 227 | 209 | 22/22 | 12 | 14 | 38/108 |
+| Andaman and Nicobar Islands | 39 | 36 | 4/4 | 8 | 2 | 9/102 |
+| Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
+| Dadra and Nagar Haveli and Daman and Diu | 4 | 4 | 2/2 | 2 | 12 | 3/10 |
+| Delhi | 68 | 65 | 10/11 | 11 | 2 | 3/4 |
+| Jammu and Kashmir | 98 | 93 | 16/19 | 12 | 8 | 17/126 |
 | Ladakh | 17 | 16 | 4/8 | 8 | 16 | 10/88 |
-| Puducherry | 19 | 16 | 3/4 | 5 | 26 | 5/60 |
+| Puducherry | 22 | 19 | 3/4 | 5 | 27 | 5/60 |
 
 ## Andhra Pradesh
 
@@ -54,22 +54,22 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Bhagwan Mahavir Government Museum | Kadapa | Monument | category, wikipedia |
 | Buckingham Canal | Kakinada | Monument | category, wikipedia |
-| Chalukya Kumararama Bhimeswara Temple | East Godavari | Temple | category, wikipedia |
 | Dr PVG Raju ACA Sports Complex | Vizianagaram | Monument | category, wikipedia |
 | Gautami Combined Cycle Power Plant | Kakinada | Monument | category, wikipedia |
 | ISKCON Temple, Bengaluru | Krishna | Temple | category, wikipedia |
 | Jegurupadu Combined Cycle Power Plant | East Godavari | Monument | category, wikipedia |
 | K. C. Canal | Kadapa | Monument | category, wikipedia |
 | Kadapa Ultra Mega Solar Park | Kadapa | Monument | category, wikipedia |
-| Kandaleru Dam | Nellore | Monument | category, wikipedia |
 | Koil Sagar | Krishna | Lake | category, wikipedia |
 | Krishnapatnam Port | Nellore | Monument | category, wikipedia |
+| Kurnool Ultra Mega Solar Park | Kurnool | Monument | category, wikipedia |
+| Meenakshi Power Plant Nellore | Nellore | Monument | category, wikipedia |
 
 ## Arunachal Pradesh
 
-**Districts with zero published places:** Bichom, Dibang Valley, East Kameng, Kamle, Keyi Panyor, Kurung Kumey, Lepa Rada, Longding, Siang, Tirap, Upper Subansiri, West Siang
+**Districts with zero published places:** Bichom, East Kameng, Kamle, Keyi Panyor, Kurung Kumey, Lepa Rada, Longding, Siang, Tirap, West Siang
 
-**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Palace, Cave, Stepwell, Garden, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -83,14 +83,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chenye Gompa | Anjaw | Monument | review-retry |
 | Chigu Co | Anjaw | Lake | review-retry |
 | Chikchar | Anjaw | Temple | review-retry |
-| D'Ering Memorial Wildlife Sanctuary | East Siang | Wildlife | review-retry |
 | Dajielin Temple | Anjaw | Temple | review-retry |
-| Dibang Wildlife Sanctuary | Dibang Valley | Wildlife | review-retry |
 | Dzong of Lhuntse | Lhuntse | Fort | review-retry |
+| Fort Hertz | Anjaw | Fort | review-retry |
+| Geqen Co | Anjaw | Lake | review-retry |
 
 ## Assam
 
-**Districts with zero published places:** Bajali, Baksa, Biswanath, Bongaigaon, Cachar, Chirang, Dhemaji, Dhubri, Dima Hasao, Goalpara, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
+**Districts with zero published places:** Baksa, Biswanath, Bongaigaon, Cachar, Chirang, Dhemaji, Dhubri, Dima Hasao, Goalpara, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
 
 **Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Dargah, Desert, Nature
 
@@ -106,8 +106,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Aokora Mosjid | Bajali | Monument | review-retry |
 | Boro Kali Bari Temple | Bajali | Temple | review-retry |
 | Changey Falls | Bajali | Waterfall | review-retry |
-| Ketakeshwar Dewal | Bajali | Temple | review-retry |
-| Laokhowa Wildlife Sanctuary | Nagaon | Wildlife | review-retry |
 | Malinithan | Bajali | Temple | review-retry |
 
 ## Bihar
@@ -186,7 +184,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Crystal Mall Rajkot | Rajkot | Monument | category, geosearch, wikipedia |
 | 1979 Machchhu dam failure | Morbi | Lake | geosearch, wikipedia |
 | Karelibaug | Vadodara | Garden | geosearch, wikipedia |
-| Ahmedpur Mandvi Beach | Gir Somnath | Monument | category, wikipedia |
 | Bhadbhut barrage | Narmada | Lake | category, wikipedia |
 | Gati Shakti Vishwavidyalaya | Vadodara | Monument | category, wikipedia |
 | Indroda Dinosaur and Fossil Park | Ahmedabad | Monument | category, wikipedia |
@@ -195,6 +192,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Morarji Desai Setu | Surat | Monument | category, wikipedia |
 | Nadabet | Vav-Tharad | Monument | category, wikipedia |
 | National Academy of Indian Railways | Vadodara | Monument | category, wikipedia |
+| Tuna Port | Kutch | Monument | category, wikipedia |
 
 ## Haryana
 
@@ -365,12 +363,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Bongal Pukhuri | Bishnupur | Lake | review-retry |
 | Bordol temple | Bishnupur | Temple | review-retry |
 | Dah Parvatiya | Bishnupur | Temple | review-retry |
-| East Karbi-Anglong Wildlife Sanctuary | Bishnupur | Wildlife | review-retry |
 | Fakim Wildlife Sanctuary | Bishnupur | Wildlife | review-retry |
 | Gangmou Than | Bishnupur | Temple | review-retry |
 | Jorhat Science Centre and Planetarium | Bishnupur | Museum | review-retry |
 | Khonoma Nature Conservation and Tragopan Sanctuary | Bishnupur | Wildlife | review-retry |
 | Kohima Botanical Garden | Bishnupur | Garden | review-retry |
+| Lake Shilloi | Phek | Lake | review-retry |
 
 ## Meghalaya
 
@@ -477,7 +475,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Madhopur Headworks | Pathankot | Monument | category, wikipedia |
 | Himani Chamunda | Kangra | Temple | review-retry |
 | Hiran Minar | Sheikhupura | Monument | review-retry |
-| Hujra of Mir Mahdi | Amritsar | Monument | review-retry |
 | Jama Masjid Dharamshala | Kangra | Monument | review-retry |
 | Kareri Lake | Kangra | Lake | review-retry |
 | Kartikeya Temple, Pehowa | Kurukshetra | Temple | review-retry |
@@ -506,7 +503,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Fort, Palace, Museum, Cave, Stepwell, Dargah, Desert, Nature
+**Categories missing entirely:** Fort, Palace, Cave, Stepwell, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -518,12 +515,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Q1279649 | — | Lake | wikidata |
 | Q31848759 | — | Lake | wikidata |
 | Q31848800 | — | Lake | wikidata |
-| Amitabh Bachchan Falls | Gangtok | Monument | review-retry |
 | Changey Falls | Pakyong | Waterfall | review-retry |
 | Jongsong Peak | Mangan | Hill Station | review-retry |
-| Kirateshwar Mahadev Temple | Gangtok | Temple | review-retry |
-| Nathang Valley | Pakyong | Hill Station | review-retry |
-| Ramgauri Sangralaya | Gangtok | Monument | review-retry |
+| Tibetan Refugee Self Help Centre Museum | Gangtok | Museum | review-retry |
+| Timbung Pokhari | Soreng | Lake | review-retry |
 
 ## Tamil Nadu
 
@@ -537,7 +532,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Sarada Mutt | — | Temple | hiwiki, wikidata, wikipedia |
 | Thrippara Shiva Kshetram | — | Temple | hiwiki, wikidata, wikipedia |
-| World War I Memorial | Tiruchirappalli | Monument | category, geosearch, wikipedia |
 | Adithyapuram Sun Temple | — | Temple | wikidata, wikipedia |
 | Amaramkavu | — | Temple | wikidata, wikipedia |
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
@@ -545,14 +539,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
 | Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 | Govindhampalayam | Karur | Temple | geosearch, wikipedia |
-| Mahatma Gandhi Memorial | Coimbatore | Monument | article, geosearch, wikipedia |
-| Alanduraiyar Temple | Ariyalur | Temple | category, wikipedia |
+| Chitlapakkam Lake | — | Lake | category, wikipedia |
+| Kargudi Kailasanathar Temple | Tiruchirappalli | Temple | category, wikipedia |
+| Kattubava Mosque | Pudukkottai | Monument | category, wikipedia |
 
 ## Telangana
 
 **Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Mahabubabad, Mahabubnagar, Medchal-Malkajgiri, Narayanpet, Rajanna Sircilla
 
-**Categories missing entirely:** Cave, Hill Station, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Hill Station, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -560,19 +555,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Kolleru Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | Thimmapur (Haveli), Warangal | Hanamkonda | Palace | geosearch, wikipedia |
-| Pandavula Gutta | Hanamkonda | Monument | category, wikipedia |
 | Peddamunigal | Nalgonda | Monument | category, wikipedia |
-| Trilinga Sanghameshwara Temple | Karimnagar | Temple | category, wikipedia |
-| Pocharam Lake | Adilabad | Lake | review-retry |
-| Ranganathaswamy Temple, Jiyaguda | Adilabad | Temple | review-retry |
 | Saroornagar Lake | Adilabad | Lake | review-retry |
 | Shamirpet Lake | Adilabad | Lake | review-retry |
 
 ## Tripura
 
-**Districts with zero published places:** Khowai
+**Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Waterfall, Museum, Cave, Stepwell, Garden, Hill Station, Dargah, Desert, Nature
+**Categories missing entirely:** Waterfall, Museum, Cave, Stepwell, Garden, Hill Station, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -618,7 +609,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Udham Singh Nagar
 
-**Categories missing entirely:** Fort, Palace, Museum, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
+**Categories missing entirely:** Fort, Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -646,7 +637,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Ahalya Sthan | — | Temple | hiwiki, wikidata, wikipedia |
-| Jagannath Temple, Digha | Purba Medinipur | Temple | category, geosearch, wikipedia |
 | Arra, Purba Bardhaman | Purba Bardhaman | Temple | geosearch, wikipedia |
 | Baidyanath Dham | — | Temple | wikidata, wikipedia |
 | Basuki Nath Mahadev Mandir | — | Temple | wikidata, wikipedia |
@@ -657,6 +647,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Rishyap | — | Hill Station | category, wikipedia |
 | Baba Mukteshwarnath Dham | Alipurduar | Temple | review-retry |
 | Gopinath Temple, Pabna | Alipurduar | Temple | review-retry |
+| Jeshorehwari Kali Temple | Alipurduar | Temple | review-retry |
 
 ## Andaman and Nicobar Islands
 
@@ -670,13 +661,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Garacharma Island | Port Blair | Hill Station | geosearch, wikipedia |
 | Henry Lawrence Island | South Andaman | Hill Station | geosearch, wikipedia |
-| Bennett Island | Nicobar | Lake | category, wikipedia |
-| Defence Island Wildlife Sanctuary | Nicobar | Lake | category, wikipedia |
-| Flat Island Wildlife Sanctuary | Nicobar | Lake | category, wikipedia |
-| Arial Island Wildlife Sanctuary | North and Middle Andaman | Wildlife | review-retry |
-| Bamboo Island Wildlife Sanctuary | North and Middle Andaman | Wildlife | review-retry |
-| Cuthbert Bay Wildlife Sanctuary | North and Middle Andaman | Wildlife | review-retry |
-| Kwangtung Island Wildlife Sanctuary | North and Middle Andaman | Wildlife | review-retry |
 
 ## Chandigarh
 
@@ -702,7 +686,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Dadra and Nagar Haveli Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Varkund | Daman | Stepwell | geosearch, wikipedia |
-| Diu Head | Diu | Lake | category, wikipedia |
 | Temple Two Inscriptions | — | Temple | wikidata |
 | Caves on Barad Hill | Diu | Cave | review-retry |
 | Gupta Prayag | Dadra and Nagar Haveli | Temple | review-retry |
@@ -712,10 +695,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Radhakrishna Temple | Dadra and Nagar Haveli | Temple | review-retry |
 | Shah Kotho | Dadra and Nagar Haveli | Fort | review-retry |
 | Tadkeshwar Mahadev Temple, Valsad | Dadra and Nagar Haveli | Temple | review-retry |
+| Vejal Kotho | Dadra and Nagar Haveli | Fort | review-retry |
 
 ## Delhi
 
-**Districts with zero published places:** East Delhi, North East Delhi, North West Delhi, Shahdara
+**Districts with zero published places:** East Delhi, North East Delhi, Shahdara
 
 **Categories missing entirely:** Waterfall, Cave, Hill Station, Desert, Heritage Town
 
@@ -725,7 +709,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Okhla Sanctuary | Delhi | Monument | category, geosearch, wikidata, wikipedia |
 | Baoli Ghaus Ali Shah | — | Stepwell | wikidata, wikipedia |
-| Wall of Truth | North West Delhi | Monument | review-retry |
 
 ## Jammu and Kashmir
 
@@ -742,7 +725,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Himani Chamunda | — | Temple | hiwiki, wikidata, wikipedia |
 | Kareri Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | 1998 Wandhama massacre | Ganderbal | Temple | geosearch, wikipedia |
-| Anchar Lake | Ganderbal | Lake | geosearch, wikipedia |
 | Kendriya Vidyalaya, Bantalab | Jammu | Lake | geosearch, wikipedia |
 | Jwala Ji Temple | Jammu | Temple | review-retry |
 | Mansar-Surinsar Lakes Wildlife Sanctuary | Jammu | Wildlife | review-retry |
