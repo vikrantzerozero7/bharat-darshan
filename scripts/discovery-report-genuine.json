@@ -30427,6 +30427,45 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 10,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Hindus",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "outside state (Uttar Pradesh)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 15,
@@ -31145,6 +31184,7 @@
   "uttar-pradesh:Sonbhadra",
   "uttar-pradesh:Sultanpur",
   "uttar-pradesh:Unnao",
-  "uttar-pradesh:Varanasi"
+  "uttar-pradesh:Varanasi",
+  "uttarakhand:Almora"
  ]
 }
