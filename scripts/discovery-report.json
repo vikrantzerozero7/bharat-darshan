@@ -1405,10 +1405,89 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Kamrup": {
+   "state": "assam",
+   "district": "Kamrup",
+   "candidates": 22,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-hajo",
+     "parentName": "Hajo",
+     "name": "Hayagriva Madhava Temple",
+     "lat": 26.2427,
+     "lon": 91.5265,
+     "category": "Temple",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple",
+     "wikidata": "Q6512504",
+     "source": "Hindu temples in Kamrup district",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-doul-govinda-temple",
+     "parentName": "Doul Govinda Temple",
+     "name": "Manikarneswar Devalaya",
+     "lat": 26.20714,
+     "lon": 91.748,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarneswar_Devalaya",
+     "wikidata": "Q121734000",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-umananda-temple",
+     "parentName": "Umananda Temple",
+     "name": "Umananda Island",
+     "lat": 26.19639,
+     "lon": 91.745,
+     "category": "Temple",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Umananda_Island",
+     "wikidata": "Q7881087",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hayagriva Madhava Temple",
+     "reason": "merged into Hajo",
+     "category": "Hindu temples in Kamrup district"
+    },
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manikarneswar Devalaya",
+     "reason": "merged into Doul Govinda Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Umananda Island",
+     "reason": "merged into Umananda Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Baghdoba",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 22,
+ "merged": 25,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
