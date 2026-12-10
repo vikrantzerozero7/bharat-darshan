@@ -5483,10 +5483,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Patan": {
+   "state": "gujarat",
+   "district": "Patan",
+   "candidates": 6,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-rani-ki-vav",
+     "parentName": "Rani ki Vav",
+     "name": "Sahasralinga Tank",
+     "lat": 23.8625,
+     "lon": 72.09722,
+     "category": "Lake",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sahasralinga_Tank",
+     "wikidata": "Q7399544",
+     "source": "Tourist attractions in Patan district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sahasralinga Tank",
+     "reason": "merged into Rani ki Vav",
+     "category": "Tourist attractions in Patan district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 135,
+ "merged": 136,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
