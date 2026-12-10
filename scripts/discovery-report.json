@@ -20790,10 +20790,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Sawai Madhopur": {
+   "state": "rajasthan",
+   "district": "Sawai Madhopur",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-ranthambore-national-park",
+     "parentName": "Ranthambore National Park",
+     "name": "Shilpgram, Sawai Madhopur",
+     "lat": 26.01733,
+     "lon": 76.50257,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shilpgram,_Sawai_Madhopur",
+     "wikidata": "Q15961490",
+     "source": "Tourist attractions in Sawai Madhopur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Shilpgram, Sawai Madhopur",
+     "reason": "merged into Ranthambore National Park",
+     "category": "Tourist attractions in Sawai Madhopur district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 540,
+ "merged": 541,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
