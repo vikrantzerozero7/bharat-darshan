@@ -16365,10 +16365,76 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "maharashtra:Mumbai Suburban": {
+   "state": "maharashtra",
+   "district": "Mumbai Suburban",
+   "candidates": 19,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-siddhivinayak-temple-mumbai",
+     "parentName": "Siddhivinayak Temple, Mumbai",
+     "name": "Prabhadevi Temple",
+     "lat": 19.01451,
+     "lon": 72.82753,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prabhadevi_Temple",
+     "wikidata": "Q55861842",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-church-of-our-lady-of-good-counsel-and-shrine-of-st-anthony-sion",
+     "parentName": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "name": "Sion Hillock Fort",
+     "lat": 19.0467,
+     "lon": 72.8677,
+     "category": "Fort",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sion_Hillock_Fort",
+     "wikidata": "Q7525357",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mahalaxmi, Mumbai",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Prabhadevi Temple",
+     "reason": "merged into Siddhivinayak Temple, Mumbai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shitaladevi Mandir metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sion Hillock Fort",
+     "reason": "merged into Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Signature Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 428,
+ "merged": 430,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
