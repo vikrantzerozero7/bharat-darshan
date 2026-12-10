@@ -517,10 +517,53 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "andhra-pradesh:Kadapa": {
+   "state": "andhra-pradesh",
+   "district": "Kadapa",
+   "candidates": 14,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-gandikota",
+     "parentName": "Gandikota",
+     "name": "Madhavaraya Temple, Gandikota",
+     "lat": 14.81306,
+     "lon": 78.28389,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhavaraya_Temple,_Gandikota",
+     "wikidata": "Q17351044",
+     "source": "Hindu temples in Kadapa district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "K. C. Canal",
+     "reason": "nemtron: place - Infrastructure, not a leisure destination",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Madhavaraya Temple, Gandikota",
+     "reason": "merged into Gandikota",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Kadapa Ultra Mega Solar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kadapa district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 11,
+ "merged": 12,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
