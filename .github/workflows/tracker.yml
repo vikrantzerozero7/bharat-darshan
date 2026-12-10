@@ -56,6 +56,15 @@ jobs:
           token: ${{ secrets.PRIVATE_CODE_TOKEN }}
           path: _code
 
+      - name: Sync workspace to latest main
+        run: |
+          # Queued run trigger-time SHA par checkout hota hai. Lock milne ke
+          # baad tree stale ho sakta hai - isliye latest main par reset karo,
+          # warna purana tracker-state.json naya complete cycle overwrite kar
+          # sakta hai.
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Assemble workspace (public state + private code)
         run: |
           rm -rf scripts
