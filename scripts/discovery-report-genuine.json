@@ -3810,10 +3810,76 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "karnataka:Kodagu": {
+   "state": "karnataka",
+   "district": "Kodagu",
+   "candidates": 29,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-madikeri",
+     "parentName": "Madikeri",
+     "name": "St. Mark's Church, Mercara",
+     "lat": 12.42037,
+     "lon": 75.73929,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Church,_Mercara",
+     "wikidata": "Q24929183",
+     "source": "Buildings and structures in Kodagu district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Madikeri Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kodagu district"
+    },
+    {
+     "title": "St. Mark's Church, Mercara",
+     "reason": "merged into Madikeri",
+     "category": "Buildings and structures in Kodagu district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 108,
+ "merged": 110,
  "review": 667,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
