@@ -41795,10 +41795,109 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 19,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Bhimtal",
+     "lat": 29.35,
+     "lon": 79.5667,
+     "category": "Lake",
+     "distanceKm": 1.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhimtal",
+     "wikidata": "Q795774",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhimtal",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Naini Tal Yacht Club",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Birla Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nainital Forest Division",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 888,
+ "merged": 891,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
