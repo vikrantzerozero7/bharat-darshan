@@ -47769,10 +47769,118 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Howrah": {
+   "state": "west-bengal",
+   "district": "Howrah",
+   "candidates": 25,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-acharya-jagadish-chandra-bose-indian-botanic-garden",
+     "parentName": "Acharya Jagadish Chandra Bose Indian Botanic Garden",
+     "name": "The Great Banyan",
+     "lat": 22.5608,
+     "lon": 88.2868,
+     "category": "Nature",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/The_Great_Banyan",
+     "wikidata": "Q2509765",
+     "source": "Tourist attractions in Howrah district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avani Riverside Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah district"
+    },
+    {
+     "title": "Gadiara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Nabanna",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Howrah"
+    },
+    {
+     "title": "Nivedita Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Ramakrishna Mission",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Howrah"
+    },
+    {
+     "title": "Samta, India",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "The Great Banyan",
+     "reason": "merged into Acharya Jagadish Chandra Bose Indian Botanic Garden",
+     "category": "Tourist attractions in Howrah district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 1044,
+ "merged": 1046,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
