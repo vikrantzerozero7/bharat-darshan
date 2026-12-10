@@ -48460,10 +48460,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "delhi:Old Delhi": {
+   "state": "delhi",
+   "district": "Old Delhi",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 74,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-jama-masjid",
+     "parentName": "Jama Masjid",
+     "name": "Naya Mandir",
+     "lat": 28.65278,
+     "lon": 77.23178,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Naya_Mandir",
+     "wikidata": "Q6983043",
+     "source": "temple in Old Delhi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Naya Mandir",
+     "reason": "merged into Jama Masjid",
+     "category": "temple in Old Delhi"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1152,
+ "merged": 1153,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
