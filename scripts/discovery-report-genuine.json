@@ -54923,10 +54923,63 @@
      "category": "Churches in Srinagar"
     }
    ]
+  },
+  "jammu-kashmir:Udhampur": {
+   "state": "jammu-kashmir",
+   "district": "Udhampur",
+   "candidates": 8,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 105,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-mansar-lake",
+     "parentName": "Mansar Lake",
+     "name": "Surinsar Lake",
+     "lat": 32.69608,
+     "lon": 75.14681,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surinsar_Lake",
+     "wikidata": "Q97356201",
+     "source": "Tourist attractions in Udhampur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surinsar Lake",
+     "reason": "merged into Mansar Lake",
+     "category": "Tourist attractions in Udhampur district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 169,
- "merged": 1296,
+ "merged": 1297,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
