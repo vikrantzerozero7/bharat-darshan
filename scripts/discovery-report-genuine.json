@@ -41966,10 +41966,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Chandauli": {
+   "state": "uttar-pradesh",
+   "district": "Chandauli",
+   "candidates": 7,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Jain religious sites",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Sarnath",
+     "lat": 25.378,
+     "lon": 83.0251,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourism in Uttar Pradesh: Jain religious sites"
+    },
+    {
+     "title": "Sarnath",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 857,
+ "merged": 859,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
