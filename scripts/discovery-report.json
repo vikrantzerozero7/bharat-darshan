@@ -8257,10 +8257,48 @@
      "category": "Hindu temples in Hassan district"
     }
    ]
+  },
+  "karnataka:Kodagu": {
+   "state": "karnataka",
+   "district": "Kodagu",
+   "candidates": 20,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-madikeri",
+     "parentName": "Madikeri",
+     "name": "St. Mark's Church, Mercara",
+     "lat": 12.42037,
+     "lon": 75.73929,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Church,_Mercara",
+     "wikidata": "Q24929183",
+     "source": "Buildings and structures in Kodagu district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Madikeri Fort",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Kodagu district"
+    },
+    {
+     "title": "St. Mark's Church, Mercara",
+     "reason": "merged into Madikeri",
+     "category": "Buildings and structures in Kodagu district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 203,
+ "merged": 204,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
