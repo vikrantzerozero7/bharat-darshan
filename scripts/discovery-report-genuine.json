@@ -47169,10 +47169,88 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Cooch Behar": {
+   "state": "west-bengal",
+   "district": "Cooch Behar",
+   "candidates": 14,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-madan-mohan-temple-cooch-behar",
+     "parentName": "Madan Mohan temple, Cooch Behar",
+     "name": "Sagardighi",
+     "lat": 26.3211,
+     "lon": 89.4398,
+     "category": "Lake",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sagardighi_(Cooch_Behar,_India)",
+     "wikidata": "Q7399048",
+     "source": "Tourist attractions in Cooch Behar district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sagardighi",
+     "reason": "merged into Madan Mohan temple, Cooch Behar",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 1024,
+ "merged": 1026,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
