@@ -22127,10 +22127,76 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Hoshangabad": {
+   "state": "madhya-pradesh",
+   "district": "Hoshangabad",
+   "candidates": 13,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-jata-shankar",
+     "parentName": "Jata Shankar",
+     "name": "Jatashankar",
+     "lat": 22.482,
+     "lon": 78.439,
+     "category": "Cave",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jatashankar",
+     "wikidata": "Q6164506",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-pachmarhi",
+     "parentName": "Pachmarhi",
+     "name": "Pachmarhi Biosphere Reserve",
+     "lat": 22.47,
+     "lon": 78.41,
+     "category": "Wildlife",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pachmarhi_Biosphere_Reserve",
+     "wikidata": "Q7122045",
+     "source": "Tourist attractions in Hoshangabad district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jatashankar",
+     "reason": "merged into Jata Shankar",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Pachmarhi Biosphere Reserve",
+     "reason": "merged into Pachmarhi",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Satpura Tiger Reserve",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Hoshangabad district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 481,
+ "merged": 483,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
