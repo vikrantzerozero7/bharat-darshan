@@ -28835,10 +28835,140 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Mathura": {
+   "state": "uttar-pradesh",
+   "district": "Mathura",
+   "candidates": 25,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-barsana",
+     "parentName": "Barsana",
+     "name": "Radha Rani Temple",
+     "lat": 27.65028,
+     "lon": 77.37361,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Rani_Temple",
+     "wikidata": "Q106946645",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kans-quila",
+     "parentName": "Kans Quila",
+     "name": "Jama Mosque, Mathura",
+     "lat": 27.5063,
+     "lon": 77.6798,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Mathura",
+     "wikidata": "Q6127162",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-iskcon-temple-vrindavan",
+     "parentName": "ISKCON Temple, Vrindavan",
+     "name": "Prem Mandir, Vrindavan",
+     "lat": 27.57246,
+     "lon": 77.67249,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",
+     "wikidata": "Q16609019",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kans-quila",
+     "parentName": "Kans Quila",
+     "name": "Shahi Eidgah Mosque",
+     "lat": 27.50833,
+     "lon": 77.68333,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shahi_Eidgah_Mosque",
+     "wikidata": "Q138411055",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kans-quila",
+     "parentName": "Kans Quila",
+     "name": "Dwarkadhish Temple, Mathura",
+     "lat": 27.50512,
+     "lon": 77.68502,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple,_Mathura",
+     "wikidata": "Q24932536",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Krishna Janmasthan Temple Complex",
+     "reason": "duplicate of Krishna Janmabhoomi (42% duplicate - already available)",
+     "category": "Tourist attractions in Mathura"
+    },
+    {
+     "title": "Radha Rani Temple",
+     "reason": "merged into Barsana",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Jama Mosque, Mathura",
+     "reason": "merged into Kans Quila",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mirzapur stele inscription",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Prem Mandir, Vrindavan",
+     "reason": "merged into ISKCON Temple, Vrindavan",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ramakrishna Mission Sevashrama",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shahi Eidgah Mosque",
+     "reason": "merged into Kans Quila",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dwarkadhish Temple, Mathura",
+     "reason": "merged into Kans Quila",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 724,
+ "merged": 729,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
