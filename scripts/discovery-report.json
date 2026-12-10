@@ -33561,10 +33561,155 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Budgam": {
+   "state": "jammu-kashmir",
+   "district": "Budgam",
+   "candidates": 23,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 105,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Mazar-i-Salatin",
+     "lat": 34.09498,
+     "lon": 74.80613,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
+     "wikidata": "Q141949978",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Pathar Mosque",
+     "lat": 34.09194,
+     "lon": 74.80583,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
+     "wikidata": "Q24911545",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-salim-ali-national-park",
+     "parentName": "Salim Ali National Park",
+     "name": "Raghunath Temple, Srinagar",
+     "lat": 34.08568,
+     "lon": 74.80545,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
+     "wikidata": "Q110912713",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Makhdoom Sahib Shrine",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mazar-i-Salatin",
+     "reason": "merged into Khanqah-e-Mu'alla",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pathar Mosque",
+     "reason": "merged into Khanqah-e-Mu'alla",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Raghunath Temple, Srinagar",
+     "reason": "merged into Salim Ali National Park",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rajbagh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sheikh bagh cemetery",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Badami Bagh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sonwar Bagh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 859,
+ "merged": 864,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
