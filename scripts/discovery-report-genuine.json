@@ -46698,10 +46698,125 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Alipurduar": {
+   "state": "west-bengal",
+   "district": "Alipurduar",
+   "candidates": 18,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Aryaman Tea Estate",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Alipurduar district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "outside state (Rajshahi Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "outside state (Khulna Division)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lebong Valley",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "outside state (Bihar)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lebong Valley",
+     "reason": "district mismatch (Darjeeling)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 1009,
+ "merged": 1010,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
