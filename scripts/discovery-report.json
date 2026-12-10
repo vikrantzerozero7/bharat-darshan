@@ -8295,10 +8295,79 @@
      "category": "Buildings and structures in Kodagu district"
     }
    ]
+  },
+  "karnataka:Mandya": {
+   "state": "karnataka",
+   "district": "Mandya",
+   "candidates": 19,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-cheluvanarayana-swamy-temple",
+     "parentName": "Cheluvanarayana Swamy Temple",
+     "name": "Melukote",
+     "lat": 12.65944,
+     "lon": 76.64833,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Melukote",
+     "wikidata": "Q2667680",
+     "source": "Hindu temples in Mandya district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-masjid-i-ala",
+     "parentName": "Masjid-i-Ala",
+     "name": "Srirangapatna",
+     "lat": 12.414,
+     "lon": 76.704,
+     "category": "Heritage Town",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+     "wikidata": "Q653988",
+     "source": "Tourist attractions in Mandya district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-colonel-bailey-s-dungeon",
+     "parentName": "Colonel Bailey's Dungeon",
+     "name": "Tipu Sultan Fort",
+     "lat": 12.425,
+     "lon": 76.676,
+     "category": "Fort",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan_Fort",
+     "wikidata": "Q24032111",
+     "source": "Buildings and structures in Mandya district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Melukote",
+     "reason": "merged into Cheluvanarayana Swamy Temple",
+     "category": "Hindu temples in Mandya district"
+    },
+    {
+     "title": "Srirangapatna",
+     "reason": "merged into Masjid-i-Ala",
+     "category": "Tourist attractions in Mandya district"
+    },
+    {
+     "title": "Tipu Sultan Fort",
+     "reason": "merged into Colonel Bailey's Dungeon",
+     "category": "Buildings and structures in Mandya district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 204,
+ "merged": 207,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
