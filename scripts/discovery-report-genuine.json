@@ -29938,10 +29938,96 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Ajmer": {
+   "state": "rajasthan",
+   "district": "Ajmer",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-akbari-fort-and-museum",
+     "parentName": "Akbari Fort & Museum",
+     "name": "Badshahi Haveli",
+     "lat": 26.46139,
+     "lon": 74.63122,
+     "category": "Monument",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Badshahi_Haveli",
+     "wikidata": "Q85744882",
+     "source": "Buildings and structures in Ajmer",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-ajmer",
+     "parentName": "Ajmer",
+     "name": "Delhi Gate, Ajmer",
+     "lat": 26.4621,
+     "lon": 74.6276,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Delhi_Gate,_Ajmer",
+     "wikidata": "Q97459263",
+     "source": "Tourist attractions in Ajmer",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "rajasthan-ajmer-sharif-dargah",
+     "parentName": "Ajmer Sharif Dargah",
+     "name": "Tripolia Gate",
+     "lat": 26.45602,
+     "lon": 74.62678,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tripolia_Gate",
+     "wikidata": "Q85847851",
+     "source": "Buildings and structures in Ajmer",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Badshahi Haveli",
+     "reason": "merged into Akbari Fort & Museum",
+     "category": "Buildings and structures in Ajmer"
+    },
+    {
+     "title": "Delhi Gate, Ajmer",
+     "reason": "similar 71% merged into Ajmer",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Shrine of Mu'in al-Din Chishti",
+     "reason": "duplicate of Ajmer Sharif Dargah (42% duplicate - already available)",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Tripolia Gate",
+     "reason": "merged into Ajmer Sharif Dargah",
+     "category": "Buildings and structures in Ajmer"
+    },
+    {
+     "title": "Urs festival, Ajmer",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Ajmer"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 570,
+ "merged": 573,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
