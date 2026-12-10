@@ -28419,10 +28419,71 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Jaunpur": {
+   "state": "uttar-pradesh",
+   "district": "Jaunpur",
+   "candidates": 9,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-shahi-qila-jaunpur",
+     "parentName": "Shahi Qila, Jaunpur",
+     "name": "Atala Mosque, Jaunpur",
+     "lat": 25.75265,
+     "lon": 82.69062,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Atala_Mosque,_Jaunpur",
+     "wikidata": "Q4812686",
+     "source": "Mosques in Jaunpur, Uttar Pradesh",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-shahi-qila-jaunpur",
+     "parentName": "Shahi Qila, Jaunpur",
+     "name": "Lal Darwaza Mosque",
+     "lat": 25.7525,
+     "lon": 82.69028,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lal_Darwaza_Mosque",
+     "wikidata": "Q6480041",
+     "source": "Mosques in Jaunpur, Uttar Pradesh",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Atala Mosque, Jaunpur",
+     "reason": "merged into Shahi Qila, Jaunpur",
+     "category": "Mosques in Jaunpur, Uttar Pradesh"
+    },
+    {
+     "title": "Lal Darwaza Mosque",
+     "reason": "merged into Shahi Qila, Jaunpur",
+     "category": "Mosques in Jaunpur, Uttar Pradesh"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 719,
+ "merged": 721,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
