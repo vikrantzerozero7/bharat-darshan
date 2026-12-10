@@ -22400,10 +22400,221 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Madurai": {
+   "state": "tamil-nadu",
+   "district": "Madurai",
+   "candidates": 46,
+   "considered": 21,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 714,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-kazimar-big-mosque",
+     "parentName": "Kazimar Big Mosque",
+     "name": "Sungam Mosque",
+     "lat": 9.91275,
+     "lon": 78.1142,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sungam_Mosque",
+     "wikidata": "Q24265178",
+     "source": "Buildings and structures in Madurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-goripalayam-mosque",
+     "parentName": "Goripalayam Mosque",
+     "name": "Tamukkam Palace",
+     "lat": 9.93101,
+     "lon": 78.13252,
+     "category": "Palace",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tamukkam_Palace",
+     "wikidata": "Q16933938",
+     "source": "Tourist attractions in Madurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-goripalayam-mosque",
+     "parentName": "Goripalayam Mosque",
+     "name": "Thiru Aappanoor",
+     "lat": 9.9305,
+     "lon": 78.1228,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiru_Aappanoor",
+     "wikidata": "Q12984017",
+     "source": "Hindu temples in Madurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-subramaniya-swamy-temple-thiruparankundram",
+     "parentName": "Subramaniya Swamy Temple, Thiruparankundram",
+     "name": "Thiruparankundram Dargah",
+     "lat": 9.8764,
+     "lon": 78.0693,
+     "category": "Dargah",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruparankundram_Dargah",
+     "wikidata": "Q17052879",
+     "source": "Tourist attractions in Madurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-subramaniya-swamy-temple-thiruparankundram",
+     "parentName": "Subramaniya Swamy Temple, Thiruparankundram",
+     "name": "Thirupparankundram Rock-cut Cave and Inscription",
+     "lat": 9.87417,
+     "lon": 78.07056,
+     "category": "Cave",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirupparankundram_Rock-cut_Cave_and_Inscription",
+     "wikidata": "Q61064527",
+     "source": "Tourist attractions in Madurai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-narasingam-yoga-narasimha-perumal-temple",
+     "parentName": "Narasingam Yoga Narasimha Perumal Temple",
+     "name": "Yanaimalai",
+     "lat": 9.96748,
+     "lon": 78.19252,
+     "category": "Nature",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yanaimalai",
+     "wikidata": "Q15694332",
+     "source": "Hindu temples in Madurai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-gandhi-memorial-museum-madurai",
+     "parentName": "Gandhi Memorial Museum, Madurai",
+     "name": "Prasanna Venkatachalapathy Temple, Tallakulam",
+     "lat": 9.93408,
+     "lon": 78.13589,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prasanna_Venkatachalapathy_Temple,_Tallakulam",
+     "wikidata": "Q114243817",
+     "source": "Hindu temples in Madurai",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Meenakshi Temple",
+     "reason": "duplicate of Meenakshi Amman Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Pallichandai Silaiman",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Sungam Mosque",
+     "reason": "merged into Kazimar Big Mosque",
+     "category": "Buildings and structures in Madurai"
+    },
+    {
+     "title": "Tamukkam Palace",
+     "reason": "merged into Goripalayam Mosque",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Thiru Aappanoor",
+     "reason": "merged into Goripalayam Mosque",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Thiruparankundram Dargah",
+     "reason": "merged into Subramaniya Swamy Temple, Thiruparankundram",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Thirupparankundram Rock-cut Cave and Inscription",
+     "reason": "merged into Subramaniya Swamy Temple, Thiruparankundram",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Thiruvedagam",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Madurai"
+    },
+    {
+     "title": "Yanaimalai",
+     "reason": "merged into Narasingam Yoga Narasimha Perumal Temple",
+     "category": "Hindu temples in Madurai district"
+    },
+    {
+     "title": "Madurai Central Prison",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Madurai"
+    },
+    {
+     "title": "Prasanna Venkatachalapathy Temple, Tallakulam",
+     "reason": "merged into Gandhi Memorial Museum, Madurai",
+     "category": "Hindu temples in Madurai"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kalaiyar Kovil",
+     "reason": "district mismatch (Sivaganga)",
+     "category": "Tourist attractions in Madurai"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 594,
+ "merged": 601,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
