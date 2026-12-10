@@ -51095,10 +51095,185 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "andaman-nicobar:South Andaman": {
+   "state": "andaman-nicobar",
+   "district": "South Andaman",
+   "candidates": 39,
+   "considered": 26,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 39,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-port-blair-islands",
+     "parentName": "Port Blair Islands",
+     "name": "Button Islands",
+     "lat": 12.27,
+     "lon": 93.045,
+     "category": "Nature",
+     "distanceKm": 2.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Button_Islands_(Andaman_Islands)",
+     "wikidata": "Q9182456",
+     "source": "Islands of South Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Defence Island Wildlife Sanctuary",
+     "lat": 11.95,
+     "lon": 92.6,
+     "category": "Wildlife",
+     "distanceKm": 19.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Defence_Island_Wildlife_Sanctuary",
+     "wikidata": "Q28170195",
+     "source": "South Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Button Islands",
+     "reason": "similar 71% merged into Port Blair Islands",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Diocese of Port Blair",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Port Blair"
+    },
+    {
+     "title": "Henry Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Inglis Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "John Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Nicholson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Sir William Peel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Wilson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Bombooflat",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Defence Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Defence Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Ferrargunj",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Hutbay",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "James Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Kyd Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Lok Niwas, Port Blair",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Port Blair"
+    },
+    {
+     "title": "Manglutan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Napier Bay Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "North Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "The Brothers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Tushnabad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Twin Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    }
+   ]
   }
  },
  "written": 163,
- "merged": 1158,
+ "merged": 1160,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
