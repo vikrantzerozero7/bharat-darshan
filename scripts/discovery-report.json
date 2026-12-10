@@ -51383,10 +51383,353 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "puducherry:Puducherry": {
+   "state": "puducherry",
+   "district": "Puducherry",
+   "candidates": 53,
+   "considered": 33,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [
+    {
+     "parent": "puducherry-promenade-beach",
+     "parentName": "Promenade Beach",
+     "name": "Fort Louis",
+     "lat": 11.9318,
+     "lon": 79.8331,
+     "category": "Fort",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Louis_(Pondicherry)",
+     "wikidata": "Q17006679",
+     "source": "Forts in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-pondicherry-museum",
+     "parentName": "Pondicherry Museum",
+     "name": "Romain Rolland Library",
+     "lat": 11.93421,
+     "lon": 79.8351,
+     "category": "Museum",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Romain_Rolland_Library",
+     "wikidata": "Q24886362",
+     "source": "Buildings and structures in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-sri-aurobindo-ashram",
+     "parentName": "Sri Aurobindo Ashram",
+     "name": "Varadharaja Perumal Temple, Puducherry",
+     "lat": 11.94083,
+     "lon": 79.83,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry",
+     "wikidata": "Q24938746",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-sri-aurobindo-ashram",
+     "parentName": "Sri Aurobindo Ashram",
+     "name": "Vedapureeswarar Temple, Pondicherry",
+     "lat": 11.93986,
+     "lon": 79.82978,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vedapureeswarar_Temple,_Pondicherry",
+     "wikidata": "Q24938843",
+     "source": "Shiva temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-promenade-beach",
+     "parentName": "Promenade Beach",
+     "name": "French War Memorial",
+     "lat": 11.93192,
+     "lon": 79.83539,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/French_War_Memorial_(Puducherry)",
+     "wikidata": "Q18750135",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-pondicherry-museum",
+     "parentName": "Pondicherry Museum",
+     "name": "Immaculate Conception Cathedral, Pondicherry",
+     "lat": 11.93299,
+     "lon": 79.83055,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Pondicherry",
+     "wikidata": "Q1659902",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-auroville",
+     "parentName": "Auroville",
+     "name": "Matrimandir",
+     "lat": 12.00721,
+     "lon": 79.81066,
+     "category": "Monument",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Matrimandir",
+     "wikidata": "Q505286",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Aayiram Kaliamman Temple",
+     "lat": 10.92373,
+     "lon": 79.8299,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aayiram_Kaliamman_Temple",
+     "wikidata": "Q48731807",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Kailasanathar Temple, Karaikal",
+     "lat": 10.9237,
+     "lon": 79.8328,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Karaikal",
+     "wikidata": "Q30692836",
+     "source": "Shiva temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Karaikal Beach",
+     "lat": 10.918,
+     "lon": 79.853,
+     "category": "Nature",
+     "distanceKm": 2.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karaikal_Beach",
+     "wikidata": "Q28172722",
+     "source": "Beaches of Puducherry",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "puducherry-basilica-of-the-sacred-heart-of-jesus-pondicherry",
+     "parentName": "Basilica of the Sacred Heart of Jesus, Pondicherry",
+     "name": "Meerapalli",
+     "lat": 11.928,
+     "lon": 79.83,
+     "category": "Dargah",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Meerapalli",
+     "wikidata": "Q24578028",
+     "source": "Mosques in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Nithyakalyana Perumal Temple, Karaikal",
+     "lat": 10.9231,
+     "lon": 79.8324,
+     "category": "Temple",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_Temple,_Karaikal",
+     "wikidata": "Q26258394",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Fort Louis",
+     "reason": "merged into Promenade Beach",
+     "category": "Forts in Puducherry"
+    },
+    {
+     "title": "Panchavatee Hanuman Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Romain Rolland Library",
+     "reason": "merged into Pondicherry Museum",
+     "category": "Buildings and structures in Puducherry"
+    },
+    {
+     "title": "Tirunallar Dharbaranyeswarar Temple",
+     "reason": "duplicate of Tirunallar Saniswaran Temple (69% duplicate - already available)",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Varadharaja Perumal Temple, Puducherry",
+     "reason": "merged into Sri Aurobindo Ashram",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Vedapureeswarar Temple, Pondicherry",
+     "reason": "merged into Sri Aurobindo Ashram",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Battle of Pondicherry",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "French War Memorial",
+     "reason": "merged into Promenade Beach",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Immaculate Conception Cathedral, Pondicherry",
+     "reason": "merged into Pondicherry Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lok Niwas, Pondicherry",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lycée français de Pondichéry",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Matrimandir",
+     "reason": "merged into Auroville",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pondicherry",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Siege of Pondicherry",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Aayiram Kaliamman Temple",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Kailasanathar Temple, Karaikal",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Karaikal Beach",
+     "reason": "similar 71% merged into Karaikal Ammaiyar Temple",
+     "category": "Beaches of Puducherry"
+    },
+    {
+     "title": "Khuthbapalli",
+     "reason": "no reusable photo",
+     "category": "Mosques in Puducherry"
+    },
+    {
+     "title": "Khuthbapalli",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Mosques in Puducherry"
+    },
+    {
+     "title": "Meerapalli",
+     "reason": "merged into Basilica of the Sacred Heart of Jesus, Pondicherry",
+     "category": "Mosques in Puducherry"
+    },
+    {
+     "title": "Nithyakalyana Perumal Temple, Karaikal",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amirthakadeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Agnipureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Araneri Achaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aridwaramangalam Padaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arulmigu Munthi Vinayagar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chathuranga Vallabhanathar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arasaleeswarar temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mahe Lighthouse",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Puducherry"
+    },
+    {
+     "title": "Thanthondreeswarar Temple, Nedungadu",
+     "reason": "district mismatch (Karaikal)",
+     "category": "Shiva temples in Puducherry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1242,
+ "merged": 1254,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
