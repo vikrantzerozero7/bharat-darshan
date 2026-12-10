@@ -20704,10 +20704,58 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Rajsamand": {
+   "state": "rajasthan",
+   "district": "Rajsamand",
+   "candidates": 11,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-shrinathji-temple",
+     "parentName": "Shrinathji Temple",
+     "name": "Nathdwara",
+     "lat": 24.93,
+     "lon": 73.82,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nathdwara",
+     "wikidata": "Q2281634",
+     "source": "Tourist attractions in Rajsamand district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kumbhalgarh",
+     "reason": "duplicate of Kumbhalgarh Fort (100% duplicate - already available)",
+     "category": "Tourist attractions in Rajsamand district"
+    },
+    {
+     "title": "Kumbhalgarh Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Rajsamand district"
+    },
+    {
+     "title": "Nathdwara",
+     "reason": "merged into Shrinathji Temple",
+     "category": "Tourist attractions in Rajsamand district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 539,
+ "merged": 540,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
