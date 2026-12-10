@@ -49994,10 +49994,712 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "andaman-nicobar:Nicobar": {
+   "state": "andaman-nicobar",
+   "district": "Nicobar",
+   "candidates": 149,
+   "considered": 114,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 41,
+   "added": [
+    {
+     "name": "Indira Point",
+     "district": "Nicobar",
+     "category": "Nature",
+     "wikidata": "Q2341925",
+     "lat": 6.78062,
+     "lon": 93.82585,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mount Thullier",
+     "district": "Nicobar",
+     "category": "Nature",
+     "wikidata": "Q377415",
+     "lat": 7.15111,
+     "lon": 93.82639,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Barren Island",
+     "lat": 12.28,
+     "lon": 93.86,
+     "category": "Nature",
+     "distanceKm": 84.94,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+     "wikidata": "Q248212",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-port-blair-islands",
+     "parentName": "Port Blair Islands",
+     "name": "Button Islands",
+     "lat": 12.27,
+     "lon": 93.045,
+     "category": "Nature",
+     "distanceKm": 2.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Button_Islands_(Andaman_Islands)",
+     "wikidata": "Q9182456",
+     "source": "Islands of South Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-port-blair-islands",
+     "parentName": "Port Blair Islands",
+     "name": "Cinque Islands",
+     "lat": 11.26667,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 5.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cinque_Islands",
+     "wikidata": "Q5121081",
+     "source": "Islands of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-south-andaman-island",
+     "parentName": "South Andaman Island",
+     "name": "Little Andaman",
+     "lat": 10.65,
+     "lon": 92.49,
+     "category": "Nature",
+     "distanceKm": 77.78,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Little_Andaman",
+     "wikidata": "Q1579619",
+     "source": "Islands of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-port-blair",
+     "parentName": "Port Blair",
+     "name": "Mount Manipur",
+     "lat": 11.72222,
+     "lon": 92.73278,
+     "category": "Nature",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Manipur",
+     "wikidata": "Q108917796",
+     "source": "Mountains of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Aerial Bay Islands",
+     "lat": 13.3,
+     "lon": 93.03,
+     "category": "Nature",
+     "distanceKm": 12.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aerial_Bay_Islands",
+     "wikidata": "Q28170086",
+     "source": "North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Anderson Island",
+     "lat": 12.79,
+     "lon": 92.71,
+     "category": "Nature",
+     "distanceKm": 29.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anderson_Island_(Andaman_Islands)",
+     "wikidata": "Q27954638",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Aves Island",
+     "lat": 12.915,
+     "lon": 92.935,
+     "category": "Nature",
+     "distanceKm": 23.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aves_Island_(Andaman_Islands)",
+     "wikidata": "Q28035308",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Battimalv Island",
+     "lat": 8.83,
+     "lon": 92.86,
+     "category": "Nature",
+     "distanceKm": 38.81,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Battimalv_Island",
+     "wikidata": "Q2891738",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Belle Island",
+     "lat": 12.2,
+     "lon": 92.74,
+     "category": "Nature",
+     "distanceKm": 6.89,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Belle_Island_(Andaman_Islands)",
+     "wikidata": "Q28178897",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Bennett Island",
+     "lat": 12.88,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 34.75,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bennett_Island_(Andaman_Islands)",
+     "wikidata": "Q28178894",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Bluff Island",
+     "lat": 12.247,
+     "lon": 92.698,
+     "category": "Nature",
+     "distanceKm": 13.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bluff_Island_(Andaman_Islands)",
+     "wikidata": "Q4930652",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Boning Island",
+     "lat": 12.28,
+     "lon": 92.76,
+     "category": "Nature",
+     "distanceKm": 11.94,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Boning_Island",
+     "wikidata": "Q28170130",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Chowra Island",
+     "lat": 8.455,
+     "lon": 93.045,
+     "category": "Nature",
+     "distanceKm": 84.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chowra_Island",
+     "wikidata": "Q1076829",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Defence Island Wildlife Sanctuary",
+     "lat": 11.95,
+     "lon": 92.6,
+     "category": "Wildlife",
+     "distanceKm": 19.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Defence_Island_Wildlife_Sanctuary",
+     "wikidata": "Q28170195",
+     "source": "South Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Flat Island Wildlife Sanctuary",
+     "lat": 12.535,
+     "lon": 92.675,
+     "category": "Wildlife",
+     "distanceKm": 17.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Flat_Island_Wildlife_Sanctuary",
+     "wikidata": "Q28170126",
+     "source": "North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-north-andaman-island",
+     "parentName": "North Andaman Island",
+     "name": "Interview Island",
+     "lat": 12.88,
+     "lon": 92.7,
+     "category": "Wildlife",
+     "distanceKm": 34.75,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Interview_Island",
+     "wikidata": "Q767265",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Kamorta Island",
+     "lat": 8.12,
+     "lon": 93.5,
+     "category": "Nature",
+     "distanceKm": 115.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamorta_Island",
+     "wikidata": "Q1029710",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Katchal Island",
+     "lat": 7.95,
+     "lon": 93.38,
+     "category": "Nature",
+     "distanceKm": 102.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Katchal_Island",
+     "wikidata": "Q1529716",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Kondul Island",
+     "lat": 7.215,
+     "lon": 93.715,
+     "category": "Nature",
+     "distanceKm": 12.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kondul_Island",
+     "wikidata": "Q24040535",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Landfall Island",
+     "lat": 13.65,
+     "lon": 93,
+     "category": "Nature",
+     "distanceKm": 26.88,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Landfall_Island",
+     "wikidata": "Q6484494",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Long Island",
+     "lat": 12.38,
+     "lon": 92.93,
+     "category": "Nature",
+     "distanceKm": 11.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Long_Island_(Andaman_Islands)",
+     "wikidata": "Q14222960",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Smith Island",
+     "lat": 13.34,
+     "lon": 93.05,
+     "category": "Nature",
+     "distanceKm": 8.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Smith_Island_(Andaman_Islands)",
+     "wikidata": "Q28178848",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "andaman-nicobar-port-blair-islands",
+     "parentName": "Port Blair Islands",
+     "name": "South Cinque Island",
+     "lat": 11.27,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 5.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/South_Cinque_Island",
+     "wikidata": "Q7566824",
+     "source": "Islands of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Flat Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Gandhi Nagar, Great Nicobar",
+     "reason": "non-tourist place",
+     "category": "Andaman and Nicobar Islands articles missing geocoordinate data"
+    },
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Great Andaman",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Archipelagoes of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Great Nicobar Subdivision",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Henhoaha",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Great Nicobar Island"
+    },
+    {
+     "title": "Hutbay",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "INS Kohassa",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "INS Utkrosh",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Interview Group",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Interview Island",
+     "reason": "similar 71% merged into North Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Jama Mosque, Delanipur",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Mosques in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "James Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Jirkatang",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Andaman and Nicobar Islands articles missing geocoordinate data"
+    },
+    {
+     "title": "Kamorta Island",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Kamorta, Nancowry",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Karlo Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Katchal Island",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Kondul Island",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Kyd Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Landfall Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Little Andaman Group",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Lok Niwas, Port Blair",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Long Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Man Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Manglutan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Meroe Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Mount Thullier",
+     "reason": "no reusable photo",
+     "category": "Great Nicobar Island"
+    },
+    {
+     "title": "Murga Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Nancowry Subdivision",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Napier Bay Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "North Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Reef Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Paget Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Paira Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Passage Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Porlob Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Port Blair Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Ports and harbours of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Pulomilo Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Smith Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Sound Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "South Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Cinque Island",
+     "reason": "similar 71% merged into Port Blair Islands",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "South Reef Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Spike Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Stewart Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Stewart Sound Group",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Swamp Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Talakaicha Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Teressa Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "The Brothers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "The Sisters",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Tillangchong",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Trinket Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Tushnabad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Twin Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "West Baratang Group",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "West Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "West Sister Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Radhanagar Beach",
+     "reason": "nemtron: different district",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    }
+   ]
   }
  },
- "written": 161,
- "merged": 1121,
+ "written": 163,
+ "merged": 1145,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
