@@ -13166,10 +13166,53 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Kamrup": {
+   "state": "assam",
+   "district": "Kamrup",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-hajo",
+     "parentName": "Hajo",
+     "name": "Hayagriva Madhava Temple",
+     "lat": 26.2427,
+     "lon": 91.5265,
+     "category": "Temple",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple",
+     "wikidata": "Q6512504",
+     "source": "Hindu temples in Kamrup district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hayagriva Madhava Temple",
+     "reason": "merged into Hajo",
+     "category": "Hindu temples in Kamrup district"
+    },
+    {
+     "title": "Baghdoba",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 337,
+ "merged": 338,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
