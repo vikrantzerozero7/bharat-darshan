@@ -18799,10 +18799,48 @@
      "category": "Tourist attractions in Sabarkantha district"
     }
    ]
+  },
+  "gujarat:Surat": {
+   "state": "gujarat",
+   "district": "Surat",
+   "candidates": 15,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Heritage Square",
+     "lat": 21.19627,
+     "lon": 72.81778,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Heritage_Square_(Surat,_Gujarat)",
+     "wikidata": "Q28178720",
+     "source": "Tourist attractions in Surat",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Heritage Square",
+     "reason": "merged into Surat Castle",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Morarji Desai Setu",
+     "reason": "nemtron: place - Bridge not a leisure tourist spot",
+     "category": "Buildings and structures in Surat"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 434,
+ "merged": 435,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
