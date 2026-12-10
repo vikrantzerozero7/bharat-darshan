@@ -10000,11 +10000,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Bongaigaon": {
+   "state": "assam",
+   "district": "Bongaigaon",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 78,
+   "added": [
+    {
+     "name": "Bagheswari Temple, Bongaigaon",
+     "district": "Bongaigaon",
+     "category": "Temple",
+     "wikidata": "Q19457005",
+     "lat": 26.46932,
+     "lon": 91.56427,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bagheswari Temple, Bongaigaon",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 3,
+ "written": 4,
  "merged": 260,
- "review": 672,
+ "review": 671,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
