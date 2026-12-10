@@ -32911,10 +32911,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Paschim Medinipur": {
+   "state": "west-bengal",
+   "district": "Paschim Medinipur",
+   "candidates": 19,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chandrakona-jorbangla-temple",
+     "parentName": "Chandrakona Jorbangla Temple",
+     "name": "Malleswara Shiva Temple",
+     "lat": 22.7225,
+     "lon": 87.5126,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswara_Shiva_Temple",
+     "wikidata": "Q98546200",
+     "source": "Tourist attractions in Paschim Medinipur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Arabari",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "merged into Chandrakona Jorbangla Temple",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Vidyasagar Vidyapith",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 844,
+ "merged": 845,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
