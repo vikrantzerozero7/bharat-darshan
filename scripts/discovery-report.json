@@ -48342,10 +48342,128 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "delhi:North West Delhi": {
+   "state": "delhi",
+   "district": "North West Delhi",
+   "candidates": 28,
+   "considered": 18,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 74,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-ghalib-ki-haveli",
+     "parentName": "Ghalib ki Haveli",
+     "name": "Khari Baoli",
+     "lat": 28.65884,
+     "lon": 77.22112,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khari_Baoli",
+     "wikidata": "Q6400651",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Karol Bagh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Karol Bagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Khari Baoli",
+     "reason": "merged into Ghalib ki Haveli",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Capital Region",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Peeragarhi metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punjabi Bagh West metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punjabi Bagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rajouri Garden metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shalimar Bagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tagore Garden metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gulabi Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Meera Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punjabi Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rajkiya Pratibha Vikas Vidyalaya, Shalimar Bagh, Delhi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rajouri Garden",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rani Bagh, Delhi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Wireless Experimental Centre",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1151,
+ "merged": 1152,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
