@@ -6130,10 +6130,73 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Gurgaon": {
+   "state": "haryana",
+   "district": "Gurgaon",
+   "candidates": 11,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [
+    {
+     "parent": "haryana-iskate",
+     "parentName": "ISKATE",
+     "name": "Ambience Mall Gurgaon",
+     "lat": 28.50364,
+     "lon": 77.09734,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ambience_Mall_Gurgaon",
+     "wikidata": "Q28153963",
+     "source": "Buildings and structures in Gurgaon",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambience Mall Gurgaon",
+     "reason": "merged into ISKATE",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "The Oberoi, Gurgaon",
+     "reason": "nemtron: organisation - Hotel, not a leisure sightseeing spot",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Appu Ghar",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Kingdom of Dreams",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Pataudi Palace",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 148,
+ "merged": 149,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
