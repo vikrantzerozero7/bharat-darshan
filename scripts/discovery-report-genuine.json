@@ -18761,10 +18761,48 @@
      "category": "Tourist attractions in Rajkot district"
     }
    ]
+  },
+  "gujarat:Sabarkantha": {
+   "state": "gujarat",
+   "district": "Sabarkantha",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-brahma-temple-khedbrahma",
+     "parentName": "Brahma Temple, Khedbrahma",
+     "name": "Brahma Vav",
+     "lat": 24.0386,
+     "lon": 73.0481,
+     "category": "Stepwell",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Vav",
+     "wikidata": "Q108695335",
+     "source": "Tourist attractions in Sabarkantha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brahma Vav",
+     "reason": "merged into Brahma Temple, Khedbrahma",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Khedbrahma",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 433,
+ "merged": 434,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
