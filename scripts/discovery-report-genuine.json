@@ -49631,10 +49631,103 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Paschim Medinipur": {
+   "state": "west-bengal",
+   "district": "Paschim Medinipur",
+   "candidates": 21,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chandrakona-jorbangla-temple",
+     "parentName": "Chandrakona Jorbangla Temple",
+     "name": "Malleswara Shiva Temple",
+     "lat": 22.7225,
+     "lon": 87.5126,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswara_Shiva_Temple",
+     "wikidata": "Q98546200",
+     "source": "Tourist attractions in Paschim Medinipur district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Arabari",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "merged into Chandrakona Jorbangla Temple",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Patachitra Village",
+     "reason": "list-model: not a tourist place",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vidyasagar Vidyapith",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 161,
- "merged": 1115,
+ "merged": 1117,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
