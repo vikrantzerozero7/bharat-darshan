@@ -8795,10 +8795,86 @@
      "category": "Tourist attractions in Thrissur district"
     }
    ]
+  },
+  "kerala:Malappuram": {
+   "state": "kerala",
+   "district": "Malappuram",
+   "candidates": 35,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 668,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-misri-masjid",
+     "parentName": "Misri Masjid",
+     "name": "Ponnani Juma Masjid",
+     "lat": 10.77883,
+     "lon": 75.92346,
+     "category": "Dargah",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ponnani_Juma_Masjid",
+     "wikidata": "Q16136426",
+     "source": "Religious buildings and structures in Malappuram district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-misri-masjid",
+     "parentName": "Misri Masjid",
+     "name": "Ponnani Lighthouse",
+     "lat": 10.77801,
+     "lon": 75.91703,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ponnani_Lighthouse",
+     "wikidata": "Q13113490",
+     "source": "Buildings and structures in Malappuram district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ponnani Juma Masjid",
+     "reason": "merged into Misri Masjid",
+     "category": "Religious buildings and structures in Malappuram district"
+    },
+    {
+     "title": "Ponnani Lighthouse",
+     "reason": "merged into Misri Masjid",
+     "category": "Buildings and structures in Malappuram district"
+    },
+    {
+     "title": "Thirumandhamkunnu Temple",
+     "reason": "duplicate of Tirumanthamkunnu Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Malappuram district"
+    },
+    {
+     "title": "Thirunavaya Navamukunda Temple",
+     "reason": "duplicate of Tirunavaya Temple (42% duplicate - already available)",
+     "category": "Hindu temples in Malappuram district"
+    },
+    {
+     "title": "Adyanpara Weir",
+     "reason": "duplicate",
+     "category": "Dams in Malappuram district"
+    },
+    {
+     "title": "Arya Vaidya Sala",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Malappuram district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 55,
- "merged": 252,
+ "merged": 254,
  "review": 683,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
