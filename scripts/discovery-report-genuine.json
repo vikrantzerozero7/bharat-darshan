@@ -28912,10 +28912,895 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "punjab:Lahore": {
+   "state": "punjab",
+   "district": "Lahore",
+   "candidates": 115,
+   "considered": 88,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 73,
+   "added": [
+    {
+     "name": "Bab-e-Pakistan",
+     "district": "Lahore",
+     "category": "Monument",
+     "wikidata": "Q4837205",
+     "lat": 31.48194,
+     "lon": 74.35361,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jain Digambar temple, Lahore",
+     "district": "Lahore",
+     "category": "Temple",
+     "wikidata": "Q123337335",
+     "lat": 31.5601,
+     "lon": 74.3093,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sozo Water Park",
+     "district": "Lahore",
+     "category": "Garden",
+     "wikidata": "Q7572064",
+     "lat": 31.59417,
+     "lon": 74.48639,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "punjab-islamic-summit-minar",
+     "parentName": "Islamic Summit Minar",
+     "name": "Aiwan-e-Iqbal",
+     "lat": 31.56075,
+     "lon": 74.33017,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aiwan-e-Iqbal",
+     "wikidata": "Q4699382",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-tomb-of-jahangir",
+     "parentName": "Tomb of Jahangir",
+     "name": "Akbari Sarai",
+     "lat": 31.6225,
+     "lon": 74.2997,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akbari_Sarai",
+     "wikidata": "Q15983456",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Alamgiri Gate",
+     "lat": 31.5885,
+     "lon": 74.31252,
+     "category": "Monument",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Alamgiri_Gate",
+     "wikidata": "Q2027182",
+     "source": "Lahore Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Ath-Dara",
+     "lat": 31.58971,
+     "lon": 74.31335,
+     "category": "Palace",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ath-Dara",
+     "wikidata": "Q137612244",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-wagah-border",
+     "parentName": "Wagah Border",
+     "name": "Attari–Wagah border ceremony",
+     "lat": 31.60464,
+     "lon": 74.5731,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Attari%E2%80%93Wagah_border_ceremony",
+     "wikidata": "Q7959468",
+     "source": "Tourist attractions in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-gurdwara-janam-asthan-guru-ram-das",
+     "parentName": "Gurdwara Janam Asthan Guru Ram Das",
+     "name": "Begum Shahi Mosque",
+     "lat": 31.5871,
+     "lon": 74.3178,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Begum_Shahi_Mosque",
+     "wikidata": "Q12904640",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-anarkali-bazaar",
+     "parentName": "Anarkali Bazaar",
+     "name": "Cathedral Church of the Resurrection",
+     "lat": 31.56539,
+     "lon": 74.31747,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_Church_of_the_Resurrection",
+     "wikidata": "Q5052208",
+     "source": "Churches in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-shab-bhar-mosque",
+     "parentName": "Shab Bhar Mosque",
+     "name": "Chajju Da Chaubara",
+     "lat": 31.57144,
+     "lon": 74.31592,
+     "category": "Monument",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chajju_Da_Chaubara",
+     "wikidata": "Q139856301",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-tomb-of-anarkali",
+     "parentName": "Tomb of Anarkali",
+     "name": "Cypress Tomb",
+     "lat": 31.5809,
+     "lon": 74.3641,
+     "category": "Monument",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cypress_Tomb",
+     "wikidata": "Q19891235",
+     "source": "Tombs in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-haveli-of-nau-nihal-singh",
+     "parentName": "Haveli of Nau Nihal Singh",
+     "name": "Data Darbar",
+     "lat": 31.57898,
+     "lon": 74.30474,
+     "category": "Dargah",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Data_Darbar",
+     "wikidata": "Q3399894",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-haveli-of-nau-nihal-singh",
+     "parentName": "Haveli of Nau Nihal Singh",
+     "name": "Fakir Khana",
+     "lat": 31.5832,
+     "lon": 74.3097,
+     "category": "Museum",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fakir_Khana",
+     "wikidata": "Q125589",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-anarkali-bazaar",
+     "parentName": "Anarkali Bazaar",
+     "name": "General Post Office, Lahore",
+     "lat": 31.5657,
+     "lon": 74.3133,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Post_Office,_Lahore",
+     "wikidata": "Q5532115",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Greater Iqbal Park",
+     "lat": 31.5928,
+     "lon": 74.3126,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Greater_Iqbal_Park",
+     "wikidata": "Q3249622",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Gurdwara Dera Sahib",
+     "lat": 31.58977,
+     "lon": 74.31175,
+     "category": "Temple",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Dera_Sahib",
+     "wikidata": "Q39053987",
+     "source": "Religious buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-shab-bhar-mosque",
+     "parentName": "Shab Bhar Mosque",
+     "name": "Gurdwara Lal Khoohi",
+     "lat": 31.57732,
+     "lon": 74.32142,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Lal_Khoohi",
+     "wikidata": "Q28169609",
+     "source": "Religious buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Hazuri Bagh",
+     "lat": 31.58833,
+     "lon": 74.31167,
+     "category": "Garden",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hazuri_Bagh",
+     "wikidata": "Q3783828",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Hazuri Bagh Baradari",
+     "lat": 31.5884,
+     "lon": 74.3118,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hazuri_Bagh_Baradari",
+     "wikidata": "Q3696361",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-2010-attack-on-ahmadiyya-mosques",
+     "parentName": "2010 attack on Ahmadiyya mosques",
+     "name": "Jilani Park",
+     "lat": 31.54111,
+     "lon": 74.33806,
+     "category": "Garden",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jilani_Park",
+     "wikidata": "Q6192654",
+     "source": "Tourist attractions in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-museum",
+     "parentName": "Lahore Museum",
+     "name": "Kuri Bagh Mausoleum",
+     "lat": 31.56417,
+     "lon": 74.30944,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuri_Bagh_Mausoleum",
+     "wikidata": "Q137739225",
+     "source": "Tourist attractions in Lahore",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Lahore Zoo",
+     "lat": 31.55611,
+     "lon": 74.32583,
+     "category": "Wildlife",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lahore_Zoo",
+     "wikidata": "Q3695337",
+     "source": "Lahore Zoo",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Lava Temple",
+     "lat": 31.58833,
+     "lon": 74.31289,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lava_Temple",
+     "wikidata": "Q24952164",
+     "source": "Hindu temples in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Minar-e-Pakistan",
+     "lat": 31.5925,
+     "lon": 74.3095,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Minar-e-Pakistan",
+     "wikidata": "Q996962",
+     "source": "Towers in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Moti Masjid",
+     "lat": 31.58847,
+     "lon": 74.31379,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Masjid_(Lahore_Fort)",
+     "wikidata": "Q2503092",
+     "source": "Lahore Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-buddhu-s-tomb",
+     "parentName": "Buddhu's Tomb",
+     "name": "National Museum of Science and Technology",
+     "lat": 31.5767,
+     "lon": 74.3533,
+     "category": "Museum",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Science_and_Technology_(Pakistan)",
+     "wikidata": "Q25052265",
+     "source": "Tourist attractions in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Naulakha Pavilion",
+     "lat": 31.58983,
+     "lon": 74.31316,
+     "category": "Palace",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Naulakha_Pavilion",
+     "wikidata": "Q12063595",
+     "source": "Lahore Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-shab-bhar-mosque",
+     "parentName": "Shab Bhar Mosque",
+     "name": "Neevin Mosque",
+     "lat": 31.57739,
+     "lon": 74.31501,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Neevin_Mosque",
+     "wikidata": "Q28221851",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Samadhi of Ranjit Singh",
+     "lat": 31.5893,
+     "lon": 74.3113,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samadhi_of_Ranjit_Singh",
+     "wikidata": "Q3383698",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-gurdwara-janam-asthan-guru-ram-das",
+     "parentName": "Gurdwara Janam Asthan Guru Ram Das",
+     "name": "Shahi Hammam",
+     "lat": 31.58209,
+     "lon": 74.326,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shahi_Hammam",
+     "wikidata": "Q27528619",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Sheesh Mahal",
+     "lat": 31.58983,
+     "lon": 74.31316,
+     "category": "Palace",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sheesh_Mahal_(Lahore_Fort)",
+     "wikidata": "Q7492519",
+     "source": "Lahore Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-museum",
+     "parentName": "Lahore Museum",
+     "name": "Sunehri Mosque, Lahore",
+     "lat": 31.58308,
+     "lon": 74.31962,
+     "category": "Monument",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sunehri_Mosque,_Lahore",
+     "wikidata": "Q7639954",
+     "source": "Walled City of Lahore",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Taxali Gate",
+     "lat": 31.58595,
+     "lon": 74.30779,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taxali_Gate",
+     "wikidata": "Q7689499",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-tomb-of-anarkali",
+     "parentName": "Tomb of Anarkali",
+     "name": "Tomb of Ali Mardan Khan",
+     "lat": 31.5738,
+     "lon": 74.3633,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ali_Mardan_Khan",
+     "wikidata": "Q19898660",
+     "source": "Tombs in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Tomb of Allama Iqbal",
+     "lat": 31.5879,
+     "lon": 74.3113,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Allama_Iqbal",
+     "wikidata": "Q7818633",
+     "source": "Tombs in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-tomb-of-nur-jahan",
+     "parentName": "Tomb of Nur Jahan",
+     "name": "Tomb of Asif Khan",
+     "lat": 31.6225,
+     "lon": 74.2975,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan",
+     "wikidata": "Q17026167",
+     "source": "Tombs in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-tomb-of-anarkali",
+     "parentName": "Tomb of Anarkali",
+     "name": "Tomb of Dai Anga",
+     "lat": 31.57861,
+     "lon": 74.36389,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Dai_Anga",
+     "wikidata": "Q27490182",
+     "source": "Tombs in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Walled City of Lahore",
+     "lat": 31.58333,
+     "lon": 74.31833,
+     "category": "Heritage Town",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Walled_City_of_Lahore",
+     "wikidata": "Q3694662",
+     "source": "Walled City of Lahore",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "punjab-lahore-museum",
+     "parentName": "Lahore Museum",
+     "name": "Wazir Khan Baradari",
+     "lat": 31.56773,
+     "lon": 74.30779,
+     "category": "Monument",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wazir_Khan_Baradari",
+     "wikidata": "Q135275172",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-gurdwara-janam-asthan-guru-ram-das",
+     "parentName": "Gurdwara Janam Asthan Guru Ram Das",
+     "name": "Wazir Khan Mosque",
+     "lat": 31.58306,
+     "lon": 74.32333,
+     "category": "Temple",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wazir_Khan_Mosque",
+     "wikidata": "Q2352054",
+     "source": "Walled City of Lahore",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Army Museum Lahore",
+     "lat": 31.532,
+     "lon": 74.3981,
+     "category": "Museum",
+     "distanceKm": 3.88,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Army_Museum_Lahore",
+     "wikidata": "Q104842680",
+     "source": "Tourist attractions in Lahore",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "punjab-haveli-of-nau-nihal-singh",
+     "parentName": "Haveli of Nau Nihal Singh",
+     "name": "Bradlaugh Hall",
+     "lat": 31.57694,
+     "lon": 74.30917,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bradlaugh_Hall",
+     "wikidata": "Q86754773",
+     "source": "Buildings and structures in Lahore",
+     "nemtron": true,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Lahore Town Hall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Lahore Zoo",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Lahore Zoo"
+    },
+    {
+     "title": "Lava Temple",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Hindu temples in Lahore"
+    },
+    {
+     "title": "Masonic Temple",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Miani Sahib Graveyard",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cemeteries in Lahore"
+    },
+    {
+     "title": "Minar-e-Pakistan",
+     "reason": "merged into Lahore Fort",
+     "category": "Towers in Lahore"
+    },
+    {
+     "title": "Moti Masjid",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Lahore Fort"
+    },
+    {
+     "title": "National Museum of Science and Technology",
+     "reason": "merged into Buddhu's Tomb",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Naulakha Pavilion",
+     "reason": "merged into Lahore Fort",
+     "category": "Lahore Fort"
+    },
+    {
+     "title": "Neevin Mosque",
+     "reason": "merged into Shab Bhar Mosque",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Raiwind Markaz",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Mosques in Lahore"
+    },
+    {
+     "title": "Samadhi of Ranjit Singh",
+     "reason": "merged into Lahore Fort",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Shahi Hammam",
+     "reason": "merged into Gurdwara Janam Asthan Guru Ram Das",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Sheesh Mahal",
+     "reason": "merged into Lahore Fort",
+     "category": "Lahore Fort"
+    },
+    {
+     "title": "Sunehri Mosque, Lahore",
+     "reason": "similar 71% merged into Lahore Museum",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Taxali Gate",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Tomb of Ali Mardan Khan",
+     "reason": "merged into Tomb of Anarkali",
+     "category": "Tombs in Lahore"
+    },
+    {
+     "title": "Tomb of Allama Iqbal",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Tombs in Lahore"
+    },
+    {
+     "title": "Tomb of Asif Khan",
+     "reason": "merged into Tomb of Nur Jahan",
+     "category": "Tombs in Lahore"
+    },
+    {
+     "title": "Tomb of Dai Anga",
+     "reason": "merged into Tomb of Anarkali",
+     "category": "Tombs in Lahore"
+    },
+    {
+     "title": "WAPDA House",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Office buildings in Lahore"
+    },
+    {
+     "title": "Walled City of Lahore",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Wazir Khan Baradari",
+     "reason": "merged into Lahore Museum",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Wazir Khan Chowk",
+     "reason": "non-tourist place",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Wazir Khan Mosque",
+     "reason": "merged into Gurdwara Janam Asthan Guru Ram Das",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "2022 Lahore bombing",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on buildings and structures in Lahore"
+    },
+    {
+     "title": "Alamgir Tower Lahore",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Skyscrapers in Lahore"
+    },
+    {
+     "title": "Army Museum Lahore",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Attack on the Corps Commander House, Lahore",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on buildings and structures in Lahore"
+    },
+    {
+     "title": "August 2017 Lahore bombing",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on buildings and structures in Lahore"
+    },
+    {
+     "title": "Bab-e-Pakistan",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Barkat Ali Islamia Hall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Bradlaugh Hall",
+     "reason": "merged into Haveli of Nau Nihal Singh",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Civil Services Academy",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Faletti's Hotel",
+     "reason": "merged into Islamic Summit Minar",
+     "category": "Hotels in Lahore"
+    },
+    {
+     "title": "Faridkot House, Lahore",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Gurdwara Shaheed Bhai Taru Singh",
+     "reason": "merged into Shaheed Ganj Mosque",
+     "category": "Religious buildings and structures in Lahore"
+    },
+    {
+     "title": "Haveli Dina Nath",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Heera Mandi",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Walled City of Lahore"
+    },
+    {
+     "title": "Jain Digambar temple, Lahore",
+     "reason": "no reusable photo",
+     "category": "Religious buildings and structures in Lahore"
+    },
+    {
+     "title": "Lahore Zoo Safari",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Lahore Zoo"
+    },
+    {
+     "title": "Mian Family Graveyard",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Religious buildings and structures in Lahore"
+    },
+    {
+     "title": "Mominpura Graveyard",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cemeteries in Lahore"
+    },
+    {
+     "title": "National History Museum",
+     "reason": "similar 71% merged into Lahore Museum",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "PAF Base Lahore",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Airports in Lahore"
+    },
+    {
+     "title": "PIA Planetarium, Lahore",
+     "reason": "similar 71% merged into Lahore Museum",
+     "category": "Buildings and structures in Lahore"
+    },
+    {
+     "title": "Poonch House",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Punjab Civil Secretariat",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "S. Mohkam-ud-Din and Sons Bakers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Samadhi of Bhai Vasti Ram",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Shalamar Gardens, Lahore",
+     "reason": "duplicate of Shalamar Gardens (100% duplicate - already available)",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Sozo Water Park",
+     "reason": "no reusable photo",
+     "category": "Amusement parks in Lahore"
+    },
+    {
+     "title": "Taxali Gate Cemetery",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cemeteries in Lahore"
+    },
+    {
+     "title": "The Mall, Lahore",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Tollinton Market",
+     "reason": "merged into Lahore Museum",
+     "category": "Tourist attractions in Lahore"
+    },
+    {
+     "title": "Valmiki Mandir",
+     "reason": "merged into Lahore Museum",
+     "category": "Hindu temples in Lahore"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 92,
- "merged": 520,
+ "written": 95,
+ "merged": 570,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
