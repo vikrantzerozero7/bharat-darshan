@@ -30980,10 +30980,714 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Kolkata": {
+   "state": "west-bengal",
+   "district": "Kolkata",
+   "candidates": 150,
+   "considered": 59,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Currency Building",
+     "lat": 22.57056,
+     "lon": 88.35028,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Currency_Building",
+     "wikidata": "Q56245193",
+     "source": "Art museums and galleries in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Dakshineswar Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple",
+     "wikidata": "Q1157765",
+     "source": "Hindu temples in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-mother-s-wax-museum",
+     "parentName": "Mother's Wax Museum",
+     "name": "Eco Park, New Town",
+     "lat": 22.59889,
+     "lon": 88.46694,
+     "category": "Garden",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eco_Park,_New_Town",
+     "wikidata": "Q7012129",
+     "source": "Parks in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Esplanade, Kolkata",
+     "lat": 22.56496,
+     "lon": 88.34635,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Esplanade,_Kolkata",
+     "wikidata": "Q12057280",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-birla-mandir-kolkata",
+     "parentName": "Birla Mandir, Kolkata",
+     "name": "Experimenter Gallery",
+     "lat": 22.5275,
+     "lon": 88.37028,
+     "category": "Museum",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Experimenter_Gallery",
+     "wikidata": "Q107185814",
+     "source": "Art museums and galleries in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "General Post Office, Kolkata",
+     "lat": 22.57306,
+     "lon": 88.34558,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Post_Office,_Kolkata",
+     "wikidata": "Q3350712",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Great Eastern Hotel, Kolkata",
+     "lat": 22.5684,
+     "lon": 88.3495,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Great_Eastern_Hotel,_Kolkata",
+     "wikidata": "Q15217311",
+     "source": "Hotels in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-alipore-central-jail",
+     "parentName": "Alipore Central Jail",
+     "name": "Gwalior Monument",
+     "lat": 22.56068,
+     "lon": 88.33385,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gwalior_Monument",
+     "wikidata": "Q17054319",
+     "source": "Monuments and memorials in Kolkata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "west-bengal-lascar-war-memorial",
+     "parentName": "Lascar War Memorial",
+     "name": "Hastings Chapel, Kolkata",
+     "lat": 22.54794,
+     "lon": 88.32947,
+     "category": "Monument",
+     "distanceKm": 0.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hastings_Chapel,_Kolkata",
+     "wikidata": "Q69392103",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Kalighat",
+     "lat": 22.518,
+     "lon": 88.346,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalighat",
+     "wikidata": "Q960803",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Kolkata Race Course",
+     "lat": 22.54431,
+     "lon": 88.33648,
+     "category": "Monument",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kolkata_Race_Course",
+     "wikidata": "Q5455830",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Hindu temples in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-balaram-mandir",
+     "parentName": "Balaram Mandir",
+     "name": "Kumortuli",
+     "lat": 22.6,
+     "lon": 88.3614,
+     "category": "Heritage Town",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumortuli",
+     "wikidata": "Q3200363",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "M.P. Birla Planetarium, Kolkata",
+     "lat": 22.54553,
+     "lon": 88.34519,
+     "category": "Museum",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/M.P._Birla_Planetarium,_Kolkata",
+     "wikidata": "Q4916536",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-armenian-church-of-the-holy-nazareth",
+     "parentName": "Armenian Church of the Holy Nazareth",
+     "name": "Magen David Synagogue",
+     "lat": 22.57769,
+     "lon": 88.35194,
+     "category": "Monument",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Magen_David_Synagogue_(Kolkata)",
+     "wikidata": "Q6730097",
+     "source": "Religious buildings and structures in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Mahajati Sadan",
+     "lat": 22.58115,
+     "lon": 88.36189,
+     "category": "Monument",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahajati_Sadan",
+     "wikidata": "Q6732833",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Marble Palace",
+     "lat": 22.58238,
+     "lon": 88.36014,
+     "category": "Palace",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)",
+     "wikidata": "Q6755210",
+     "source": "Museums in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jorasanko-thakur-bari",
+     "parentName": "Jorasanko Thakur Bari",
+     "name": "Marble Palace Zoo",
+     "lat": 22.582,
+     "lon": 88.3595,
+     "category": "Wildlife",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Marble_Palace_Zoo",
+     "wikidata": "Q6755206",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "Metcalfe Hall",
+     "lat": 22.57153,
+     "lon": 88.34472,
+     "category": "Monument",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Metcalfe_Hall",
+     "wikidata": "Q6823351",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Metropolitan Building",
+     "lat": 22.5637,
+     "lon": 88.3516,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Metropolitan_Building_(Kolkata)",
+     "wikidata": "Q6825020",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-black-hole-of-calcutta",
+     "parentName": "Black Hole of Calcutta",
+     "name": "Millennium Park",
+     "lat": 22.57445,
+     "lon": 88.34532,
+     "category": "Garden",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Millennium_Park_(Kolkata)",
+     "wikidata": "Q6858910",
+     "source": "Parks in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Mohor Kunja",
+     "lat": 22.5449,
+     "lon": 88.3425,
+     "category": "Garden",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mohor_Kunja",
+     "wikidata": "Q6894297",
+     "source": "Parks in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-armenian-church-of-the-holy-nazareth",
+     "parentName": "Armenian Church of the Holy Nazareth",
+     "name": "Nakhoda Mosque",
+     "lat": 22.57639,
+     "lon": 88.35583,
+     "category": "Dargah",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nakhoda_Mosque",
+     "wikidata": "Q12062296",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-victoria-memorial",
+     "parentName": "Victoria Memorial",
+     "name": "Nandan",
+     "lat": 22.54232,
+     "lon": 88.34561,
+     "category": "Monument",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nandan_(Kolkata)",
+     "wikidata": "Q6963179",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-alipore-central-jail",
+     "parentName": "Alipore Central Jail",
+     "name": "National Library of India",
+     "lat": 22.53321,
+     "lon": 88.33332,
+     "category": "Monument",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Library_of_India",
+     "wikidata": "Q619913",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-birla-mandir-kolkata",
+     "parentName": "Birla Mandir, Kolkata",
+     "name": "New Market, Kolkata",
+     "lat": 22.5603,
+     "lon": 88.3531,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Market,_Kolkata",
+     "wikidata": "Q7010004",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "west-bengal-b-b-d-bagh",
+     "parentName": "B. B. D. Bagh",
+     "name": "Old Mission Church, Kolkata",
+     "lat": 22.5717,
+     "lon": 88.35147,
+     "category": "Monument",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Old_Mission_Church,_Kolkata",
+     "wikidata": "Q19950963",
+     "source": "Churches in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-church-of-the-lord-jesus-kolkata",
+     "parentName": "Church of the Lord Jesus, Kolkata",
+     "name": "Osmond Memorial Church",
+     "lat": 22.56,
+     "lon": 88.36,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Osmond_Memorial_Church",
+     "wikidata": "Q7107209",
+     "source": "Tourist attractions in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-babu-ghat",
+     "parentName": "Babu Ghat",
+     "name": "Outram Ghat",
+     "lat": 22.56439,
+     "lon": 88.33799,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Outram_Ghat",
+     "wikidata": "Q7112897",
+     "source": "Ghats in Kolkata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-tipu-sultan-mosque",
+     "parentName": "Tipu Sultan Mosque",
+     "name": "Panioty Fountain",
+     "lat": 22.5659,
+     "lon": 88.3486,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panioty_Fountain",
+     "wikidata": "Q140606249",
+     "source": "Buildings and structures in Kolkata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Academy of Fine Arts, Kolkata",
+     "reason": "non-tourist place",
+     "category": "Museums in Kolkata"
+    },
+    {
+     "title": "Basusree Cinema, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Beliaghata",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Calcutta High Court",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Chaplin Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Currency Building",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Art museums and galleries in Kolkata"
+    },
+    {
+     "title": "Dakshineswar Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Hindu temples in Kolkata"
+    },
+    {
+     "title": "Dhanadhanya Auditorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Auditoriums in Kolkata"
+    },
+    {
+     "title": "Eco Park, New Town",
+     "reason": "merged into Mother's Wax Museum",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Elgin Fairlawn, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Elite Cinema Hall, Calcutta",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Esplanade Mansions, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Esplanade, Kolkata",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Experimenter Gallery",
+     "reason": "merged into Birla Mandir, Kolkata",
+     "category": "Art museums and galleries in Kolkata"
+    },
+    {
+     "title": "Futnani Chambers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Garden Reach Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "General Post Office, Kolkata",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Girish Mancha",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Globe Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Grand Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Great Eastern Hotel, Kolkata",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "Gwalior Monument",
+     "reason": "similar 71% merged into Alipore Central Jail",
+     "category": "Monuments and memorials in Kolkata"
+    },
+    {
+     "title": "Hastings Chapel, Kolkata",
+     "reason": "merged into Lascar War Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "INS Netaji Subhas",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "ITC Royal Bengal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Kolkata"
+    },
+    {
+     "title": "India Government Mint, Kolkata",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Jyoti Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Kalighat",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Kalighat Temple",
+     "reason": "duplicate of Kalighat Kali Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Kolkata"
+    },
+    {
+     "title": "Kolkata Leather Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Kolkata Municipal Corporation",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Kolkata Race Course",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Hindu temples in Kolkata"
+    },
+    {
+     "title": "Kumortuli",
+     "reason": "merged into Balaram Mandir",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Lok Bhavan, Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Kolkata"
+    },
+    {
+     "title": "M.P. Birla Planetarium, Kolkata",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Maa Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "Magen David Synagogue",
+     "reason": "merged into Armenian Church of the Holy Nazareth",
+     "category": "Religious buildings and structures in Kolkata"
+    },
+    {
+     "title": "Mahajati Sadan",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Maidan",
+     "reason": "non-tourist place",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Maniktala",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Marble Palace",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Museums in Kolkata"
+    },
+    {
+     "title": "Marble Palace Zoo",
+     "reason": "merged into Jorasanko Thakur Bari",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Metcalfe Hall",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Metro Cinema",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Cinemas in Kolkata"
+    },
+    {
+     "title": "Metropolitan Building",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Millennium Park",
+     "reason": "merged into Black Hole of Calcutta",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Mohor Kunja",
+     "reason": "merged into Victoria Memorial",
+     "category": "Parks in Kolkata"
+    },
+    {
+     "title": "Nakhoda Mosque",
+     "reason": "merged into Armenian Church of the Holy Nazareth",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Nandan",
+     "reason": "merged into Victoria Memorial",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "National Library of India",
+     "reason": "merged into Alipore Central Jail",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "New Market, Kolkata",
+     "reason": "similar 71% merged into Birla Mandir, Kolkata",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Nimtala Crematorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Ghats in Kolkata"
+    },
+    {
+     "title": "Nivedita Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Kolkata"
+    },
+    {
+     "title": "Old Mission Church, Kolkata",
+     "reason": "merged into B. B. D. Bagh",
+     "category": "Churches in Kolkata"
+    },
+    {
+     "title": "Osmond Memorial Church",
+     "reason": "merged into Church of the Lord Jesus, Kolkata",
+     "category": "Tourist attractions in Kolkata"
+    },
+    {
+     "title": "Outram Ghat",
+     "reason": "merged into Babu Ghat",
+     "category": "Ghats in Kolkata"
+    },
+    {
+     "title": "Panioty Fountain",
+     "reason": "merged into Tipu Sultan Mosque",
+     "category": "Buildings and structures in Kolkata"
+    },
+    {
+     "title": "Port of Kolkata",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kolkata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 789,
+ "merged": 819,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
