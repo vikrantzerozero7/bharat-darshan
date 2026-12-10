@@ -9683,10 +9683,43 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "karnataka:Gadag": {
+   "state": "karnataka",
+   "district": "Gadag",
+   "candidates": 10,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-dambal",
+     "parentName": "Dambal",
+     "name": "Doddabasappa Temple",
+     "lat": 15.32806,
+     "lon": 75.81028,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Doddabasappa_Temple",
+     "wikidata": "Q5287741",
+     "source": "Hindu temples in Gadag district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Doddabasappa Temple",
+     "reason": "merged into Dambal",
+     "category": "Hindu temples in Gadag district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 251,
+ "merged": 252,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
