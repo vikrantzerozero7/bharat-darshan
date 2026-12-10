@@ -35289,10 +35289,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "chhattisgarh:Bilaspur": {
+   "state": "chhattisgarh",
+   "district": "Bilaspur",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chhattisgarh-ratanpur",
+     "parentName": "Ratanpur",
+     "name": "Mahamaya Temple",
+     "lat": 22.2884,
+     "lon": 82.1599,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahamaya_Temple",
+     "wikidata": "Q6733045",
+     "source": "temple in Bilaspur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mahamaya Temple",
+     "reason": "merged into Ratanpur",
+     "category": "temple in Bilaspur"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 871,
+ "merged": 872,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
