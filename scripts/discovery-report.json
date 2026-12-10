@@ -27368,10 +27368,137 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Lucknow": {
+   "state": "uttar-pradesh",
+   "district": "Lucknow",
+   "candidates": 33,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-chattar-manzil",
+     "parentName": "Chattar Manzil",
+     "name": "General Wali Kothi",
+     "lat": 26.85973,
+     "lon": 80.93115,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Wali_Kothi",
+     "wikidata": "Q97705542",
+     "source": "Buildings and structures in Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-chota-imambara",
+     "parentName": "Chota Imambara",
+     "name": "Husainabad Clock Tower",
+     "lat": 26.87458,
+     "lon": 80.90679,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Husainabad_Clock_Tower",
+     "wikidata": "Q18125796",
+     "source": "Tourist attractions in Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sikandar-bagh",
+     "parentName": "Sikandar Bagh",
+     "name": "Imambara Shah Najaf",
+     "lat": 26.8585,
+     "lon": 80.9462,
+     "category": "Monument",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imambara_Shah_Najaf",
+     "wikidata": "Q16978007",
+     "source": "Imambaras of Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-chota-imambara",
+     "parentName": "Chota Imambara",
+     "name": "Jama Mosque, Lucknow",
+     "lat": 26.87259,
+     "lon": 80.90101,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Lucknow",
+     "wikidata": "Q30676427",
+     "source": "Buildings and structures in Lucknow",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Fun Republic Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "General Wali Kothi",
+     "reason": "merged into Chattar Manzil",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Haj House, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Husainabad Clock Tower",
+     "reason": "merged into Chota Imambara",
+     "category": "Tourist attractions in Lucknow"
+    },
+    {
+     "title": "Imambara Shah Najaf",
+     "reason": "merged into Sikandar Bagh",
+     "category": "Imambaras of Lucknow"
+    },
+    {
+     "title": "Jama Mosque, Lucknow",
+     "reason": "merged into Chota Imambara",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Vidhan Bhavan, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "5, Kalidas Marg",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Amir-ud-daula Public Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Jan Bhavan, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 711,
+ "merged": 715,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
