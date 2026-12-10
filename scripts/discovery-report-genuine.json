@@ -30024,10 +30024,58 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Alwar": {
+   "state": "rajasthan",
+   "district": "Alwar",
+   "candidates": 12,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-sariska-tiger-reserve",
+     "parentName": "Sariska Tiger Reserve",
+     "name": "Pandupole",
+     "lat": 27.31928,
+     "lon": 76.43608,
+     "category": "Temple",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pandupole",
+     "wikidata": "Q7130770",
+     "source": "Tourist attractions in Alwar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhangarh",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Alwar district"
+    },
+    {
+     "title": "Pandupole",
+     "reason": "merged into Sariska Tiger Reserve",
+     "category": "Tourist attractions in Alwar district"
+    },
+    {
+     "title": "Dehmi",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Alwar district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 573,
+ "merged": 574,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
