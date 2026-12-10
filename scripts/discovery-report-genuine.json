@@ -35497,10 +35497,124 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Pudukkottai": {
+   "state": "tamil-nadu",
+   "district": "Pudukkottai",
+   "candidates": 37,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 714,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-government-museum-pudukkottai",
+     "parentName": "Government Museum, Pudukkottai",
+     "name": "Muthumariamman Temple, Tiruvappur",
+     "lat": 10.38549,
+     "lon": 78.79772,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Muthumariamman_Temple,_Tiruvappur",
+     "wikidata": "Q25551286",
+     "source": "Hindu temples in Pudukkottai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sathyagirisvarar-temple",
+     "parentName": "Sathyagirisvarar Temple",
+     "name": "Thirumayam Fort",
+     "lat": 10.2471,
+     "lon": 78.7508,
+     "category": "Fort",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirumayam_Fort",
+     "wikidata": "Q7785352",
+     "source": "Buildings and structures in Pudukkottai district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-pallikonda-perumal-temple-malayadippatti",
+     "parentName": "Pallikonda Perumal Temple, Malayadippatti",
+     "name": "Vahisvaramudayar Temple, Malayadipatti",
+     "lat": 10.65389,
+     "lon": 78.89694,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vahisvaramudayar_Temple,_Malayadipatti",
+     "wikidata": "Q19809740",
+     "source": "Hindu temples in Pudukkottai district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Muthumariamman Temple, Tiruvappur",
+     "reason": "merged into Government Museum, Pudukkottai",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Thirumayam Fort",
+     "reason": "merged into Sathyagirisvarar Temple",
+     "category": "Buildings and structures in Pudukkottai district"
+    },
+    {
+     "title": "Vahisvaramudayar Temple, Malayadipatti",
+     "reason": "merged into Pallikonda Perumal Temple, Malayadippatti",
+     "category": "Hindu temples in Pudukkottai district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 113,
- "merged": 703,
+ "merged": 706,
  "review": 704,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
