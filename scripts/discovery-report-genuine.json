@@ -20304,10 +20304,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Kangra": {
+   "state": "himachal-pradesh",
+   "district": "Kangra",
+   "candidates": 12,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [
+    {
+     "parent": "himachal-pradesh-tibet-museum",
+     "parentName": "Tibet Museum",
+     "name": "Tushita Meditation Centre",
+     "lat": 32.2386,
+     "lon": 76.32388,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tushita_Meditation_Centre",
+     "wikidata": "Q24906430",
+     "source": "Buildings and structures in Kangra district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tushita Meditation Centre",
+     "reason": "merged into Tibet Museum",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 454,
+ "merged": 455,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
