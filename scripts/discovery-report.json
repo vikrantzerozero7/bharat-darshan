@@ -15928,10 +15928,50 @@
      "category": "Forts in Raigad district"
     }
    ]
+  },
+  "maharashtra:Ratnagiri": {
+   "state": "maharashtra",
+   "district": "Ratnagiri",
+   "candidates": 30,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-anjanvel-fort",
+     "parentName": "Anjanvel Fort",
+     "name": "Goa Fort",
+     "lat": 17.81553,
+     "lon": 73.09061,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Goa_Fort",
+     "wikidata": "Q13116997",
+     "source": "Forts in Ratnagiri district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Goa Fort",
+     "reason": "similar 71% merged into Anjanvel Fort",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Guhagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 424,
+ "merged": 425,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
