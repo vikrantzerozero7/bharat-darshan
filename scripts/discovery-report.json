@@ -1762,10 +1762,117 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "bihar:Madhubani": {
+   "state": "bihar",
+   "district": "Madhubani",
+   "candidates": 24,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-kalidas-dih",
+     "parentName": "Kalidas Dih",
+     "name": "Uchhaith",
+     "lat": 26.45,
+     "lon": 85.88,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Uchhaith",
+     "wikidata": "Q19672282",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-navlakha-palace",
+     "parentName": "Navlakha Palace",
+     "name": "Naulakha Palace",
+     "lat": 26.40278,
+     "lon": 86.17056,
+     "category": "Palace",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Naulakha_Palace",
+     "wikidata": "Q23128848",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-kapila-ashram",
+     "parentName": "Kapila Ashram",
+     "name": "Kapileshwar Temple, Bihar",
+     "lat": 26.35087,
+     "lon": 86.00047,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapileshwar_Temple,_Bihar",
+     "wikidata": "Q19459419",
+     "source": "Shiva temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-basuki-nath-mahadev-mandir",
+     "parentName": "Basuki Nath Mahadev Mandir",
+     "name": "Maa Kali Mandir",
+     "lat": 26.59026,
+     "lon": 85.83567,
+     "category": "Temple",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maa_Kali_Mandir",
+     "wikidata": "Q134389639",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Phulhar",
+     "reason": "nemtron: village - Not a tourist attraction",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Uchhaith",
+     "reason": "merged into Kalidas Dih",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Naulakha Palace",
+     "reason": "merged into Navlakha Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kapileshwar Temple, Bihar",
+     "reason": "merged into Kapila Ashram",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Maa Kali Mandir",
+     "reason": "merged into Basuki Nath Mahadev Mandir",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 29,
+ "merged": 33,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
