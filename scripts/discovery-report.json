@@ -37466,10 +37466,66 @@
      "category": "Buildings and structures in Imphal"
     }
    ]
+  },
+  "manipur:Imphal East": {
+   "state": "manipur",
+   "district": "Imphal East",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 28,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 876,
+ "merged": 878,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
