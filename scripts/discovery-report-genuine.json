@@ -26158,10 +26158,192 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "nagaland:Kohima": {
+   "state": "nagaland",
+   "district": "Kohima",
+   "candidates": 33,
+   "considered": 28,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 20,
+   "added": [],
+   "merged": [
+    {
+     "parent": "nagaland-kohima",
+     "parentName": "Kohima",
+     "name": "Kohima War Cemetery",
+     "lat": 25.66761,
+     "lon": 94.10294,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kohima_War_Cemetery",
+     "wikidata": "Q19841008",
+     "source": "Tourist attractions in Kohima",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "nagaland-mary-help-of-christians-cathedral-kohima",
+     "parentName": "Mary Help of Christians Cathedral, Kohima",
+     "name": "Sakhrie Park",
+     "lat": 25.655,
+     "lon": 94.10583,
+     "category": "Garden",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sakhrie_Park",
+     "wikidata": "Q109975977",
+     "source": "Tourist attractions in Kohima",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kohima Ao Baptist Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima War Cemetery",
+     "reason": "similar 71% merged into Kohima",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Kareng Ghar",
+     "reason": "outside state (Assam)",
+     "category": "Tourism in Nagaland: Forts and Palaces"
+    },
+    {
+     "title": "Majuli",
+     "reason": "list-model: Wrong state; Majuli is in Assam",
+     "category": "Tourism in Nagaland: River islands"
+    },
+    {
+     "title": "Kohima Botanical Garden",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Kohima Lotha Baptist Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima Mizo Presbyterian Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Kohima North Police Station",
+     "reason": "non-tourist place",
+     "category": "Kohima North Police Station"
+    },
+    {
+     "title": "Nagaland State Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Regional Centre of Excellence for Music & Performing Arts",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Kohima"
+    },
+    {
+     "title": "Sakhrie Park",
+     "reason": "merged into Mary Help of Christians Cathedral, Kohima",
+     "category": "Tourist attractions in Kohima"
+    },
+    {
+     "title": "Nongmaiching Reserved Forest",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Tourism in Nagaland: Reserved forest"
+    },
+    {
+     "title": "Thanga",
+     "reason": "list-model: Not a tourist destination",
+     "category": "Tourism in Nagaland: Lake islands and islets"
+    },
+    {
+     "title": "Petroglyph",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Nagaland: Ancient Hindu sites"
+    },
+    {
+     "title": "Ajan Peer Dargah",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bongal Pukhuri",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gourisagar Pukhuri",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jokai Reserve Forest",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jorhat Science Centre and Planetarium",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Loho Lake",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nambor - Doigrung Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nambor Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pani Dihing Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pulie Badze Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shamator",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Stonehenge of Manipur",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sanctuary Falls",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 497,
+ "merged": 499,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
