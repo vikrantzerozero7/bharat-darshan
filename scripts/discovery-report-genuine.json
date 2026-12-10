@@ -30248,10 +30248,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Bundi": {
+   "state": "rajasthan",
+   "district": "Bundi",
+   "candidates": 9,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-raniji-ki-baori",
+     "parentName": "Raniji ki Baori",
+     "name": "Malan Masi Balaji Temple",
+     "lat": 25.44,
+     "lon": 75.64,
+     "category": "Temple",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malan_Masi_Balaji_Temple",
+     "wikidata": "Q133278736",
+     "source": "Tourist attractions in Bundi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Malan Masi Balaji Temple",
+     "reason": "merged into Raniji ki Baori",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Bundi",
+     "reason": "duplicate of Bundi Palace (100% duplicate - already available)",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 574,
+ "merged": 575,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
