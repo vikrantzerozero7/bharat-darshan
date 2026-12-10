@@ -41138,10 +41138,145 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Ayodhya": {
+   "state": "uttar-pradesh",
+   "district": "Ayodhya",
+   "candidates": 17,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-hanuman-garhi-temple",
+     "parentName": "Hanuman Garhi Temple",
+     "name": "Ayodhya",
+     "lat": 26.79917,
+     "lon": 82.20444,
+     "category": "Heritage Town",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ayodhya",
+     "wikidata": "Q186040",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Babri Masjid",
+     "lat": 26.7956,
+     "lon": 82.1945,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Babri_Masjid",
+     "wikidata": "Q656765",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Janmabhoomi",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Janmabhoomi",
+     "wikidata": "Q1939912",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Mandir Dhwajarohan",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Mandir_Dhwajarohan",
+     "wikidata": "Q137145225",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Jain religious sites",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Sarnath",
+     "lat": 25.378,
+     "lon": 83.0251,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ayodhya",
+     "reason": "merged into Hanuman Garhi Temple",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Babri Masjid",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Janmabhoomi",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Mandir Dhwajarohan",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourism in Uttar Pradesh: Jain religious sites"
+    },
+    {
+     "title": "Sarnath",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 829,
+ "merged": 835,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
