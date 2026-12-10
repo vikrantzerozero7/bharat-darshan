@@ -48517,10 +48517,601 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "delhi:South Delhi": {
+   "state": "delhi",
+   "district": "South Delhi",
+   "candidates": 76,
+   "considered": 45,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 74,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-humayun-s-tomb",
+     "parentName": "Humayun's Tomb",
+     "name": "Afsarwala tomb",
+     "lat": 28.59328,
+     "lon": 77.25069,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Afsarwala_tomb",
+     "wikidata": "Q41650707",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Azim Khan's Tomb",
+     "lat": 28.5218,
+     "lon": 77.19044,
+     "category": "Monument",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Azim_Khan%27s_Tomb",
+     "wikidata": "Q33110105",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-gandhi-smriti",
+     "parentName": "Gandhi Smriti",
+     "name": "Eternal Gandhi Multimedia Museum",
+     "lat": 28.60186,
+     "lon": 77.21433,
+     "category": "Museum",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eternal_Gandhi_Multimedia_Museum",
+     "wikidata": "Q5402651",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Hazrat Nizamuddin Dargah",
+     "lat": 28.5914,
+     "lon": 77.24197,
+     "category": "Dargah",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hazrat_Nizamuddin_Dargah",
+     "wikidata": "Q2983384",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-moth-ki-masjid",
+     "parentName": "Moth Ki Masjid",
+     "name": "Jamali Kamali Mosque and Tomb",
+     "lat": 28.5625,
+     "lon": 77.21778,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jamali_Kamali_Mosque_and_Tomb",
+     "wikidata": "Q4292384",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-lotus-temple",
+     "parentName": "Lotus Temple",
+     "name": "Kalkaji Mandir",
+     "lat": 28.5498,
+     "lon": 77.2607,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalkaji_Mandir",
+     "wikidata": "Q6353337",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-bara-gumbad",
+     "parentName": "Bara Gumbad",
+     "name": "Lodi Gardens",
+     "lat": 28.593,
+     "lon": 77.22,
+     "category": "Garden",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lodi_Gardens",
+     "wikidata": "Q2985076",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Madrasa and tomb of Alauddin Khalji",
+     "lat": 28.52389,
+     "lon": 77.18444,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madrasa_and_tomb_of_Alauddin_Khalji",
+     "wikidata": "Q65065170",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-hijron-ka-khanqah",
+     "parentName": "Hijron Ka Khanqah",
+     "name": "Mehrauli Archaeological Park",
+     "lat": 28.5204,
+     "lon": 77.1818,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mehrauli_Archaeological_Park",
+     "wikidata": "Q6809814",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-hanuman-temple-connaught-place",
+     "parentName": "Hanuman Temple, Connaught Place",
+     "name": "National Charkha Museum",
+     "lat": 28.63143,
+     "lon": 77.2174,
+     "category": "Museum",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Charkha_Museum",
+     "wikidata": "Q64798321",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-agrasen-ki-baoli",
+     "parentName": "Agrasen ki Baoli",
+     "name": "National Museum of Natural History, New Delhi",
+     "lat": 28.6268,
+     "lon": 77.23156,
+     "category": "Museum",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History,_New_Delhi",
+     "wikidata": "Q6974487",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-teen-murti-bhavan",
+     "parentName": "Teen Murti Bhavan",
+     "name": "National Police Memorial",
+     "lat": 28.60447,
+     "lon": 77.19363,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Police_Memorial_(India)",
+     "wikidata": "Q60749722",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-india-gate",
+     "parentName": "India Gate",
+     "name": "National War Memorial",
+     "lat": 28.61277,
+     "lon": 77.23305,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_War_Memorial_(India)",
+     "wikidata": "Q17747063",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-national-handicrafts-and-handlooms-museum",
+     "parentName": "National Handicrafts and Handlooms Museum",
+     "name": "Purana Qila",
+     "lat": 28.60944,
+     "lon": 77.24417,
+     "category": "Fort",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Purana_Qila",
+     "wikidata": "Q1151529",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-hijron-ka-khanqah",
+     "parentName": "Hijron Ka Khanqah",
+     "name": "Qila Rai Pithora",
+     "lat": 28.52,
+     "lon": 77.18,
+     "category": "Fort",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Qila_Rai_Pithora",
+     "wikidata": "Q14512138",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-national-handicrafts-and-handlooms-museum",
+     "parentName": "National Handicrafts and Handlooms Museum",
+     "name": "Qila-i-Kuhna Mosque",
+     "lat": 28.61,
+     "lon": 77.245,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Qila-i-Kuhna_Mosque",
+     "wikidata": "Q19895556",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Rajon Ki Baoli",
+     "lat": 28.52026,
+     "lon": 77.18341,
+     "category": "Stepwell",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rajon_Ki_Baoli",
+     "wikidata": "Q7286369",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Tomb of Adham Khan",
+     "lat": 28.52346,
+     "lon": 77.18226,
+     "category": "Monument",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Adham_Khan",
+     "wikidata": "Q4150017",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Tomb of Ataga Khan",
+     "lat": 28.59146,
+     "lon": 77.24216,
+     "category": "Monument",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ataga_Khan",
+     "wikidata": "Q41650747",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Tomb of Balban",
+     "lat": 28.51944,
+     "lon": 77.18861,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Balban",
+     "wikidata": "Q7818610",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Tomb of Imam Zamin",
+     "lat": 28.52417,
+     "lon": 77.18583,
+     "category": "Monument",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Imam_Zamin",
+     "wikidata": "Q65065419",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Tomb of Isa Khan",
+     "lat": 28.5922,
+     "lon": 77.2462,
+     "category": "Monument",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Isa_Khan",
+     "wikidata": "Q65041035",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Tomb of Khan-i Jahan Tilangani",
+     "lat": 28.58996,
+     "lon": 77.24233,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Khan-i_Jahan_Tilangani",
+     "wikidata": "Q123243666",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-jor-bagh-metro-station",
+     "parentName": "Jor Bagh metro station",
+     "name": "Tomb of Safdar Jang",
+     "lat": 28.5893,
+     "lon": 77.2106,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Safdar_Jang",
+     "wikidata": "Q375624",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Yogmaya Temple, Delhi",
+     "lat": 28.525,
+     "lon": 77.1825,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yogmaya_Temple,_Delhi",
+     "wikidata": "Q8054419",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-national-philatelic-museum-new-delhi",
+     "parentName": "National Philatelic Museum, New Delhi",
+     "name": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+     "lat": 28.626,
+     "lon": 77.20905,
+     "category": "Museum",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baba_Baghel_Singh_Sikh_Heritage_Multimedia_Museum",
+     "wikidata": "Q139995831",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Nizamuddin Markaz Mosque",
+     "lat": 28.59157,
+     "lon": 77.24336,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nizamuddin_Markaz_Mosque",
+     "wikidata": "Q16887347",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Afsarwala tomb",
+     "reason": "merged into Humayun's Tomb",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ashram metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Azim Khan's Tomb",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Eternal Gandhi Multimedia Museum",
+     "reason": "merged into Gandhi Smriti",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Fort Madhogarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hazrat Nizamuddin Dargah",
+     "reason": "merged into Ghalib Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jamali Kamali Mosque and Tomb",
+     "reason": "merged into Moth Ki Masjid",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalkaji Mandir",
+     "reason": "merged into Lotus Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalkaji Mandir metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Khirki Mosque",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kishangarh Village",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lodi Gardens",
+     "reason": "merged into Bara Gumbad",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Madrasa and tomb of Alauddin Khalji",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mehrauli Archaeological Park",
+     "reason": "merged into Hijron Ka Khanqah",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moth ki Mosque",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moti Masjid",
+     "reason": "nemtron: belongs to Punjab, not Delhi",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Charkha Museum",
+     "reason": "merged into Hanuman Temple, Connaught Place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Museum of India",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Museum of Natural History, New Delhi",
+     "reason": "merged into Agrasen ki Baoli",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Police Memorial",
+     "reason": "merged into Teen Murti Bhavan",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National War Memorial",
+     "reason": "merged into India Gate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Purana Qila",
+     "reason": "merged into National Handicrafts and Handlooms Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Qila Rai Pithora",
+     "reason": "merged into Hijron Ka Khanqah",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Qila-i-Kuhna Mosque",
+     "reason": "merged into National Handicrafts and Handlooms Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rajon Ki Baoli",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sir M. Vishweshwaraiah Moti Bagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Siri Fort Auditorium",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "fort in South Delhi"
+    },
+    {
+     "title": "Siri Fort Sports Complex",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Adham Khan",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Ataga Khan",
+     "reason": "merged into Ghalib Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Balban",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Imam Zamin",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Isa Khan",
+     "reason": "merged into Ghalib Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Khan-i Jahan Tilangani",
+     "reason": "merged into Ghalib Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Safdar Jang",
+     "reason": "merged into Jor Bagh metro station",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tombs of Battashewala Complex",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Triveni Kala Sangam",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Yogmaya Temple, Delhi",
+     "reason": "merged into Qutub Minar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ashram Chowk",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Baba Baghel Singh Sikh Heritage Multimedia Museum",
+     "reason": "merged into National Philatelic Museum, New Delhi",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Maharani Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "New Moti Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nizamuddin Markaz Mosque",
+     "reason": "merged into Ghalib Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tehri Garhwal House",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1153,
+ "merged": 1180,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
