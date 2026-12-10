@@ -48007,10 +48007,108 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Kalimpong": {
+   "state": "west-bengal",
+   "district": "Kalimpong",
+   "candidates": 14,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-lava-west-bengal",
+     "parentName": "Lava, West Bengal",
+     "name": "Kagyu Thekchen Ling Monastery",
+     "lat": 27.086,
+     "lon": 88.6638,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kagyu_Thekchen_Ling_Monastery",
+     "wikidata": "Q112119027",
+     "source": "Tourist attractions in Kalimpong district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalimpong",
+     "parentName": "Kalimpong",
+     "name": "Morgan House, Kalimpong",
+     "lat": 27.04538,
+     "lon": 88.46094,
+     "category": "Monument",
+     "distanceKm": 0.81,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Morgan_House,_Kalimpong",
+     "wikidata": "Q30627264",
+     "source": "Tourist attractions in Kalimpong district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kagyu Thekchen Ling Monastery",
+     "reason": "merged into Lava, West Bengal",
+     "category": "Tourist attractions in Kalimpong district"
+    },
+    {
+     "title": "Morgan House, Kalimpong",
+     "reason": "similar 71% merged into Kalimpong",
+     "category": "Tourist attractions in Kalimpong district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 1048,
+ "merged": 1051,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
