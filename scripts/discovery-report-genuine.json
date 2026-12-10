@@ -23259,10 +23259,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Ujjain": {
+   "state": "madhya-pradesh",
+   "district": "Ujjain",
+   "candidates": 18,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-mahakaleshwar-jyotirlinga",
+     "parentName": "Mahakaleshwar Jyotirlinga",
+     "name": "Vikramaditya Statue",
+     "lat": 23.1825,
+     "lon": 75.76556,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vikramaditya_Statue",
+     "wikidata": "Q22330298",
+     "source": "Tourist attractions in Ujjain",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kal Bhairav Temple, Ujjain",
+     "reason": "duplicate of Kal Bhairav Temple (100% duplicate - already available)",
+     "category": "Hindu temples in Ujjain"
+    },
+    {
+     "title": "Vikramaditya Statue",
+     "reason": "merged into Mahakaleshwar Jyotirlinga",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Ancient monuments in Ujjain",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Ujjain"
+    },
+    {
+     "title": "MIT Ground",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Maharishi Sandipani Rashtriya Ved Vidya Pratishthan",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Ujjain Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Ujjain"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nagda hills",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 491,
+ "merged": 492,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
