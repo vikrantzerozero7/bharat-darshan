@@ -40684,10 +40684,96 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "sikkim:Gangtok": {
+   "state": "sikkim",
+   "district": "Gangtok",
+   "candidates": 12,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 38,
+   "added": [],
+   "merged": [
+    {
+     "parent": "sikkim-do-drul-chorten",
+     "parentName": "Do-drul Chorten",
+     "name": "Thakurbari Temple, Gangtok",
+     "lat": 27.3301,
+     "lon": 88.6132,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok",
+     "wikidata": "Q7709430",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "sikkim-do-drul-chorten",
+     "parentName": "Do-drul Chorten",
+     "name": "Tsuklakhang Palace",
+     "lat": 27.326,
+     "lon": 88.615,
+     "category": "Palace",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tsuklakhang_Palace",
+     "wikidata": "Q7850089",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Thakurbari Temple, Gangtok",
+     "reason": "merged into Do-drul Chorten",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tsuklakhang Palace",
+     "reason": "merged into Do-drul Chorten",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lok Bhavan, Gangtok",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Gangtok"
+    },
+    {
+     "title": "Q1279649",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q31848759",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q31848800",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sumin Reserve Forest",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tibetan Refugee Self Help Centre Museum",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tibetan Refugee Self Help Centre Museum",
+     "reason": "outside state (West Bengal)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 882,
+ "merged": 884,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
