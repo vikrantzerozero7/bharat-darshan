@@ -8799,10 +8799,76 @@
      "category": "Hindu temples in Uttara Kannada district"
     }
    ]
+  },
+  "karnataka:Bagalkot": {
+   "state": "karnataka",
+   "district": "Bagalkot",
+   "candidates": 8,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-durga-temple-aihole",
+     "parentName": "Durga temple, Aihole",
+     "name": "Chalukya Shiva Temple",
+     "lat": 16.01991,
+     "lon": 75.88124,
+     "category": "Temple",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chalukya_Shiva_Temple",
+     "wikidata": "Q3517573",
+     "source": "Hindu temples in Bagalkot district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-virupaksha-temple",
+     "parentName": "Virupaksha temple",
+     "name": "Pattadakal",
+     "lat": 15.95139,
+     "lon": 75.81472,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pattadakal",
+     "wikidata": "Q817250",
+     "source": "Hindu temples in Bagalkot district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Hindu temples in Bagalkot district"
+    },
+    {
+     "title": "Chalukya Shiva Temple",
+     "reason": "merged into Durga temple, Aihole",
+     "category": "Hindu temples in Bagalkot district"
+    },
+    {
+     "title": "Pattadakal",
+     "reason": "merged into Virupaksha temple",
+     "category": "Hindu temples in Bagalkot district"
+    },
+    {
+     "title": "Bachinagudda",
+     "reason": "nemtron: village - No notable tourist attraction found",
+     "category": "Buildings and structures in Bagalkot district"
+    },
+    {
+     "title": "Hosdurg Fort",
+     "reason": "nemtron: belongs to Kerala, not Karnataka",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 224,
+ "merged": 226,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
