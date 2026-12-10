@@ -5694,10 +5694,122 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Vadodara": {
+   "state": "gujarat",
+   "district": "Vadodara",
+   "candidates": 20,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-khanderao-market",
+     "parentName": "Khanderao Market",
+     "name": "Kirti Stambh, Vadodara",
+     "lat": 22.29575,
+     "lon": 73.19766,
+     "category": "Monument",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kirti_Stambh,_Vadodara",
+     "wikidata": "Q6416216",
+     "source": "Tourist attractions in Vadodara",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-laxmi-vilas-palace",
+     "parentName": "Laxmi Vilas Palace",
+     "name": "Maharaja Fateh Singh Museum",
+     "lat": 22.2921,
+     "lon": 73.1938,
+     "category": "Museum",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maharaja_Fateh_Singh_Museum",
+     "wikidata": "Q2768077",
+     "source": "Tourist attractions in Vadodara",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-baroda-museum-and-picture-gallery",
+     "parentName": "Baroda Museum & Picture Gallery",
+     "name": "Sardar Patel Planetarium",
+     "lat": 22.3094,
+     "lon": 73.1894,
+     "category": "Museum",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sardar_Patel_Planetarium",
+     "wikidata": "Q2774665",
+     "source": "Tourist attractions in Vadodara",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-baroda-museum-and-picture-gallery",
+     "parentName": "Baroda Museum & Picture Gallery",
+     "name": "Sayaji Baug",
+     "lat": 22.3115,
+     "lon": 73.19,
+     "category": "Garden",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sayaji_Baug",
+     "wikidata": "Q2774615",
+     "source": "Tourist attractions in Vadodara",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kala Bhavan, Vadodara",
+     "reason": "nemtron: organisation - Educational institution, not a tourist attraction",
+     "category": "Buildings and structures in Vadodara"
+    },
+    {
+     "title": "Kirti Stambh, Vadodara",
+     "reason": "merged into Khanderao Market",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "Lakshmi Vilas Palace, Vadodara",
+     "reason": "duplicate of Laxmi Vilas Palace (69% duplicate - already available)",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "Maharaja Fateh Singh Museum",
+     "reason": "merged into Laxmi Vilas Palace",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "National Academy of Indian Railways",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "Sardar Patel Planetarium",
+     "reason": "merged into Baroda Museum & Picture Gallery",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "Gati Shakti Vishwavidyalaya",
+     "reason": "nemtron: organisation - Educational institution, not a tourist attraction",
+     "category": "Buildings and structures in Vadodara"
+    },
+    {
+     "title": "Sayaji Baug",
+     "reason": "merged into Baroda Museum & Picture Gallery",
+     "category": "Tourist attractions in Vadodara"
+    },
+    {
+     "title": "Karelibaug",
+     "reason": "nemtron: town - Urban locality, not a tourist spot",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 140,
+ "merged": 144,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
