@@ -10032,10 +10032,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Vijayanagara": {
+   "state": "karnataka",
+   "district": "Vijayanagara",
+   "candidates": 7,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-hampi",
+     "parentName": "Hampi",
+     "name": "Virupaksha Temple, Hampi",
+     "lat": 15.33517,
+     "lon": 76.45872,
+     "category": "Temple",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi",
+     "wikidata": "Q2502406",
+     "source": "Hindu temples in Vijayanagara district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Virupaksha Temple, Hampi",
+     "reason": "merged into Hampi",
+     "category": "Hindu temples in Vijayanagara district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 259,
+ "merged": 260,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
