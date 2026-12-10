@@ -1930,10 +1930,96 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "karnataka:Belagavi": {
+   "state": "karnataka",
+   "district": "Belagavi",
+   "candidates": 28,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-saundatti",
+     "parentName": "Saundatti",
+     "name": "Hooli",
+     "lat": 15.7833,
+     "lon": 75.1167,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hooli",
+     "wikidata": "Q3595139",
+     "source": "Hindu temples in Belagavi district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Chorla Ghat",
+     "reason": "outside state (Goa)",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Hooli",
+     "reason": "merged into Saundatti",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "nemtron: belongs to Goa, not Karnataka",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Dhamane S.Belgaum",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "district mismatch (Belgaum)",
+     "category": "Forts in Belagavi district"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 40,
+ "merged": 42,
  "review": 663,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
