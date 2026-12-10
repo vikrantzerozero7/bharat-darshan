@@ -11824,10 +11824,63 @@
      "category": "Dams in Solapur district"
     }
    ]
+  },
+  "maharashtra:Thane": {
+   "state": "maharashtra",
+   "district": "Thane",
+   "candidates": 26,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-kopineshwar-mandir-thane",
+     "parentName": "Kopineshwar Mandir, Thane",
+     "name": "Masunda Lake",
+     "lat": 19.193,
+     "lon": 72.974,
+     "category": "Lake",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Masunda_Lake",
+     "wikidata": "Q60754378",
+     "source": "Lakes of Thane",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Masunda Lake",
+     "reason": "merged into Kopineshwar Mandir, Thane",
+     "category": "Lakes of Thane"
+    },
+    {
+     "title": "2013 Thane building collapse",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Buildings and structures in Thane"
+    },
+    {
+     "title": "Panchpakhadi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Thane"
+    },
+    {
+     "title": "Lake Shore Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Salsette Island",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 331,
+ "merged": 332,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
