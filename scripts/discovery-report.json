@@ -32584,10 +32584,68 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Cooch Behar": {
+   "state": "west-bengal",
+   "district": "Cooch Behar",
+   "candidates": 13,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-madan-mohan-temple-cooch-behar",
+     "parentName": "Madan Mohan temple, Cooch Behar",
+     "name": "Sagardighi",
+     "lat": 26.3211,
+     "lon": 89.4398,
+     "category": "Lake",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sagardighi_(Cooch_Behar,_India)",
+     "wikidata": "Q7399048",
+     "source": "Tourist attractions in Cooch Behar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sagardighi",
+     "reason": "merged into Madan Mohan temple, Cooch Behar",
+     "category": "Tourist attractions in Cooch Behar district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 841,
+ "merged": 842,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
