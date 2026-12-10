@@ -30967,10 +30967,81 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Jodhpur": {
+   "state": "rajasthan",
+   "district": "Jodhpur",
+   "candidates": 14,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-umaid-bhawan-palace",
+     "parentName": "Umaid Bhawan Palace",
+     "name": "Birkha Bawari",
+     "lat": 26.28004,
+     "lon": 73.05186,
+     "category": "Stepwell",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Birkha_Bawari",
+     "wikidata": "Q48734925",
+     "source": "Buildings and structures in Jodhpur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-mehrangarh-fort",
+     "parentName": "Mehrangarh Fort",
+     "name": "Ghanta Ghar",
+     "lat": 26.29512,
+     "lon": 73.02404,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghanta_Ghar_(Jodhpur)",
+     "wikidata": "Q5555624",
+     "source": "Tourist attractions in Jodhpur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Birkha Bawari",
+     "reason": "merged into Umaid Bhawan Palace",
+     "category": "Buildings and structures in Jodhpur"
+    },
+    {
+     "title": "Ghanta Ghar",
+     "reason": "merged into Mehrangarh Fort",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Khichan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Jodhpur district"
+    },
+    {
+     "title": "Mandore",
+     "reason": "duplicate of Mandore Garden (100% duplicate - already available)",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Mehrangarh",
+     "reason": "duplicate of Mehrangarh Fort (100% duplicate - already available)",
+     "category": "Tourist attractions in Jodhpur"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 590,
+ "merged": 592,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
