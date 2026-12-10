@@ -22712,10 +22712,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Niwari": {
+   "state": "madhya-pradesh",
+   "district": "Niwari",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-chaturbhuj-temple-orchha",
+     "parentName": "Chaturbhuj Temple, Orchha",
+     "name": "Orchha– The ancient town of Orchha seems frozen in time",
+     "lat": 25.35,
+     "lon": 78.64,
+     "category": "Heritage Town",
+     "distanceKm": 0.02,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Niwari district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Orchha– The ancient town of Orchha seems frozen in time",
+     "reason": "merged into Chaturbhuj Temple, Orchha",
+     "category": "Niwari district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 487,
+ "merged": 488,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
