@@ -20021,10 +20021,66 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Dungarpur": {
+   "state": "rajasthan",
+   "district": "Dungarpur",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-udai-bilas-palace",
+     "parentName": "Udai Bilas Palace",
+     "name": "Gaib Sagar Lake",
+     "lat": 23.839,
+     "lon": 73.719,
+     "category": "Lake",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gaib_Sagar_Lake",
+     "wikidata": "Q111914780",
+     "source": "Tourist attractions in Dungarpur district",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-adinath-temple-dungarpur",
+     "parentName": "Adinath Temple, Dungarpur",
+     "name": "Juna Mahal",
+     "lat": 23.8282,
+     "lon": 73.7159,
+     "category": "Palace",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Juna_Mahal",
+     "wikidata": "Q128997733",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gaib Sagar Lake",
+     "reason": "merged into Udai Bilas Palace",
+     "category": "Tourist attractions in Dungarpur district"
+    },
+    {
+     "title": "Juna Mahal",
+     "reason": "merged into Adinath Temple, Dungarpur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 524,
+ "merged": 526,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
