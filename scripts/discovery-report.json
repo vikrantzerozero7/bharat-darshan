@@ -22895,10 +22895,124 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Nagapattinam": {
+   "state": "tamil-nadu",
+   "district": "Nagapattinam",
+   "candidates": 34,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 714,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-nellukkadai-mariamman-temple",
+     "parentName": "Nellukkadai Mariamman Temple",
+     "name": "Soundararajaperumal Temple, Nagapattinam",
+     "lat": 10.76056,
+     "lon": 79.84,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Soundararajaperumal_Temple,_Nagapattinam",
+     "wikidata": "Q7564828",
+     "source": "Vishnu temples in Nagapattinam district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-thirukutralam",
+     "parentName": "Thirukutralam",
+     "name": "Valivalam Manathunainathar Temple",
+     "lat": 8.93111,
+     "lon": 77.27,
+     "category": "Temple",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Valivalam_Manathunainathar_Temple",
+     "wikidata": "Q16311722",
+     "source": "Shiva temples in Nagapattinam district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sikkal-singaravelan-temple",
+     "parentName": "Sikkal Singaravelan Temple",
+     "name": "Sikkal Navaneetheswarar Temple",
+     "lat": 10.75667,
+     "lon": 79.79806,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sikkal_Navaneetheswarar_Temple",
+     "wikidata": "Q12978197",
+     "source": "Shiva temples in Nagapattinam district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Soundararajaperumal Temple, Nagapattinam",
+     "reason": "merged into Nellukkadai Mariamman Temple",
+     "category": "Vishnu temples in Nagapattinam district"
+    },
+    {
+     "title": "Valivalam Manathunainathar Temple",
+     "reason": "merged into Thirukutralam",
+     "category": "Shiva temples in Nagapattinam district"
+    },
+    {
+     "title": "Sikkal Navaneetheswarar Temple",
+     "reason": "merged into Sikkal Singaravelan Temple",
+     "category": "Shiva temples in Nagapattinam district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 614,
+ "merged": 617,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
