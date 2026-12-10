@@ -20514,10 +20514,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Karauli": {
+   "state": "rajasthan",
+   "district": "Karauli",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-hindaun-fort",
+     "parentName": "Hindaun Fort",
+     "name": "Shri Raghunath Ji Temple",
+     "lat": 26.72694,
+     "lon": 77.03944,
+     "category": "Temple",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Raghunath_Ji_Temple",
+     "wikidata": "Q29415012",
+     "source": "Tourist attractions in Karauli district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Shri Raghunath Ji Temple",
+     "reason": "merged into Hindaun Fort",
+     "category": "Tourist attractions in Karauli district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 538,
+ "merged": 539,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
