@@ -21713,10 +21713,113 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Erode": {
+   "state": "tamil-nadu",
+   "district": "Erode",
+   "candidates": 33,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 714,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-erode-fort",
+     "parentName": "Erode Fort",
+     "name": "VOC Park, Erode",
+     "lat": 11.352,
+     "lon": 77.719,
+     "category": "Garden",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/VOC_Park,_Erode",
+     "wikidata": "Q28174143",
+     "source": "Tourist attractions around Erode",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "tamil-nadu-government-museum-erode",
+     "parentName": "Government Museum, Erode",
+     "name": "Mahakavi Bharathi Memorial Library",
+     "lat": 11.35129,
+     "lon": 77.71758,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakavi_Bharathi_Memorial_Library",
+     "wikidata": "Q15243690",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bannari Mariamman Temple",
+     "reason": "duplicate of Bannari Amman Temple (69% duplicate - already available)",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "VOC Park, Erode",
+     "reason": "similar 71% merged into Erode Fort",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Mahakavi Bharathi Memorial Library",
+     "reason": "merged into Government Museum, Erode",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 568,
+ "merged": 570,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
