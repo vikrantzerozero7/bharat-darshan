@@ -8865,10 +8865,533 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "karnataka:Bengaluru": {
+   "state": "karnataka",
+   "district": "Bengaluru",
+   "candidates": 157,
+   "considered": 52,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Bengaluru Aquarium",
+     "lat": 12.9765,
+     "lon": 77.5986,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bengaluru_Aquarium",
+     "wikidata": "Q31502",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Bugle Rock",
+     "lat": 12.94303,
+     "lon": 77.56947,
+     "category": "Garden",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bugle_Rock",
+     "wikidata": "Q4986214",
+     "source": "Parks in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Cubbon Park",
+     "lat": 12.975,
+     "lon": 77.59333,
+     "category": "Garden",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cubbon_Park",
+     "wikidata": "Q3633776",
+     "source": "Parks in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Fort Church, Bengaluru",
+     "lat": 12.96288,
+     "lon": 77.57596,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Church,_Bengaluru",
+     "wikidata": "Q19873319",
+     "source": "Churches in Bengaluru",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Gallery G",
+     "lat": 12.97414,
+     "lon": 77.59886,
+     "category": "Museum",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gallery_G",
+     "wikidata": "Q136647090",
+     "source": "Art museums and galleries in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Government Museum, Bengaluru",
+     "lat": 12.9747,
+     "lon": 77.5958,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Bengaluru",
+     "wikidata": "Q372869",
+     "source": "Museums in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Holy Trinity Church, Bengaluru",
+     "lat": 12.97212,
+     "lon": 77.62062,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Bengaluru",
+     "wikidata": "Q5886431",
+     "source": "Churches in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-daly-memorial-hall",
+     "parentName": "Daly Memorial Hall",
+     "name": "Hudson Memorial Church, Bengaluru",
+     "lat": 12.9674,
+     "lon": 77.58791,
+     "category": "Monument",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hudson_Memorial_Church,_Bengaluru",
+     "wikidata": "Q24937604",
+     "source": "Churches in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-palace",
+     "parentName": "Bangalore Palace",
+     "name": "Jayamahal Palace Hotel",
+     "lat": 12.997,
+     "lon": 77.5974,
+     "category": "Palace",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jayamahal_Palace_Hotel",
+     "wikidata": "Q29026994",
+     "source": "Hotels in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Kadu Malleshwara Temple",
+     "lat": 13.00497,
+     "lon": 77.57145,
+     "category": "Temple",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kadu_Malleshwara_Temple",
+     "wikidata": "Q6345722",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "Kempegowda Museum",
+     "lat": 12.97409,
+     "lon": 77.61075,
+     "category": "Museum",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kempegowda_Museum",
+     "wikidata": "Q6387055",
+     "source": "Museums in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Jalakantheshwara temple",
+     "lat": 12.96142,
+     "lon": 77.57649,
+     "category": "Temple",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Jalakantheshwara_temple",
+     "wikidata": "Q6433913",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Venkataramana Temple, Bengaluru",
+     "lat": 12.95952,
+     "lon": 77.5743,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Venkataramana_Temple,_Bengaluru",
+     "wikidata": "Q6433914",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Kumara Swamy Devasthana, Bengaluru",
+     "lat": 12.94047,
+     "lon": 77.56258,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumara_Swamy_Devasthana,_Bengaluru",
+     "wikidata": "Q17060179",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dwadasha-jyotirlinga-temple",
+     "parentName": "Dwadasha Jyotirlinga Temple",
+     "name": "Matsya Narayana Temple, Bengaluru",
+     "lat": 12.96667,
+     "lon": 77.63333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Matsya_Narayana_Temple,_Bengaluru",
+     "wikidata": "Q17061845",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Museum of Art & Photography",
+     "lat": 12.9745,
+     "lon": 77.5969,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Art_%26_Photography",
+     "wikidata": "Q85787143",
+     "source": "Museums in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "Plaza Theatre",
+     "lat": 12.9751,
+     "lon": 77.606,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Plaza_Theatre_(Bengaluru)",
+     "wikidata": "Q11121865",
+     "source": "Buildings and structures in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Ramakrishna Math, Ulsoor",
+     "lat": 12.98031,
+     "lon": 77.62731,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor",
+     "wikidata": "Q24041396",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dharmaraya-swamy-temple",
+     "parentName": "Dharmaraya Swamy Temple",
+     "name": "Ranganathaswamy Temple, Bengaluru",
+     "lat": 12.97026,
+     "lon": 77.57932,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Bengaluru",
+     "wikidata": "Q7292629",
+     "source": "Hindu temples in Bengaluru",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agaram Cemetery",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Atal Bihari Vajpayee TTMC",
+     "reason": "nemtron: organisation - Transport hub, not a leisure destination",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Bagmane Group",
+     "reason": "nemtron: organisation - Commercial office complex, not tourist site",
+     "category": "Software technology parks in Bengaluru"
+    },
+    {
+     "title": "Banashankari TTMC",
+     "reason": "nemtron: organisation - Transport facility, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Bengaluru Aquarium",
+     "reason": "merged into UB City",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Bengaluru India Temple",
+     "reason": "nemtron: generic name (Generic term, not a specific temple)",
+     "category": "Religious buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Palaces in Bengaluru"
+    },
+    {
+     "title": "Bugle Rock",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Parks in Bengaluru"
+    },
+    {
+     "title": "Cubbon Park",
+     "reason": "merged into UB City",
+     "category": "Parks in Bengaluru"
+    },
+    {
+     "title": "Diesel & Electric Loco Shed, Krishnarajapuram",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Documentation Research and Training Centre",
+     "reason": "non-tourist place",
+     "category": "Libraries in Bengaluru"
+    },
+    {
+     "title": "Dodda Basavana Gudi",
+     "reason": "duplicate of Dodda Ganeshana Gudi (79% duplicate - already available)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Embassy TechVillage",
+     "reason": "nemtron: organisation - Commercial office park, not a tourist attraction",
+     "category": "Software technology parks in Bengaluru"
+    },
+    {
+     "title": "Fort Church, Bengaluru",
+     "reason": "similar 71% merged into Bangalore Fort",
+     "category": "Churches in Bengaluru"
+    },
+    {
+     "title": "Gallery G",
+     "reason": "merged into UB City",
+     "category": "Art museums and galleries in Bengaluru"
+    },
+    {
+     "title": "Gandhi Bazaar",
+     "reason": "nemtron: place - Commercial market, not leisure tourism",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Global Village Tech Park",
+     "reason": "nemtron: organisation - Office campus, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Government Museum, Bengaluru",
+     "reason": "merged into UB City",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Halasuru Someshwara Temple",
+     "reason": "duplicate of Halasuru Someshwara Temple, Bangalore (97% duplicate - already available)",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Holy Trinity Church, Bengaluru",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "Churches in Bengaluru"
+    },
+    {
+     "title": "Hudson Memorial Church, Bengaluru",
+     "reason": "merged into Daly Memorial Hall",
+     "category": "Churches in Bengaluru"
+    },
+    {
+     "title": "Indian Deep Space Network",
+     "reason": "nemtron: organisation - Operational facility, not a tourist site",
+     "category": "Buildings and structures in Bengaluru South district"
+    },
+    {
+     "title": "International Tech Park, Bengaluru",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Software technology parks in Bengaluru"
+    },
+    {
+     "title": "Jakkur Aerodrome",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Airports in Bengaluru"
+    },
+    {
+     "title": "Jayamahal Palace Hotel",
+     "reason": "merged into Bangalore Palace",
+     "category": "Hotels in Bengaluru"
+    },
+    {
+     "title": "Kadu Malleshwara Temple",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Karnataka Chitrakala Parishath",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Kempegowda Museum",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Kote Jalakantheshwara temple",
+     "reason": "merged into Bangalore Fort",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kote Venkataramana Temple, Bengaluru",
+     "reason": "merged into Bangalore Fort",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Kumara Swamy Devasthana, Bengaluru",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Lok Bhavan, Bengaluru",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Palaces in Bengaluru"
+    },
+    {
+     "title": "Magadi",
+     "reason": "nemtron: town - Not a tourist destination",
+     "category": "Buildings and structures in Bengaluru Urban district"
+    },
+    {
+     "title": "Manyata Embassy Business Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Software technology parks in Bengaluru"
+    },
+    {
+     "title": "Masjid-e-Bilal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Religious buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Matsya Narayana Temple, Bengaluru",
+     "reason": "merged into Dwadasha Jyotirlinga Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Mayo Hall",
+     "reason": "nemtron: organisation - Government office, not a tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Museum of Art & Photography",
+     "reason": "merged into UB City",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Peninsular Gneiss",
+     "reason": "nemtron: generic name (Geological term, not a single place)",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Plaza Theatre",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Public Utility Building, Bengaluru",
+     "reason": "nemtron: organisation - Government office, not tourist attraction",
+     "category": "Buildings and structures in Bengaluru"
+    },
+    {
+     "title": "Ramakrishna Math, Ulsoor",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Ranganathaswamy Temple, Bengaluru",
+     "reason": "merged into Dharmaraya Swamy Temple",
+     "category": "Hindu temples in Bengaluru"
+    },
+    {
+     "title": "Agara Lake",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Lakes of Bengaluru"
+    },
+    {
+     "title": "Cornerstone Park, Bengaluru",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Parks in Bengaluru"
+    },
+    {
+     "title": "East Parade Church",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Churches in Bengaluru"
+    },
+    {
+     "title": "Freedom Park, Bengaluru",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Parks in Bengaluru"
+    },
+    {
+     "title": "Gandhi Bhavan, Bengaluru",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Group of temples at Magadi, Karnataka",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru South district"
+    },
+    {
+     "title": "HAL Aerospace Museum",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Museums in Bengaluru"
+    },
+    {
+     "title": "Nageshvara Temple, Begur",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "National Gallery of Modern Art, Bengaluru",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Art museums and galleries in Bengaluru"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 226,
+ "merged": 245,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
