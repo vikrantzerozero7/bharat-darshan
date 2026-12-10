@@ -22904,10 +22904,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Sagar": {
+   "state": "madhya-pradesh",
+   "district": "Sagar",
+   "candidates": 20,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-garhakota",
+     "parentName": "Garhakota",
+     "name": "Pateriya Ji",
+     "lat": 23.77028,
+     "lon": 79.14533,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pateriya_Ji",
+     "wikidata": "Q29947730",
+     "source": "Tourist attractions in Sagar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Pateriya Ji",
+     "reason": "merged into Garhakota",
+     "category": "Tourist attractions in Sagar district"
+    },
+    {
+     "title": "Rahatgarh Waterfall",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sagar district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sagar Cantonment",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 488,
+ "merged": 489,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
