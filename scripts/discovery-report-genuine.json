@@ -5025,10 +5025,137 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "kerala:Alappuzha": {
+   "state": "kerala",
+   "district": "Alappuzha",
+   "candidates": 70,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 668,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-chettikulangara-devi-temple",
+     "parentName": "Chettikulangara Devi Temple",
+     "name": "Chettikulangara Kumbha Bharani",
+     "lat": 9.227,
+     "lon": 76.517,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chettikulangara_Kumbha_Bharani",
+     "wikidata": "Q16890298",
+     "source": "Festivals in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-basilica-of-st-mary-champakulam",
+     "parentName": "Basilica of St. Mary, Champakulam",
+     "name": "St. Mary's Forane Church, Pulinkunnoo",
+     "lat": 9.412,
+     "lon": 76.41,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Forane_Church,_Pulinkunnoo",
+     "wikidata": "Q127502503",
+     "source": "Churches in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-old-syrian-church-chengannur",
+     "parentName": "Old Syrian Church, Chengannur",
+     "name": "Thrichittatt Maha Vishnu Temple",
+     "lat": 9.32667,
+     "lon": 76.60417,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thrichittatt_Maha_Vishnu_Temple",
+     "wikidata": "Q7798125",
+     "source": "Hindu temples in Alappuzha district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavil-malika",
+     "parentName": "Kadavil Malika",
+     "name": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "lat": 9.33658,
+     "lon": 76.60939,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kallisseri_Azhakiyakavu_Devi_Temple,_Chengannur",
+     "wikidata": "Q24906300",
+     "source": "Hindu temples in Alappuzha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Alappuzha",
+     "reason": "duplicate of Alleppey Backwaters (63% duplicate - already available)",
+     "category": "Alappuzha"
+    },
+    {
+     "title": "Ambalappuzha Sree Krishna Swamy Temple",
+     "reason": "duplicate of Ambalappuzha Sri Krishna Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Chettikulangara Kumbha Bharani",
+     "reason": "merged into Chettikulangara Devi Temple",
+     "category": "Festivals in Alappuzha district"
+    },
+    {
+     "title": "Diocese of Alleppey",
+     "reason": "nemtron: organisation - Administrative office, not a tourist site",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Karthyayani Devi Temple, Cherthala",
+     "reason": "duplicate of Cherthala Karthyayani Temple (97% duplicate - already available)",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Rajiv Gandhi Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "St. Mary's Forane Church, Pulinkunnoo",
+     "reason": "merged into Basilica of St. Mary, Champakulam",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Thrichittatt Maha Vishnu Temple",
+     "reason": "merged into Old Syrian Church, Chengannur",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Kallisseri Azhakiyakavu Devi Temple, Chengannur",
+     "reason": "merged into Kadavil Malika",
+     "category": "Hindu temples in Alappuzha district"
+    },
+    {
+     "title": "Maqam Masjid",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Religious buildings and structures in Alappuzha district"
+    },
+    {
+     "title": "Marthoma Church, Cheppad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Alappuzha district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 148,
+ "merged": 152,
  "review": 667,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
