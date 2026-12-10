@@ -49556,10 +49556,85 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Paschim Bardhaman": {
+   "state": "west-bengal",
+   "district": "Paschim Bardhaman",
+   "candidates": 15,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 239,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-christ-church-bardhaman",
+     "parentName": "Christ Church Bardhaman",
+     "name": "Bardhaman",
+     "lat": 23.23333,
+     "lon": 87.86667,
+     "category": "Heritage Town",
+     "distanceKm": 0.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
+     "wikidata": "",
+     "source": "Tourism in West Bengal: Pilgrimages",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asansol Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Chittaranjan Locomotive Works",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Bardhaman",
+     "reason": "similar 71% merged into Christ Church Bardhaman",
+     "category": "Tourism in West Bengal: Pilgrimages"
+    },
+    {
+     "title": "Pandaveswar Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 161,
- "merged": 1114,
+ "merged": 1115,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
