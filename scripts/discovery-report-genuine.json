@@ -31476,10 +31476,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Tonk": {
+   "state": "rajasthan",
+   "district": "Tonk",
+   "candidates": 8,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-bisaldeo-temple",
+     "parentName": "Bisaldeo temple",
+     "name": "Bisalpur Dam",
+     "lat": 25.92444,
+     "lon": 75.45556,
+     "category": "Nature",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bisalpur_Dam",
+     "wikidata": "Q4917185",
+     "source": "Tourist attractions in Tonk district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bisalpur Dam",
+     "reason": "merged into Bisaldeo temple",
+     "category": "Tourist attractions in Tonk district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 596,
+ "merged": 597,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
