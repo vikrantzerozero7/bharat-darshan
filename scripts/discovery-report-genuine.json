@@ -21854,10 +21854,76 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Dhar": {
+   "state": "madhya-pradesh",
+   "district": "Dhar",
+   "candidates": 13,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-jahaz-mahal",
+     "parentName": "Jahaz Mahal",
+     "name": "Hindola Mahal",
+     "lat": 22.3568,
+     "lon": 75.39293,
+     "category": "Palace",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hindola_Mahal",
+     "wikidata": "Q5766147",
+     "source": "Tourist attractions in Dhar district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-mandu",
+     "parentName": "Mandu",
+     "name": "Mandav",
+     "lat": 22.33639,
+     "lon": 75.41556,
+     "category": "Heritage Town",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandav",
+     "wikidata": "Q2552214",
+     "source": "Tourist attractions in Dhar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hindola Mahal",
+     "reason": "merged into Jahaz Mahal",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Mandav",
+     "reason": "merged into Mandu",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Mandu, Madhya Pradesh",
+     "reason": "duplicate of Mandu (94% duplicate - already available)",
+     "category": "Tourist attractions in Dhar district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 474,
+ "merged": 476,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
