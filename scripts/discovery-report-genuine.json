@@ -30861,10 +30861,49 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Jaisalmer": {
+   "state": "rajasthan",
+   "district": "Jaisalmer",
+   "candidates": 13,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-jaisalmer-fort",
+     "parentName": "Jaisalmer Fort",
+     "name": "Jaisalmer Fort Jain temples",
+     "lat": 26.91222,
+     "lon": 70.91222,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaisalmer_Fort_Jain_temples",
+     "wikidata": "Q107632364",
+     "source": "Buildings and structures in Jaisalmer",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jaisalmer Fort Jain temples",
+     "reason": "similar 71% merged into Jaisalmer Fort",
+     "category": "Buildings and structures in Jaisalmer"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 589,
+ "merged": 590,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
