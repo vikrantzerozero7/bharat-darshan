@@ -2978,10 +2978,63 @@
      "category": "Hindu temples in Bengaluru North district"
     }
    ]
+  },
+  "karnataka:Bengaluru South": {
+   "state": "karnataka",
+   "district": "Bengaluru South",
+   "candidates": 14,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Indian Deep Space Network",
+     "reason": "nemtron: organisation - Operational facility, not a tourist site",
+     "category": "Buildings and structures in Bengaluru South district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Group of temples at Magadi, Karnataka",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru South district"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 84,
+ "merged": 85,
  "review": 667,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
