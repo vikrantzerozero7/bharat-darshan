@@ -21594,10 +21594,129 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Cuddalore": {
+   "state": "tamil-nadu",
+   "district": "Cuddalore",
+   "candidates": 39,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 714,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Nataraja Temple, Chidambaram",
+     "lat": 11.39944,
+     "lon": 79.69333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nataraja_Temple,_Chidambaram",
+     "wikidata": "Q1966341",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sivapuri-uchinathar-temple",
+     "parentName": "Sivapuri Uchinathar Temple",
+     "name": "Tirukkazhippalai Palvannanathar Temple",
+     "lat": 11.37097,
+     "lon": 79.71411,
+     "category": "Temple",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tirukkazhippalai_Palvannanathar_Temple",
+     "wikidata": "Q16312953",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Thillai Kali Temple, Chidambaram",
+     "lat": 11.39792,
+     "lon": 79.69551,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thillai_Kali_Temple,_Chidambaram",
+     "wikidata": "Q7784173",
+     "source": "Hindu temples in Cuddalore district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nataraja Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Tirukkazhippalai Palvannanathar Temple",
+     "reason": "merged into Sivapuri Uchinathar Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Bahour Lake",
+     "reason": "outside state (Puducherry)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thillai Kali Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 565,
+ "merged": 568,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
