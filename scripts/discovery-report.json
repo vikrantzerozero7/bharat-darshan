@@ -5838,10 +5838,142 @@
      "category": "Tourist attractions in Vav-Tharad district"
     }
    ]
+  },
+  "haryana:Hisar": {
+   "state": "haryana",
+   "district": "Hisar",
+   "candidates": 25,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [
+    {
+     "parent": "haryana-agroha-mound",
+     "parentName": "Agroha Mound",
+     "name": "Agroha Dham",
+     "lat": 29.33167,
+     "lon": 75.62528,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
+     "wikidata": "Q4694243",
+     "source": "Tourist attractions in Hisar district",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-firoz-shah-palace-complex",
+     "parentName": "Firoz Shah palace complex",
+     "name": "Jahaj Kothi Zonal Museum",
+     "lat": 29.16631,
+     "lon": 75.72059,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahaj_Kothi_Zonal_Museum",
+     "wikidata": "Q24950730",
+     "source": "Museums in Hisar",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-st-thomas-church-hisar",
+     "parentName": "St. Thomas Church, Hisar",
+     "name": "Pranpir Badshah tomb",
+     "lat": 29.1477,
+     "lon": 75.7165,
+     "category": "Monument",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pranpir_Badshah_tomb",
+     "wikidata": "Q24950573",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "haryana-barsi-gate",
+     "parentName": "Barsi Gate",
+     "name": "Sheikhpura Kothi",
+     "lat": 29.1,
+     "lon": 75.97,
+     "category": "Palace",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sheikhpura_Kothi",
+     "wikidata": "Q7492988",
+     "source": "Buildings and structures in Hisar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "merged into Agroha Mound",
+     "category": "Tourist attractions in Hisar district"
+    },
+    {
+     "title": "Jahaj Kothi Zonal Museum",
+     "reason": "merged into Firoz Shah palace complex",
+     "category": "Museums in Hisar"
+    },
+    {
+     "title": "Pranpir Badshah tomb",
+     "reason": "merged into St. Thomas Church, Hisar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Central Sheep Breeding Farm",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Government Livestock Farm, Hisar",
+     "reason": "nemtron: organisation - Research institute, not tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Haryana Space Applications Centre, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Indo-Israeli Centre of Excellence for Animal Husbandary & Dairying, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "National Research Centre on Equines",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "National Research Centre on Plant Biotechnology, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Research institutes in Hisar (city)"
+    },
+    {
+     "title": "Sheikhpura Kothi",
+     "reason": "merged into Barsi Gate",
+     "category": "Buildings and structures in Hisar district"
+    },
+    {
+     "title": "Tigrana, Bhiwani",
+     "reason": "nemtron: village - Not a tourist destination; archaeological village",
+     "category": "Archaeological sites in Hisar district"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 144,
+ "merged": 148,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
