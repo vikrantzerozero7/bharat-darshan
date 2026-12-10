@@ -31414,10 +31414,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Sirohi": {
+   "state": "rajasthan",
+   "district": "Sirohi",
+   "candidates": 9,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-mount-abu",
+     "parentName": "Mount Abu",
+     "name": "Brahma Kumaris International Headquarters",
+     "lat": 24.5925,
+     "lon": 72.7083,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Kumaris_International_Headquarters",
+     "wikidata": "Q140478076",
+     "source": "Tourist attractions in Sirohi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Abu Raj",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Sirohi district"
+    },
+    {
+     "title": "Brahma Kumaris International Headquarters",
+     "reason": "merged into Mount Abu",
+     "category": "Tourist attractions in Sirohi district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 95,
- "merged": 595,
+ "merged": 596,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
