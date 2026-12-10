@@ -26200,10 +26200,76 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Hanamkonda": {
+   "state": "telangana",
+   "district": "Hanamkonda",
+   "candidates": 17,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "telangana-warangal-fort",
+     "parentName": "Warangal Fort",
+     "name": "Kakatiya Kala Thoranam",
+     "lat": 17.95629,
+     "lon": 79.61605,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
+     "wikidata": "Q17151930",
+     "source": "Tourist attractions in Warangal",
+     "nemtron": true
+    },
+    {
+     "parent": "telangana-warangal-museum",
+     "parentName": "Warangal Museum",
+     "name": "Kakatiya Musical Garden",
+     "lat": 17.9909,
+     "lon": 79.5886,
+     "category": "Garden",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kakatiya_Musical_Garden",
+     "wikidata": "Q48727737",
+     "source": "Tourist attractions in Warangal",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhadrakali Temple, Warangal",
+     "reason": "duplicate of Bhadrakali Temple (100% duplicate - already available)",
+     "category": "Hindu temples in Hanamkonda district"
+    },
+    {
+     "title": "Kakatiya Kala Thoranam",
+     "reason": "merged into Warangal Fort",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Kakatiya Musical Garden",
+     "reason": "merged into Warangal Museum",
+     "category": "Tourist attractions in Warangal"
+    },
+    {
+     "title": "Thimmapur (Haveli), Warangal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 683,
+ "merged": 685,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
