@@ -7429,10 +7429,68 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Belagavi": {
+   "state": "karnataka",
+   "district": "Belagavi",
+   "candidates": 20,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-saundatti",
+     "parentName": "Saundatti",
+     "name": "Hooli",
+     "lat": 15.7833,
+     "lon": 75.1167,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hooli",
+     "wikidata": "Q3595139",
+     "source": "Hindu temples in Belagavi district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Chorla Ghat",
+     "reason": "outside state (Goa)",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Hooli",
+     "reason": "merged into Saundatti",
+     "category": "Hindu temples in Belagavi district"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "no reusable photo",
+     "category": "Forts in Belagavi district"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "nemtron: belongs to Goa, not Karnataka",
+     "category": "Tourist attractions in Belagavi district"
+    },
+    {
+     "title": "Dhamane S.Belgaum",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "district mismatch (Belgaum)",
+     "category": "Forts in Belagavi district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 170,
+ "merged": 171,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
