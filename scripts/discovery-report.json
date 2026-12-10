@@ -18271,10 +18271,140 @@
      "category": "Walled City of Lahore"
     }
    ]
+  },
+  "punjab:Amritsar": {
+   "state": "punjab",
+   "district": "Amritsar",
+   "candidates": 17,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 67,
+   "added": [],
+   "merged": [
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Akal Takht",
+     "lat": 31.62056,
+     "lon": 74.87528,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akal_Takht",
+     "wikidata": "Q118893",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-wagah-border",
+     "parentName": "Wagah Border",
+     "name": "Attari–Wagah border ceremony",
+     "lat": 31.60464,
+     "lon": 74.5731,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Attari%E2%80%93Wagah_border_ceremony",
+     "wikidata": "Q7959468",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Gurdwara Baba Atal",
+     "lat": 31.61722,
+     "lon": 74.87722,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Baba_Atal",
+     "wikidata": "Q924374",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-jallianwala-bagh",
+     "parentName": "Jallianwala Bagh",
+     "name": "Partition Museum",
+     "lat": 31.62581,
+     "lon": 74.87869,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Partition_Museum",
+     "wikidata": "Q30595186",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-golden-temple",
+     "parentName": "Golden Temple",
+     "name": "Ramgarhia Bunga",
+     "lat": 31.62012,
+     "lon": 74.87773,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramgarhia_Bunga",
+     "wikidata": "Q7289508",
+     "source": "Tourist attractions in Amritsar",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Akal Takht",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Attari–Wagah border ceremony",
+     "reason": "merged into Wagah Border",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Bhagwan Valmiki Tirath Sthal",
+     "reason": "duplicate of Ram Teerath (42% duplicate - already available)",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Gurdwara Baba Atal",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Partition Museum",
+     "reason": "merged into Jallianwala Bagh",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Ramgarhia Bunga",
+     "reason": "merged into Golden Temple",
+     "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 486,
+ "merged": 491,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
