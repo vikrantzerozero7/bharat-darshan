@@ -6989,10 +6989,220 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Palakkad": {
+   "state": "kerala",
+   "district": "Palakkad",
+   "candidates": 69,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 668,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Malampuzha",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malampuzha",
+     "wikidata": "Q6741231",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-palakkad",
+     "parentName": "Palakkad",
+     "name": "Walayar Dam",
+     "lat": 10.84444,
+     "lon": 76.85194,
+     "category": "Lake",
+     "distanceKm": 14.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Walayar_Dam",
+     "wikidata": "Q7961298",
+     "source": "Buildings and structures in Palakkad district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "kerala-palakkad-fort",
+     "parentName": "Palakkad Fort",
+     "name": "Fort Maidan",
+     "lat": 10.76684,
+     "lon": 76.65691,
+     "category": "Monument",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Maidan",
+     "wikidata": "Q5471579",
+     "source": "Buildings and structures in Palakkad district",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "kerala-kalpathy",
+     "parentName": "Kalpathy",
+     "name": "Jainamedu",
+     "lat": 10.81667,
+     "lon": 76.65,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jainamedu",
+     "wikidata": "Q115804945",
+     "source": "Palakkad",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-palakkad",
+     "parentName": "Palakkad",
+     "name": "Thoonakkadavu Dam",
+     "lat": 10.434,
+     "lon": 76.782,
+     "category": "Nature",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thoonakkadavu_Dam",
+     "wikidata": "Q107618752",
+     "source": "Dams in Palakkad district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Malampuzha",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Marutharode",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nilgiri Biosphere Reserve",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Tourist attractions in Palakkad district"
+    },
+    {
+     "title": "Olavakkode",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Puthuppariyaram, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Puthur",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Thirumittakode Anchumoorthi Temple",
+     "reason": "duplicate of Abaya Pradhan Temple (42% duplicate - already available)",
+     "category": "Hindu temples in Palakkad district"
+    },
+    {
+     "title": "Thirunellai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Walayar Dam",
+     "reason": "similar 71% merged into Palakkad",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Yakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Akathethara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Diocese of Sultanpet",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Palakkad district"
+    },
+    {
+     "title": "Fort Maidan",
+     "reason": "similar 71% merged into Palakkad Fort",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Jainamedu",
+     "reason": "merged into Kalpathy",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Kallekkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Melamuri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mepparamba",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Mundur, Palakkad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Nurani",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad Industrial Smart City",
+     "reason": "non-tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Palakkad KSRTC bus terminal",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Palakkad district"
+    },
+    {
+     "title": "Pirayiri",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Thoonakkadavu Dam",
+     "reason": "similar 71% merged into Palakkad",
+     "category": "Dams in Palakkad district"
+    },
+    {
+     "title": "Vennakkara",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Palakkad"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 27,
- "merged": 204,
+ "merged": 209,
  "review": 667,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
