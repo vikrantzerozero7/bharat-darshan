@@ -22302,10 +22302,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Jabalpur": {
+   "state": "madhya-pradesh",
+   "district": "Jabalpur",
+   "candidates": 16,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-rani-durgavati-museum",
+     "parentName": "Rani Durgavati Museum",
+     "name": "Hanumantal Bada Jain Mandir",
+     "lat": 23.16667,
+     "lon": 79.93333,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hanumantal_Bada_Jain_Mandir",
+     "wikidata": "Q16892069",
+     "source": "Tourist attractions in Jabalpur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhedaghat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Jabalpur district"
+    },
+    {
+     "title": "Hanumantal Bada Jain Mandir",
+     "reason": "merged into Rani Durgavati Museum",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Madan Mahal, Jabalpur",
+     "reason": "duplicate of Madan Mahal Fort (100% duplicate - already available)",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Marble Rocks",
+     "reason": "duplicate of Marble Rocks, Bhedaghat (96% duplicate - already available)",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Rani Durgawati Museum",
+     "reason": "duplicate of Rani Durgavati Museum (nemtron: same place (spelling variation of same museum))",
+     "category": "Tourist attractions in Jabalpur"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Adhartal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 486,
+ "merged": 487,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
