@@ -27808,10 +27808,66 @@
      "category": "Boudh district: tourism section"
     }
    ]
+  },
+  "odisha:Cuttack": {
+   "state": "odisha",
+   "district": "Cuttack",
+   "candidates": 23,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-museum-of-justice-orissa-high-court",
+     "parentName": "Museum of Justice, Orissa High Court",
+     "name": "Barabati fort",
+     "lat": 20.48463,
+     "lon": 85.86442,
+     "category": "Fort",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Barabati_fort",
+     "wikidata": "Q3635691",
+     "source": "Buildings and structures in Cuttack",
+     "nemtron": true
+    },
+    {
+     "parent": "odisha-madhava-temple",
+     "parentName": "Madhava Temple",
+     "name": "Brahma Temple, Niali",
+     "lat": 20.14015,
+     "lon": 86.0628,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Temple,_Niali",
+     "wikidata": "Q4955507",
+     "source": "Hindu temples in Cuttack",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Barabati fort",
+     "reason": "merged into Museum of Justice, Orissa High Court",
+     "category": "Buildings and structures in Cuttack"
+    },
+    {
+     "title": "Brahma Temple, Niali",
+     "reason": "merged into Madhava Temple",
+     "category": "Hindu temples in Cuttack"
+    },
+    {
+     "title": "Sisua village",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Cuttack district"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 500,
+ "merged": 502,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
