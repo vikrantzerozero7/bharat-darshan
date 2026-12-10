@@ -33745,10 +33745,258 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Jammu": {
+   "state": "jammu-kashmir",
+   "district": "Jammu",
+   "candidates": 177,
+   "considered": 31,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 105,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Monuments of National Importance in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-niwas-palace",
+     "parentName": "Hari Niwas Palace",
+     "name": "Amar Mahal Palace",
+     "lat": 32.748,
+     "lon": 74.872,
+     "category": "Palace",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Mahal_Palace",
+     "wikidata": "Q4740023",
+     "source": "Palaces in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
+     "parentName": "Indira Gandhi Memorial Tulip Garden",
+     "name": "Jawaharlal Nehru Memorial Botanical Garden",
+     "lat": 34.093,
+     "lon": 74.882,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
+     "wikidata": "Q17495732",
+     "source": "Gardens in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Kathi Darwaza",
+     "lat": 34.10375,
+     "lon": 74.82151,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
+     "wikidata": "Q59657912",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "1986 Kashmir riots",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Monuments of National Importance in Jammu and Kashmir"
+    },
+    {
+     "title": "Amar Mahal Palace",
+     "reason": "merged into Hari Niwas Palace",
+     "category": "Palaces in Jammu and Kashmir"
+    },
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Banihal–Qazigund Railway Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Dr. Syama Prasad Mookerjee Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Road tunnels in Jammu and Kashmir"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Gulmarg Golf Club",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Gondola",
+     "reason": "merged into Gulmarg",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "National parks in Jammu and Kashmir"
+    },
+    {
+     "title": "Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Jammu and Kashmir"
+    },
+    {
+     "title": "Hari Parbat",
+     "reason": "duplicate",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid Trehgam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Jawahar Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Road tunnels in Jammu and Kashmir"
+    },
+    {
+     "title": "Jawaharlal Nehru Memorial Botanical Garden",
+     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Kala Kendra Jammu",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Kathi Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Lal Chowk",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Makhdoom Sahib Shrine",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Aasar-i-Shareef Pethmakhama",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aharbal",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Ardhkuwari",
+     "reason": "nemtron: different district",
+     "category": "Caves of Jammu and Kashmir"
+    },
+    {
+     "title": "Charar-e-Sharief shrine",
+     "reason": "nemtron: different district",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Devigol",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Doodhpathri",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Hokersar",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Baba Dhansar",
+     "reason": "district mismatch (Reasi)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid, Bhaderwah",
+     "reason": "district mismatch (Doda)",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "K.K. Birla Garden",
+     "reason": "district mismatch (Srinagar)",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Machail Mata",
+     "reason": "district mismatch (Kishtwar)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 864,
+ "merged": 870,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
