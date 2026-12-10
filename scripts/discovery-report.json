@@ -89,10 +89,107 @@
      "category": "Buildings and structures in Kakinada district"
     }
    ]
+  },
+  "andhra-pradesh:Tirupati": {
+   "state": "andhra-pradesh",
+   "district": "Tirupati",
+   "candidates": 21,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Govindaraja Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+     "wikidata": "Q24945876",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Kodandarama Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Tirupati",
+     "wikidata": "Q16902235",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Natural Arch, Tirumala hills",
+     "lat": 13.68167,
+     "lon": 79.34611,
+     "category": "Nature",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Natural_Arch,_Tirumala_hills",
+     "wikidata": "Q6980431",
+     "source": "Buildings and structures in Tirupati",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Varahaswamy Temple",
+     "lat": 13.68489,
+     "lon": 79.34775,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varahaswamy_Temple",
+     "wikidata": "Q48731552",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Govindaraja Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Kodandarama Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Natural Arch, Tirumala hills",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Buildings and structures in Tirupati"
+    },
+    {
+     "title": "Pallikondeswara Temple, Surutupalle",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Varahaswamy Temple",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (100% duplicate - already available)",
+     "category": "Buildings and structures in Tirupati"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1,
+ "merged": 5,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
