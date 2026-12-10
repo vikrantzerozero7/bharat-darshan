@@ -28386,10 +28386,68 @@
      "category": "Hindu temples in Rayagada district"
     }
    ]
+  },
+  "odisha:Sambalpur": {
+   "state": "odisha",
+   "district": "Sambalpur",
+   "candidates": 20,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-maa-samleswari-temple",
+     "parentName": "Maa Samleswari Temple",
+     "name": "Anantasaayi Vishnu Temple",
+     "lat": 21.47139,
+     "lon": 83.9625,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anantasaayi_Vishnu_Temple",
+     "wikidata": "Q4751455",
+     "source": "Hindu temples in Sambalpur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chipilima Hydro Electric Project",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Samleswari Temple",
+     "reason": "duplicate of Maa Samleswari Temple (96% duplicate - already available)",
+     "category": "Tourist attractions in Sambalpur"
+    },
+    {
+     "title": "Anantasaayi Vishnu Temple",
+     "reason": "merged into Maa Samleswari Temple",
+     "category": "Hindu temples in Sambalpur district"
+    },
+    {
+     "title": "Hirakud Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Hirakud Captive Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Sambalpur district"
+    },
+    {
+     "title": "Sitalsasthi",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Sambalpur"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 513,
+ "merged": 514,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
