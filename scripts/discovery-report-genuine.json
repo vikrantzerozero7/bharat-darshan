@@ -10890,10 +10890,48 @@
      "category": "Dams in Osmanabad district"
     }
    ]
+  },
+  "maharashtra:Palghar": {
+   "state": "maharashtra",
+   "district": "Palghar",
+   "candidates": 22,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-kelwa-beach",
+     "parentName": "Kelwa Beach",
+     "name": "Kelve Fort",
+     "lat": 19.61808,
+     "lon": 72.72828,
+     "category": "Fort",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kelve_Fort",
+     "wikidata": "Q19806079",
+     "source": "Forts in Palghar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kelve Fort",
+     "reason": "merged into Kelwa Beach",
+     "category": "Forts in Palghar district"
+    },
+    {
+     "title": "Vikramgad",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Palghar district"
+    }
+   ]
   }
  },
  "written": 74,
- "merged": 314,
+ "merged": 315,
  "review": 684,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
