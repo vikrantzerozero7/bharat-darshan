@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T20:10:41",
+ "generatedAt": "2026-12-10T11:19:02",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
    "slug": "andhra-pradesh",
-   "places": 179,
-   "photos": 163,
+   "places": 180,
+   "photos": 164,
    "districtsCovered": 26,
    "districtsReference": 28,
    "districts": {
@@ -33,8 +33,8 @@
     "Krishna": 2,
     "Markapuram": 2,
     "Nandyal": 2,
-    "Parvathipuram Manyam": 1,
-    "Sri Sathya Sai": 1
+    "Sri Sathya Sai": 2,
+    "Parvathipuram Manyam": 1
    },
    "missingDistricts": [
     "Konaseema",
@@ -42,7 +42,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 71,
+    "Temple": 72,
     "Monument": 65,
     "Lake": 11,
     "Fort": 6,
@@ -79,14 +79,14 @@
      "Annamayya": 2,
      "Kurnool": 2,
      "Palnadu": 2,
+     "Sri Sathya Sai": 2,
      "Srikakulam": 2,
      "Bapatla": 1,
      "Guntur": 1,
      "Krishna": 1,
      "Markapuram": 1,
      "Nandyal": 1,
-     "Prakasam": 1,
-     "Sri Sathya Sai": 1
+     "Prakasam": 1
     },
     "Monument": {
      "Visakhapatnam": 23,
@@ -538,28 +538,28 @@
   "arunachal-pradesh": {
    "state": "Arunachal Pradesh",
    "slug": "arunachal-pradesh",
-   "places": 42,
-   "photos": 32,
+   "places": 45,
+   "photos": 34,
    "districtsCovered": 17,
    "districtsReference": 27,
    "districts": {
     "Tawang": 10,
-    "Lohit": 5,
+    "Lohit": 6,
     "West Kameng": 4,
     "Lower Siang": 3,
     "Papum Pare": 3,
     "East Siang": 2,
     "Lower Dibang Valley": 2,
     "Lower Subansiri": 2,
+    "Pakke-Kessang": 2,
     "Shi Yomi": 2,
     "Upper Siang": 2,
+    "Upper Subansiri": 2,
     "Anjaw": 1,
     "Changlang": 1,
     "Dibang Valley": 1,
     "Kra Daadi": 1,
-    "Namsai": 1,
-    "Pakke-Kessang": 1,
-    "Upper Subansiri": 1
+    "Namsai": 1
    },
    "missingDistricts": [
     "Bichom",
@@ -577,9 +577,9 @@
    "categories": {
     "Wildlife": 16,
     "Hill Station": 9,
+    "Waterfall": 5,
+    "Temple": 4,
     "Lake": 3,
-    "Temple": 3,
-    "Waterfall": 3,
     "Monument": 2,
     "Museum": 2,
     "Fort": 2,
@@ -616,18 +616,20 @@
      "Shi Yomi": 1,
      "West Kameng": 1
     },
+    "Waterfall": {
+     "Tawang": 3,
+     "Pakke-Kessang": 1,
+     "Upper Subansiri": 1
+    },
+    "Temple": {
+     "Lohit": 2,
+     "Lower Siang": 1,
+     "Namsai": 1
+    },
     "Lake": {
      "Lohit": 1,
      "Papum Pare": 1,
      "Tawang": 1
-    },
-    "Temple": {
-     "Lohit": 1,
-     "Lower Siang": 1,
-     "Namsai": 1
-    },
-    "Waterfall": {
-     "Tawang": 3
     },
     "Monument": {
      "East Siang": 1,
@@ -650,28 +652,11 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 78,
-    "cellsWithPlaces": 20,
+    "cellsWithPlaces": 21,
     "cellsWithCandidates": 36
    },
-   "reviewQueue": 24,
+   "reviewQueue": 23,
    "famousGaps": [
-    {
-     "name": "Parshuram Kund",
-     "district": "Anjaw",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 6,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parshuram_Kund",
-     "lat": 27.8775,
-     "lon": 96.35917
-    },
     {
      "name": "Thanga",
      "district": "West Siang",
@@ -1023,9 +1008,9 @@
   "assam": {
    "state": "Assam",
    "slug": "assam",
-   "places": 70,
-   "photos": 67,
-   "districtsCovered": 19,
+   "places": 73,
+   "photos": 70,
+   "districtsCovered": 21,
    "districtsReference": 35,
    "districts": {
     "Kamrup Metropolitan": 16,
@@ -1034,16 +1019,18 @@
     "Sivasagar": 6,
     "Jorhat": 5,
     "Nagaon": 5,
+    "Tinsukia": 5,
     "Golaghat": 4,
-    "Tinsukia": 4,
     "Kokrajhar": 3,
     "Dibrugarh": 2,
     "Guwahati": 2,
     "Karbi Anglong": 2,
     "Bajali": 1,
     "Barpeta": 1,
+    "Bongaigaon": 1,
     "Charaideo": 1,
     "Darrang": 1,
+    "Goalpara": 1,
     "Hojai": 1,
     "Morigaon": 1,
     "Nalbari": 1
@@ -1051,13 +1038,11 @@
    "missingDistricts": [
     "Baksa",
     "Biswanath",
-    "Bongaigaon",
     "Cachar",
     "Chirang",
     "Dhemaji",
     "Dhubri",
     "Dima Hasao",
-    "Goalpara",
     "Hailakandi",
     "Karimganj",
     "Lakhimpur",
@@ -1071,12 +1056,12 @@
     "Guwahati"
    ],
    "categories": {
-    "Temple": 26,
+    "Temple": 27,
     "Wildlife": 16,
-    "Monument": 15,
+    "Monument": 16,
     "Lake": 9,
+    "Heritage Town": 2,
     "Museum": 1,
-    "Heritage Town": 1,
     "Garden": 1,
     "Fort": 1
    },
@@ -1099,6 +1084,7 @@
      "Guwahati": 2,
      "Jorhat": 2,
      "Bajali": 1,
+     "Bongaigaon": 1,
      "Hojai": 1,
      "Karbi Anglong": 1,
      "Kokrajhar": 1,
@@ -1123,6 +1109,7 @@
      "Dibrugarh": 2,
      "Golaghat": 2,
      "Charaideo": 1,
+     "Goalpara": 1,
      "Kamrup": 1,
      "Sonitpur": 1
     },
@@ -1134,11 +1121,12 @@
      "Nagaon": 1,
      "Tinsukia": 1
     },
+    "Heritage Town": {
+     "Jorhat": 1,
+     "Tinsukia": 1
+    },
     "Museum": {
      "Golaghat": 1
-    },
-    "Heritage Town": {
-     "Jorhat": 1
     },
     "Garden": {
      "Kamrup Metropolitan": 1
@@ -1150,29 +1138,11 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 153,
-    "cellsWithPlaces": 20,
-    "cellsWithCandidates": 24
+    "cellsWithPlaces": 21,
+    "cellsWithCandidates": 25
    },
-   "reviewQueue": 9,
+   "reviewQueue": 8,
    "famousGaps": [
-    {
-     "name": "Bagheswari Temple, Bongaigaon",
-     "district": "Kamrup",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "geosearch",
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 8,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bagheswari_Temple,_Bongaigaon",
-     "lat": 26.46932,
-     "lon": 91.56427
-    },
     {
      "name": "Baghdoba",
      "district": "Kamrup",
@@ -1302,7 +1272,7 @@
   "bihar": {
    "state": "Bihar",
    "slug": "bihar",
-   "places": 120,
+   "places": 121,
    "photos": 99,
    "districtsCovered": 27,
    "districtsReference": 34,
@@ -1315,7 +1285,7 @@
     "Darbhanga": 6,
     "Gaya": 6,
     "Rohtas": 6,
-    "Araria": 4,
+    "Araria": 5,
     "Aurangabad": 4,
     "Kaimur": 4,
     "Supaul": 4,
@@ -1357,12 +1327,12 @@
     "Fort": 7,
     "Museum": 5,
     "Waterfall": 3,
+    "Lake": 2,
     "Garden": 2,
     "Cave": 1,
     "Palace": 1,
     "Heritage Town": 1,
-    "Nature": 1,
-    "Lake": 1
+    "Nature": 1
    },
    "missingCategories": [
     "Stepwell",
@@ -1432,6 +1402,10 @@
      "Kaimur": 2,
      "Nawada": 1
     },
+    "Lake": {
+     "Araria": 1,
+     "Saharsa": 1
+    },
     "Garden": {
      "Patna": 2
     },
@@ -1446,9 +1420,6 @@
     },
     "Nature": {
      "Rohtas": 1
-    },
-    "Lake": {
-     "Saharsa": 1
     }
    },
    "grid": {
@@ -1457,7 +1428,7 @@
     "cellsWithPlaces": 31,
     "cellsWithCandidates": 35
    },
-   "reviewQueue": 9,
+   "reviewQueue": 8,
    "famousGaps": [
     {
      "name": "Chandra Prabha Sanctuary",
@@ -1511,22 +1482,6 @@
      "lon": 88.121
     },
     {
-     "name": "Baidyanath Dham",
-     "district": "Purnia",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Baidyanath_Dham_(Nepal)",
-     "lat": 24.49248,
-     "lon": 86.69997
-    },
-    {
      "name": "Baidyanath Temple",
      "district": "Purnia",
      "category": "Temple",
@@ -1559,22 +1514,6 @@
      "lon": 86.7
     },
     {
-     "name": "Satsang Ashram",
-     "district": "Purnia",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Satsang_Ashram",
-     "lat": 24.48,
-     "lon": 86.67
-    },
-    {
      "name": "Gautam Budha Wildlife Sanctuary",
      "district": "Gaya",
      "category": "Monument",
@@ -1591,9 +1530,9 @@
      "lon": 85.56
     },
     {
-     "name": "Pandu Pokhar",
-     "district": "Araria",
-     "category": "Monument",
+     "name": "Baidyanath Dham",
+     "district": "Purnia",
+     "category": "Temple",
      "reasons": [
       "no reusable photo"
      ],
@@ -1601,16 +1540,31 @@
       "review-retry"
      ],
      "score": 0,
-     "wikiUrl": "",
-     "lat": null,
-     "lon": null
+     "wikiUrl": "https://en.wikipedia.org/wiki/Baidyanath_Dham_(Nepal)",
+     "lat": 24.49248,
+     "lon": 86.69997
+    },
+    {
+     "name": "Satsang Ashram",
+     "district": "Purnia",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Satsang_Ashram",
+     "lat": 24.48,
+     "lon": 86.67
     }
    ]
   },
   "chhattisgarh": {
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
-   "places": 79,
+   "places": 80,
    "photos": 63,
    "districtsCovered": 26,
    "districtsReference": 30,
@@ -1626,6 +1580,7 @@
     "Dhamtari": 3,
     "Gariaband": 3,
     "Janjgir–Champa": 3,
+    "Kanker": 3,
     "Korba": 3,
     "Koriya": 3,
     "Raigarh": 3,
@@ -1633,7 +1588,6 @@
     "Surguja": 3,
     "Baloda Bazar": 2,
     "Jashpur": 2,
-    "Kanker": 2,
     "Khairagarh-Chhuikhadan-Gandai": 2,
     "Kondagaon": 1,
     "Mahasamund": 1,
@@ -1657,7 +1611,7 @@
     "Bilaspur"
    ],
    "categories": {
-    "Temple": 26,
+    "Temple": 27,
     "Waterfall": 12,
     "Wildlife": 11,
     "Fort": 9,
@@ -1691,6 +1645,7 @@
      "Kabirdham": 2,
      "Baloda Bazar": 1,
      "Dhamtari": 1,
+     "Kanker": 1,
      "Sakti": 1
     },
     "Waterfall": {
@@ -2274,9 +2229,9 @@
   "gujarat": {
    "state": "Gujarat",
    "slug": "gujarat",
-   "places": 189,
-   "photos": 162,
-   "districtsCovered": 32,
+   "places": 191,
+   "photos": 163,
+   "districtsCovered": 33,
    "districtsReference": 33,
    "districts": {
     "Ahmedabad": 37,
@@ -2301,19 +2256,19 @@
     "Dang": 2,
     "Devbhumi Dwarka": 2,
     "Gir Somnath": 2,
+    "Narmada": 2,
     "Amreli": 1,
     "Anand": 1,
+    "Aravalli": 1,
     "Bharuch": 1,
     "Botad": 1,
     "Dahod": 1,
     "Mahesana": 1,
     "Mahisagar": 1,
     "Morbi": 1,
-    "Narmada": 1,
     "Tapi": 1
    },
    "missingDistricts": [
-    "Aravalli",
     "Chhota Udaipur",
     "Navsari",
     "Vav-Tharad"
@@ -2325,7 +2280,7 @@
    ],
    "categories": {
     "Monument": 69,
-    "Temple": 32,
+    "Temple": 33,
     "Wildlife": 21,
     "Lake": 15,
     "Museum": 13,
@@ -2336,10 +2291,10 @@
     "Garden": 3,
     "Cave": 2,
     "Desert": 1,
+    "Waterfall": 1,
     "Heritage Town": 1
    },
    "missingCategories": [
-    "Waterfall",
     "Hill Station",
     "Dargah"
    ],
@@ -2375,6 +2330,7 @@
      "Kheda": 2,
      "Rajkot": 2,
      "Amreli": 1,
+     "Aravalli": 1,
      "Botad": 1,
      "Devbhumi Dwarka": 1,
      "Gir Somnath": 1,
@@ -2466,6 +2422,9 @@
     "Desert": {
      "Kachchh": 1
     },
+    "Waterfall": {
+     "Narmada": 1
+    },
     "Heritage Town": {
      "Patan": 1
     }
@@ -2473,8 +2432,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 130,
-    "cellsWithPlaces": 61,
-    "cellsWithCandidates": 63
+    "cellsWithPlaces": 62,
+    "cellsWithCandidates": 64
    },
    "reviewQueue": 14,
    "famousGaps": [
@@ -2912,38 +2871,6 @@
      "lon": 77.67775
     },
     {
-     "name": "Burail Fort",
-     "district": "Panchkula",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Burail_Fort",
-     "lat": 30.7075,
-     "lon": 76.76111
-    },
-    {
-     "name": "Chandigarh Bird Park",
-     "district": "Panchkula",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
-     "lat": 30.74861,
-     "lon": 76.81028
-    },
-    {
      "name": "Chandigarh Capital Region",
      "district": "Panchkula",
      "category": "Fort",
@@ -3024,22 +2951,6 @@
      "lon": 76.877
     },
     {
-     "name": "Garden of Silence",
-     "district": "Panchkula",
-     "category": "Garden",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Garden_of_Silence",
-     "lat": 30.7385,
-     "lon": 76.82967
-    },
-    {
      "name": "Government Museum and Art Gallery, Chandigarh",
      "district": "Panchkula",
      "category": "Fort",
@@ -3072,22 +2983,6 @@
      "lon": 76.78333
     },
     {
-     "name": "Japanese Garden, Chandigarh",
-     "district": "Panchkula",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Japanese_Garden,_Chandigarh",
-     "lat": 30.70453,
-     "lon": 76.78206
-    },
-    {
      "name": "Leisure Valley, Chandigarh",
      "district": "Panchkula",
      "category": "Fort",
@@ -3102,22 +2997,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Leisure_Valley,_Chandigarh",
      "lat": 30.75306,
      "lon": 76.79194
-    },
-    {
-     "name": "Manimajra Fort",
-     "district": "Panchkula",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Manimajra_Fort",
-     "lat": 30.71444,
-     "lon": 76.83722
     },
     {
      "name": "Open Hand Monument",
@@ -3150,22 +3029,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Pahladgarh",
      "lat": 28.737,
      "lon": 76.129
-    },
-    {
-     "name": "Parrot Bird Sanctuary, Chandigarh",
-     "district": "Panchkula",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Parrot_Bird_Sanctuary,_Chandigarh",
-     "lat": 30.725,
-     "lon": 76.77917
     },
     {
      "name": "Rock Garden of Chandigarh",
@@ -3214,38 +3077,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Sector-17,_Chandigarh",
      "lat": 30.73,
      "lon": 76.78
-    },
-    {
-     "name": "Sukhna Lake",
-     "district": "Panchkula",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sukhna_Lake",
-     "lat": 30.73333,
-     "lon": 76.81667
-    },
-    {
-     "name": "Sukhna Wildlife Sanctuary",
-     "district": "Panchkula",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sukhna_Wildlife_Sanctuary",
-     "lat": 30.745,
-     "lon": 76.82278
     },
     {
      "name": "Zakir Husain Rose Garden",
@@ -3326,6 +3157,131 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Haryana_Space_Applications_Centre,_Hisar",
      "lat": 29.14,
      "lon": 75.7
+    },
+    {
+     "name": "Indo-Israeli Centre of Excellence for Animal Husbandary & Dairying, Hisar",
+     "district": "Hisar",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indo-Israeli_Centre_of_Excellence_for_Animal_Husbandary_%26_Dairying,_Hisar",
+     "lat": 29.1924,
+     "lon": 75.6933
+    },
+    {
+     "name": "National Research Centre on Equines",
+     "district": "Hisar",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Research_Centre_on_Equines",
+     "lat": 29.18701,
+     "lon": 75.70125
+    },
+    {
+     "name": "National Research Centre on Plant Biotechnology, Hisar",
+     "district": "Hisar",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Research_Centre_on_Plant_Biotechnology,_Hisar",
+     "lat": 29.14,
+     "lon": 75.7
+    },
+    {
+     "name": "Pundri",
+     "district": "Kurukshetra",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pundri",
+     "lat": 29.75,
+     "lon": 76.55
+    },
+    {
+     "name": "Tigrana, Bhiwani",
+     "district": "Hisar",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tigrana,_Bhiwani",
+     "lat": 28.862,
+     "lon": 76.137
+    },
+    {
+     "name": "Asola Bhatti Wildlife Sanctuary",
+     "district": "Faridabad",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Asola_Bhatti_Wildlife_Sanctuary",
+     "lat": 28.4762,
+     "lon": 77.23
+    },
+    {
+     "name": "Burail Fort",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Burail_Fort",
+     "lat": 30.7075,
+     "lon": 76.76111
+    },
+    {
+     "name": "Chandigarh Bird Park",
+     "district": "Panchkula",
+     "category": "Fort",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
+     "lat": 30.74861,
+     "lon": 76.81028
     }
    ]
   },
@@ -3592,9 +3548,9 @@
   "jharkhand": {
    "state": "Jharkhand",
    "slug": "jharkhand",
-   "places": 54,
-   "photos": 51,
-   "districtsCovered": 15,
+   "places": 55,
+   "photos": 52,
+   "districtsCovered": 16,
    "districtsReference": 24,
    "districts": {
     "Ranchi": 13,
@@ -3606,6 +3562,7 @@
     "Latehar": 4,
     "Khunti": 3,
     "Dhanbad": 2,
+    "Chatra": 1,
     "East Singhbhum": 1,
     "Koderma": 1,
     "Palamu": 1,
@@ -3614,7 +3571,6 @@
     "West Singhbhum": 1
    },
    "missingDistricts": [
-    "Chatra",
     "Dumka",
     "Garhwa",
     "Godda",
@@ -3626,7 +3582,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Temple": 16,
+    "Temple": 17,
     "Waterfall": 12,
     "Monument": 6,
     "Wildlife": 5,
@@ -3651,6 +3607,7 @@
      "Ranchi": 4,
      "Giridih": 3,
      "Bokaro": 1,
+     "Chatra": 1,
      "East Singhbhum": 1,
      "Khunti": 1
     },
@@ -3701,8 +3658,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 54,
-    "cellsWithPlaces": 19,
-    "cellsWithCandidates": 20
+    "cellsWithPlaces": 20,
+    "cellsWithCandidates": 21
    },
    "reviewQueue": 7,
    "famousGaps": [
@@ -3825,12 +3782,12 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 364,
-   "photos": 319,
+   "places": 366,
+   "photos": 320,
    "districtsCovered": 34,
    "districtsReference": 29,
    "districts": {
-    "Bengaluru Urban": 47,
+    "Bengaluru Urban": 48,
     "Uttara Kannada": 31,
     "Hassan": 20,
     "Udupi": 18,
@@ -3840,8 +3797,8 @@
     "Tumakuru": 16,
     "Belagavi": 15,
     "Mysore": 13,
+    "Dakshina Kannada": 12,
     "Bidar": 11,
-    "Dakshina Kannada": 11,
     "Kalaburagi": 10,
     "Ballari": 9,
     "Chamarajanagar": 9,
@@ -3877,7 +3834,7 @@
     "Uttara Kannada"
    ],
    "categories": {
-    "Temple": 183,
+    "Temple": 185,
     "Monument": 73,
     "Fort": 23,
     "Lake": 17,
@@ -3898,13 +3855,13 @@
    ],
    "matrix": {
     "Temple": {
-     "Bengaluru Urban": 19,
+     "Bengaluru Urban": 20,
      "Udupi": 15,
      "Hassan": 12,
      "Tumakuru": 12,
      "Mandya": 11,
      "Uttara Kannada": 11,
-     "Dakshina Kannada": 8,
+     "Dakshina Kannada": 9,
      "Gadag": 7,
      "Bagalkot": 6,
      "Bidar": 6,
@@ -4050,7 +4007,7 @@
     "cellsWithPlaces": 62,
     "cellsWithCandidates": 67
    },
-   "reviewQueue": 59,
+   "reviewQueue": 55,
    "famousGaps": [
     {
      "name": "Sarakki lake",
@@ -4134,54 +4091,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Dharmambudhi_Lake",
      "lat": 12.9779,
      "lon": 77.5721
-    },
-    {
-     "name": "Gokarnanatheshwara Temple",
-     "district": "Mangaluru",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple",
-     "lat": 12.87612,
-     "lon": 74.83155
-    },
-    {
-     "name": "Kadri Manjunath Temple",
-     "district": "Mangaluru",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kadri_Manjunath_Temple",
-     "lat": 12.88578,
-     "lon": 74.85558
-    },
-    {
-     "name": "Kudroli Bhagavathi Temple",
-     "district": "Mangaluru",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kudroli_Bhagavathi_Temple",
-     "lat": 12.8757,
-     "lon": 74.8378
     },
     {
      "name": "Lalbagh metro station",
@@ -4534,20 +4443,68 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/East_Parade_Church",
      "lat": 12.974,
      "lon": 77.61456
+    },
+    {
+     "name": "Embassy TechVillage",
+     "district": "Bengaluru",
+     "category": "Garden",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Embassy_TechVillage",
+     "lat": 12.92891,
+     "lon": 77.69462
+    },
+    {
+     "name": "Gauribidanur Radio Observatory",
+     "district": "Chikkaballapura",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gauribidanur_Radio_Observatory",
+     "lat": 13.6,
+     "lon": 77.43
+    },
+    {
+     "name": "Global Village Tech Park",
+     "district": "Bengaluru Urban",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Global_Village_Tech_Park",
+     "lat": 12.9204,
+     "lon": 77.50429
     }
    ]
   },
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 663,
-   "photos": 617,
+   "places": 665,
+   "photos": 618,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
+    "Kottayam": 65,
     "Thrissur": 65,
     "Ernakulam": 64,
-    "Kottayam": 63,
     "Alappuzha": 61,
     "Pathanamthitta": 59,
     "Thiruvananthapuram": 55,
@@ -4563,8 +4520,8 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 350,
-    "Monument": 132,
+    "Temple": 351,
+    "Monument": 133,
     "Nature": 55,
     "Lake": 29,
     "Wildlife": 23,
@@ -4584,7 +4541,7 @@
    ],
    "matrix": {
     "Temple": {
-     "Kottayam": 47,
+     "Kottayam": 48,
      "Pathanamthitta": 42,
      "Alappuzha": 41,
      "Ernakulam": 39,
@@ -4604,8 +4561,8 @@
      "Kozhikode": 13,
      "Ernakulam": 12,
      "Thiruvananthapuram": 12,
+     "Kottayam": 11,
      "Thrissur": 11,
-     "Kottayam": 10,
      "Wayanad": 10,
      "Idukki": 9,
      "Kollam": 9,
@@ -4724,7 +4681,7 @@
     "cellsWithPlaces": 22,
     "cellsWithCandidates": 24
    },
-   "reviewQueue": 19,
+   "reviewQueue": 18,
    "famousGaps": [
     {
      "name": "Adi Annamalaiyar Temple, Adi Annamalai",
@@ -4999,22 +4956,6 @@
      "lon": 76.43028
     },
     {
-     "name": "Sri Krishnapuram Temple",
-     "district": "Kottayam",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Krishnapuram_Temple",
-     "lat": 9.7125,
-     "lon": 76.77189
-    },
-    {
      "name": "Bhoothalingaswamy Temple",
      "district": "Kasaragod",
      "category": "Temple",
@@ -5034,8 +4975,8 @@
   "madhya-pradesh": {
    "state": "Madhya Pradesh",
    "slug": "madhya-pradesh",
-   "places": 231,
-   "photos": 204,
+   "places": 233,
+   "photos": 205,
    "districtsCovered": 47,
    "districtsReference": 56,
    "districts": {
@@ -5059,17 +5000,18 @@
     "Tikamgarh": 6,
     "Burhanpur": 5,
     "Hoshangabad": 5,
+    "Guna": 4,
     "Khargone": 4,
     "Niwari": 4,
     "Shivpuri": 4,
     "Anuppur": 3,
     "Bhind": 3,
-    "Guna": 3,
     "Khandwa": 3,
     "Sehore": 3,
     "Agar Malwa": 2,
     "Chhindwara": 2,
     "Jhabua": 2,
+    "Katni": 2,
     "Maihar": 2,
     "Ratlam": 2,
     "Singrauli": 2,
@@ -5079,7 +5021,6 @@
     "Datia": 1,
     "Dewas": 1,
     "Dindori": 1,
-    "Katni": 1,
     "Mandla": 1,
     "Narsinghpur": 1,
     "Seoni": 1,
@@ -5106,7 +5047,7 @@
    ],
    "categories": {
     "Monument": 64,
-    "Temple": 60,
+    "Temple": 62,
     "Fort": 26,
     "Lake": 18,
     "Wildlife": 13,
@@ -5159,6 +5100,7 @@
      "Damoh": 2,
      "Dhar": 2,
      "Jabalpur": 2,
+     "Katni": 2,
      "Khandwa": 2,
      "Maihar": 2,
      "Vidisha": 2,
@@ -5167,8 +5109,8 @@
      "Bhind": 1,
      "Bhopal": 1,
      "Dewas": 1,
+     "Guna": 1,
      "Jhabua": 1,
-     "Katni": 1,
      "Mandsaur": 1,
      "Narsinghpur": 1,
      "Raisen": 1,
@@ -5279,10 +5221,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 247,
-    "cellsWithPlaces": 70,
-    "cellsWithCandidates": 75
+    "cellsWithPlaces": 71,
+    "cellsWithCandidates": 76
    },
-   "reviewQueue": 20,
+   "reviewQueue": 21,
    "famousGaps": [
     {
      "name": "Avari Mata temple",
@@ -5589,6 +5531,21 @@
      "lon": 75.82696
     },
     {
+     "name": "Muktagiri - Muktagiri is a major Jain area",
+     "district": "Betul",
+     "category": "Temple",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "",
+     "lat": null,
+     "lon": null
+    },
+    {
      "name": "Nagda hills",
      "district": "Ujjain",
      "category": "Nature",
@@ -5608,14 +5565,14 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 575,
-   "photos": 417,
+   "places": 581,
+   "photos": 421,
    "districtsCovered": 39,
    "districtsReference": 35,
    "districts": {
+    "Nashik": 65,
     "Pune": 63,
-    "Nashik": 61,
-    "Raigad": 43,
+    "Raigad": 44,
     "Satara": 31,
     "Ratnagiri": 30,
     "Nagpur": 26,
@@ -5631,9 +5588,9 @@
     "Chandrapur": 12,
     "Mumbai Suburban": 12,
     "Ahilyanagar": 11,
+    "Gondia": 11,
     "Amravati": 10,
     "Beed": 10,
-    "Gondia": 10,
     "Buldhana": 9,
     "Latur": 9,
     "Nandurbar": 8,
@@ -5661,18 +5618,18 @@
     "Mumbai"
    ],
    "categories": {
-    "Lake": 169,
-    "Fort": 165,
+    "Lake": 170,
+    "Fort": 166,
     "Temple": 82,
     "Monument": 68,
     "Nature": 24,
-    "Wildlife": 18,
-    "Museum": 11,
+    "Wildlife": 20,
+    "Museum": 12,
     "Cave": 10,
     "Hill Station": 8,
     "Garden": 7,
     "Dargah": 6,
-    "Waterfall": 3,
+    "Waterfall": 4,
     "Palace": 2,
     "Stepwell": 1,
     "Heritage Town": 1
@@ -5682,7 +5639,7 @@
    ],
    "matrix": {
     "Lake": {
-     "Nashik": 16,
+     "Nashik": 17,
      "Ahmednagar": 14,
      "Nagpur": 11,
      "Dhule": 10,
@@ -5718,7 +5675,7 @@
      "Solapur": 1
     },
     "Fort": {
-     "Nashik": 33,
+     "Nashik": 34,
      "Raigad": 27,
      "Pune": 21,
      "Satara": 18,
@@ -5810,14 +5767,15 @@
     "Wildlife": {
      "Amravati": 2,
      "Chandrapur": 2,
+     "Gondia": 2,
      "Nagpur": 2,
      "Pune": 2,
      "Raigad": 2,
      "Buldhana": 1,
      "Gadchiroli": 1,
-     "Gondia": 1,
      "Jalgaon": 1,
      "Kolhapur": 1,
+     "Nashik": 1,
      "Sangli": 1,
      "Satara": 1,
      "Thane": 1
@@ -5829,6 +5787,7 @@
      "Jalgaon": 1,
      "Mumbai": 1,
      "Nagpur": 1,
+     "Nashik": 1,
      "Washim": 1
     },
     "Cave": {
@@ -5863,7 +5822,8 @@
     },
     "Waterfall": {
      "Satara": 2,
-     "Chandrapur": 1
+     "Chandrapur": 1,
+     "Raigad": 1
     },
     "Palace": {
      "Mumbai City": 1,
@@ -5882,7 +5842,7 @@
     "cellsWithPlaces": 105,
     "cellsWithCandidates": 111
    },
-   "reviewQueue": 51,
+   "reviewQueue": 48,
    "famousGaps": [
     {
      "name": "Ashti Dam, Mohol",
@@ -9279,14 +9239,14 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 709,
-   "photos": 648,
+   "places": 710,
+   "photos": 649,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
     "Thanjavur": 65,
     "Mayiladuthurai": 60,
-    "Tiruvarur": 51,
+    "Tiruvarur": 52,
     "Tiruchirappalli": 39,
     "Kanchipuram": 36,
     "Chennai": 34,
@@ -9326,7 +9286,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 551,
+    "Temple": 552,
     "Monument": 69,
     "Nature": 15,
     "Lake": 13,
@@ -9349,7 +9309,7 @@
     "Temple": {
      "Thanjavur": 62,
      "Mayiladuthurai": 56,
-     "Tiruvarur": 51,
+     "Tiruvarur": 52,
      "Kanchipuram": 34,
      "Tiruchirappalli": 31,
      "Cuddalore": 23,
@@ -10373,9 +10333,9 @@
   "uttar-pradesh": {
    "state": "Uttar Pradesh",
    "slug": "uttar-pradesh",
-   "places": 190,
-   "photos": 171,
-   "districtsCovered": 41,
+   "places": 195,
+   "photos": 175,
+   "districtsCovered": 43,
    "districtsReference": 70,
    "districts": {
     "Varanasi": 21,
@@ -10386,12 +10346,12 @@
     "Sonbhadra": 10,
     "Ayodhya": 9,
     "Meerut": 9,
+    "Gorakhpur": 5,
     "Jaunpur": 5,
     "Jhansi": 5,
     "Kanpur Nagar": 5,
     "Lakhimpur Kheri": 5,
     "Etawah": 4,
-    "Gorakhpur": 4,
     "Lalitpur": 4,
     "Mahoba": 4,
     "Pratapgarh": 4,
@@ -10401,20 +10361,22 @@
     "Bagpat": 2,
     "Bulandshahr": 2,
     "Chandauli": 2,
+    "Etah": 2,
     "Gautam Buddha Nagar": 2,
     "Ghaziabad": 2,
+    "Pilibhit": 2,
     "Sant Ravidas Nagar": 2,
     "Ambedkar Nagar": 1,
     "Amethi": 1,
+    "Ballia": 1,
     "Chitrakoot": 1,
-    "Etah": 1,
+    "Hardoi": 1,
     "Hathras": 1,
     "Kanpur Dehat": 1,
     "Kushinagar": 1,
     "Maharajganj": 1,
     "Mirzapur": 1,
     "Muzaffarnagar": 1,
-    "Pilibhit": 1,
     "Rampur": 1,
     "Saharanpur": 1,
     "Sambhal": 1,
@@ -10425,7 +10387,6 @@
     "Auraiya",
     "Azamgarh",
     "Bahraich",
-    "Ballia",
     "Barabanki",
     "Basti",
     "Bhadohi",
@@ -10438,7 +10399,6 @@
     "Ghazipur",
     "Gonda",
     "Hapur",
-    "Hardoi",
     "Jalaun",
     "Kannauj",
     "Kasganj",
@@ -10460,16 +10420,16 @@
     "Sant Ravidas Nagar"
    ],
    "categories": {
-    "Monument": 78,
-    "Temple": 50,
+    "Monument": 79,
+    "Temple": 52,
     "Garden": 15,
     "Fort": 12,
     "Wildlife": 11,
-    "Lake": 7,
+    "Lake": 8,
     "Museum": 6,
     "Heritage Town": 3,
     "Dargah": 3,
-    "Nature": 2,
+    "Nature": 3,
     "Palace": 2,
     "Waterfall": 1
    },
@@ -10497,6 +10457,7 @@
      "Lakhimpur Kheri": 2,
      "Mahoba": 2,
      "Gautam Buddha Nagar": 1,
+     "Gorakhpur": 1,
      "Lalitpur": 1,
      "Pilibhit": 1,
      "Rampur": 1,
@@ -10516,7 +10477,9 @@
      "Bareilly": 1,
      "Chandauli": 1,
      "Chitrakoot": 1,
+     "Etah": 1,
      "Gorakhpur": 1,
+     "Hardoi": 1,
      "Jaunpur": 1,
      "Kanpur Dehat": 1,
      "Kanpur Nagar": 1,
@@ -10569,6 +10532,7 @@
     "Lake": {
      "Sonbhadra": 2,
      "Agra": 1,
+     "Ballia": 1,
      "Kanpur Nagar": 1,
      "Mahoba": 1,
      "Mathura": 1,
@@ -10591,6 +10555,7 @@
     },
     "Nature": {
      "Bulandshahr": 1,
+     "Pilibhit": 1,
      "Sonbhadra": 1
     },
     "Palace": {
@@ -10604,8 +10569,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 224,
-    "cellsWithPlaces": 54,
-    "cellsWithCandidates": 58
+    "cellsWithPlaces": 56,
+    "cellsWithCandidates": 60
    },
    "reviewQueue": 14,
    "famousGaps": [
@@ -11091,7 +11056,7 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 234,
+   "places": 235,
    "photos": 216,
    "districtsCovered": 22,
    "districtsReference": 22,
@@ -11115,14 +11080,14 @@
     "Cooch Behar": 6,
     "Jalpaiguri": 5,
     "Paschim Bardhaman": 5,
+    "Uttar Dinajpur": 3,
     "Dakshin Dinajpur": 2,
-    "Jhargram": 2,
-    "Uttar Dinajpur": 2
+    "Jhargram": 2
    },
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 76,
+    "Temple": 77,
     "Monument": 60,
     "Nature": 30,
     "Wildlife": 20,
@@ -11162,7 +11127,8 @@
      "Kalimpong": 2,
      "Purulia": 2,
      "Jhargram": 1,
-     "Malda": 1
+     "Malda": 1,
+     "Uttar Dinajpur": 1
     },
     "Monument": {
      "Murshidabad": 11,
@@ -11917,13 +11883,13 @@
   "delhi": {
    "state": "Delhi",
    "slug": "delhi",
-   "places": 71,
-   "photos": 68,
+   "places": 72,
+   "photos": 69,
    "districtsCovered": 10,
    "districtsReference": 11,
    "districts": {
     "Old Delhi": 26,
-    "New Delhi": 21,
+    "New Delhi": 22,
     "Delhi": 8,
     "Central Delhi": 5,
     "South Delhi": 5,
@@ -11944,7 +11910,7 @@
    ],
    "categories": {
     "Monument": 24,
-    "Museum": 14,
+    "Museum": 15,
     "Temple": 13,
     "Garden": 7,
     "Fort": 4,
@@ -11972,7 +11938,7 @@
      "South East Delhi": 1
     },
     "Museum": {
-     "New Delhi": 6,
+     "New Delhi": 7,
      "Old Delhi": 5,
      "South Delhi": 1,
      "South West Delhi": 1,
@@ -12064,19 +12030,19 @@
   "jammu-kashmir": {
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
-   "places": 101,
-   "photos": 96,
+   "places": 104,
+   "photos": 98,
    "districtsCovered": 16,
    "districtsReference": 19,
    "districts": {
     "Srinagar": 31,
-    "Anantnag": 16,
-    "Ganderbal": 10,
+    "Anantnag": 17,
+    "Ganderbal": 11,
     "Jammu": 10,
     "Doda": 7,
     "Bandipore": 5,
     "Baramulla": 5,
-    "Reasi": 4,
+    "Reasi": 5,
     "Udhampur": 3,
     "Budgam": 2,
     "Kulgam": 2,
@@ -12094,10 +12060,10 @@
    "extraDistricts": [],
    "categories": {
     "Temple": 22,
-    "Lake": 20,
+    "Lake": 21,
     "Nature": 11,
-    "Garden": 9,
-    "Hill Station": 9,
+    "Garden": 10,
+    "Hill Station": 10,
     "Monument": 9,
     "Wildlife": 8,
     "Fort": 5,
@@ -12125,7 +12091,7 @@
     },
     "Lake": {
      "Bandipore": 5,
-     "Ganderbal": 4,
+     "Ganderbal": 5,
      "Anantnag": 3,
      "Srinagar": 3,
      "Budgam": 1,
@@ -12142,10 +12108,11 @@
     "Garden": {
      "Srinagar": 7,
      "Anantnag": 1,
-     "Ganderbal": 1
+     "Ganderbal": 1,
+     "Reasi": 1
     },
     "Hill Station": {
-     "Anantnag": 3,
+     "Anantnag": 4,
      "Baramulla": 2,
      "Ganderbal": 2,
      "Srinagar": 1,
@@ -12299,12 +12266,12 @@
   "ladakh": {
    "state": "Ladakh",
    "slug": "ladakh",
-   "places": 17,
-   "photos": 16,
+   "places": 18,
+   "photos": 17,
    "districtsCovered": 4,
    "districtsReference": 8,
    "districts": {
-    "Leh": 11,
+    "Leh": 12,
     "Kargil": 4,
     "Drass": 1,
     "Zanskar": 1
@@ -12323,6 +12290,7 @@
     "Temple": 2,
     "Wildlife": 2,
     "Palace": 2,
+    "Hot Spring": 1,
     "Hill Station": 1,
     "Heritage Town": 1
    },
@@ -12358,6 +12326,9 @@
     },
     "Palace": {
      "Leh": 2
+    },
+    "Hot Spring": {
+     "Leh": 1
     },
     "Hill Station": {
      "Leh": 1
@@ -12902,22 +12873,6 @@
      "lon": 76.7387
     },
     {
-     "name": "Gundert Museum",
-     "district": "Mahe",
-     "category": "Museum",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gundert_Museum",
-     "lat": 11.7678,
-     "lon": 75.4807
-    },
-    {
      "name": "Nadapuram Iringannur Siva Temple",
      "district": "Mahe",
      "category": "Temple",
@@ -13104,15 +13059,30 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Bhagavadh_Vinayaga_Temple,_Kumbakonam",
      "lat": 10.96472,
      "lon": 79.37778
+    },
+    {
+     "name": "Gundert Museum",
+     "district": "Mahe",
+     "category": "Museum",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gundert_Museum",
+     "lat": 11.7678,
+     "lon": 75.4807
     }
    ]
   }
  },
  "totals": {
-  "places": 5091,
-  "photos": 4517,
-  "reviewQueue": 572,
-  "districtsCovered": 629,
+  "places": 5127,
+  "photos": 4541,
+  "reviewQueue": 562,
+  "districtsCovered": 635,
   "districtsReference": 768
  }
 }
