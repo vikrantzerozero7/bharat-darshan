@@ -44655,10 +44655,242 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Prayagraj": {
+   "state": "uttar-pradesh",
+   "district": "Prayagraj",
+   "candidates": 26,
+   "considered": 17,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-allahabad-fort",
+     "parentName": "Allahabad Fort",
+     "name": "Allahabad Pillar",
+     "lat": 25.43111,
+     "lon": 81.875,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Pillar",
+     "wikidata": "Q4730345",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Allahabad Public Library",
+     "lat": 25.45576,
+     "lon": 81.84942,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Public_Library",
+     "wikidata": "Q17147202",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-swaraj-bhavan",
+     "parentName": "Swaraj Bhavan",
+     "name": "Anand Bhavan",
+     "lat": 25.45938,
+     "lon": 81.85998,
+     "category": "Museum",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anand_Bhavan",
+     "wikidata": "Q4751243",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Chandra Shekhar Azad Park",
+     "lat": 25.45389,
+     "lon": 81.84806,
+     "category": "Garden",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Azad_Park",
+     "wikidata": "Q5071456",
+     "source": "Tourist attractions in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-swaraj-bhavan",
+     "parentName": "Swaraj Bhavan",
+     "name": "Jawahar Planetarium",
+     "lat": 25.4589,
+     "lon": 81.86024,
+     "category": "Museum",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawahar_Planetarium",
+     "wikidata": "Q6165950",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Mayo Memorial Hall",
+     "lat": 25.46016,
+     "lon": 81.84348,
+     "category": "Monument",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
+     "wikidata": "Q17045752",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "St. Joseph's Cathedral, Prayagraj",
+     "lat": 25.4575,
+     "lon": 81.8444,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Prayagraj",
+     "wikidata": "Q16900561",
+     "source": "Churches in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Jain religious sites",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Sarnath",
+     "lat": 25.378,
+     "lon": 83.0251,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-nagvasuki-temple",
+     "parentName": "Nagvasuki Temple",
+     "name": "Moti Mahal",
+     "lat": 25.4513,
+     "lon": 81.8845,
+     "category": "Palace",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+     "wikidata": "Q141475564",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Allahabad Pillar",
+     "reason": "merged into Allahabad Fort",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Allahabad Public Library",
+     "reason": "merged into Allahabad Museum",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Anand Bhavan",
+     "reason": "merged into Swaraj Bhavan",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Chandra Shekhar Azad Park",
+     "reason": "merged into Allahabad Museum",
+     "category": "Tourist attractions in Prayagraj"
+    },
+    {
+     "title": "Jawahar Planetarium",
+     "reason": "merged into Swaraj Bhavan",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Mayo Memorial Hall",
+     "reason": "merged into Allahabad Museum",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "St. Joseph's Cathedral, Prayagraj",
+     "reason": "merged into Allahabad Museum",
+     "category": "Churches in Prayagraj"
+    },
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourism in Uttar Pradesh: Jain religious sites"
+    },
+    {
+     "title": "Sarnath",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Allahabad Observatory",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Bharati Bhavan Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Moti Mahal",
+     "reason": "merged into Nagvasuki Temple",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Naini Central Jail",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Alopibagh",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bai-Ka-Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 944,
+ "merged": 954,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
