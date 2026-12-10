@@ -1588,10 +1588,106 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Sivasagar": {
+   "state": "assam",
+   "district": "Sivasagar",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-talatal-ghar",
+     "parentName": "Talatal Ghar",
+     "name": "Gola Ghar",
+     "lat": 26.96433,
+     "lon": 94.62218,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gola_Ghar",
+     "wikidata": "Q60753316",
+     "source": "monument in Sivasagar",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-sivasagar",
+     "parentName": "Sivasagar",
+     "name": "Sivasagar Sivadol",
+     "lat": 26.9888,
+     "lon": 94.6313,
+     "category": "Temple",
+     "distanceKm": 0.76,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+     "wikidata": "Q7506933",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "assam-sivasagar",
+     "parentName": "Sivasagar",
+     "name": "Sivasagar Tank",
+     "lat": 26.992,
+     "lon": 94.634,
+     "category": "Lake",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sivasagar_Tank_(Borpukhuri)",
+     "wikidata": "Q60754046",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "assam-charul-kora-sivasagar",
+     "parentName": "Charul Kora, Sivasagar",
+     "name": "Sivasagar Lake",
+     "lat": 26.9932,
+     "lon": 94.6334,
+     "category": "Lake",
+     "distanceKm": 0.73,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sivasagar_Lake",
+     "wikidata": "Q107299090",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gola Ghar",
+     "reason": "merged into Talatal Ghar",
+     "category": "monument in Sivasagar"
+    },
+    {
+     "title": "Sivasagar Sivadol",
+     "reason": "similar 71% merged into Sivasagar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sivasagar Tank",
+     "reason": "similar 71% merged into Sivasagar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chaul Kora, Sivasagar",
+     "reason": "nemtron: village - Village, not a tourist attraction",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sivasagar Lake",
+     "reason": "similar 71% merged into Charul Kora, Sivasagar",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 25,
+ "merged": 29,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
