@@ -9793,10 +9793,99 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Mangaluru": {
+   "state": "karnataka",
+   "district": "Mangaluru",
+   "candidates": 10,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-mariyamma-temple",
+     "parentName": "Mariyamma Temple",
+     "name": "Gokarnanatheshwara Temple",
+     "lat": 12.87612,
+     "lon": 74.83155,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple",
+     "wikidata": "Q5578047",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-masjid-zeenath-baksh",
+     "parentName": "Masjid Zeenath Baksh",
+     "name": "Kalikamba Temple",
+     "lat": 12.87035,
+     "lon": 74.83439,
+     "category": "Temple",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalikamba_Temple",
+     "wikidata": "Q6352664",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-mariyamma-temple",
+     "parentName": "Mariyamma Temple",
+     "name": "Kudroli Bhagavathi Temple",
+     "lat": 12.8757,
+     "lon": 74.8378,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kudroli_Bhagavathi_Temple",
+     "wikidata": "Q17060126",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gokarnanatheshwara Temple",
+     "reason": "merged into Mariyamma Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalikamba Temple",
+     "reason": "merged into Masjid Zeenath Baksh",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kudroli Bhagavathi Temple",
+     "reason": "merged into Mariyamma Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mangaladevi Temple",
+     "reason": "district mismatch (Dakshina Kannada)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pilikula Nisargadhama",
+     "reason": "district mismatch (Dakshina Kannada)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sri Mahalingeshwara Temple, Kavoor",
+     "reason": "district mismatch (Dakshina Kannada)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Srimanthi Bhai Memorial Government Museum",
+     "reason": "district mismatch (Dakshina Kannada)",
+     "category": "museum in Mangaluru"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 253,
+ "merged": 256,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
