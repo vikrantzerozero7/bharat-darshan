@@ -17444,10 +17444,43 @@
      "category": "Tourist attractions in Sambalpur"
     }
    ]
+  },
+  "odisha:Subarnapur": {
+   "state": "odisha",
+   "district": "Subarnapur",
+   "candidates": 3,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-subarnameru-temple",
+     "parentName": "Subarnameru Temple",
+     "name": "Sureswari temple",
+     "lat": 20.83917,
+     "lon": 83.91295,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sureswari_temple",
+     "wikidata": "Q7645813",
+     "source": "Hindu temples in Subarnapur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sureswari temple",
+     "reason": "merged into Subarnameru Temple",
+     "category": "Hindu temples in Subarnapur district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 447,
+ "merged": 448,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
