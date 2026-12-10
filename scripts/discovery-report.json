@@ -1084,10 +1084,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Charaideo": {
+   "state": "assam",
+   "district": "Charaideo",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-kareng-ghar",
+     "parentName": "Kareng Ghar",
+     "name": "Garhgaon",
+     "lat": 26.93553,
+     "lon": 94.74426,
+     "category": "Monument",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Garhgaon",
+     "wikidata": "Q4887014",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Garhgaon",
+     "reason": "merged into Kareng Ghar",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 16,
+ "merged": 17,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
