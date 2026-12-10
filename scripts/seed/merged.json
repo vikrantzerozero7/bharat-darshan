@@ -118,7 +118,7 @@
    "addedAt": "2026-12-03"
   }
  ],
- "updated": "2026-12-10T18:34:01",
+ "updated": "2026-12-10T18:34:25",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -945,6 +945,51 @@
    "source": "Buildings and structures in Udaipur",
    "nemtron": true,
    "addedAt": "2026-12-07"
+  },
+  {
+   "parent": "rajasthan-city-palace-jaipur",
+   "parentName": "City Palace, Jaipur",
+   "name": "Rambagh Palace, Jaipur",
+   "lat": 26.8981,
+   "lon": 75.8081,
+   "category": "Palace",
+   "distanceKm": 0.66,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
+   "wikidata": "Q7289168",
+   "source": "Palaces in Jaipur",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-10"
+  },
+  {
+   "parent": "rajasthan-city-palace-jaipur",
+   "parentName": "City Palace, Jaipur",
+   "name": "Diggi Palace",
+   "lat": 26.91,
+   "lon": 75.81254,
+   "category": "Palace",
+   "distanceKm": 0.66,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Diggi_Palace",
+   "wikidata": "Q5275656",
+   "source": "Tourist attractions in Jaipur",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-10"
+  },
+  {
+   "parent": "rajasthan-city-park-jaipur",
+   "parentName": "City Park, Jaipur",
+   "name": "Jaipur Zoo",
+   "lat": 26.91224,
+   "lon": 75.82144,
+   "category": "Wildlife",
+   "distanceKm": 0.2,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jaipur_Zoo",
+   "wikidata": "Q15229182",
+   "source": "Tourist attractions in Jaipur",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-10"
   }
  ],
  "assam": [
