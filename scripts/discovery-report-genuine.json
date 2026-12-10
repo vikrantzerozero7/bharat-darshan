@@ -53619,11 +53619,563 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Jammu": {
+   "state": "jammu-kashmir",
+   "district": "Jammu",
+   "candidates": 176,
+   "considered": 88,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 101,
+   "added": [
+    {
+     "name": "St. Mary's Cathedral, Jammu",
+     "district": "Jammu",
+     "category": "Temple",
+     "wikidata": "Q25251780",
+     "lat": 32.70106,
+     "lon": 74.85356,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Monuments of National Importance in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-niwas-palace",
+     "parentName": "Hari Niwas Palace",
+     "name": "Amar Mahal Palace",
+     "lat": 32.748,
+     "lon": 74.872,
+     "category": "Palace",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Mahal_Palace",
+     "wikidata": "Q4740023",
+     "source": "Palaces in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
+     "parentName": "Indira Gandhi Memorial Tulip Garden",
+     "name": "Jawaharlal Nehru Memorial Botanical Garden",
+     "lat": 34.093,
+     "lon": 74.882,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
+     "wikidata": "Q17495732",
+     "source": "Gardens in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Kathi Darwaza",
+     "lat": 34.10375,
+     "lon": 74.82151,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
+     "wikidata": "Q59657912",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Mazar-i-Salatin",
+     "lat": 34.09498,
+     "lon": 74.80613,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
+     "wikidata": "Q141949978",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-dogra-art-museum-jammu",
+     "parentName": "Dogra Art Museum, Jammu",
+     "name": "Mubarak Mandi Palace",
+     "lat": 32.7389,
+     "lon": 74.8742,
+     "category": "Palace",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mubarak_Mandi_Palace",
+     "wikidata": "Q6930853",
+     "source": "Palaces in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Pathar Mosque",
+     "lat": 34.09194,
+     "lon": 74.80583,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
+     "wikidata": "Q24911545",
+     "source": "Monuments of National Importance in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-salim-ali-national-park",
+     "parentName": "Salim Ali National Park",
+     "name": "Raghunath Temple, Srinagar",
+     "lat": 34.08568,
+     "lon": 74.80545,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
+     "wikidata": "Q110912713",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-dastgeer-sahib",
+     "parentName": "Dastgeer Sahib",
+     "name": "Roza Bal",
+     "lat": 34.09417,
+     "lon": 74.81639,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Roza_Bal",
+     "wikidata": "Q1572188",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-mansar-lake",
+     "parentName": "Mansar Lake",
+     "name": "Surinsar Lake",
+     "lat": 32.69608,
+     "lon": 75.14681,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surinsar_Lake",
+     "wikidata": "Q97356201",
+     "source": "Lakes of Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-jamia-masjid-shopian",
+     "parentName": "Jamia Masjid, Shopian",
+     "name": "Ziyarat Naqshband Sahab",
+     "lat": 34.09666,
+     "lon": 74.81276,
+     "category": "Dargah",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ziyarat_Naqshband_Sahab",
+     "wikidata": "Q8072899",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khushal-sar",
+     "parentName": "Khushal Sar",
+     "name": "Imambara Zadibal",
+     "lat": 34.11078,
+     "lon": 74.80287,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imambara_Zadibal",
+     "wikidata": "Q121296047",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-kishtwar-national-park",
+     "parentName": "Kishtwar National Park",
+     "name": "Jamia Masjid Kishtwar",
+     "lat": 33.31218,
+     "lon": 75.76805,
+     "category": "Monument",
+     "distanceKm": 24.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jamia_Masjid_Kishtwar",
+     "wikidata": "Q138685091",
+     "source": "Mosques in Jammu and Kashmir",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Sangeen Darwaza",
+     "lat": 34.10934,
+     "lon": 74.81195,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sangeen_Darwaza",
+     "wikidata": "Q127691721",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-all-saints-church-srinagar",
+     "parentName": "All Saints Church, Srinagar",
+     "name": "St. Luke's Church, Srinagar",
+     "lat": 34.07786,
+     "lon": 74.83057,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Luke%27s_Church,_Srinagar",
+     "wikidata": "Q110281303",
+     "source": "Churches in Jammu and Kashmir",
+     "nemtron": true
+    }
+   ],
+   "review": 16,
+   "rejected": [
+    {
+     "title": "Kathua Waterfront",
+     "reason": "no reusable photo",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Kiru Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "Dams in Jammu and Kashmir"
+    },
+    {
+     "title": "Kishanganga Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "Dams in Jammu and Kashmir"
+    },
+    {
+     "title": "Kol Khandoli",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Kwar Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "Dams in Jammu and Kashmir"
+    },
+    {
+     "title": "Limber Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Wildlife sanctuaries in Jammu and Kashmir"
+    },
+    {
+     "title": "Lok Bhavan, Jammu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jammu (city)"
+    },
+    {
+     "title": "Lok Bhavan, Srinagar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Manwal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Marsar Lake",
+     "reason": "duplicate",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts",
+     "reason": "no reusable photo",
+     "category": "Museums in Jammu and Kashmir"
+    },
+    {
+     "title": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts",
+     "reason": "outside state (Ladakh)",
+     "category": "Museums in Jammu and Kashmir"
+    },
+    {
+     "title": "Nandan Sar Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Narayanbagh Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Noori Chamb",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Jammu and Kashmir"
+    },
+    {
+     "title": "Rajparian Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "National parks in Jammu and Kashmir"
+    },
+    {
+     "title": "Ratle Hydroelectric Plant",
+     "reason": "non-tourist place",
+     "category": "Dams in Jammu and Kashmir"
+    },
+    {
+     "title": "Sangeen Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Sewa-II",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hydroelectric power stations in Jammu and Kashmir"
+    },
+    {
+     "title": "St. Luke's Church, Srinagar",
+     "reason": "merged into All Saints Church, Srinagar",
+     "category": "Churches in Jammu and Kashmir"
+    },
+    {
+     "title": "St. Mary's Cathedral, Jammu",
+     "reason": "no reusable photo",
+     "category": "Buildings and structures in Jammu (city)"
+    },
+    {
+     "title": "Tral Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Wildlife sanctuaries in Jammu and Kashmir"
+    },
+    {
+     "title": "Udhampur Air Force Station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Airports in Jammu and Kashmir"
+    },
+    {
+     "title": "Uri Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Jammu and Kashmir"
+    },
+    {
+     "title": "Waskura Lake",
+     "reason": "no reusable photo",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kendriya Vidyalaya, Bantalab",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aasar-i-Shareef Pethmakhama",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aharbal",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Ardhkuwari",
+     "reason": "nemtron: different district",
+     "category": "Caves of Jammu and Kashmir"
+    },
+    {
+     "title": "Charar-e-Sharief shrine",
+     "reason": "nemtron: different district",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Devigol",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Doodhpathri",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Hokersar",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid, Bhaderwah",
+     "reason": "nemtron: different district",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Pir Panjal Pass",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Satsar Lake",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "St Mary's Church, Gulmarg",
+     "reason": "nemtron: different district",
+     "category": "Churches in Jammu and Kashmir"
+    },
+    {
+     "title": "Sukrala Mata Mandir",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Yusmarg",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Bani, India",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Chattergala Pass",
+     "reason": "nemtron: different district",
+     "category": "Road tunnels in Jammu and Kashmir"
+    },
+    {
+     "title": "Chiranbal",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Jammu and Kashmir"
+    },
+    {
+     "title": "Daksum",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Jammu and Kashmir"
+    },
+    {
+     "title": "Gufkral",
+     "reason": "nemtron: different district",
+     "category": "Caves of Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid Thathri",
+     "reason": "nemtron: different district",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Kathua Waterfront",
+     "reason": "nemtron: different district",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Kol Khandoli",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Limber Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Wildlife sanctuaries in Jammu and Kashmir"
+    },
+    {
+     "title": "Nandan Sar Lake",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Narayanbagh Lake",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Noori Chamb",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Jammu and Kashmir"
+    },
+    {
+     "title": "Rajparian Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "National parks in Jammu and Kashmir"
+    },
+    {
+     "title": "Tral Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Wildlife sanctuaries in Jammu and Kashmir"
+    },
+    {
+     "title": "Waskura Lake",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Baba Dhansar",
+     "reason": "district mismatch (Reasi)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "K.K. Birla Garden",
+     "reason": "district mismatch (Srinagar)",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Machail Mata",
+     "reason": "district mismatch (Kishtwar)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Purmandal",
+     "reason": "district mismatch (Samba)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    }
+   ]
   }
  },
- "written": 163,
- "merged": 1266,
- "review": 723,
+ "written": 164,
+ "merged": 1283,
+ "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
