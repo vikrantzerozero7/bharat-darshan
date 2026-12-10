@@ -27960,10 +27960,76 @@
      "category": "Jagatsinghpur district: tourism section"
     }
    ]
+  },
+  "odisha:Jajpur": {
+   "state": "odisha",
+   "district": "Jajpur",
+   "candidates": 16,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-varahanatha-temple",
+     "parentName": "Varahanatha Temple",
+     "name": "Budha Ganesha Temple",
+     "lat": 20.85772,
+     "lon": 86.33642,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Budha_Ganesha_Temple",
+     "wikidata": "Q4985055",
+     "source": "Hindu temples in Jajpur district",
+     "nemtron": true
+    },
+    {
+     "parent": "odisha-biraja-temple",
+     "parentName": "Biraja Temple",
+     "name": "Saptamatruka Temple",
+     "lat": 20.83475,
+     "lon": 86.33285,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Saptamatruka_Temple",
+     "wikidata": "Q7421144",
+     "source": "Hindu temples in Jajpur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Lalitagiri",
+     "reason": "duplicate",
+     "category": "Buildings and structures in Jajpur district"
+    },
+    {
+     "title": "Pushpagiri Vihara",
+     "reason": "duplicate of Pushpagiri (100% duplicate - already available)",
+     "category": "Buildings and structures in Jajpur district"
+    },
+    {
+     "title": "Udayagiri, Odisha",
+     "reason": "duplicate of Udayagiri (96% duplicate - already available)",
+     "category": "Buildings and structures in Jajpur district"
+    },
+    {
+     "title": "Budha Ganesha Temple",
+     "reason": "merged into Varahanatha Temple",
+     "category": "Hindu temples in Jajpur district"
+    },
+    {
+     "title": "Saptamatruka Temple",
+     "reason": "merged into Biraja Temple",
+     "category": "Hindu temples in Jajpur district"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 503,
+ "merged": 505,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
