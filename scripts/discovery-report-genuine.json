@@ -45789,10 +45789,497 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Varanasi": {
+   "state": "uttar-pradesh",
+   "district": "Varanasi",
+   "candidates": 50,
+   "considered": 29,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Alamgir Mosque",
+     "lat": 25.31534,
+     "lon": 83.01781,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Alamgir_Mosque",
+     "wikidata": "Q24912874",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Annapurna Devi Mandir",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Annapurna_Devi_Mandir",
+     "wikidata": "Q24907458",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Dashashwamedh Ghat",
+     "lat": 25.30717,
+     "lon": 83.01034,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dashashwamedh_Ghat",
+     "wikidata": "Q3630402",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Gyanvapi Mosque",
+     "lat": 25.31123,
+     "lon": 83.01046,
+     "category": "Monument",
+     "distanceKm": 0.05,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gyanvapi_Mosque",
+     "wikidata": "Q3154",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Jain Ghat",
+     "lat": 25.29309,
+     "lon": 83.00693,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_Ghat",
+     "wikidata": "Q141309188",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Jantar Mantar, Varanasi",
+     "lat": 25.30772,
+     "lon": 83.0107,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Varanasi",
+     "wikidata": "Q21069423",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Kaal Bhairav Mandir, Varanasi",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaal_Bhairav_Mandir,_Varanasi",
+     "wikidata": "Q24906782",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Lalita Gauri Mandir",
+     "lat": 25.31001,
+     "lon": 83.01328,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Gauri_Mandir",
+     "wikidata": "Q24931982",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Lalita Ghat",
+     "lat": 25.31001,
+     "lon": 83.01328,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Ghat",
+     "wikidata": "Q24913614",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Manikarnika Ghat",
+     "lat": 25.31087,
+     "lon": 83.01409,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarnika_Ghat",
+     "wikidata": "Q3630417",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Munshi Ghat",
+     "lat": 25.30569,
+     "lon": 83.00991,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Munshi_Ghat",
+     "wikidata": "Q15983446",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Nepali Mandir",
+     "lat": 25.30982,
+     "lon": 83.01286,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nepali_Mandir",
+     "wikidata": "Q24912881",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-baba-keenaram-sthal",
+     "parentName": "Baba Keenaram Sthal",
+     "name": "Parshvanath Jain temples, Varanasi",
+     "lat": 25.29953,
+     "lon": 82.99994,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parshvanath_Jain_temples,_Varanasi",
+     "wikidata": "Q24912653",
+     "source": "Buildings and structures in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Ratneshwar Mahadev temple",
+     "lat": 25.3119,
+     "lon": 83.01603,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ratneshwar_Mahadev_temple",
+     "wikidata": "Q30621788",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Sankata Devi Mandir",
+     "lat": 25.31269,
+     "lon": 83.01528,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sankata_Devi_Mandir",
+     "wikidata": "Q24906512",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-dhamek-stupa",
+     "parentName": "Dhamek Stupa",
+     "name": "Sarnath Museum",
+     "lat": 25.3796,
+     "lon": 83.02308,
+     "category": "Museum",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath_Museum",
+     "wikidata": "Q1567294",
+     "source": "Tourist attractions in Varanasi district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Scindia Ghat",
+     "lat": 25.31215,
+     "lon": 83.01342,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Scindia_Ghat",
+     "wikidata": "Q7433927",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-dalmia-bhawan",
+     "parentName": "Dalmia Bhawan",
+     "name": "Shri Tilbhandeshwar Mahadev Mandir",
+     "lat": 25.30293,
+     "lon": 83.00306,
+     "category": "Temple",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Tilbhandeshwar_Mahadev_Mandir",
+     "wikidata": "Q19898351",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Tulsi Ghat",
+     "lat": 25.28983,
+     "lon": 83.00651,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Ghat",
+     "wikidata": "Q7852392",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttar-pradesh-durga-mandir-varanasi",
+     "parentName": "Durga Mandir, Varanasi",
+     "name": "Tulsi Manas Mandir",
+     "lat": 25.28721,
+     "lon": 83.00042,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Manas_Mandir",
+     "wikidata": "Q19899048",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Vishalakshi Temple",
+     "lat": 25.30889,
+     "lon": 83.01083,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vishalakshi_Temple",
+     "wikidata": "Q7935940",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Jain religious sites",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Sarnath",
+     "lat": 25.378,
+     "lon": 83.0251,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Mrityunjay Mahadev Mandir",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrityunjay_Mahadev_Mandir",
+     "wikidata": "Q19894180",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Alamgir Mosque",
+     "reason": "merged into Varanasi",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Annapurna Devi Mandir",
+     "reason": "merged into Lahartara Pond",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Dalmandi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Varanasi district"
+    },
+    {
+     "title": "Dashashwamedh Ghat",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Gyanvapi Mosque",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Jagadamba Nepali Dharmashala",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Jain Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Jantar Mantar, Varanasi",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Kaal Bhairav Mandir, Varanasi",
+     "reason": "merged into Lahartara Pond",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Lalita Gauri Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Lalita Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Manikarnika Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Munshi Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Nepali Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Parshvanath Jain temples, Varanasi",
+     "reason": "merged into Baba Keenaram Sthal",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Ratneshwar Mahadev temple",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Sankata Devi Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Sarnath Museum",
+     "reason": "merged into Dhamek Stupa",
+     "category": "Tourist attractions in Varanasi district"
+    },
+    {
+     "title": "Scindia Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Shri Tilbhandeshwar Mahadev Mandir",
+     "reason": "merged into Dalmia Bhawan",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Tulsi Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Tulsi Manas Mandir",
+     "reason": "merged into Durga Mandir, Varanasi",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Vishalakshi Temple",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourism in Uttar Pradesh: Jain religious sites"
+    },
+    {
+     "title": "Sarnath",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Banaras Locomotive Works",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Mrityunjay Mahadev Mandir",
+     "reason": "merged into Lahartara Pond",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 982,
+ "merged": 1006,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
