@@ -8040,10 +8040,48 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "karnataka:Chikmagalur": {
+   "state": "karnataka",
+   "district": "Chikmagalur",
+   "candidates": 17,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-bhadra-wildlife-sanctuary",
+     "parentName": "Bhadra Wildlife Sanctuary",
+     "name": "Bhadra Dam",
+     "lat": 13.7,
+     "lon": 75.64,
+     "category": "Nature",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam",
+     "wikidata": "Q4900535",
+     "source": "Buildings and structures in Chikmagalur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amrutesvara Temple, Amruthapura",
+     "reason": "duplicate of Amrutesvara Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Chikmagalur district"
+    },
+    {
+     "title": "Bhadra Dam",
+     "reason": "merged into Bhadra Wildlife Sanctuary",
+     "category": "Buildings and structures in Chikmagalur district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 195,
+ "merged": 196,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
