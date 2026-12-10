@@ -382,10 +382,63 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:Kakinada": {
+   "state": "andhra-pradesh",
+   "district": "Kakinada",
+   "candidates": 13,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-kumararama",
+     "parentName": "Kumararama",
+     "name": "Mandavya Narayana Swamy Temple",
+     "lat": 17.0531,
+     "lon": 82.1695,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandavya_Narayana_Swamy_Temple",
+     "wikidata": "Q97489204",
+     "source": "Hindu temples in Kakinada district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Buckingham Canal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kakinada district"
+    },
+    {
+     "title": "Mandavya Narayana Swamy Temple",
+     "reason": "merged into Kumararama",
+     "category": "Hindu temples in Kakinada district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (nemtron: same place (identical temple different word order))",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Gautami Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kakinada district"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1,
+ "merged": 2,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
