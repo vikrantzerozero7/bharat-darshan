@@ -2281,10 +2281,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Sitamarhi": {
+   "state": "bihar",
+   "district": "Sitamarhi",
+   "candidates": 18,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-lokeshwar-nath-mahadev-mandir",
+     "parentName": "Lokeshwar Nath Mahadev Mandir",
+     "name": "Shukeshwar Nath Mahadev Mandir",
+     "lat": 26.76899,
+     "lon": 85.37722,
+     "category": "Temple",
+     "distanceKm": 18.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shukeshwar_Nath_Mahadev_Mandir",
+     "wikidata": "Q123411799",
+     "source": "Shiva temples in Sitamarhi district",
+     "nemtron": true,
+     "similarity": 0.791,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "bihar-punaura-dham",
+     "parentName": "Punaura Dham",
+     "name": "Sita Kund",
+     "lat": 26.58645,
+     "lon": 85.46676,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
+     "wikidata": "Q7531579",
+     "source": "Hindu temples in Sitamarhi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Shukeshwar Nath Mahadev Mandir",
+     "reason": "similar 79% merged into Lokeshwar Nath Mahadev Mandir",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Sita Kund",
+     "reason": "merged into Punaura Dham",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 51,
+ "merged": 53,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
