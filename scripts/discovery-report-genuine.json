@@ -22193,10 +22193,119 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Indore": {
+   "state": "madhya-pradesh",
+   "district": "Indore",
+   "candidates": 26,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-rajwada-palace",
+     "parentName": "Rajwada Palace",
+     "name": "Krishnapura Chhatri",
+     "lat": 22.71864,
+     "lon": 75.858,
+     "category": "Monument",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Krishnapura_Chhatri",
+     "wikidata": "Q60751126",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-indore-museum",
+     "parentName": "Indore Museum",
+     "name": "Kamla Nehru Prani Sangrahalay",
+     "lat": 22.702,
+     "lon": 75.88,
+     "category": "Wildlife",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamla_Nehru_Prani_Sangrahalay",
+     "wikidata": "Q24038908",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-rajwada-palace",
+     "parentName": "Rajwada Palace",
+     "name": "Sarafa Bazaar",
+     "lat": 22.71805,
+     "lon": 75.85196,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarafa_Bazaar",
+     "wikidata": "Q28154826",
+     "source": "Tourist attractions in Indore",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Krishnapura Chhatri",
+     "reason": "merged into Rajwada Palace",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Lalbagh Palace",
+     "reason": "duplicate of Lal Bagh Palace (nemtron: same place (same palace, spelling variation))",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Patalpani Waterfall",
+     "reason": "duplicate of Patalpani Falls (100% duplicate - already available)",
+     "category": "Tourist attractions in Indore district"
+    },
+    {
+     "title": "Rajwada",
+     "reason": "duplicate of Rajwada Palace (100% duplicate - already available)",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "CHL Indore",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Indore"
+    },
+    {
+     "title": "Kamla Nehru Prani Sangrahalay",
+     "reason": "merged into Indore Museum",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "Ravindra Natya Grah",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Indore"
+    },
+    {
+     "title": "Sarafa Bazaar",
+     "reason": "merged into Rajwada Palace",
+     "category": "Tourist attractions in Indore"
+    },
+    {
+     "title": "B. R. Ambedkar",
+     "reason": "list-model: not a tourist place",
+     "category": "Indore district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 92,
- "merged": 483,
+ "merged": 486,
  "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
