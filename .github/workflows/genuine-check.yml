@@ -143,6 +143,12 @@ jobs:
           fi
           python scripts/genuine_check.py $ARGS
 
+      - name: Record run schedule
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/record_run.py genuine || true
+
       - name: Persist checkpoint state (runs even on cancel)
         # Discovery ke dauran checkpoints scripts/ me data push karte hain.
         # Cancel/timeout par ye step state/ me persist karke commit karta hai,
@@ -156,7 +162,7 @@ jobs:
           cp -a scripts/seed/. state/seed/ 2>/dev/null || true
           cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
           cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-          for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json; do
+          for f in discovery-progress-genuine.json discovery-report-genuine.json district-cursor-genuine.json photo_ocr_cache.json run-schedule.json; do
             if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
           done
           git rm -r -f --cached --quiet scripts 2>/dev/null || true
@@ -214,3 +220,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh workflow run cloudflare-pages-deploy.yml || true
+
+      - name: Signal tracker (chain next run)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "genuine-check khatam (${{ job.status }}) - tracker ko signal"
+          gh workflow run tracker.yml \
+            -f reason="finished" \
+            -f run_id="${{ github.run_id }}" || echo "tracker signal skip (expected if already queued)"
+          echo "signal step done"

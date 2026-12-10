@@ -1,0 +1,151 @@
+name: Day tracker (state / district / genuine)
+
+# Ek hi scheduler. Har 6 ghante (aur har workflow ke khatam hone par signal se)
+# check karta hai ki kaunsa workflow "due" hai aur wahi trigger karta hai.
+#
+#   state discovery   : har 48h
+#   genuine check     : har 30h  (daily cron ka safety net)
+#   district discovery: fallback (jab state/genuine due nahi)
+#   complete cycle    : har 30 din -> state + genuine + district fresh pass
+#
+# "Done" states/districts discovery ke apne TTL se recheck hote hain:
+#   empty districts 30 din, done districts 120 din.
+#
+# Sirf ye 3 data workflows active hain. Tracker khud data nahi likhta -
+# bas run-schedule.json / tracker-state.json padh kar seedha dispatch karta hai.
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "finished / backup / manual"
+        default: "manual"
+        required: false
+      run_id:
+        description: "Kis run ne signal bheja (optional)"
+        default: ""
+        required: false
+      force_complete:
+        description: "30-din complete cycle turant shuru karo"
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: bd-refresh-tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json tracker-state.json district-cursor.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Repair mojibake before next run
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python scripts/fix_seed_encoding.py --write
+          mkdir -p state/seed state/cache
+          # Duplication guard: state/seed ko scripts se add-only merge karo,
+          # count kabhi kam na ho aur spelling-variant duplicate na aaye.
+          python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in photo_ocr_cache.json discovery-report.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json run-schedule.json tracker-state.json district-cursor.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+          mkdir -p state/district-seed 2>/dev/null || true
+          [ -d scripts/district-seed ] && cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          # Overwrite guard: pichhle commit se place count kam ya protected
+          # field badla ho to purani value wapas (non-blocking, commit kabhi
+          # nahi rukega).
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+          git add -A -- state tourism/data 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "repair: kuch nahi badla"
+            exit 0
+          fi
+          git commit -m "data: repair mojibake (tracker)"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then echo "repair pushed"; exit 0; fi
+          done
+          echo "repair push fail"
+
+      - name: Decide + dispatch next workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SIGNAL_RUN: ${{ github.event.inputs.run_id || '' }}
+          FORCE_COMPLETE: ${{ github.event.inputs.force_complete || 'false' }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          set -uo pipefail
+          rc=0
+          echo "=== Day tracker ==="
+          echo "reason : ${{ github.event.inputs.reason || 'schedule' }}"
+          echo "signal : ${SIGNAL_RUN:-(none)}"
+          if [ "$FORCE_COMPLETE" = "true" ]; then
+            python scripts/tracker.py --dispatch --force-complete || rc=$?
+          else
+            python scripts/tracker.py --dispatch || rc=$?
+          fi
+
+          # Complete cycle ka state (start/done) tracker-state.json me hai.
+          # Ise workflow koi nahi chhoota, isliye rebase conflict nahi hota.
+          if ! cmp -s scripts/tracker-state.json state/tracker-state.json; then
+            cp scripts/tracker-state.json state/tracker-state.json
+            git config user.name "bharat-darshan-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add state/tracker-state.json
+            git commit -m "tracker: complete cycle state update"
+            pushed=0
+            for attempt in 1 2 3; do
+              git fetch origin main || break
+              if ! git rebase origin/main; then git rebase --abort || true; break; fi
+              if git push origin HEAD:main; then pushed=1; break; fi
+            done
+            if [ "$pushed" = "1" ]; then
+              echo "tracker-state pushed"
+            else
+              echo "tracker-state push fail (agle tick par retry)"
+            fi
+          fi
+          exit "$rc"

@@ -276,14 +276,14 @@ jobs:
           gh workflow run cloudflare-pages-deploy.yml
           echo "cloudflare-pages-deploy dispatched"
 
-      - name: Signal alive-refresh (chain next run)
+      - name: Signal tracker (chain next run)
         if: ${{ always() && github.event.inputs.mode != 'pr' }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "tourism-refresh khatam (${{ job.status }}) — alive-refresh ko signal"
-          gh workflow run alive-refresh.yml \
+          echo "state-refresh khatam (${{ job.status }}) — tracker ko signal"
+          gh workflow run tracker.yml \
             -f reason="finished" \
-            -f run_id="${{ github.run_id }}" || echo "alive-refresh signal skip (expected if already queued)"
+            -f run_id="${{ github.run_id }}" || echo "tracker signal skip (expected if already queued)"
           echo "signal step done"
