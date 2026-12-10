@@ -14505,10 +14505,43 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Kolhapur": {
+   "state": "maharashtra",
+   "district": "Kolhapur",
+   "candidates": 22,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-mahalakshmi-temple-kolhapur",
+     "parentName": "Mahalakshmi Temple, Kolhapur",
+     "name": "Chhatrapati Shahu Maharaj Terminus",
+     "lat": 16.7027,
+     "lon": 74.2377,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shahu_Maharaj_Terminus",
+     "wikidata": "Q15209228",
+     "source": "Buildings and structures in Kolhapur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chhatrapati Shahu Maharaj Terminus",
+     "reason": "merged into Mahalakshmi Temple, Kolhapur",
+     "category": "Buildings and structures in Kolhapur"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 373,
+ "merged": 374,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
