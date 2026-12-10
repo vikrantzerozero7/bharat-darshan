@@ -19730,10 +19730,94 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Bundi": {
+   "state": "rajasthan",
+   "district": "Bundi",
+   "candidates": 16,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-raniji-ki-baori",
+     "parentName": "Raniji ki Baori",
+     "name": "Malan Masi Balaji Temple",
+     "lat": 25.44,
+     "lon": 75.64,
+     "category": "Temple",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malan_Masi_Balaji_Temple",
+     "wikidata": "Q133278736",
+     "source": "Tourist attractions in Bundi district",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-bundi-palace",
+     "parentName": "Bundi Palace",
+     "name": "Charbhuja Nath Temple",
+     "lat": 25.4459,
+     "lon": 75.6373,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Charbhuja_Nath_Temple",
+     "wikidata": "Q133284202",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-bundi-palace",
+     "parentName": "Bundi Palace",
+     "name": "Nawal Sagar Lake",
+     "lat": 25.44636,
+     "lon": 75.6333,
+     "category": "Lake",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nawal_Sagar_Lake",
+     "wikidata": "Q124707178",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Malan Masi Balaji Temple",
+     "reason": "merged into Raniji ki Baori",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Charbhuja Nath Temple",
+     "reason": "merged into Bundi Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Nagar Sagar Kund",
+     "reason": "non-tourist place",
+     "category": "monument in Bundi"
+    },
+    {
+     "title": "Nawal Sagar Lake",
+     "reason": "merged into Bundi Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bundi",
+     "reason": "duplicate of Bundi Palace (100% duplicate - already available)",
+     "category": "Tourist attractions in Bundi district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 519,
+ "merged": 522,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
