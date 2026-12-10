@@ -46411,10 +46411,104 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Haridwar": {
+   "state": "uttarakhand",
+   "district": "Haridwar",
+   "candidates": 15,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Clock Tower of Haridwar",
+     "lat": 29.95653,
+     "lon": 78.17133,
+     "category": "Monument",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Clock_Tower_of_Haridwar",
+     "wikidata": "Q116777381",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Har Ki Pauri",
+     "lat": 29.95667,
+     "lon": 78.17083,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Har_Ki_Pauri",
+     "wikidata": "Q2721704",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Clock Tower of Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Daksheswar Mahadev Temple",
+     "reason": "duplicate of Daksheswara Mahadev Temple (99% duplicate - already available)",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Har Ki Pauri",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Dev Sanskriti Vishwavidyalaya",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 149,
- "merged": 1006,
+ "merged": 1009,
  "review": 722,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
