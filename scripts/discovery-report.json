@@ -3200,10 +3200,81 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Nalanda": {
+   "state": "bihar",
+   "district": "Nalanda",
+   "candidates": 11,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-jal-mandir",
+     "parentName": "Jal Mandir",
+     "name": "Pawapuri",
+     "lat": 25.09167,
+     "lon": 85.53889,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pawapuri",
+     "wikidata": "Q3634793",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-son-bhandar-caves",
+     "parentName": "Son Bhandar Caves",
+     "name": "Saptaparni Cave",
+     "lat": 25.00718,
+     "lon": 85.41079,
+     "category": "Cave",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Saptaparni_Cave",
+     "wikidata": "Q7421148",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nalanda mahavihara",
+     "reason": "duplicate of Nalanda (71% duplicate - already available)",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Pawapuri",
+     "reason": "merged into Jal Mandir",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Saptaparni Cave",
+     "reason": "merged into Son Bhandar Caves",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 65,
+ "merged": 67,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
