@@ -10438,10 +10438,114 @@
      "category": "Churches in Ernakulam district"
     }
    ]
+  },
+  "kerala:Idukki": {
+   "state": "kerala",
+   "district": "Idukki",
+   "candidates": 63,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 668,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-anamudi",
+     "parentName": "Anamudi",
+     "name": "Anaimalai Hills",
+     "lat": 10.17,
+     "lon": 77.06136,
+     "category": "Hill Station",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anaimalai_Hills",
+     "wikidata": "Q3519511",
+     "source": "Tourist attractions in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Mount Carmel Church, Munnar",
+     "lat": 10.08816,
+     "lon": 77.05903,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Carmel_Church,_Munnar",
+     "wikidata": "Q125447742",
+     "source": "Buildings and structures in Idukki district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-munnar",
+     "parentName": "Munnar",
+     "name": "Subramanya Temple, Munnar",
+     "lat": 10.08922,
+     "lon": 77.06094,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Subramanya_Temple,_Munnar",
+     "wikidata": "Q27996483",
+     "source": "Hindu temples in Idukki district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Anaimalai Hills",
+     "reason": "merged into Anamudi",
+     "category": "Tourist attractions in Idukki district"
+    },
+    {
+     "title": "Mount Carmel Church, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Pambla Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Ponmudi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "R. A. Headworks",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Sengulam Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Subramanya Temple, Munnar",
+     "reason": "merged into Munnar",
+     "category": "Hindu temples in Idukki district"
+    },
+    {
+     "title": "Kulamavu Saddle Dam",
+     "reason": "duplicate",
+     "category": "Dams in Idukki district"
+    },
+    {
+     "title": "Sathram Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Idukki district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 271,
+ "merged": 274,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
