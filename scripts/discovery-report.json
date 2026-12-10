@@ -16678,10 +16678,48 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "odisha:Ganjam": {
+   "state": "odisha",
+   "district": "Ganjam",
+   "candidates": 14,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-lingaraja-temple",
+     "parentName": "Lingaraja Temple",
+     "name": "Narayani Temple",
+     "lat": 20.24306,
+     "lon": 85.835,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Narayani_Temple",
+     "wikidata": "Q15261008",
+     "source": "Hindu temples in Ganjam district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Narayani Temple",
+     "reason": "merged into Lingaraja Temple",
+     "category": "Hindu temples in Ganjam district"
+    },
+    {
+     "title": "Tara Tarini Mandir",
+     "reason": "duplicate of Tara Tarini Temple (100% duplicate - already available)",
+     "category": "Hindu temples in Ganjam district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 430,
+ "merged": 431,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
