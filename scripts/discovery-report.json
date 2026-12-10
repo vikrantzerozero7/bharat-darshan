@@ -2610,10 +2610,78 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Darbhanga": {
+   "state": "bihar",
+   "district": "Darbhanga",
+   "candidates": 11,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-darbhanga-fort",
+     "parentName": "Darbhanga Fort",
+     "name": "Darbhanga Planetarium",
+     "lat": 26.17171,
+     "lon": 85.89444,
+     "category": "Museum",
+     "distanceKm": 1.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Darbhanga_Planetarium",
+     "wikidata": "Q5222217",
+     "source": "Tourist attractions in Darbhanga district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "bihar-darbhanga-fort",
+     "parentName": "Darbhanga Fort",
+     "name": "Shyama Mai Temple",
+     "lat": 26.1605,
+     "lon": 85.89986,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyama_Mai_Temple",
+     "wikidata": "Q96405601",
+     "source": "Hindu temples in Darbhanga district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Darbhanga Planetarium",
+     "reason": "similar 71% merged into Darbhanga Fort",
+     "category": "Tourist attractions in Darbhanga district"
+    },
+    {
+     "title": "Shyama Mai Temple",
+     "reason": "merged into Darbhanga Fort",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 54,
+ "merged": 56,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
