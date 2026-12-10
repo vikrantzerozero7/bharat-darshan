@@ -2902,10 +2902,76 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Jehanabad": {
+   "state": "bihar",
+   "district": "Jehanabad",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Archaeological Museum of Bodhgaya",
+     "lat": 24.69472,
+     "lon": 84.98722,
+     "category": "Museum",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Archaeological_Museum_of_Bodhgaya",
+     "wikidata": "Q113987917",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodhgaya inscription of Mahanaman",
+     "lat": 24.6951,
+     "lon": 84.99128,
+     "category": "Monument",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodhgaya_inscription_of_Mahanaman",
+     "wikidata": "Q15201836",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Archaeological Museum of Bodhgaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bodhgaya inscription of Mahanaman",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 63,
+ "merged": 65,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
