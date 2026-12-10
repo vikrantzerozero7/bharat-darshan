@@ -37364,10 +37364,112 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "manipur:Imphal": {
+   "state": "manipur",
+   "district": "Imphal",
+   "candidates": 12,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 28,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manung Kangjeibung",
+     "lat": 24.8061,
+     "lon": 93.9427,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manung_Kangjeibung",
+     "wikidata": "Q107668546",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Statue of Meidingu Nara Singh",
+     "lat": 24.8075,
+     "lon": 93.9387,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Statue_of_Meidingu_Nara_Singh",
+     "wikidata": "Q114194219",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Manung Kangjeibung",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Statue of Meidingu Nara Singh",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Lok Bhavan, Imphal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Imphal"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "St. Joseph's Cathedral, Imphal",
+     "reason": "district mismatch (Imphal West)",
+     "category": "Buildings and structures in Imphal"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 872,
+ "merged": 876,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
