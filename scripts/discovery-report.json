@@ -7207,10 +7207,66 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Kangra": {
+   "state": "himachal-pradesh",
+   "district": "Kangra",
+   "candidates": 16,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [
+    {
+     "parent": "himachal-pradesh-tibet-museum",
+     "parentName": "Tibet Museum",
+     "name": "Tushita Meditation Centre",
+     "lat": 32.2386,
+     "lon": 76.32388,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tushita_Meditation_Centre",
+     "wikidata": "Q24906430",
+     "source": "Buildings and structures in Kangra district",
+     "nemtron": true
+    },
+    {
+     "parent": "himachal-pradesh-dharamshala",
+     "parentName": "Dharamshala",
+     "name": "Jama Mosque, Dharamshala",
+     "lat": 32.21963,
+     "lon": 76.31879,
+     "category": "Dargah",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Dharamshala",
+     "wikidata": "Q16918442",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tushita Meditation Centre",
+     "reason": "merged into Tibet Museum",
+     "category": "Buildings and structures in Kangra district"
+    },
+    {
+     "title": "Jama Mosque, Dharamshala",
+     "reason": "merged into Dharamshala",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 167,
+ "merged": 169,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
