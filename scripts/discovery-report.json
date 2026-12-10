@@ -41311,10 +41311,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Sipahijala": {
+   "state": "tripura",
+   "district": "Sipahijala",
+   "candidates": 11,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tripura-sepahijala-wildlife-sanctuary",
+     "parentName": "Sepahijala Wildlife Sanctuary",
+     "name": "Gumti Wildlife Sanctuary",
+     "lat": 23.66444,
+     "lon": 91.31167,
+     "category": "Wildlife",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gumti_Wildlife_Sanctuary",
+     "wikidata": "Q5618257",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gumti Wildlife Sanctuary",
+     "reason": "merged into Sepahijala Wildlife Sanctuary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 884,
+ "merged": 885,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
