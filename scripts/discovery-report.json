@@ -27615,10 +27615,107 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Ayodhya": {
+   "state": "uttar-pradesh",
+   "district": "Ayodhya",
+   "candidates": 15,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-hanuman-garhi-temple",
+     "parentName": "Hanuman Garhi Temple",
+     "name": "Ayodhya",
+     "lat": 26.79917,
+     "lon": 82.20444,
+     "category": "Heritage Town",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ayodhya",
+     "wikidata": "Q186040",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Babri Masjid",
+     "lat": 26.7956,
+     "lon": 82.1945,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Babri_Masjid",
+     "wikidata": "Q656765",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Janmabhoomi",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Janmabhoomi",
+     "wikidata": "Q1939912",
+     "source": "Ayodhya",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-ram-mandir",
+     "parentName": "Ram Mandir",
+     "name": "Ram Mandir Dhwajarohan",
+     "lat": 26.7956,
+     "lon": 82.1943,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Mandir_Dhwajarohan",
+     "wikidata": "Q137145225",
+     "source": "Ayodhya",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ayodhya",
+     "reason": "merged into Hanuman Garhi Temple",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Babri Masjid",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Janmabhoomi",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Ram Mandir Dhwajarohan",
+     "reason": "merged into Ram Mandir",
+     "category": "Ayodhya"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 715,
+ "merged": 719,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
