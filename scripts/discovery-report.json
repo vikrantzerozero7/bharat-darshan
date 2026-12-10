@@ -4891,10 +4891,76 @@
      "category": "Tourist attractions in Kutch district"
     }
    ]
+  },
+  "gujarat:Mehsana": {
+   "state": "gujarat",
+   "district": "Mehsana",
+   "candidates": 17,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-modhera-sun-temple",
+     "parentName": "Modhera Sun Temple",
+     "name": "Modhera Vav",
+     "lat": 23.58262,
+     "lon": 72.137,
+     "category": "Stepwell",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Modhera_Vav",
+     "wikidata": "Q98872738",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-boter-kothani-vav",
+     "parentName": "Boter Kothani Vav",
+     "name": "Para Lake",
+     "lat": 23.6046,
+     "lon": 72.3972,
+     "category": "Lake",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Para_Lake",
+     "wikidata": "Q73346112",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhsagar Dairy plant",
+     "reason": "nemtron: organisation - Industrial plant, not a tourist attraction",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Modhera Vav",
+     "reason": "merged into Modhera Sun Temple",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Rajmahal, Mehsana",
+     "reason": "nemtron: village - No notable tourist attraction found",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Sun Temple, Modhera",
+     "reason": "duplicate of Modhera Sun Temple (100% duplicate - already available)",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Para Lake",
+     "reason": "merged into Boter Kothani Vav",
+     "category": "Tourist attractions in Mehsana district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 124,
+ "merged": 126,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
