@@ -28576,10 +28576,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Kanpur Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Kanpur Nagar",
+   "candidates": 10,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-moti-jheel-metro-station",
+     "parentName": "Moti Jheel metro station",
+     "name": "Moti Jheel",
+     "lat": 26.4761,
+     "lon": 80.31405,
+     "category": "Lake",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Jheel",
+     "wikidata": "Q7363316",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Moti Jheel",
+     "reason": "merged into Moti Jheel metro station",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 722,
+ "merged": 723,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
