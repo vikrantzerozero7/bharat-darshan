@@ -8725,10 +8725,84 @@
      "category": "Buildings and structures in Udupi district"
     }
    ]
+  },
+  "karnataka:Uttara Kannada": {
+   "state": "karnataka",
+   "district": "Uttara Kannada",
+   "candidates": 32,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-gokarna",
+     "parentName": "Gokarna",
+     "name": "Gokarna, Karnataka",
+     "lat": 14.55,
+     "lon": 74.31667,
+     "category": "Heritage Town",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka",
+     "wikidata": "Q1025271",
+     "source": "Tourist attractions in Uttara Kannada district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-gokarna",
+     "parentName": "Gokarna",
+     "name": "Mahabaleshwar Temple, Gokarna",
+     "lat": 14.54333,
+     "lon": 74.31639,
+     "category": "Temple",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahabaleshwar_Temple,_Gokarna",
+     "wikidata": "Q1846503",
+     "source": "Hindu temples in Uttara Kannada district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-shivaganga-falls",
+     "parentName": "Shivaganga Falls",
+     "name": "Shivganga Falls",
+     "lat": 14.79722,
+     "lon": 74.75699,
+     "category": "Waterfall",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shivganga_Falls",
+     "wikidata": "Q7499397",
+     "source": "Tourist attractions in Uttara Kannada district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gokarna, Karnataka",
+     "reason": "merged into Gokarna",
+     "category": "Tourist attractions in Uttara Kannada district"
+    },
+    {
+     "title": "Mahabaleshwar Temple, Gokarna",
+     "reason": "merged into Gokarna",
+     "category": "Hindu temples in Uttara Kannada district"
+    },
+    {
+     "title": "Shivganga Falls",
+     "reason": "merged into Shivaganga Falls",
+     "category": "Tourist attractions in Uttara Kannada district"
+    },
+    {
+     "title": "Ulavi",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Uttara Kannada district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 221,
+ "merged": 224,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
