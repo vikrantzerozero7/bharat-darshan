@@ -9895,10 +9895,53 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Raichur": {
+   "state": "karnataka",
+   "district": "Raichur",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 367,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "Q15244269",
+     "source": "Buildings and structures in Raichur district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Buildings and structures in Raichur district"
+    },
+    {
+     "title": "Naradagadde",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Raichur district"
+    },
+    {
+     "title": "Naradagadde",
+     "reason": "outside state (Telangana)",
+     "category": "Tourist attractions in Raichur district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 256,
+ "merged": 257,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
