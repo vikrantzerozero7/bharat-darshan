@@ -10669,10 +10669,104 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "maharashtra:Nagpur": {
+   "state": "maharashtra",
+   "district": "Nagpur",
+   "candidates": 37,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 584,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-shukrawari-lake",
+     "parentName": "Shukrawari Lake",
+     "name": "Raman Science Centre",
+     "lat": 21.1459,
+     "lon": 79.0941,
+     "category": "Museum",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raman_Science_Centre",
+     "wikidata": "Q7288885",
+     "source": "Tourist attractions in Nagpur",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-nagpur-central-museum",
+     "parentName": "Nagpur Central Museum",
+     "name": "Vidhan Bhavan, Nagpur",
+     "lat": 21.1514,
+     "lon": 79.0796,
+     "category": "Monument",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vidhan_Bhavan,_Nagpur",
+     "wikidata": "Q7928065",
+     "source": "Buildings and structures in Nagpur",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-nagpur-central-museum",
+     "parentName": "Nagpur Central Museum",
+     "name": "Zero Mile Stone",
+     "lat": 21.14985,
+     "lon": 79.0806,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Zero_Mile_Stone_(Nagpur)",
+     "wikidata": "Q8069530",
+     "source": "Tourist attractions in Nagpur",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gorewada Zoo",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nagpur"
+    },
+    {
+     "title": "Meetha Neem Dargah",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nagpur"
+    },
+    {
+     "title": "Raman Science Centre",
+     "reason": "merged into Shukrawari Lake",
+     "category": "Tourist attractions in Nagpur"
+    },
+    {
+     "title": "Vidhan Bhavan, Nagpur",
+     "reason": "merged into Nagpur Central Museum",
+     "category": "Buildings and structures in Nagpur"
+    },
+    {
+     "title": "Zero Mile Stone",
+     "reason": "merged into Nagpur Central Museum",
+     "category": "Tourist attractions in Nagpur"
+    },
+    {
+     "title": "Lok Bhavan, Nagpur",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nagpur"
+    },
+    {
+     "title": "Mansar, India",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Nagpur"
+    },
+    {
+     "title": "Vivekananda Nagar Indoor Sports Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nagpur"
+    }
+   ]
   }
  },
  "written": 74,
- "merged": 311,
+ "merged": 314,
  "review": 684,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
