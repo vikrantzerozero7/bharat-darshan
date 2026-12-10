@@ -19814,10 +19814,88 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Chittorgarh": {
+   "state": "rajasthan",
+   "district": "Chittorgarh",
+   "candidates": 14,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-chittorgarh-fort",
+     "parentName": "Chittorgarh Fort",
+     "name": "Kirti Stambha",
+     "lat": 24.89222,
+     "lon": 74.65,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kirti_Stambha",
+     "wikidata": "Q3351581",
+     "source": "Chittorgarh Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-chittorgarh",
+     "parentName": "Chittorgarh",
+     "name": "Samadhishvara Temple, Chittorgarh",
+     "lat": 24.8873,
+     "lon": 74.6445,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samadhishvara_Temple,_Chittorgarh",
+     "wikidata": "Q61479227",
+     "source": "Chittorgarh Fort",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chittor Fort",
+     "reason": "duplicate of Chittorgarh Fort (71% duplicate - already available)",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Kalika Mata Temple, Chittorgarh Fort",
+     "reason": "duplicate of Kalika Mata Temple (nemtron: same place (same temple, fort context added))",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Kirti Stambha",
+     "reason": "merged into Chittorgarh Fort",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Samadhishvara Temple, Chittorgarh",
+     "reason": "similar 71% merged into Chittorgarh",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Siege of Chittorgarh",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Chittorgarh Fort"
+    },
+    {
+     "title": "Vijaya Stambha",
+     "reason": "duplicate of Vijay Stambh (96% duplicate - already available)",
+     "category": "Tourist attractions in Chittorgarh district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 522,
+ "merged": 524,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
