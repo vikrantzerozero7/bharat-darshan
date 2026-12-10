@@ -3997,10 +3997,121 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:South Goa": {
+   "state": "goa",
+   "district": "South Goa",
+   "candidates": 40,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 95,
+   "added": [],
+   "merged": [
+    {
+     "parent": "goa-sinquerim",
+     "parentName": "Sinquerim",
+     "name": "Taj Fort Aguada Resort",
+     "lat": 15.49728,
+     "lon": 73.76722,
+     "category": "Fort",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+     "wikidata": "Q7767915",
+     "source": "Buildings and structures in South Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-rachol-seminary",
+     "parentName": "Rachol Seminary",
+     "name": "Rachol Fort",
+     "lat": 15.309,
+     "lon": 74.001,
+     "category": "Fort",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rachol_Fort",
+     "wikidata": "Q10283882",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+     "reason": "duplicate of Bhagwan Mahaveer Sanctuary (97% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Damodar Sansthaan",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "INS Hansa",
+     "reason": "nemtron: organisation - Military air station, not tourist site",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Igreja de Nossa Senhora das Neves",
+     "reason": "duplicate of Church of Our Lady of the Snows (42% duplicate - already available)",
+     "category": "Churches in South Goa district"
+    },
+    {
+     "title": "Palolem Beach",
+     "reason": "outside state (Karnataka)",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Taj Fort Aguada Resort",
+     "reason": "merged into Sinquerim",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Three Kings Chapel",
+     "reason": "duplicate of Three Kings Chapel, Goa (100% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Rachol Fort",
+     "reason": "merged into Rachol Seminary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Carmona, Goa",
+     "reason": "nemtron: village - Residential village, not a tourist attraction",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "IIT Goa",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "outside state (Karnataka)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 84,
+ "merged": 86,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
