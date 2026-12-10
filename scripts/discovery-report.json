@@ -10211,10 +10211,237 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Ernakulam": {
+   "state": "kerala",
+   "district": "Ernakulam",
+   "candidates": 105,
+   "considered": 23,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 668,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-don-bosco-church-north-paravur",
+     "parentName": "Don Bosco Church, North Paravur",
+     "name": "Kottakkavu Mar Thoma Syro-Malabar Church, North Paravur",
+     "lat": 10.15087,
+     "lon": 76.21797,
+     "category": "Monument",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kottakkavu_Mar_Thoma_Syro-Malabar_Church,_North_Paravur",
+     "wikidata": "Q19892931",
+     "source": "Churches in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-basilica-of-our-lady-of-snows-pallippuram",
+     "parentName": "Basilica of Our Lady of Snows, Pallippuram",
+     "name": "Pallipuram Fort",
+     "lat": 10.17,
+     "lon": 76.18,
+     "category": "Fort",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pallipuram_Fort",
+     "wikidata": "Q3595357",
+     "source": "Buildings and structures in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kadavumbhagam-mattancherry-synagogue",
+     "parentName": "Kadavumbhagam Mattancherry Synagogue",
+     "name": "Paradesi Synagogue",
+     "lat": 9.95722,
+     "lon": 76.25944,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paradesi_Synagogue",
+     "wikidata": "Q3495970",
+     "source": "Religious buildings and structures in Ernakulam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ernakulam-shiva-temple",
+     "parentName": "Ernakulam Shiva Temple",
+     "name": "Sree Poornathrayeesa Temple",
+     "lat": 9.94503,
+     "lon": 76.34222,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Poornathrayeesa_Temple",
+     "wikidata": "Q7585671",
+     "source": "Hindu temples in Ernakulam district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "kerala-holy-magi-syro-malabar-forane-church-muvattupuzha",
+     "parentName": "Holy Magi Syro-Malabar Forane Church, Muvattupuzha",
+     "name": "St. George's Syro-Malabar Forane Church, Edappally",
+     "lat": 10.02194,
+     "lon": 76.30528,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._George%27s_Syro-Malabar_Forane_Church,_Edappally",
+     "wikidata": "Q13110366",
+     "source": "Churches in Ernakulam district",
+     "nemtron": true,
+     "similarity": 0.752,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "kerala-ernakulam-shiva-temple",
+     "parentName": "Ernakulam Shiva Temple",
+     "name": "Kochi Jain temple",
+     "lat": 9.96194,
+     "lon": 76.25444,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kochi_Jain_temple",
+     "wikidata": "Q101052191",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    },
+    {
+     "parent": "kerala-church-of-our-lady-of-life",
+     "parentName": "Church of Our Lady of Life",
+     "name": "Mattancherry Palace",
+     "lat": 9.958,
+     "lon": 76.259,
+     "category": "Palace",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mattancherry_Palace",
+     "wikidata": "Q1267941",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aluva metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Centre Square Mall, Kochi",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Tourist attractions in Ernakulam district"
+    },
+    {
+     "title": "Diocese of Cochin",
+     "reason": "nemtron: organisation - Administrative office, not a tourist site",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Ernakulam Public Library",
+     "reason": "nemtron: organisation - Library is an institution, not a tourist spot",
+     "category": "Libraries in Ernakulam"
+    },
+    {
+     "title": "Iringole Kavu",
+     "reason": "duplicate of Iringol Kavu Temple (69% duplicate - already available)",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "Kodanad Abhayaranyam animal shelter and elephant training centre",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Ernakulam district"
+    },
+    {
+     "title": "Kottakkavu Mar Thoma Syro-Malabar Church, North Paravur",
+     "reason": "merged into Don Bosco Church, North Paravur",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Kottoor",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Pallipuram Fort",
+     "reason": "merged into Basilica of Our Lady of Snows, Pallippuram",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Paradesi Synagogue",
+     "reason": "merged into Kadavumbhagam Mattancherry Synagogue",
+     "category": "Religious buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Sree Poornathrayeesa Temple",
+     "reason": "similar 71% merged into Ernakulam Shiva Temple",
+     "category": "Hindu temples in Ernakulam district"
+    },
+    {
+     "title": "St. George's Syro-Malabar Forane Church, Edappally",
+     "reason": "similar 75% merged into Holy Magi Syro-Malabar Forane Church, Muvattupuzha",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Joseph's Syro-Malabar Church, Meenkunnam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Church Thrikkunnathu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral Church, Karakunnam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "St. Mary's Jacobite Syrian Cathedral, Kuruppampady",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    },
+    {
+     "title": "Thrippunithura Terminal metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Vadakkekotta metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Vyttila water metro station",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Ernakulam district"
+    },
+    {
+     "title": "Bhavan's Vidya Mandir, Girinagar",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kochi Jain temple",
+     "reason": "similar 71% merged into Ernakulam Shiva Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mattancherry Palace",
+     "reason": "merged into Church of Our Lady of Life",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Archeparchy of Ernakulam-Angamaly",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Ernakulam district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 264,
+ "merged": 271,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
