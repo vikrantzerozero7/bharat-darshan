@@ -13286,10 +13286,135 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Gwalior": {
+   "state": "madhya-pradesh",
+   "district": "Gwalior",
+   "candidates": 14,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-gwalior-fort",
+     "parentName": "Gwalior Fort",
+     "name": "Chaturbhuj Temple, Gwalior",
+     "lat": 26.23078,
+     "lon": 78.17003,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Gwalior",
+     "wikidata": "Q44545847",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-teli-ka-mandir",
+     "parentName": "Teli ka Mandir",
+     "name": "Gopachal rock-cut Jain monuments",
+     "lat": 26.21531,
+     "lon": 78.16747,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gopachal_rock-cut_Jain_monuments",
+     "wikidata": "Q12424488",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-gujari-mahal",
+     "parentName": "Gujari Mahal",
+     "name": "Gujari Mahal Archaeological Museum",
+     "lat": 26.234,
+     "lon": 78.17,
+     "category": "Museum",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gujari_Mahal_Archaeological_Museum",
+     "wikidata": "Q40888544",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-teli-ka-mandir",
+     "parentName": "Teli ka Mandir",
+     "name": "Siddhachal Caves",
+     "lat": 26.22397,
+     "lon": 78.16517,
+     "category": "Cave",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Siddhachal_Caves",
+     "wikidata": "Q48730548",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-jai-vilas-palace",
+     "parentName": "Jai Vilas Palace",
+     "name": "Usha Kiran Palace",
+     "lat": 26.204,
+     "lon": 78.166,
+     "category": "Palace",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Usha_Kiran_Palace",
+     "wikidata": "Q17141350",
+     "source": "Tourist attractions in Gwalior",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chaturbhuj Temple, Gwalior",
+     "reason": "merged into Gwalior Fort",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Gopachal rock-cut Jain monuments",
+     "reason": "merged into Teli ka Mandir",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Gujari Mahal Archaeological Museum",
+     "reason": "merged into Gujari Mahal",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Jai Vilas Mahal",
+     "reason": "duplicate of Jai Vilas Palace (100% duplicate - already available)",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Siddhachal Caves",
+     "reason": "merged into Teli ka Mandir",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Usha Kiran Palace",
+     "reason": "merged into Jai Vilas Palace",
+     "category": "Tourist attractions in Gwalior"
+    },
+    {
+     "title": "Mahadji Scindia Sports Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Gwalior"
+    },
+    {
+     "title": "Rail Spring Karkhana",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Gwalior"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 357,
+ "merged": 362,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
