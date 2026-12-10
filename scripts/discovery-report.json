@@ -43278,10 +43278,196 @@
      "category": "Buildings and structures in Chandigarh"
     }
    ]
+  },
+  "dadra-nagar-haveli-daman-diu:Dadra and Nagar Haveli": {
+   "state": "dadra-nagar-haveli-daman-diu",
+   "district": "Dadra and Nagar Haveli",
+   "candidates": 24,
+   "considered": 18,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Island",
+     "lat": 20.71497,
+     "lon": 70.99058,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Island",
+     "wikidata": "Q5283744",
+     "source": "Islands of Dadra and Nagar Haveli and Daman and Diu",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "St. Paul's Church, Diu",
+     "lat": 20.7149,
+     "lon": 70.9906,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+     "wikidata": "Q7591040",
+     "source": "Tourist attractions in Diu district",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Head",
+     "lat": 20.68861,
+     "lon": 70.82944,
+     "category": "Nature",
+     "distanceKm": 13.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Head",
+     "wikidata": "Q5283742",
+     "source": "Diu district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-10"
+    }
+   ],
+   "review": 8,
+   "rejected": [
+    {
+     "title": "Battle of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Diu Fortress",
+     "reason": "duplicate of Diu Fort (71% duplicate - already available)",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Diu Island",
+     "reason": "merged into Diu Fort",
+     "category": "Islands of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Indian annexation of Dadra and Nagar Haveli",
+     "reason": "non-tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Siege of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "St. Paul's Church, Diu",
+     "reason": "merged into Diu Fort",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Diu Head",
+     "reason": "similar 71% merged into Diu Fort",
+     "category": "Diu district"
+    },
+    {
+     "title": "Nagoá Beach",
+     "reason": "outside state (Gujarat)",
+     "category": "Beaches of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Naroli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Temple Two Inscriptions",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupta Prayag",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupta Prayag",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lady Wilson Museum",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lady Wilson Museum",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Makbaro of Hajarat Shah Tomb of Malik Ayaz",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Makbaro of Hajarat Shah Tomb of Malik Ayaz",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Minaravali Masjid",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Minaravali Masjid",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radhakrishna Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radhakrishna Temple",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shah Kotho",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shah Kotho",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vejal Kotho",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vejal Kotho",
+     "reason": "outside state (Gujarat)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 925,
+ "merged": 928,
  "review": 669,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
