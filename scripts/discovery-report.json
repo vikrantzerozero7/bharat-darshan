@@ -6249,11 +6249,222 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Thanjavur": {
+   "state": "tamil-nadu",
+   "district": "Thanjavur",
+   "candidates": 31,
+   "considered": 19,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 241,
+   "added": [
+    {
+     "name": "Vasishteswarar Temple, Thittai",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q7916830",
+     "lat": 10.89694,
+     "lon": 79.13,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Veetrirundha Perumal Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q7918232",
+     "lat": 11.0142,
+     "lon": 79.4313,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Vijayamangai Vijayanatheswarar Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q12984289",
+     "lat": 10.99278,
+     "lon": 79.30167,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Yama Dharmaraja Temple",
+     "district": "Thanjavur",
+     "category": "Temple",
+     "wikidata": "Q8047574",
+     "lat": 10.36139,
+     "lon": 79.20069,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-brihadeeswarar-temple",
+     "parentName": "Brihadeeswarar Temple",
+     "name": "Brihadisvara Temple",
+     "lat": 10.78278,
+     "lon": 79.13167,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+     "wikidata": "Q916943",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-hara-saabha-vimocchana-perumal-temple",
+     "parentName": "Hara Saabha Vimocchana Perumal Temple",
+     "name": "Kandeeswarar Temple, Kandiyur",
+     "lat": 10.86,
+     "lon": 79.10833,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kandeeswarar_Temple,_Kandiyur",
+     "wikidata": "Q7785284",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-punnainallur-kailasanathar-temple",
+     "parentName": "Punnainallur Kailasanathar Temple",
+     "name": "Punnainallur Kothandaramar Temple",
+     "lat": 10.78645,
+     "lon": 79.18758,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Kothandaramar_Temple",
+     "wikidata": "Q20559087",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-punnainallur-kailasanathar-temple",
+     "parentName": "Punnainallur Kailasanathar Temple",
+     "name": "Punnainallur Mariamman Temple",
+     "lat": 10.78536,
+     "lon": 79.18952,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punnainallur_Mariamman_Temple",
+     "wikidata": "Q7260454",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Brihadeeswarar temple fire",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Brihadisvara Temple",
+     "reason": "merged into Brihadeeswarar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Great Living Chola Temples",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kandeeswarar Temple, Kandiyur",
+     "reason": "merged into Hara Saabha Vimocchana Perumal Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punnainallur Kothandaramar Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punnainallur Mariamman Temple",
+     "reason": "merged into Punnainallur Kailasanathar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vasishteswarar Temple, Thittai",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Veetrirundha Perumal Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vijayamangai Vijayanatheswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Yama Dharmaraja Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 27,
- "merged": 172,
- "review": 727,
+ "written": 31,
+ "merged": 176,
+ "review": 723,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
