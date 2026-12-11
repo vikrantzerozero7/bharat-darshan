@@ -8318,11 +8318,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Doda": {
+   "state": "jammu-kashmir",
+   "district": "Doda",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 66,
+   "added": [
+    {
+     "name": "Jamia Masjid Thathri",
+     "district": "Doda",
+     "category": "Monument",
+     "wikidata": "Q138685104",
+     "lat": 33.14493,
+     "lon": 75.79206,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jamia Masjid Thathri",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 37,
+ "written": 38,
  "merged": 214,
- "review": 716,
+ "review": 715,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
