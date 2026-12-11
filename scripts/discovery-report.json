@@ -49,10 +49,84 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "andhra-pradesh:Tirupati": {
+   "state": "andhra-pradesh",
+   "district": "Tirupati",
+   "candidates": 6,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Govindaraja Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+     "wikidata": "Q24945876",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Kodandarama Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Tirupati",
+     "wikidata": "Q16902235",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Varahaswamy Temple",
+     "lat": 13.68489,
+     "lon": 79.34775,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varahaswamy_Temple",
+     "wikidata": "Q48731552",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Govindaraja Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kodandarama Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Varahaswamy Temple",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (100% duplicate - already available)",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 0,
+ "merged": 3,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
