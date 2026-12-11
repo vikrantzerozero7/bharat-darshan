@@ -4643,11 +4643,623 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Chennai": {
+   "state": "tamil-nadu",
+   "district": "Chennai",
+   "candidates": 92,
+   "considered": 62,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 237,
+   "added": [
+    {
+     "name": "Purasawalkam Gangadeeswarar Temple",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q122167833",
+     "lat": 13.08465,
+     "lon": 80.25432,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Vadapalani Andavar Temple",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q16902435",
+     "lat": 13.05278,
+     "lon": 80.21361,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Victory War Memorial",
+     "district": "Chennai",
+     "category": "Monument",
+     "wikidata": "Q7927570",
+     "lat": 13.07333,
+     "lon": 80.28556,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Chennai Rail Museum",
+     "district": "Chennai",
+     "category": "Museum",
+     "wikidata": "Q7309131",
+     "lat": 13.10028,
+     "lon": 80.2075,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Dharma Kidangu Mosque",
+     "district": "Chennai",
+     "category": "Monument",
+     "wikidata": "Q5269231",
+     "lat": 13.09589,
+     "lon": 80.29063,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kamaleswarar Temple",
+     "district": "Chennai",
+     "category": "Temple",
+     "wikidata": "Q16889524",
+     "lat": 13.0689,
+     "lon": 80.2664,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-parthasarathy-temple-chennai",
+     "parentName": "Parthasarathy Temple, Chennai",
+     "name": "Big Mosque, Poonamallee",
+     "lat": 13.05374,
+     "lon": 80.27418,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Big_Mosque,_Poonamallee",
+     "wikidata": "Q4906033",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anna-memorial",
+     "parentName": "Anna Memorial",
+     "name": "Chepauk Palace",
+     "lat": 13.06336,
+     "lon": 80.28171,
+     "category": "Palace",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chepauk_Palace",
+     "wikidata": "Q5091701",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-parthasarathy-temple-chennai",
+     "parentName": "Parthasarathy Temple, Chennai",
+     "name": "Hafiz Ahmad Khan Mosque",
+     "lat": 13.05313,
+     "lon": 80.27348,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hafiz_Ahmad_Khan_Mosque",
+     "wikidata": "Q5638358",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Kachchaleswarar Temple",
+     "lat": 13.09329,
+     "lon": 80.28771,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kachchaleswarar_Temple",
+     "wikidata": "Q6344625",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+     "parentName": "Annai Velankanni Shrine, Chennai",
+     "name": "Kaj Schmidt Memorial",
+     "lat": 12.99944,
+     "lon": 80.27216,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaj_Schmidt_Memorial",
+     "wikidata": "Q6372233",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Kalikambal Temple",
+     "lat": 13.09455,
+     "lon": 80.2891,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalikambal_Temple",
+     "wikidata": "Q6352668",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
+     "parentName": "Adikesava Perumal temple, Mylapore",
+     "name": "Kapaleeshwarar Temple",
+     "lat": 13.0337,
+     "lon": 80.2699,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+     "wikidata": "Q1587164",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
+     "parentName": "Adikesava Perumal temple, Mylapore",
+     "name": "Madhava Perumal temple, Mylapore",
+     "lat": 13.03778,
+     "lon": 80.27139,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhava_Perumal_temple,_Mylapore",
+     "wikidata": "Q24927947",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.791,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-chennakesava-perumal-temple",
+     "parentName": "Chennakesava Perumal Temple",
+     "name": "Mallikesvarar Temple",
+     "lat": 13.08389,
+     "lon": 80.27,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mallikesvarar_Temple",
+     "wikidata": "Q6744208",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-connemara-public-library",
+     "parentName": "Connemara Public Library",
+     "name": "National Art Gallery, Chennai",
+     "lat": 13.06944,
+     "lon": 80.25583,
+     "category": "Museum",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Art_Gallery,_Chennai",
+     "wikidata": "Q7753143",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
+     "parentName": "Adikesava Perumal temple, Mylapore",
+     "name": "Sri Ramakrishna Math, Chennai",
+     "lat": 13.03083,
+     "lon": 80.26722,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Ramakrishna_Math,_Chennai",
+     "wikidata": "Q7586210",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-natesan-park",
+     "parentName": "Natesan Park",
+     "name": "Sri Venkateswara Swamy Temple, T. Nagar",
+     "lat": 13.0357,
+     "lon": 80.2364,
+     "category": "Temple",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Venkateswara_Swamy_Temple,_T._Nagar",
+     "wikidata": "Q7585801",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-st-andrew-s-church-chennai",
+     "parentName": "St. Andrew's Church, Chennai",
+     "name": "Tamil Nadu Police Museum, Chennai",
+     "lat": 13.07412,
+     "lon": 80.26261,
+     "category": "Museum",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tamil_Nadu_Police_Museum,_Chennai",
+     "wikidata": "Q108807889",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+     "parentName": "Malleeswarar Temple, Mylapore",
+     "name": "Thiruvalluvar Temple, Mylapore",
+     "lat": 13.03981,
+     "lon": 80.27107,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvalluvar_Temple,_Mylapore",
+     "wikidata": "Q7785491",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-st-george-s-cathedral-chennai",
+     "parentName": "St. George's Cathedral, Chennai",
+     "name": "Thousand Lights Mosque",
+     "lat": 13.055,
+     "lon": 80.255,
+     "category": "Dargah",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thousand_Lights_Mosque",
+     "wikidata": "Q3535254",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-jewish-cemetery-chennai",
+     "parentName": "Jewish cemetery, Chennai",
+     "name": "Tirttapaleeswarar Temple, Triplicane",
+     "lat": 13.04798,
+     "lon": 80.27436,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tirttapaleeswarar_Temple,_Triplicane",
+     "wikidata": "Q61064578",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-amir-mahal",
+     "parentName": "Amir Mahal",
+     "name": "Triplicane Big Mosque",
+     "lat": 13.06,
+     "lon": 80.27,
+     "category": "Dargah",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Triplicane_Big_Mosque",
+     "wikidata": "Q23405815",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+     "parentName": "Annai Velankanni Shrine, Chennai",
+     "name": "Varasiddhi Vinayaka Temple",
+     "lat": 13.0004,
+     "lon": 80.267,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varasiddhi_Vinayaka_Temple",
+     "wikidata": "Q7915473",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+     "parentName": "Malleeswarar Temple, Mylapore",
+     "name": "Virupakshiswarar Temple, Mylapore",
+     "lat": 13.03874,
+     "lon": 80.27412,
+     "category": "Temple",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Virupakshiswarar_Temple,_Mylapore",
+     "wikidata": "Q112133892",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+     "parentName": "Malleeswarar Temple, Mylapore",
+     "name": "Apparswami Temple",
+     "lat": 13.04028,
+     "lon": 80.26747,
+     "category": "Temple",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Apparswami_Temple",
+     "wikidata": "Q4780945",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-parasuramalingeswarar-temple",
+     "parentName": "Parasuramalingeswarar Temple",
+     "name": "Ayanavaram Kariyamanikka Perumal Temple",
+     "lat": 13.09733,
+     "lon": 80.22587,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ayanavaram_Kariyamanikka_Perumal_Temple",
+     "wikidata": "Q120102525",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-kamakshi-amman-temple-mangadu",
+     "parentName": "Kamakshi Amman Temple, Mangadu",
+     "name": "Kamakshi Amman Temple, Saidapet",
+     "lat": 13.021,
+     "lon": 80.22025,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamakshi_Amman_Temple,_Saidapet",
+     "wikidata": "Q6355315",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.791,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-ayodhya-mandapam",
+     "parentName": "Ayodhya Mandapam",
+     "name": "Kasi Viswanatha Temple, West Mambalam",
+     "lat": 13.03589,
+     "lon": 80.22519,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasi_Viswanatha_Temple,_West_Mambalam",
+     "wikidata": "Q6374499",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 8,
+   "rejected": [
+    {
+     "title": "Big Mosque, Poonamallee",
+     "reason": "merged into Parthasarathy Temple, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chepauk Palace",
+     "reason": "merged into Anna Memorial",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hafiz Ahmad Khan Mosque",
+     "reason": "merged into Parthasarathy Temple, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kachchaleswarar Temple",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kaj Schmidt Memorial",
+     "reason": "merged into Annai Velankanni Shrine, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalikambal Temple",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kapaleeshwarar Temple",
+     "reason": "merged into Adikesava Perumal temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Madhava Perumal temple, Mylapore",
+     "reason": "similar 79% merged into Adikesava Perumal temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mallikesvarar Temple",
+     "reason": "merged into Chennakesava Perumal Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Art Gallery, Chennai",
+     "reason": "merged into Connemara Public Library",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pallikondeswara Temple, Surutupalle",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Tamil Nadu",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pondy Bazaar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Quibble Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Tamil Nadu",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sri Ramakrishna Math, Chennai",
+     "reason": "merged into Adikesava Perumal temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sri Venkateswara Swamy Temple, T. Nagar",
+     "reason": "merged into Natesan Park",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tamil Nadu Police Museum, Chennai",
+     "reason": "merged into St. Andrew's Church, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "The Island, Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "The Leela Palace Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thiruvalluvar Temple, Mylapore",
+     "reason": "merged into Malleeswarar Temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thousand Lights Mosque",
+     "reason": "merged into St. George's Cathedral, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tirttapaleeswarar Temple, Triplicane",
+     "reason": "merged into Jewish cemetery, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tiruvalithayam Tiruvallesvarar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Triplicane Big Mosque",
+     "reason": "merged into Amir Mahal",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Varasiddhi Vinayaka Temple",
+     "reason": "merged into Annai Velankanni Shrine, Chennai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Virupakshiswarar Temple, Mylapore",
+     "reason": "merged into Malleeswarar Temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Apparswami Temple",
+     "reason": "merged into Malleeswarar Temple, Mylapore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ayanavaram Kariyamanikka Perumal Temple",
+     "reason": "merged into Parasuramalingeswarar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chettinad Vidyashram",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dharma Kidangu Mosque",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Elumur Ardhanareeswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "ICF Lake",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kamakshi Amman Temple, Saidapet",
+     "reason": "similar 79% merged into Kamakshi Amman Temple, Mangadu",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kamaleswarar Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kandaswami Temple, Georgetown",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kasi Viswanatha Temple, Ayanavaram",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kasi Viswanatha Temple, West Mambalam",
+     "reason": "merged into Ayodhya Mandapam",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Krishnaswami Temple, Muthialpet",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tiruvalithayam Tiruvallesvarar Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Elumur Ardhanareeswarar Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "ICF Lake",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 21,
- "merged": 131,
- "review": 723,
+ "written": 27,
+ "merged": 154,
+ "review": 727,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
