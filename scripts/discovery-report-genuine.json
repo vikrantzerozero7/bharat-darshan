@@ -16830,10 +16830,122 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Gaya": {
+   "state": "bihar",
+   "district": "Gaya",
+   "candidates": 17,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodh Gaya",
+     "lat": 24.695,
+     "lon": 84.9925,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+     "wikidata": "Q176767",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodhi tree",
+     "lat": 24.69591,
+     "lon": 84.99147,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodhi_tree",
+     "wikidata": "Q321437",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Vajrasana, Bodh Gaya",
+     "lat": 24.696,
+     "lon": 84.9912,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vajrasana,_Bodh_Gaya",
+     "wikidata": "Q40888351",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-great-buddha",
+     "parentName": "Great Buddha",
+     "name": "Wat Thai Buddhagaya",
+     "lat": 24.69411,
+     "lon": 84.985,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wat_Thai_Buddhagaya",
+     "wikidata": "Q16004302",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Bodhi tree",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Vajrasana, Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Wat Thai Buddhagaya",
+     "reason": "merged into Great Buddha",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Gautam Budha Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Gaya district"
+    },
+    {
+     "title": "Gautam Budha Wildlife Sanctuary",
+     "reason": "outside state (Jharkhand)",
+     "category": "Tourist attractions in Gaya district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 413,
+ "merged": 417,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
