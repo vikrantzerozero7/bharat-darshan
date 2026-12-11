@@ -5224,10 +5224,86 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Kasaragod": {
+   "state": "kerala",
+   "district": "Kasaragod",
+   "candidates": 21,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 721,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-hosdurg-fort",
+     "parentName": "Hosdurg Fort",
+     "name": "Sri Laxmi Venkatesh Temple",
+     "lat": 12.30889,
+     "lon": 75.09611,
+     "category": "Temple",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Laxmi_Venkatesh_Temple",
+     "wikidata": "Q7586143",
+     "source": "Hindu temples in Kasaragod district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sree-madiyan-koolom-temple",
+     "parentName": "Sree Madiyan Koolom Temple",
+     "name": "Madiyan Kulom temple",
+     "lat": 12.352,
+     "lon": 75.081,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madiyan_Kulom_temple",
+     "wikidata": "",
+     "source": "Hindu temples in Kasaragod district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Ranipuram Hills",
+     "reason": "outside state (Karnataka)",
+     "category": "Tourist attractions in Kasaragod district"
+    },
+    {
+     "title": "Sri Laxmi Venkatesh Temple",
+     "reason": "merged into Hosdurg Fort",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Bekal Gokulam Goushala",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Buildings and structures in Kasaragod district"
+    },
+    {
+     "title": "Madiyan Kulom temple",
+     "reason": "merged into Sree Madiyan Koolom Temple",
+     "category": "Hindu temples in Kasaragod district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhoothalingaswamy Temple",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 148,
+ "merged": 150,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
