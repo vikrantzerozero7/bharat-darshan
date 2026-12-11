@@ -3456,11 +3456,253 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Mumbai": {
+   "state": "maharashtra",
+   "district": "Mumbai",
+   "candidates": 45,
+   "considered": 22,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 492,
+   "added": [
+    {
+     "name": "Ambroli Church",
+     "district": "Mumbai",
+     "category": "Temple",
+     "wikidata": "Q97193533",
+     "lat": 18.95615,
+     "lon": 72.82353,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-all-saints-church-malabar-hill",
+     "parentName": "All Saints' Church, Malabar Hill",
+     "name": "Hanging Gardens of Mumbai",
+     "lat": 18.95672,
+     "lon": 72.80494,
+     "category": "Garden",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Mumbai",
+     "wikidata": "Q5647995",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Horniman Circle Gardens",
+     "lat": 18.93194,
+     "lon": 72.835,
+     "category": "Garden",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Horniman_Circle_Gardens",
+     "wikidata": "Q5904402",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-mumba-devi-temple",
+     "parentName": "Mumba Devi Temple",
+     "name": "Jama Mosque, Mumbai",
+     "lat": 18.9491,
+     "lon": 72.8322,
+     "category": "Dargah",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Mumbai",
+     "wikidata": "Q4159791",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Jehangir Art Gallery",
+     "lat": 18.92746,
+     "lon": 72.8317,
+     "category": "Museum",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jehangir_Art_Gallery",
+     "wikidata": "Q6176452",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-siddhivinayak-temple-mumbai",
+     "parentName": "Siddhivinayak Temple, Mumbai",
+     "name": "Prabhadevi Temple",
+     "lat": 19.01451,
+     "lon": 72.82753,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prabhadevi_Temple",
+     "wikidata": "Q55861842",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-church-of-our-lady-of-good-counsel-and-shrine-of-st-anthony-sion",
+     "parentName": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "name": "Sion Hillock Fort",
+     "lat": 19.0467,
+     "lon": 72.8677,
+     "category": "Fort",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sion_Hillock_Fort",
+     "wikidata": "Q7525357",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-gateway-of-india",
+     "parentName": "Gateway of India",
+     "name": "Taj Mahal Palace Hotel",
+     "lat": 18.922,
+     "lon": 72.8333,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Mahal_Palace_Hotel",
+     "wikidata": "Q19104",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-sat-tad-masjid",
+     "parentName": "Sat Tad Masjid",
+     "name": "Church of Our Lady of Health, Cavel",
+     "lat": 18.94913,
+     "lon": 72.84056,
+     "category": "Monument",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Health,_Cavel",
+     "wikidata": "Q5116969",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Babulnath Temple",
+     "reason": "duplicate of Babulnath (100% duplicate - already available)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Cross Island, Mumbai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Cusrow Baug",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dhanraj Mahal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Fort",
+     "reason": "generic place name",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hanging Gardens of Mumbai",
+     "reason": "merged into All Saints' Church, Malabar Hill",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Horniman Circle Gardens",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jama Mosque, Mumbai",
+     "reason": "merged into Mumba Devi Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jehangir Art Gallery",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalaxmi, Mumbai",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Middle Ground Coastal Battery",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Prabhadevi Temple",
+     "reason": "merged into Siddhivinayak Temple, Mumbai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "SS Fort Stikine",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shitaladevi Mandir metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sion Hillock Fort",
+     "reason": "merged into Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Taj Mahal Palace Hotel",
+     "reason": "merged into Gateway of India",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Cavel",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Church of Our Lady of Health, Cavel",
+     "reason": "merged into Sat Tad Masjid",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mughal Museum",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Old Woman's Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Signature Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ambroli Church",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 14,
- "merged": 99,
- "review": 730,
+ "written": 15,
+ "merged": 107,
+ "review": 729,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
