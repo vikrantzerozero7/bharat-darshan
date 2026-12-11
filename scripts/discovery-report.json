@@ -7004,11 +7004,188 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Hyderabad": {
+   "state": "telangana",
+   "district": "Hyderabad",
+   "candidates": 19,
+   "considered": 16,
+   "accepted": 11,
+   "picked": 6,
+   "seedTotal": 89,
+   "added": [
+    {
+     "name": "Edulabad Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q24933750",
+     "lat": 17.42483,
+     "lon": 78.6956,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Fox Sagar Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q6172869",
+     "lat": 17.524,
+     "lon": 78.47,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Kapra Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q19892493",
+     "lat": 17.4963,
+     "lon": 78.5532,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Kothwalguda Eco Park",
+     "district": "Hyderabad",
+     "category": "Garden",
+     "wikidata": "Q114609466",
+     "lat": 17.31588,
+     "lon": 78.37321,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Mian Mishk Mosque",
+     "district": "Hyderabad",
+     "category": "Monument",
+     "wikidata": "Q6827561",
+     "lat": 17.36955,
+     "lon": 78.45846,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Neknampur Lake",
+     "district": "Hyderabad",
+     "category": "Lake",
+     "wikidata": "Q130564671",
+     "lat": 17.3839,
+     "lon": 78.3703,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-all-saints-church-secunderabad",
+     "parentName": "All Saints Church, Secunderabad",
+     "name": "Centenary Methodist Church, Hyderabad",
+     "lat": 17.39444,
+     "lon": 78.47211,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Centenary_Methodist_Church,_Hyderabad",
+     "wikidata": "Q5059084",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 12,
+   "rejected": [
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Centenary Methodist Church, Hyderabad",
+     "reason": "merged into All Saints Church, Secunderabad",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Edulabad Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Fox Sagar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kapra Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kothwalguda Eco Park",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mian Mishk Mosque",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Neknampur Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Neredmet Moodu Gullu",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Parsi Fire Temple, Secunderabad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pranahita Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sai Baba Temple, Dilsukhnagar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shrine of Our Lady of Health, Hyderabad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "State Gallery of Art, Chitramayee",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pranahita Wildlife Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 31,
- "merged": 183,
- "review": 723,
+ "written": 37,
+ "merged": 184,
+ "review": 716,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
