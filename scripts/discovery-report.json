@@ -5975,10 +5975,88 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Nagapattinam": {
+   "state": "tamil-nadu",
+   "district": "Nagapattinam",
+   "candidates": 17,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 750,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-nellukkadai-mariamman-temple",
+     "parentName": "Nellukkadai Mariamman Temple",
+     "name": "Soundararajaperumal Temple, Nagapattinam",
+     "lat": 10.76056,
+     "lon": 79.84,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Soundararajaperumal_Temple,_Nagapattinam",
+     "wikidata": "Q7564828",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Soundararajaperumal Temple, Nagapattinam",
+     "reason": "merged into Nellukkadai Mariamman Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 27,
- "merged": 170,
+ "merged": 171,
  "review": 727,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
