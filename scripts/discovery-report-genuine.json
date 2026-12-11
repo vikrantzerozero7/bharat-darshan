@@ -23379,10 +23379,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Kullu": {
+   "state": "himachal-pradesh",
+   "district": "Kullu",
+   "candidates": 8,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [
+    {
+     "parent": "himachal-pradesh-manali",
+     "parentName": "Manali",
+     "name": "Hidimba Devi Temple",
+     "lat": 32.24228,
+     "lon": 77.18737,
+     "category": "Temple",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple",
+     "wikidata": "Q15223867",
+     "source": "Buildings and structures in Kullu district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hidimba Devi Temple",
+     "reason": "merged into Manali",
+     "category": "Buildings and structures in Kullu district"
+    },
+    {
+     "title": "Khokhan",
+     "reason": "nemtron: village - Not a tourist destination",
+     "category": "Buildings and structures in Kullu district"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 526,
+ "merged": 527,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
