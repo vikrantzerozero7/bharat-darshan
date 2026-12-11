@@ -5255,10 +5255,129 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "tamil-nadu:Coimbatore": {
+   "state": "tamil-nadu",
+   "district": "Coimbatore",
+   "candidates": 31,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 750,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-arulmigu-koniamman-temple",
+     "parentName": "Arulmigu Koniamman Temple",
+     "name": "Kottaimedu Mosque",
+     "lat": 10.9899,
+     "lon": 76.9647,
+     "category": "Monument",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kottaimedu_Mosque",
+     "wikidata": "Q29021629",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-perur-pateeswarar-temple",
+     "parentName": "Perur Pateeswarar Temple",
+     "name": "Theneeswarar Temple",
+     "lat": 10.97583,
+     "lon": 76.91472,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Theneeswarar_Temple",
+     "wikidata": "Q7781361",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-voc-park-and-zoo",
+     "parentName": "VOC park and zoo",
+     "name": "Thandu Mariamman Temple",
+     "lat": 11.0025,
+     "lon": 76.96778,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thandu_Mariamman_Temple",
+     "wikidata": "Q24947510",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kottaimedu Mosque",
+     "reason": "merged into Arulmigu Koniamman Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Perur Pateeswarar Temple, Coimbatore",
+     "reason": "duplicate of Perur Pateeswarar Temple (100% duplicate - already available)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Theneeswarar Temple",
+     "reason": "merged into Perur Pateeswarar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thandu Mariamman Temple",
+     "reason": "merged into VOC park and zoo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 27,
- "merged": 154,
+ "merged": 157,
  "review": 727,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
