@@ -6849,10 +6849,106 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Tiruvarur": {
+   "state": "tamil-nadu",
+   "district": "Tiruvarur",
+   "candidates": 16,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 750,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-araneri-achaleswarar-temple",
+     "parentName": "Araneri Achaleswarar Temple",
+     "name": "Thyagaraja Temple, Tiruvarur",
+     "lat": 10.7761,
+     "lon": 79.6335,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Tiruvarur",
+     "wikidata": "Q7799552",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-bhaktavatsala-perumal-temple-tirukannamangai",
+     "parentName": "Bhaktavatsala Perumal temple, Tirukannamangai",
+     "name": "Dharmapureesvarar Temple, Vadakandam",
+     "lat": 10.8043,
+     "lon": 79.5862,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dharmapureesvarar_Temple,_Vadakandam",
+     "wikidata": "Q61066049",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Thyagaraja Temple, Tiruvarur",
+     "reason": "merged into Araneri Achaleswarar Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dharmapureesvarar Temple, Vadakandam",
+     "reason": "merged into Bhaktavatsala Perumal temple, Tirukannamangai",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 31,
- "merged": 181,
+ "merged": 183,
  "review": 723,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
