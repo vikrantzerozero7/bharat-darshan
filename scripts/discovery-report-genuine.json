@@ -16019,10 +16019,155 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Guwahati": {
+   "state": "assam",
+   "district": "Guwahati",
+   "candidates": 29,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-ugratara-devalaya",
+     "parentName": "Ugratara Devalaya",
+     "name": "Dighalipukhuri",
+     "lat": 26.188,
+     "lon": 91.751,
+     "category": "Lake",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dighalipukhuri",
+     "wikidata": "Q5275683",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-ugratara-devalaya",
+     "parentName": "Ugratara Devalaya",
+     "name": "Guwahati Planetarium",
+     "lat": 26.19153,
+     "lon": 91.75196,
+     "category": "Museum",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Guwahati_Planetarium",
+     "wikidata": "Q5622000",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-doul-govinda-temple",
+     "parentName": "Doul Govinda Temple",
+     "name": "Manikarneswar Devalaya",
+     "lat": 26.20714,
+     "lon": 91.748,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarneswar_Devalaya",
+     "wikidata": "Q121734000",
+     "source": "Hindu temples in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-sukreswar-temple",
+     "parentName": "Sukreswar Temple",
+     "name": "Northbrook Gate",
+     "lat": 26.1879,
+     "lon": 91.7387,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Northbrook_Gate",
+     "wikidata": "Q18667489",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-assam-state-museum",
+     "parentName": "Assam State Museum",
+     "name": "Nehru Park, Guwahati",
+     "lat": 26.18861,
+     "lon": 91.74729,
+     "category": "Garden",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nehru_Park,_Guwahati",
+     "wikidata": "Q120636437",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dighalipukhuri",
+     "reason": "merged into Ugratara Devalaya",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati City Centre Mall",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati Planetarium",
+     "reason": "merged into Ugratara Devalaya",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Lok Bhavan, Guwahati",
+     "reason": "nemtron: organisation - Government office building, not tourist site",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Manikarneswar Devalaya",
+     "reason": "merged into Doul Govinda Temple",
+     "category": "Hindu temples in Guwahati"
+    },
+    {
+     "title": "Northbrook Gate",
+     "reason": "merged into Sukreswar Temple",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati Central Jail",
+     "reason": "nemtron: organisation - Active prison, not a tourist attraction",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Nehru Park, Guwahati",
+     "reason": "merged into Assam State Museum",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Tezpur Central Jail",
+     "reason": "nemtron: organisation - Not a tourist attraction; operational prison",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Bordowa Than",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Saraighat War Memorial Park",
+     "reason": "district mismatch (Kamrup Metropolitan)",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Shree Shyam Mandir, Guwahati",
+     "reason": "district mismatch (Kamrup Metropolitan)",
+     "category": "Hindu temples in Guwahati"
+    },
+    {
+     "title": "Srimanta Sankardev Kalakshetra",
+     "reason": "district mismatch (Kamrup Metropolitan)",
+     "category": "Museums in Guwahati"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 404,
+ "merged": 409,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
