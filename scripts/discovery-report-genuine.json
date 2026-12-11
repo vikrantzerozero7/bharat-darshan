@@ -2380,10 +2380,183 @@
      "category": "Art museums and galleries in Bengaluru"
     }
    ]
+  },
+  "karnataka:Bengaluru North": {
+   "state": "karnataka",
+   "district": "Bengaluru North",
+   "candidates": 38,
+   "considered": 14,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 369,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Bengaluru Aquarium",
+     "lat": 12.9765,
+     "lon": 77.5986,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bengaluru_Aquarium",
+     "wikidata": "Q31502",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Bugle Rock",
+     "lat": 12.94303,
+     "lon": 77.56947,
+     "category": "Garden",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bugle_Rock",
+     "wikidata": "Q4986214",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Government Museum, Bengaluru",
+     "lat": 12.9747,
+     "lon": 77.5958,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Bengaluru",
+     "wikidata": "Q372869",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Ramakrishna Math, Ulsoor",
+     "lat": 12.98031,
+     "lon": 77.62731,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor",
+     "wikidata": "Q24041396",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Tipu Sultan's Summer Palace",
+     "lat": 12.95949,
+     "lon": 77.57357,
+     "category": "Palace",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan%27s_Summer_Palace",
+     "wikidata": "Q7809034",
+     "source": "Tourist attractions in Bengaluru",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bengaluru Aquarium",
+     "reason": "merged into UB City",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Bugle Rock",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Gandhi Bazaar",
+     "reason": "nemtron: place - Commercial market, not leisure tourism",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Government Museum, Bengaluru",
+     "reason": "merged into UB City",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Peninsular Gneiss",
+     "reason": "nemtron: generic name (Geological term, not a single place)",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Ramakrishna Math, Ulsoor",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Tipu Sultan's Summer Palace",
+     "reason": "merged into Bangalore Fort",
+     "category": "Tourist attractions in Bengaluru"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Dharmesvara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "Mukthi Natheshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Nageshvara Temple, Begur",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "Turahalli Forest",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "Dharmesvara Temple",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru North district"
+    },
+    {
+     "title": "Mukthi Natheshwara Temple",
+     "reason": "district mismatch (Bengaluru Urban)",
+     "category": "Hindu temples in Bengaluru North district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 57,
+ "merged": 63,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
