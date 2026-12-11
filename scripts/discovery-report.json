@@ -1269,11 +1269,665 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "karnataka:Bengaluru Urban": {
+   "state": "karnataka",
+   "district": "Bengaluru Urban",
+   "candidates": 74,
+   "considered": 50,
+   "accepted": 7,
+   "picked": 6,
+   "seedTotal": 343,
+   "added": [
+    {
+     "name": "Indian Music Experience Museum",
+     "district": "Bengaluru Urban",
+     "category": "Museum",
+     "wikidata": "Q131308310",
+     "lat": 12.8918,
+     "lon": 77.5837,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Srinivagilu inscriptions and hero stones",
+     "district": "Bengaluru Urban",
+     "category": "Monument",
+     "wikidata": "Q131320087",
+     "lat": 12.9324,
+     "lon": 77.6405,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Annamma Betta",
+     "district": "Bengaluru Urban",
+     "category": "Nature",
+     "wikidata": "Q130341998",
+     "lat": 12.91748,
+     "lon": 77.53742,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Dharmesvara Temple",
+     "district": "Bengaluru Urban",
+     "category": "Temple",
+     "wikidata": "Q16829577",
+     "lat": 13.18098,
+     "lon": 77.92407,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Mukthi Natheshwara Temple",
+     "district": "Bengaluru Urban",
+     "category": "Temple",
+     "wikidata": "Q16884411",
+     "lat": 13.08722,
+     "lon": 77.41806,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Richmond Town Methodist Church",
+     "district": "Bengaluru Urban",
+     "category": "Monument",
+     "wikidata": "Q7331016",
+     "lat": 12.96338,
+     "lon": 77.6035,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Agara inscriptions and hero stones",
+     "lat": 12.97477,
+     "lon": 77.59575,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Agara_inscriptions_and_hero_stones",
+     "wikidata": "Q131320072",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-hebbal-lake-bengaluru",
+     "parentName": "Hebbal Lake, Bengaluru",
+     "name": "Bhoopasandra inscriptions and hero stones",
+     "lat": 13.04447,
+     "lon": 77.58106,
+     "category": "Monument",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhoopasandra_inscriptions_and_hero_stones",
+     "wikidata": "Q131320079",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dwadasha-jyotirlinga-temple",
+     "parentName": "Dwadasha Jyotirlinga Temple",
+     "name": "Domlur inscriptions and hero stones",
+     "lat": 12.96231,
+     "lon": 77.63522,
+     "category": "Monument",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Domlur_inscriptions_and_hero_stones",
+     "wikidata": "Q131319915",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Fort Church, Bengaluru",
+     "lat": 12.96288,
+     "lon": 77.57596,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Church,_Bengaluru",
+     "wikidata": "Q19873319",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "karnataka-sri-ananda-lingeshwara-temple",
+     "parentName": "Sri Ananda Lingeshwara Temple",
+     "name": "Hebbal-Kittayya inscription",
+     "lat": 13.04044,
+     "lon": 77.59125,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hebbal-Kittayya_inscription",
+     "wikidata": "Q93806860",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-daly-memorial-hall",
+     "parentName": "Daly Memorial Hall",
+     "name": "Hudson Memorial Church, Bengaluru",
+     "lat": 12.9674,
+     "lon": 77.58791,
+     "category": "Monument",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hudson_Memorial_Church,_Bengaluru",
+     "wikidata": "Q24937604",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-palace",
+     "parentName": "Bangalore Palace",
+     "name": "Jayamahal Palace Hotel",
+     "lat": 12.997,
+     "lon": 77.5974,
+     "category": "Palace",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jayamahal_Palace_Hotel",
+     "wikidata": "Q29026994",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Katigenahalli inscription and hero stone",
+     "lat": 12.97503,
+     "lon": 77.59567,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Katigenahalli_inscription_and_hero_stone",
+     "wikidata": "Q131320084",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Jalakantheshwara temple",
+     "lat": 12.96142,
+     "lon": 77.57649,
+     "category": "Temple",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Jalakantheshwara_temple",
+     "wikidata": "Q6433913",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Venkataramana Temple, Bengaluru",
+     "lat": 12.95952,
+     "lon": 77.5743,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Venkataramana_Temple,_Bengaluru",
+     "wikidata": "Q6433914",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Kumara Swamy Devasthana, Bengaluru",
+     "lat": 12.94047,
+     "lon": 77.56258,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kumara_Swamy_Devasthana,_Bengaluru",
+     "wikidata": "Q17060179",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Malleshwaram inscriptions and hero stones",
+     "lat": 13.00475,
+     "lon": 77.57177,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleshwaram_inscriptions_and_hero_stones",
+     "wikidata": "Q131319913",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dwadasha-jyotirlinga-temple",
+     "parentName": "Dwadasha Jyotirlinga Temple",
+     "name": "Matsya Narayana Temple, Bengaluru",
+     "lat": 12.96667,
+     "lon": 77.63333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Matsya_Narayana_Temple,_Bengaluru",
+     "wikidata": "Q17061845",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Museum of Art & Photography",
+     "lat": 12.9745,
+     "lon": 77.5969,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Art_%26_Photography",
+     "wikidata": "Q85787143",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Ramakrishna Math, Ulsoor",
+     "lat": 12.98031,
+     "lon": 77.62731,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor",
+     "wikidata": "Q24041396",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-rice-memorial-church",
+     "parentName": "Rice Memorial Church",
+     "name": "Ranganathaswamy Temple, Bengaluru",
+     "lat": 12.97026,
+     "lon": 77.57932,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Bengaluru",
+     "wikidata": "Q7292629",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra",
+     "lat": 13.00505,
+     "lon": 77.57316,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Dakshinamukha_Nandi_Tirtha_Kalyani_Kshetra",
+     "wikidata": "Q6963346",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Tipu Sultan's Summer Palace",
+     "lat": 12.95949,
+     "lon": 77.57357,
+     "category": "Palace",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan%27s_Summer_Palace",
+     "wikidata": "Q7809034",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Venkatappa Art Gallery",
+     "lat": 12.97415,
+     "lon": 77.59615,
+     "category": "Museum",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Venkatappa_Art_Gallery",
+     "wikidata": "Q24950240",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Visvesvaraya Industrial and Technological Museum",
+     "lat": 12.9751,
+     "lon": 77.5964,
+     "category": "Museum",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Visvesvaraya_Industrial_and_Technological_Museum",
+     "wikidata": "Q3537014",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Basavanagudi inscriptions and hero stones",
+     "lat": 12.94199,
+     "lon": 77.56827,
+     "category": "Monument",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Basavanagudi_inscriptions_and_hero_stones",
+     "wikidata": "Q131319950",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "karnataka-rice-memorial-church",
+     "parentName": "Rice Memorial Church",
+     "name": "Kaalikaamba Kamatheshwara Temple",
+     "lat": 12.9672,
+     "lon": 77.5792,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaalikaamba_Kamatheshwara_Temple",
+     "wikidata": "Q16851284",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-vidhana-soudha",
+     "parentName": "Vidhana Soudha",
+     "name": "National Military Memorial",
+     "lat": 12.98552,
+     "lon": 77.59046,
+     "category": "Monument",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Military_Memorial",
+     "wikidata": "Q18379547",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "Sandesh Museum of Communication",
+     "lat": 12.97286,
+     "lon": 77.60379,
+     "category": "Museum",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sandesh_Museum_of_Communication",
+     "wikidata": "Q120912947",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 7,
+   "rejected": [
+    {
+     "title": "Agara inscriptions and hero stones",
+     "reason": "merged into UB City",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Atal Bihari Vajpayee TTMC",
+     "reason": "nemtron: organisation - Transport hub, not a leisure destination",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bhoopasandra inscriptions and hero stones",
+     "reason": "merged into Hebbal Lake, Bengaluru",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Domlur inscriptions and hero stones",
+     "reason": "merged into Dwadasha Jyotirlinga Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Fort Church, Bengaluru",
+     "reason": "similar 71% merged into Bangalore Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Halasuru Someshwara Temple",
+     "reason": "duplicate of Halasuru Someshwara Temple, Bangalore (97% duplicate - already available)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hebbal-Kittayya inscription",
+     "reason": "merged into Sri Ananda Lingeshwara Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Hudson Memorial Church, Bengaluru",
+     "reason": "merged into Daly Memorial Hall",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jayamahal Palace Hotel",
+     "reason": "merged into Bangalore Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Katigenahalli inscription and hero stone",
+     "reason": "merged into UB City",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kote Jalakantheshwara temple",
+     "reason": "merged into Bangalore Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kote Venkataramana Temple, Bengaluru",
+     "reason": "merged into Bangalore Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kumara Swamy Devasthana, Bengaluru",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lalbagh metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalakshmi Layout",
+     "reason": "nemtron: town - Residential area, not a tourist attraction",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mahalakshmi metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Malleshwaram inscriptions and hero stones",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Masjid-e-Bilal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Matsya Narayana Temple, Bengaluru",
+     "reason": "merged into Dwadasha Jyotirlinga Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Museum of Art & Photography",
+     "reason": "merged into UB City",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ramakrishna Math, Ulsoor",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ranganathaswamy Temple, Bengaluru",
+     "reason": "merged into Rice Memorial Church",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sarakki lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tipu Sultan's Summer Palace",
+     "reason": "merged into Bangalore Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Venkatappa Art Gallery",
+     "reason": "merged into UB City",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Visvesvaraya Industrial and Technological Museum",
+     "reason": "merged into UB City",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Basavanagudi inscriptions and hero stones",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dharmambudhi Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Indian Music Experience Museum",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kaalikaamba Kamatheshwara Temple",
+     "reason": "merged into Rice Memorial Church",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "National Military Memorial",
+     "reason": "merged into Vidhana Soudha",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Palace Guttahalli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sandesh Museum of Communication",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Srinivagilu inscriptions and hero stones",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agaram Cemetery",
+     "reason": "nemtron: place - Not a leisure tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Annamma Betta",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Banashankari TTMC",
+     "reason": "nemtron: organisation - Transport facility, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dharmesvara Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Global Village Tech Park",
+     "reason": "nemtron: organisation - Office campus, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Magadi",
+     "reason": "nemtron: town - Not a tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mayo Hall",
+     "reason": "nemtron: organisation - Government office, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mukthi Natheshwara Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Peninsular Gneiss",
+     "reason": "nemtron: generic name (Geological term, not a single place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Public Utility Building, Bengaluru",
+     "reason": "nemtron: organisation - Government office, not tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Richmond Town Methodist Church",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vikasa Soudha",
+     "reason": "nemtron: organisation - Government office, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Visvesvaraya Centre",
+     "reason": "nemtron: organisation - Government office complex, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "World Trade Center Bengaluru",
+     "reason": "nemtron: organisation - Commercial office complex, not tourist site",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Yelahanka Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 0,
- "merged": 42,
- "review": 738,
+ "written": 6,
+ "merged": 66,
+ "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
