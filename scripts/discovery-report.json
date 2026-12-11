@@ -378,10 +378,58 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "bihar:Sitamarhi": {
+   "state": "bihar",
+   "district": "Sitamarhi",
+   "candidates": 6,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-punaura-dham",
+     "parentName": "Punaura Dham",
+     "name": "Sita Kund",
+     "lat": 26.58645,
+     "lon": 85.46676,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
+     "wikidata": "Q7531579",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sita Kund",
+     "reason": "merged into Punaura Dham",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 10,
+ "merged": 11,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
