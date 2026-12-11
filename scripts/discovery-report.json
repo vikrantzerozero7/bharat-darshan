@@ -3938,11 +3938,276 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Pune": {
+   "state": "maharashtra",
+   "district": "Pune",
+   "candidates": 35,
+   "considered": 24,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 498,
+   "added": [
+    {
+     "name": "Vetal Hill",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q4117772",
+     "lat": 18.52528,
+     "lon": 73.81528,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Sangam World Centre",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q7417797",
+     "lat": 18.57167,
+     "lon": 73.87778,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Dhak Bahiri",
+     "district": "Pune",
+     "category": "Fort",
+     "wikidata": "Q24945465",
+     "lat": 18.87489,
+     "lon": 73.42833,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Dimbhe Dam",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q5277180",
+     "lat": 19.11467,
+     "lon": 73.7221,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Gunjwani Dam",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q5618842",
+     "lat": 18.30143,
+     "lon": 73.61946,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Hadapsar Gliding Centre",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q3913287",
+     "lat": 18.4925,
+     "lon": 73.94083,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Dagadusheth Halwai Ganapati Temple",
+     "lat": 18.51639,
+     "lon": 73.85611,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
+     "wikidata": "Q5208445",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-bal-gandharva-ranga-mandir",
+     "parentName": "Bal Gandharva Ranga Mandir",
+     "name": "Pataleshwar Caves",
+     "lat": 18.527,
+     "lon": 73.84978,
+     "category": "Cave",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pataleshwar_Caves",
+     "wikidata": "Q7144204",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-sarasbaug",
+     "parentName": "Sarasbaug",
+     "name": "Sarasbaug Ganpati",
+     "lat": 18.50088,
+     "lon": 73.85301,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarasbaug_Ganpati",
+     "wikidata": "Q7423203",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "maharashtra-raja-dinkar-kelkar-museum",
+     "parentName": "Raja Dinkar Kelkar Museum",
+     "name": "Shrimati Lakshmibai Dagdusheth Halwai Datta Temple, Pune",
+     "lat": 18.51465,
+     "lon": 73.85664,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shrimati_Lakshmibai_Dagdusheth_Halwai_Datta_Temple,_Pune",
+     "wikidata": "Q141304990",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Vishrambaug Wada",
+     "lat": 18.52028,
+     "lon": 73.85667,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vishrambaug_Wada",
+     "wikidata": "Q7936017",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-dashabhuja-ganapati-temple-pune",
+     "parentName": "Dashabhuja Ganapati Temple, Pune",
+     "name": "Joshi's Museum of Miniature Railway",
+     "lat": 18.50163,
+     "lon": 73.82221,
+     "category": "Museum",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Joshi%27s_Museum_of_Miniature_Railway",
+     "wikidata": "Q15229762",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 11,
+   "rejected": [
+    {
+     "title": "Bund Garden metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chhatrapati Sambhaji Udyan metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dagadusheth Halwai Ganapati Temple",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pataleshwar Caves",
+     "reason": "merged into Bal Gandharva Ranga Mandir",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sarasbaug Ganpati",
+     "reason": "merged into Sarasbaug",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shrimati Lakshmibai Dagdusheth Halwai Datta Temple, Pune",
+     "reason": "merged into Raja Dinkar Kelkar Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vishrambaug Wada",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sangam World Centre",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dhak Bahiri",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dimbhe Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gunjwani Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Hadapsar Gliding Centre",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Joshi's Museum of Miniature Railway",
+     "reason": "merged into Dashabhuja Ganapati Temple, Pune",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kune Falls",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manaranjan Fort",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manikdoh Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Narayangad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nazare Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Niradevghar Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 15,
- "merged": 114,
- "review": 729,
+ "written": 21,
+ "merged": 120,
+ "review": 723,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
