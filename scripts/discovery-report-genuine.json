@@ -7637,10 +7637,126 @@
      "category": "Airports in Mumbai"
     }
    ]
+  },
+  "maharashtra:Nashik": {
+   "state": "maharashtra",
+   "district": "Nashik",
+   "candidates": 84,
+   "considered": 15,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 621,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-nasik-caves",
+     "parentName": "Nasik Caves",
+     "name": "Nasik inscription of Ushavadata",
+     "lat": 19.94113,
+     "lon": 73.74867,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nasik_inscription_of_Ushavadata",
+     "wikidata": "Q56237688",
+     "source": "Tourist attractions in Nashik district",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-dhunda-fort",
+     "parentName": "Dhunda fort",
+     "name": "Ravlya Fort",
+     "lat": 20.37208,
+     "lon": 73.97058,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ravlya_Fort",
+     "wikidata": "Q19812238",
+     "source": "Forts in Nashik district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tankai fort",
+     "reason": "duplicate",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Malegaon",
+     "reason": "list-model: not a tourist place",
+     "category": "Nashik district: tourism section"
+    },
+    {
+     "title": "Alandi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Alwandi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Hutatma Anant Kanhere Maidan",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nashik"
+    },
+    {
+     "title": "Nagyasakya Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Nanduri Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Nasik inscription of Ushavadata",
+     "reason": "merged into Nasik Caves",
+     "category": "Tourist attractions in Nashik district"
+    },
+    {
+     "title": "Ozarkhed Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Palkhed Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Punad Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Punegaon Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Ravlya Fort",
+     "reason": "merged into Dhunda fort",
+     "category": "Forts in Nashik district"
+    },
+    {
+     "title": "Tisgaon Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Nashik district"
+    },
+    {
+     "title": "Gargoti Museum",
+     "reason": "district mismatch (Kolhapur)",
+     "category": "Tourist attractions in Nashik district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 238,
+ "merged": 240,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
