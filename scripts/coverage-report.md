@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-10T19:31:54
+Generated: 2026-12-11T12:30:44
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -10,35 +10,35 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
 | Assam | 73 | 70 | 21/35 | 8 | 8 | 21/153 |
 | Bihar | 121 | 99 | 27/34 | 12 | 8 | 31/84 |
-| Chhattisgarh | 80 | 63 | 26/30 | 13 | 18 | 31/126 |
+| Chhattisgarh | 95 | 66 | 26/30 | 13 | 23 | 33/126 |
 | Goa | 94 | 90 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 191 | 163 | 33/33 | 14 | 14 | 62/130 |
 | Haryana | 62 | 59 | 18/23 | 13 | 37 | 18/56 |
 | Himachal Pradesh | 108 | 101 | 10/10 | 10 | 9 | 19/48 |
 | Jharkhand | 55 | 52 | 16/24 | 9 | 7 | 20/54 |
-| Karnataka | 366 | 320 | 34/29 | 13 | 55 | 62/150 |
-| Kerala | 665 | 618 | 14/14 | 13 | 18 | 22/60 |
+| Karnataka | 375 | 324 | 34/29 | 13 | 47 | 62/150 |
+| Kerala | 725 | 644 | 14/14 | 13 | 32 | 23/60 |
 | Madhya Pradesh | 233 | 205 | 47/56 | 13 | 21 | 71/247 |
-| Maharashtra | 581 | 421 | 39/35 | 15 | 48 | 105/221 |
+| Maharashtra | 623 | 453 | 39/35 | 15 | 57 | 105/221 |
 | Manipur | 28 | 25 | 9/16 | 8 | 25 | 7/35 |
 | Meghalaya | 34 | 29 | 8/12 | 9 | 22 | 11/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
 | Odisha | 161 | 140 | 29/30 | 12 | 7 | 47/130 |
-| Punjab | 65 | 64 | 14/14 | 9 | 11 | 14/49 |
+| Punjab | 68 | 66 | 14/14 | 9 | 11 | 14/49 |
 | Rajasthan | 256 | 235 | 38/49 | 15 | 8 | 70/285 |
 | Sikkim | 37 | 32 | 6/6 | 10 | 10 | 8/6 |
-| Tamil Nadu | 710 | 649 | 38/38 | 14 | 12 | 58/99 |
-| Telangana | 124 | 119 | 24/31 | 12 | 5 | 33/81 |
+| Tamil Nadu | 756 | 690 | 38/38 | 14 | 21 | 58/99 |
+| Telangana | 147 | 137 | 24/31 | 12 | 12 | 33/81 |
 | Tripura | 23 | 22 | 8/8 | 8 | 22 | 6/12 |
 | Uttar Pradesh | 195 | 175 | 43/70 | 12 | 14 | 56/224 |
 | Uttarakhand | 73 | 71 | 12/13 | 8 | 9 | 19/56 |
-| West Bengal | 235 | 216 | 22/22 | 12 | 14 | 38/108 |
-| Andaman and Nicobar Islands | 39 | 36 | 4/4 | 8 | 2 | 9/102 |
+| West Bengal | 247 | 226 | 22/22 | 12 | 14 | 38/108 |
+| Andaman and Nicobar Islands | 41 | 37 | 4/4 | 8 | 2 | 9/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/2 | 4 | 12 | 3/10 |
-| Delhi | 72 | 69 | 10/11 | 11 | 2 | 3/4 |
-| Jammu and Kashmir | 104 | 98 | 16/19 | 12 | 6 | 17/126 |
+| Delhi | 72 | 69 | 10/11 | 11 | 3 | 3/4 |
+| Jammu and Kashmir | 111 | 99 | 16/19 | 13 | 15 | 17/126 |
 | Ladakh | 18 | 17 | 4/8 | 9 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
@@ -147,7 +147,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Unchdih, Chhattisgarh | Jashpur | Fort | geosearch, wikipedia |
 | Hemchand Yadav Vishwavidyalaya | Durg | Monument | category, wikipedia |
 | Inter-State Bus Terminal, Raipur | Raipur | Monument | category, wikipedia |
-| Debrigarh Wildlife Sanctuary | Bargarh | Wildlife | review-retry |
+| Khuntaghat Reservoir | Jashpur | Lake | article, nemtron check, wikipedia |
 
 ## Goa
 
@@ -183,13 +183,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Karelibaug | Vadodara | Garden | geosearch, wikipedia |
 | Bhadbhut barrage | Narmada | Lake | category, wikipedia |
 | Gati Shakti Vishwavidyalaya | Vadodara | Monument | category, wikipedia |
-| Indroda Dinosaur and Fossil Park | Ahmedabad | Monument | category, wikipedia |
 | Kadi Sarva Vishwavidyalaya | Gandhinagar | Monument | category, wikipedia |
 | Kala Bhavan, Vadodara | Vadodara | Monument | category, wikipedia |
 | Morarji Desai Setu | Surat | Monument | category, wikipedia |
 | Nadabet | Vav-Tharad | Monument | category, wikipedia |
 | National Academy of Indian Railways | Vadodara | Monument | category, wikipedia |
 | Tuna Port | Kutch | Monument | category, wikipedia |
+| Avari Mata temple | Amreli | Temple | review-retry |
 
 ## Haryana
 
@@ -271,9 +271,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mahalakshmi Layout | Bengaluru Urban | Palace | geosearch, wikipedia |
 | Mahalakshmi metro station | Bengaluru Urban | Palace | geosearch, wikipedia |
 | Masjid-e-Bilal | Bengaluru Urban | Monument | geosearch, wikipedia |
-| National Military Memorial | Bengaluru Urban | Monument | geosearch, wikipedia |
 | Palace Guttahalli | Bengaluru Urban | Palace | geosearch, wikipedia |
-| Rice Memorial Church | Bengaluru Urban | Monument | geosearch, wikipedia |
+| Agara Lake | Bengaluru | Lake | category, wikipedia |
+| Agaram Cemetery | Bengaluru Urban | Monument | category, wikipedia |
 
 ## Kerala
 
@@ -286,7 +286,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Adi Annamalaiyar Temple, Adi Annamalai | — | Temple | wikidata, wikipedia |
-| Agasthyamala Biosphere Reserve | Kollam | Monument | category, wikipedia |
+| Chittoor Sree Krishnaswamy Temple | Ernakulam | Temple | geosearch, wikipedia |
+| Viyyoor Shiva Temple | Thrissur | Temple | geosearch, wikipedia |
 | Aluva metro station | Ernakulam | Monument | category, wikipedia |
 | Archdiocese of Calicut | Kozhikode | Monument | category, wikipedia |
 | Arya Vaidya Sala | Malappuram | Monument | category, wikipedia |
@@ -296,7 +297,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Diocese of Alleppey | Alappuzha | Monument | category, wikipedia |
 | Diocese of Quilon | Kollam | Monument | category, wikipedia |
 | Diocese of Vijayapuram | Kottayam | Monument | category, wikipedia |
-| H&J Mall | Kollam | Monument | category, wikipedia |
 
 ## Madhya Pradesh
 
@@ -340,9 +340,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mahalaxmi, Mumbai | Mumbai Suburban | Palace | geosearch, wikipedia |
 | SS Fort Stikine | Mumbai City | Fort | geosearch, wikipedia |
 | Salsette Island | Thane | Hill Station | geosearch, wikipedia |
-| Sangam World Centre | Pune | Nature | geosearch, wikipedia |
 | Shitaladevi Mandir metro station | Mumbai Suburban | Temple | geosearch, wikipedia |
 | 2013 Thane building collapse | Thane | Monument | category, wikipedia |
+| Babhulgaon Dam | Solapur | Lake | category, wikipedia |
 
 ## Manipur
 
@@ -505,14 +505,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Kitam Bird Sanctuary | Namchi | Wildlife | geosearch, wikipedia |
-| Singla Tea Garden | Namchi | Garden | geosearch, wikipedia |
 | Sumin Reserve Forest | — | Wildlife | wikidata, wikipedia |
 | Q1279649 | — | Lake | wikidata |
 | Q31848759 | — | Lake | wikidata |
 | Q31848800 | — | Lake | wikidata |
 | Changey Falls | Pakyong | Waterfall | review-retry |
 | Jongsong Peak | Mangan | Hill Station | review-retry |
+| Kitam Bird Sanctuary | Namchi | Wildlife | review-retry |
+| Singla Tea Garden | Namchi | Garden | review-retry |
 | Tibetan Refugee Self Help Centre Museum | Gangtok | Museum | review-retry |
 | Timbung Pokhari | Soreng | Lake | review-retry |
 
@@ -533,11 +533,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Anjumoorthy Temple | — | Temple | wikidata, wikipedia |
 | Avanangattilkalari Vishnumaya Temple | — | Temple | wikidata, wikipedia |
 | Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
+| Elumur Ardhanareeswarar Temple | Chennai | Temple | geosearch, wikipedia |
 | Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 | Govindhampalayam | Karur | Temple | geosearch, wikipedia |
-| Chitlapakkam Lake | — | Lake | category, wikipedia |
-| Kattubava Mosque | Pudukkottai | Monument | category, wikipedia |
-| Arulmigu Manneaswarar Temple, Annur | Ariyalur | Temple | review-retry |
+| ICF Lake | Chennai | Lake | geosearch, wikipedia |
+| Kandaswami Temple, Georgetown | Chennai | Temple | geosearch, wikipedia |
 
 ## Telangana
 
@@ -552,8 +552,15 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kolleru Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | Thimmapur (Haveli), Warangal | Hanamkonda | Palace | geosearch, wikipedia |
 | Peddamunigal | Nalgonda | Monument | category, wikipedia |
-| Saroornagar Lake | Adilabad | Lake | review-retry |
+| Taramati Baradari | Hyderabad | Monument | category, wikipedia |
+| The St. John's | Hyderabad | Monument | category, wikipedia |
+| Neredmet Moodu Gullu | Hyderabad | Temple | review-retry |
+| Parsi Fire Temple, Secunderabad | Hyderabad | Monument | review-retry |
+| Pranahita Wildlife Sanctuary | Hyderabad | Monument | review-retry |
+| Sai Baba Temple, Dilsukhnagar | Hyderabad | Temple | review-retry |
 | Shamirpet Lake | Adilabad | Lake | review-retry |
+| Shrine of Our Lady of Health, Hyderabad | Hyderabad | Monument | review-retry |
+| State Gallery of Art, Chitramayee | Hyderabad | Museum | review-retry |
 
 ## Tripura
 
@@ -599,7 +606,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Dr. Bhimrao Ambedkar Airstrip | Meerut | Monument | category, wikipedia |
 | Rawatpura, Kulpahar | Mahoba | Monument | category, wikipedia |
 | Renusagar Power Plant | Sonbhadra | Monument | category, wikipedia |
-| Taalpokhara | Rampur | Lake | article, wikipedia |
+| Dhua Kund | Chandauli | Waterfall | review-retry |
 
 ## Uttarakhand
 
@@ -704,12 +711,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Okhla Sanctuary | Delhi | Monument | category, geosearch, wikidata, wikipedia |
 | Baoli Ghaus Ali Shah | — | Stepwell | wikidata, wikipedia |
+| Najafgarh drain bird sanctuary | South West Delhi | Monument | review-retry |
 
 ## Jammu and Kashmir
 
 **Districts with zero published places:** Kupwara, Ramban, Shopian
 
-**Categories missing entirely:** Cave, Stepwell, Desert, Heritage Town
+**Categories missing entirely:** Stepwell, Desert, Heritage Town
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -721,6 +729,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kareri Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | 1998 Wandhama massacre | Ganderbal | Temple | geosearch, wikipedia |
 | Kendriya Vidyalaya, Bantalab | Jammu | Lake | geosearch, wikipedia |
+| Daksum | Anantnag | Monument | category, wikipedia |
+| Limber Wildlife Sanctuary | Baramulla | Wildlife | category, wikipedia |
+| Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts | Kargil | Museum | category, wikipedia |
+| Nandan Sar Lake | Poonch | Lake | category, wikipedia |
+| Narayanbagh Lake | Jammu | Lake | category, wikipedia |
+| Noori Chamb | Poonch | Monument | category, wikipedia |
 
 ## Ladakh
 
