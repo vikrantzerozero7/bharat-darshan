@@ -2123,11 +2123,133 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Ernakulam": {
+   "state": "kerala",
+   "district": "Ernakulam",
+   "candidates": 25,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 412,
+   "added": [
+    {
+     "name": "Gundu Island",
+     "district": "Ernakulam",
+     "category": "Nature",
+     "wikidata": "Q3428930",
+     "lat": 9.97917,
+     "lon": 76.24333,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-ernakulam-shiva-temple",
+     "parentName": "Ernakulam Shiva Temple",
+     "name": "Kochi Jain temple",
+     "lat": 9.96194,
+     "lon": 76.25444,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kochi_Jain_temple",
+     "wikidata": "Q101052191",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "kerala-church-of-our-lady-of-life",
+     "parentName": "Church of Our Lady of Life",
+     "name": "Mattancherry Palace",
+     "lat": 9.958,
+     "lon": 76.259,
+     "category": "Palace",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mattancherry_Palace",
+     "wikidata": "Q1267941",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-ernakulam-shiva-temple",
+     "parentName": "Ernakulam Shiva Temple",
+     "name": "Sree Poornathrayeesa Temple",
+     "lat": 9.94503,
+     "lon": 76.34222,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Poornathrayeesa_Temple",
+     "wikidata": "Q7585671",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Bhavan's Vidya Mandir, Girinagar",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kochi Jain temple",
+     "reason": "similar 71% merged into Ernakulam Shiva Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mattancherry Palace",
+     "reason": "merged into Church of Our Lady of Life",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sree Poornathrayeesa Temple",
+     "reason": "similar 71% merged into Ernakulam Shiva Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chittoor Sree Krishnaswamy Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Gundu Island",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "The Sanctuary",
+     "reason": "generic place name",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Centre Square Mall, Kochi",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoor Sree Krishnaswamy Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
- "written": 7,
- "merged": 66,
- "review": 732,
+ "written": 8,
+ "merged": 69,
+ "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
