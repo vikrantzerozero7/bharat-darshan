@@ -7181,10 +7181,91 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Agra": {
+   "state": "uttar-pradesh",
+   "district": "Agra",
+   "candidates": 15,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Mayo Memorial Hall",
+     "lat": 25.46016,
+     "lon": 81.84348,
+     "category": "Monument",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
+     "wikidata": "Q17045752",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-nagvasuki-temple",
+     "parentName": "Nagvasuki Temple",
+     "name": "Moti Mahal",
+     "lat": 25.4513,
+     "lon": 81.8845,
+     "category": "Palace",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+     "wikidata": "Q141475564",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Mayo Memorial Hall",
+     "reason": "merged into Allahabad Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Alopibagh",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bai-Ka-Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Moti Mahal",
+     "reason": "merged into Nagvasuki Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Chambal Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Chambal Sanctuary",
+     "reason": "outside state (Madhya Pradesh)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 37,
- "merged": 184,
+ "merged": 186,
  "review": 716,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
