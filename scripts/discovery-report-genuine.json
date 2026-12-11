@@ -26206,10 +26206,81 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Tikamgarh": {
+   "state": "madhya-pradesh",
+   "district": "Tikamgarh",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-orchha-fort-complex",
+     "parentName": "Orchha Fort Complex",
+     "name": "Jahangir Mahal, Orchha",
+     "lat": 25.3507,
+     "lon": 78.64422,
+     "category": "Palace",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangir_Mahal,_Orchha",
+     "wikidata": "Q6123161",
+     "source": "Tourist attractions in Tikamgarh district",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-orchha-fort-complex",
+     "parentName": "Orchha Fort Complex",
+     "name": "Pravin Rai Mahal",
+     "lat": 25.35167,
+     "lon": 78.64472,
+     "category": "Palace",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pravin_Rai_Mahal",
+     "wikidata": "Q85794292",
+     "source": "Tourist attractions in Tikamgarh district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jahangir Mahal, Orchha",
+     "reason": "merged into Orchha Fort Complex",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Pravin Rai Mahal",
+     "reason": "merged into Orchha Fort Complex",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Bandhaji",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Paporaji",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Tikamgarh district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 560,
+ "merged": 562,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
