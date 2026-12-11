@@ -1,0 +1,273 @@
+name: District discovery 2 (full, manual)
+
+# Manual full-discovery twin of district-refresh.yml.
+#
+# Normal district discovery TTL dekhta hai:
+#   - empty districts 30 din baad dobara
+#   - done districts 120 din baad dobara
+# Ye workflow us TTL ko poora ignore karta hai (BD_FULL_DISCOVERY=1):
+#   - har district is pass me ek baar scan hota hai - koi skip nahi
+#   - pass poora hone par agla *manual* run naya full pass shuru karta hai
+#
+# Bilkul independent state rakhta hai, taake normal tracker/cycle par koi
+# asar na pade:
+#   state/discovery-progress-full.json
+#   state/discovery-report-full.json
+#   state/district-cursor-full.json
+#
+# Koi cron nahi, koi tracker signal nahi. Jab chaho tab chalao.
+
+on:
+  workflow_dispatch:
+    inputs:
+      district_limit:
+        description: "Max naye places per district (full pass ke liye)"
+        default: "6"
+        required: false
+      run_total:
+        description: "Is run me TOTAL kitne naye places chahiye (0 = deadline tak)"
+        default: "0"
+        required: false
+      district_categories:
+        description: "District ke naam wali Wikipedia categories bhi scan karo"
+        type: boolean
+        default: true
+        required: false
+      state:
+        description: "Optional targeted state slug. Khaali = poora India full pass"
+        default: ""
+        required: false
+      district:
+        description: "Optional targeted district (state ke saath). Khaali = full pass"
+        default: ""
+        required: false
+      cache_age:
+        description: "Cache kitna din purana ho to dobara fetch (0 = poora fresh)"
+        default: "30"
+        required: false
+      mode:
+        description: "direct = seedha commit, pr = review ke liye PR"
+        type: choice
+        options:
+          - direct
+          - pr
+        default: direct
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  # Normal district-refresh se alag - dono saath chal sakte hain, par apas me nahi.
+  group: bd-refresh-district2
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress-full.json discovery-report-full.json district-cursor-full.json photo_ocr_cache.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+          echo "code files: $(find scripts -maxdepth 1 -name '*.py' | wc -l)"
+          echo "seed files: $(find scripts/seed -maxdepth 1 -name '*.json' | wc -l)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image + OCR dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin
+
+      - name: Ensure all-India seeds
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/seed_all_india.py
+
+      - name: Decide run mode
+        run: |
+          CACHE_AGE="${{ github.event.inputs.cache_age || '30' }}"
+          STATE="${{ github.event.inputs.state || '' }}"
+          DISTRICT="${{ github.event.inputs.district || '' }}"
+          DISTRICT_LIMIT="${{ github.event.inputs.district_limit || '6' }}"
+          DISTRICT_CATEGORIES="${{ github.event.inputs.district_categories || 'true' }}"
+          RUN_TOTAL="${{ github.event.inputs.run_total || '0' }}"
+          echo "CACHE_AGE=$CACHE_AGE" >> "$GITHUB_ENV"
+          echo "STATE=$STATE" >> "$GITHUB_ENV"
+          echo "DISTRICT=$DISTRICT" >> "$GITHUB_ENV"
+          echo "DISTRICT_LIMIT=$DISTRICT_LIMIT" >> "$GITHUB_ENV"
+          echo "DISTRICT_CATEGORIES=$DISTRICT_CATEGORIES" >> "$GITHUB_ENV"
+          echo "RUN_TOTAL=$RUN_TOTAL" >> "$GITHUB_ENV"
+          echo "MODE -> FULL discovery limit=$DISTRICT_LIMIT categories=$DISTRICT_CATEGORIES cache_age=$CACHE_AGE state=${STATE:-all} district=${DISTRICT:-all} run_total=$RUN_TOTAL"
+
+      - name: Nemtron key check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          set -x
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::warning::NVIDIA_API_KEY khaali - Nemtron layer skip"
+            echo "nemtron_key=missing" >> "$GITHUB_ENV"
+          else
+            echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+            echo "nemtron_key=present:${#NVIDIA_API_KEY}" >> "$GITHUB_ENV"
+          fi
+
+      - name: Refresh dataset (full discovery)
+        env:
+          PYTHONIOENCODING: utf-8
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
+          BD_DEADLINE_MIN: "330"
+          BD_RUN_TOTAL: ${{ github.event.inputs.run_total || '0' }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BD_NEMTRON: "1"
+          BD_NEMTRON_BATCH: "13"
+          # Full-pass mode: TTL/done/empty skip off.
+          BD_FULL_DISCOVERY: "1"
+          # Independent state files (normal discovery se alag).
+          BD_PROGRESS_NAME: "discovery-progress-full.json"
+          BD_REPORT_NAME: "discovery-report-full.json"
+          BD_CURSOR_NAME: "district-cursor-full.json"
+        run: |
+          if [ -n "$CACHE_AGE" ] && [ "$CACHE_AGE" != "0" ]; then
+            echo "cache: discovery cache ${CACHE_AGE} din purana"
+            find scripts/cache -name 'discover_*.json' -exec touch -d "${CACHE_AGE} days ago" {} + 2>/dev/null || true
+          else
+            echo "cache: fresh discovery (cache chhodo)"
+          fi
+          if [ -n "$STATE" ] && [ -n "$DISTRICT" ]; then
+            ARGS="--state $STATE --district $DISTRICT --district-limit $DISTRICT_LIMIT --seed-bucket district"
+          else
+            ARGS="--district-rotate 0 --district-limit $DISTRICT_LIMIT --seed-bucket district"
+            if [ -n "$STATE" ]; then ARGS="--state $STATE $ARGS"; fi
+          fi
+          if [ "$DISTRICT_CATEGORIES" = "true" ]; then ARGS="$ARGS --district-categories"; fi
+          if [ "${{ github.event.inputs.mode || 'direct' }}" = "pr" ]; then
+            ARGS="$ARGS --pr"
+          else
+            ARGS="$ARGS --checkpoint --checkpoint-every 5"
+          fi
+          echo "python scripts/refresh.py $ARGS"
+          echo "checkpoint=$BD_CHECKPOINT"
+          python scripts/refresh.py $ARGS
+
+      - name: Repair mojibake (safety net)
+        if: ${{ always() }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/fix_seed_encoding.py --write
+
+      - name: Persist full discovery state to public repo
+        if: ${{ always() }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          if [ -f scripts/district-cursor-full.json ]; then cp scripts/district-cursor-full.json state/district-cursor-full.json; fi
+          # Duplication guard: state/seed ko scripts se add-only merge karo,
+          # count kabhi kam na ho aur spelling-variant duplicate na aaye.
+          python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress-full.json discovery-report-full.json district-cursor-full.json photo_ocr_cache.json gaps-report.json gaps-progress.json coverage-report.json coverage-report.md license-issues.json image-audit.json image-repairs.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+
+      - name: Remove runtime scripts data from index
+        if: ${{ always() }}
+        run: |
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+
+      - name: Save progress (runs even on cancel)
+        if: ${{ always() && github.event.inputs.mode != 'pr' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi - nothing to save"
+            exit 0
+          fi
+          git commit -m "data: full discovery (partial, run ${GITHUB_RUN_ID})"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then echo "partial progress pushed"; exit 0; fi
+          done
+          echo "partial push fail"
+
+      - name: License recheck (non-blocking)
+        continue-on-error: true
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/license_recheck.py --offline
+
+      - name: Show diff
+        run: git --no-pager diff --stat
+
+      - name: Commit changes
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.mode != 'pr'
+        run: |
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi mila - commit skip"
+            exit 0
+          fi
+          SUMMARY=$(python -c "import json; m=json.load(open('tourism/data/manifest.json')); c=m['lastChange']; t=m['totals']; cv=json.load(open('tourism/data/coverage.json')).get('totals',{}); print(f\"{t['places']} places, {t['photos']} photos, {cv.get('districtsCovered',0)}/{cv.get('districtsReference',0)} districts, {cv.get('reviewQueue',0)} review | +{c['added']} -{c['removed']} ~{c['updated']}\")")"
+          git commit -m "data: full discovery - $SUMMARY"
+          pushed=0
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 1
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict - push skip"
+              break
+            fi
+            if git push origin HEAD:main; then pushed=1; break; fi
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Push retry bhi fail hua"
+            exit 1
+          fi
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() && github.event.inputs.mode != 'pr' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml
+          echo "cloudflare-pages-deploy dispatched"
+
+      # Tracker ko signal nahi bhejte - ye manual full pass normal scheduler
+      # se bilkul independent rehta hai.

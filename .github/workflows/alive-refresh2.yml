@@ -1,0 +1,175 @@
+name: Alive refresh 2 (full discovery chain)
+
+# Manual twin of the old alive-refresh. Koi cron nahi - jab chaho tab chalao.
+#
+# Kaam: agar "District discovery 2" ka koi run pehle se chalu/queued nahi hai
+# to agla full-discovery run dispatch kar do. Normal tracker/state/district
+# workflows ko chhoota hi nahi - poori tarah independent.
+#
+# Use:
+#   1. Alive refresh 2 chalao  -> full pass start/continue
+#   2. Ya seedha "District discovery 2 (full, manual)" chalao
+#
+# Full pass ke beech me dobara chalao to pending districts se aage badhega
+# (state/discovery-progress-full.json), skip kuch bhi nahi hoga.
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "Optional targeted state slug (khaali = poora India)"
+        default: ""
+        required: false
+      district:
+        description: "Optional targeted district (state ke saath)"
+        default: ""
+        required: false
+      district_limit:
+        description: "Max naye places per district"
+        default: "6"
+        required: false
+      reason:
+        description: "manual / continue"
+        default: "manual"
+        required: false
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: bd-refresh-alive2
+  cancel-in-progress: false
+
+jobs:
+  revive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress-full.json discovery-report-full.json district-cursor-full.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Repair mojibake before next run
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python scripts/fix_seed_encoding.py --write
+          mkdir -p state/seed state/cache
+          # Duplication guard: state/seed ko scripts se add-only merge karo,
+          # count kabhi kam na ho aur spelling-variant duplicate na aaye.
+          python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          mkdir -p state/district-seed 2>/dev/null || true
+          [ -d scripts/district-seed ] && cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+          git add -A -- state tourism/data 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "repair: kuch nahi badla"
+            exit 0
+          fi
+          git commit -m "data: repair mojibake (alive refresh 2)"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if git push origin HEAD:main; then echo "repair pushed"; exit 0; fi
+          done
+          echo "repair push fail"
+
+      - name: Dispatch next full discovery run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_STATE: ${{ github.event.inputs.state || '' }}
+          TARGET_DISTRICT: ${{ github.event.inputs.district || '' }}
+          DISTRICT_LIMIT: ${{ github.event.inputs.district_limit || '6' }}
+          REASON: ${{ github.event.inputs.reason || 'manual' }}
+        run: |
+          set -euo pipefail
+          echo "=== Alive refresh 2 ==="
+          echo "reason : $REASON"
+          echo "state  : ${TARGET_STATE:-all}"
+          echo "district: ${TARGET_DISTRICT:-all}"
+
+          RUNNING=$(python - <<'PY'
+          import json, os, subprocess
+          repo = os.environ["REPO"]
+          wf = "district-discovery2.yml"
+          n = 0
+          try:
+              data = json.loads(subprocess.run(
+                  ["gh", "api", f"repos/{repo}/actions/workflows/{wf}/runs?per_page=20"],
+                  capture_output=True, text=True, check=True).stdout)
+          except Exception as exc:
+              print(f"# gh api fail: {exc}", file=os.sys.stderr)
+              print(0)
+              raise SystemExit(0)
+          for r in data.get("workflow_runs", []):
+              if r.get("status") in ("in_progress", "queued"):
+                  n += 1
+          print(n)
+          PY
+          )
+          echo "district-discovery2 chalu/queued: $RUNNING"
+
+          if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+            echo "Full discovery run pehle se chal rahi hai - naya nahi bhejenge."
+            exit 0
+          fi
+
+          if [ -n "$TARGET_STATE" ] && [ -n "$TARGET_DISTRICT" ]; then
+            gh workflow run district-discovery2.yml \
+              -f state="$TARGET_STATE" \
+              -f district="$TARGET_DISTRICT" \
+              -f district_limit="$DISTRICT_LIMIT" \
+              -f run_total=0 \
+              -f district_categories=true \
+              -f cache_age=30 \
+              -f mode=direct
+          elif [ -n "$TARGET_STATE" ]; then
+            gh workflow run district-discovery2.yml \
+              -f state="$TARGET_STATE" \
+              -f district_limit="$DISTRICT_LIMIT" \
+              -f run_total=0 \
+              -f district_categories=true \
+              -f cache_age=30 \
+              -f mode=direct
+          else
+            gh workflow run district-discovery2.yml \
+              -f district_limit="$DISTRICT_LIMIT" \
+              -f run_total=0 \
+              -f district_categories=true \
+              -f cache_age=30 \
+              -f mode=direct
+          fi
+
+          sleep 5
+          gh api "repos/$REPO/actions/workflows/district-discovery2.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "naya run: #\(.run_number) (\(.status))"' || true
