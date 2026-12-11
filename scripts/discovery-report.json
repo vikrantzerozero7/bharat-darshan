@@ -4416,10 +4416,208 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Jaipur": {
+   "state": "rajasthan",
+   "district": "Jaipur",
+   "candidates": 29,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 258,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Govind Dev Ji Temple",
+     "lat": 26.92883,
+     "lon": 75.82395,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
+     "wikidata": "Q5589834",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-anokhi-museum-of-hand-printing",
+     "parentName": "Anokhi Museum of Hand Printing",
+     "name": "Jagat Shiromani Temple, Amer",
+     "lat": 26.99127,
+     "lon": 75.85083,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagat_Shiromani_Temple,_Amer",
+     "wikidata": "Q21503605",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-hawa-mahal",
+     "parentName": "Hawa Mahal",
+     "name": "Kalki Mandir",
+     "lat": 26.92628,
+     "lon": 75.82687,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalki_Mandir",
+     "wikidata": "Q55615608",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Maota Lake",
+     "lat": 26.98333,
+     "lon": 75.8525,
+     "category": "Lake",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maota_Lake",
+     "wikidata": "Q24930625",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Rambagh Palace, Jaipur",
+     "lat": 26.8981,
+     "lon": 75.8081,
+     "category": "Palace",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
+     "wikidata": "Q7289168",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "rajasthan-jantar-mantar-jaipur",
+     "parentName": "Jantar Mantar, Jaipur",
+     "name": "Tarkeshwar Nath Temple",
+     "lat": 26.92296,
+     "lon": 75.82259,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tarkeshwar_Nath_Temple",
+     "wikidata": "Q65122612",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Diggi Palace",
+     "lat": 26.91,
+     "lon": 75.81254,
+     "category": "Palace",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diggi_Palace",
+     "wikidata": "Q5275656",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "rajasthan-city-park-jaipur",
+     "parentName": "City Park, Jaipur",
+     "name": "Jaipur Zoo",
+     "lat": 26.91224,
+     "lon": 75.82144,
+     "category": "Wildlife",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaipur_Zoo",
+     "wikidata": "Q15229182",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "rajasthan-albert-hall-museum",
+     "parentName": "Albert Hall Museum",
+     "name": "Ram Niwas Garden",
+     "lat": 26.91528,
+     "lon": 75.81869,
+     "category": "Garden",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Niwas_Garden",
+     "wikidata": "Q2770471",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Govind Dev Ji Temple",
+     "reason": "merged into City Palace, Jaipur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jagat Shiromani Temple, Amer",
+     "reason": "merged into Anokhi Museum of Hand Printing",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kalki Mandir",
+     "reason": "merged into Hawa Mahal",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mansarovar",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Maota Lake",
+     "reason": "merged into Amber Fort",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Rambagh Palace, Jaipur",
+     "reason": "similar 71% merged into City Palace, Jaipur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tarkeshwar Nath Temple",
+     "reason": "merged into Jantar Mantar, Jaipur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Diggi Palace",
+     "reason": "similar 71% merged into City Palace, Jaipur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jaipur Zoo",
+     "reason": "similar 71% merged into City Park, Jaipur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ram Niwas Garden",
+     "reason": "merged into Albert Hall Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "The Raj Palace",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 21,
- "merged": 122,
+ "merged": 131,
  "review": 723,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
