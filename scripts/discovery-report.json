@@ -240,10 +240,71 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "assam:Kamrup Metropolitan": {
+   "state": "assam",
+   "district": "Kamrup Metropolitan",
+   "candidates": 20,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-doul-govinda-temple",
+     "parentName": "Doul Govinda Temple",
+     "name": "Manikarneswar Devalaya",
+     "lat": 26.20714,
+     "lon": 91.748,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarneswar_Devalaya",
+     "wikidata": "Q121734000",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-umananda-temple",
+     "parentName": "Umananda Temple",
+     "name": "Umananda Island",
+     "lat": 26.19639,
+     "lon": 91.745,
+     "category": "Temple",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Umananda_Island",
+     "wikidata": "Q7881087",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Manikarneswar Devalaya",
+     "reason": "merged into Doul Govinda Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Umananda Island",
+     "reason": "merged into Umananda Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Baghdoba",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 7,
+ "merged": 9,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
