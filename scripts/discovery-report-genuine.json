@@ -24464,10 +24464,167 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Bhopal": {
+   "state": "madhya-pradesh",
+   "district": "Bhopal",
+   "candidates": 29,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-upper-lake-bhopal",
+     "parentName": "Upper Lake, Bhopal",
+     "name": "Bhoj Wetland",
+     "lat": 23.25,
+     "lon": 77.34,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhoj_Wetland",
+     "wikidata": "Q4901892",
+     "source": "Tourist attractions in Bhopal",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-taj-ul-masajid",
+     "parentName": "Taj-ul-Masajid",
+     "name": "Golghar Museum",
+     "lat": 23.26809,
+     "lon": 77.39019,
+     "category": "Museum",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Golghar_Museum",
+     "wikidata": "Q28154135",
+     "source": "Museums in Bhopal",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-gohar-mahal",
+     "parentName": "Gohar Mahal",
+     "name": "Kamlapati Palace",
+     "lat": 23.25094,
+     "lon": 77.39792,
+     "category": "Palace",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kamlapati_Palace",
+     "wikidata": "Q27963272",
+     "source": "Tourist attractions in Bhopal",
+     "nemtron": true
+    },
+    {
+     "parent": "madhya-pradesh-upper-lake-bhopal",
+     "parentName": "Upper Lake, Bhopal",
+     "name": "Moti Masjid, Bhopal",
+     "lat": 23.25568,
+     "lon": 77.39891,
+     "category": "Monument",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Masjid,_Bhopal",
+     "wikidata": "Q123685130",
+     "source": "Buildings and structures in Bhopal",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "madhya-pradesh-upper-lake-bhopal",
+     "parentName": "Upper Lake, Bhopal",
+     "name": "State Museum, Bhopal",
+     "lat": 23.247,
+     "lon": 77.3923,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/State_Museum,_Bhopal",
+     "wikidata": "Q111569741",
+     "source": "Tourist attractions in Bhopal",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "madhya-pradesh-taj-ul-masajid",
+     "parentName": "Taj-ul-Masajid",
+     "name": "Taj Mahal",
+     "lat": 23.26703,
+     "lon": 77.39237,
+     "category": "Palace",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Mahal_(palace)",
+     "wikidata": "Q7676724",
+     "source": "Tourist attractions in Bhopal",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhoj Wetland",
+     "reason": "merged into Upper Lake, Bhopal",
+     "category": "Tourist attractions in Bhopal"
+    },
+    {
+     "title": "Bhojtal",
+     "reason": "duplicate of Upper Lake, Bhopal (68% duplicate - already available)",
+     "category": "Tourist attractions in Bhopal"
+    },
+    {
+     "title": "Golghar Museum",
+     "reason": "merged into Taj-ul-Masajid",
+     "category": "Museums in Bhopal"
+    },
+    {
+     "title": "Kamlapati Palace",
+     "reason": "merged into Gohar Mahal",
+     "category": "Tourist attractions in Bhopal"
+    },
+    {
+     "title": "Moti Masjid, Bhopal",
+     "reason": "similar 71% merged into Upper Lake, Bhopal",
+     "category": "Buildings and structures in Bhopal"
+    },
+    {
+     "title": "State Museum, Bhopal",
+     "reason": "similar 71% merged into Upper Lake, Bhopal",
+     "category": "Tourist attractions in Bhopal"
+    },
+    {
+     "title": "Taj Mahal",
+     "reason": "merged into Taj-ul-Masajid",
+     "category": "Tourist attractions in Bhopal"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Lok Bhavan, Bhopal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Bhopal"
+    },
+    {
+     "title": "Maulana Azad Central Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Bhopal"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ghat Khedi, Bhopal",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 537,
+ "merged": 543,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
