@@ -4128,10 +4128,114 @@
      "category": "Tourist attractions in Raichur district"
     }
    ]
+  },
+  "karnataka:Shimoga": {
+   "state": "karnataka",
+   "district": "Shimoga",
+   "candidates": 26,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 369,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-tripurantaka-temple",
+     "parentName": "Tripurantaka Temple",
+     "name": "Kedareshvara Temple, Balligavi",
+     "lat": 14.39393,
+     "lon": 75.24426,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kedareshvara_Temple,_Balligavi",
+     "wikidata": "Q6382538",
+     "source": "Hindu temples in Shimoga district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-jog-falls",
+     "parentName": "Jog Falls",
+     "name": "Christ the King Church, Jog Falls",
+     "lat": 14.22889,
+     "lon": 74.81194,
+     "category": "Monument",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Christ_the_King_Church,_Jog_Falls",
+     "wikidata": "Q18111265",
+     "source": "Buildings and structures in Shimoga district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Kedareshvara Temple, Balligavi",
+     "reason": "merged into Tripurantaka Temple",
+     "category": "Hindu temples in Shimoga district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Christ the King Church, Jog Falls",
+     "reason": "merged into Jog Falls",
+     "category": "Buildings and structures in Shimoga district"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    },
+    {
+     "title": "Yellamma Temple, Saundatti",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Shimoga district"
+    },
+    {
+     "title": "Linganamakki Dam",
+     "reason": "district mismatch (Shivamogga)",
+     "category": "Buildings and structures in Shimoga district"
+    },
+    {
+     "title": "Marikamba Temple, Sagara",
+     "reason": "district mismatch (Shivamogga)",
+     "category": "Hindu temples in Shimoga district"
+    },
+    {
+     "title": "Rameshvara Temple, Koodli",
+     "reason": "district mismatch (Shivamogga)",
+     "category": "Hindu temples in Shimoga district"
+    },
+    {
+     "title": "Talagunda",
+     "reason": "district mismatch (Shivamogga)",
+     "category": "Hindu temples in Shimoga district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 113,
+ "merged": 116,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
