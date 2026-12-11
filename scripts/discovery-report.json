@@ -426,10 +426,173 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:North Goa": {
+   "state": "goa",
+   "district": "North Goa",
+   "candidates": 17,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 95,
+   "added": [],
+   "merged": [
+    {
+     "parent": "goa-panaji",
+     "parentName": "Panaji",
+     "name": "Adil Shah Palace",
+     "lat": 15.50075,
+     "lon": 73.82987,
+     "category": "Palace",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adil_Shah_Palace",
+     "wikidata": "Q139676426",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-se-cathedral",
+     "parentName": "Se Cathedral",
+     "name": "Archaeological Museum and Portrait Gallery",
+     "lat": 15.50248,
+     "lon": 73.91151,
+     "category": "Museum",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Archaeological_Museum_and_Portrait_Gallery",
+     "wikidata": "Q16251566",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-st-bartholomew-s-church",
+     "parentName": "St Bartholomew's Church",
+     "name": "Chorão",
+     "lat": 15.54742,
+     "lon": 73.87939,
+     "category": "Nature",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chor%C3%A3o_(island)",
+     "wikidata": "Q5104961",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-panaji",
+     "parentName": "Panaji",
+     "name": "Mermaid Garden",
+     "lat": 15.50062,
+     "lon": 73.83104,
+     "category": "Garden",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mermaid_Garden",
+     "wikidata": "Q139830253",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-church-of-our-lady-of-the-rosary",
+     "parentName": "Church of Our Lady of the Rosary",
+     "name": "Museum of Christian Art",
+     "lat": 15.50135,
+     "lon": 73.9073,
+     "category": "Museum",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Christian_Art",
+     "wikidata": "Q6940795",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-sinquerim",
+     "parentName": "Sinquerim",
+     "name": "Taj Fort Aguada Resort",
+     "lat": 15.49728,
+     "lon": 73.76722,
+     "category": "Fort",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+     "wikidata": "Q7767915",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-atal-setu-goa",
+     "parentName": "Atal Setu, Goa",
+     "name": "Museum of Goa",
+     "lat": 15.5255,
+     "lon": 73.7953,
+     "category": "Museum",
+     "distanceKm": 2.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Goa",
+     "wikidata": "Q24942720",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Adil Shah Palace",
+     "reason": "merged into Panaji",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Archaeological Museum and Portrait Gallery",
+     "reason": "merged into Se Cathedral",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chorão",
+     "reason": "merged into St Bartholomew's Church",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mermaid Garden",
+     "reason": "merged into Panaji",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Museum of Christian Art",
+     "reason": "merged into Church of Our Lady of the Rosary",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Taj Fort Aguada Resort",
+     "reason": "merged into Sinquerim",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Epidemics in Chorão Island",
+     "reason": "nemtron: generic name (Historical topic, not a place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Museum of Goa",
+     "reason": "similar 71% merged into Atal Setu, Goa",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Zagor",
+     "reason": "nemtron: village - Not a tourist attraction",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 11,
+ "merged": 18,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
