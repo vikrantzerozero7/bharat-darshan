@@ -26374,10 +26374,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Vidisha": {
+   "state": "madhya-pradesh",
+   "district": "Vidisha",
+   "candidates": 16,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-lat-mosque",
+     "parentName": "Lat Mosque",
+     "name": "Tughluq Shāhī Mosque",
+     "lat": 22.584,
+     "lon": 75.298,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tughluq_Sh%C4%81h%C4%AB_Mosque",
+     "wikidata": "Q124607416",
+     "source": "Tourist attractions in Vidisha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jain temples, Vidisha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Udaypur, Madhya Pradesh",
+     "reason": "list-model: not a tourist place",
+     "category": "Vidisha district: tourism section"
+    },
+    {
+     "title": "Tughluq Shāhī Mosque",
+     "reason": "merged into Lat Mosque",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 563,
+ "merged": 564,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
