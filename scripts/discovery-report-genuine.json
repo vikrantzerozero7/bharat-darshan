@@ -3560,10 +3560,107 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "karnataka:Mandya": {
+   "state": "karnataka",
+   "district": "Mandya",
+   "candidates": 28,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 369,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-cheluvanarayana-swamy-temple",
+     "parentName": "Cheluvanarayana Swamy Temple",
+     "name": "Melukote",
+     "lat": 12.65944,
+     "lon": 76.64833,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Melukote",
+     "wikidata": "Q2667680",
+     "source": "Hindu temples in Mandya district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-masjid-i-ala",
+     "parentName": "Masjid-i-Ala",
+     "name": "Srirangapatna",
+     "lat": 12.414,
+     "lon": 76.704,
+     "category": "Heritage Town",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+     "wikidata": "Q653988",
+     "source": "Tourist attractions in Mandya district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-colonel-bailey-s-dungeon",
+     "parentName": "Colonel Bailey's Dungeon",
+     "name": "Tipu Sultan Fort",
+     "lat": 12.425,
+     "lon": 76.676,
+     "category": "Fort",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan_Fort",
+     "wikidata": "Q24032111",
+     "source": "Buildings and structures in Mandya district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Melukote",
+     "reason": "merged into Cheluvanarayana Swamy Temple",
+     "category": "Hindu temples in Mandya district"
+    },
+    {
+     "title": "Srirangapatna",
+     "reason": "merged into Masjid-i-Ala",
+     "category": "Tourist attractions in Mandya district"
+    },
+    {
+     "title": "Tipu Sultan Fort",
+     "reason": "merged into Colonel Bailey's Dungeon",
+     "category": "Buildings and structures in Mandya district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 92,
+ "merged": 96,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
