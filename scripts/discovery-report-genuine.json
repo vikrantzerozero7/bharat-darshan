@@ -659,10 +659,81 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:Palnadu": {
+   "state": "andhra-pradesh",
+   "district": "Palnadu",
+   "candidates": 13,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-archaeological-museum-amaravati",
+     "parentName": "Archaeological Museum, Amaravati",
+     "name": "Amaravati Stupa",
+     "lat": 16.5753,
+     "lon": 80.358,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+     "wikidata": "Q17351111",
+     "source": "Tourist attractions in Palnadu district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-amararama",
+     "parentName": "Amararama",
+     "name": "Dhyana Buddha statue",
+     "lat": 16.5789,
+     "lon": 80.3531,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhyana_Buddha_statue",
+     "wikidata": "Q24948232",
+     "source": "Buildings and structures in Palnadu district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amaravati Stupa",
+     "reason": "merged into Archaeological Museum, Amaravati",
+     "category": "Tourist attractions in Palnadu district"
+    },
+    {
+     "title": "Dhyana Buddha statue",
+     "reason": "merged into Amararama",
+     "category": "Buildings and structures in Palnadu district"
+    },
+    {
+     "title": "Nagarjuna Sagar Dam",
+     "reason": "outside state (Telangana)",
+     "category": "Tourist attractions in Palnadu district"
+    },
+    {
+     "title": "Nagarjuna Sagar tail pond",
+     "reason": "outside state (Telangana)",
+     "category": "Buildings and structures in Palnadu district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (nemtron: same place (identical temple different word order))",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2,
+ "merged": 4,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
