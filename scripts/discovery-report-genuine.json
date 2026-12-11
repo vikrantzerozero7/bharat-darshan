@@ -2768,10 +2768,76 @@
      "category": "Tourism in Karnataka: Forts"
     }
    ]
+  },
+  "karnataka:Chikmagalur": {
+   "state": "karnataka",
+   "district": "Chikmagalur",
+   "candidates": 26,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 369,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-bhadra-wildlife-sanctuary",
+     "parentName": "Bhadra Wildlife Sanctuary",
+     "name": "Bhadra Dam",
+     "lat": 13.7,
+     "lon": 75.64,
+     "category": "Nature",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam",
+     "wikidata": "Q4900535",
+     "source": "Buildings and structures in Chikmagalur district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Amrutesvara Temple, Amruthapura",
+     "reason": "duplicate of Amrutesvara Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Chikmagalur district"
+    },
+    {
+     "title": "Bhadra Dam",
+     "reason": "merged into Bhadra Wildlife Sanctuary",
+     "category": "Buildings and structures in Chikmagalur district"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 68,
+ "merged": 70,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
