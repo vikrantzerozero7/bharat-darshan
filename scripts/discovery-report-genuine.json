@@ -9040,10 +9040,484 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "tamil-nadu:Chennai": {
+   "state": "tamil-nadu",
+   "district": "Chennai",
+   "candidates": 283,
+   "considered": 44,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 750,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Armenian Church, Chennai",
+     "lat": 13.0891,
+     "lon": 80.2873,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Armenian_Church,_Chennai",
+     "wikidata": "Q4504905",
+     "source": "Churches in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-parthasarathy-temple-chennai",
+     "parentName": "Parthasarathy Temple, Chennai",
+     "name": "Big Mosque, Poonamallee",
+     "lat": 13.05374,
+     "lon": 80.27418,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Big_Mosque,_Poonamallee",
+     "wikidata": "Q4906033",
+     "source": "Mosques in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-anna-memorial",
+     "parentName": "Anna Memorial",
+     "name": "Chepauk Palace",
+     "lat": 13.06336,
+     "lon": 80.28171,
+     "category": "Palace",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chepauk_Palace",
+     "wikidata": "Q5091701",
+     "source": "Heritage sites in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-malik-ibn-dinar-mosque",
+     "parentName": "Malik ibn Dinar Mosque",
+     "name": "Covelong",
+     "lat": 12.7925,
+     "lon": 80.253,
+     "category": "Nature",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Covelong",
+     "wikidata": "Q4991956",
+     "source": "Tourist attractions in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Dare House",
+     "lat": 13.0891,
+     "lon": 80.2902,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dare_House",
+     "wikidata": "Q30671801",
+     "source": "Office buildings in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-marina-beach",
+     "parentName": "Marina Beach",
+     "name": "Dr. Annie Besant Park",
+     "lat": 13.05028,
+     "lon": 80.28056,
+     "category": "Garden",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dr._Annie_Besant_Park",
+     "wikidata": "Q5303965",
+     "source": "Parks in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+     "parentName": "Annai Velankanni Shrine, Chennai",
+     "name": "Edward Elliot's Beach",
+     "lat": 12.99953,
+     "lon": 80.27241,
+     "category": "Nature",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Edward_Elliot%27s_Beach",
+     "wikidata": "Q4455449",
+     "source": "Tourist attractions in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-bodyguard-muniswaran-temple",
+     "parentName": "Bodyguard Muniswaran Temple",
+     "name": "Equestrian statue of Thomas Munro",
+     "lat": 13.07592,
+     "lon": 80.27883,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Thomas_Munro",
+     "wikidata": "Q7604503",
+     "source": "Monuments and memorials in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-parthasarathy-temple-chennai",
+     "parentName": "Parthasarathy Temple, Chennai",
+     "name": "Ettampadai Temple",
+     "lat": 13.05151,
+     "lon": 80.27512,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ettampadai_Temple",
+     "wikidata": "Q12975439",
+     "source": "Hindu temples in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "General Post Office, Chennai",
+     "lat": 13.09278,
+     "lon": 80.29111,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Post_Office,_Chennai",
+     "wikidata": "Q5532112",
+     "source": "Heritage sites in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-parthasarathy-temple-chennai",
+     "parentName": "Parthasarathy Temple, Chennai",
+     "name": "Hafiz Ahmad Khan Mosque",
+     "lat": 13.05313,
+     "lon": 80.27348,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hafiz_Ahmad_Khan_Mosque",
+     "wikidata": "Q5638358",
+     "source": "Mosques in Chennai",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "tamil-nadu-bahram-jung-mosque",
+     "parentName": "Bahram Jung Mosque",
+     "name": "Higginbotham's",
+     "lat": 13.0652,
+     "lon": 80.2664,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Higginbotham%27s",
+     "wikidata": "Q1572944",
+     "source": "Heritage sites in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Kachchaleswarar Temple",
+     "lat": 13.09329,
+     "lon": 80.28771,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kachchaleswarar_Temple",
+     "wikidata": "Q6344625",
+     "source": "Hindu temples in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+     "parentName": "Annai Velankanni Shrine, Chennai",
+     "name": "Kaj Schmidt Memorial",
+     "lat": 12.99944,
+     "lon": 80.27216,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaj_Schmidt_Memorial",
+     "wikidata": "Q6372233",
+     "source": "Monuments and memorials in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anderson-church-chennai",
+     "parentName": "Anderson Church, Chennai",
+     "name": "Kalikambal Temple",
+     "lat": 13.09455,
+     "lon": 80.2891,
+     "category": "Temple",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalikambal_Temple",
+     "wikidata": "Q6352668",
+     "source": "Hindu temples in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
+     "parentName": "Adikesava Perumal temple, Mylapore",
+     "name": "Kapaleeshwarar Temple",
+     "lat": 13.0337,
+     "lon": 80.2699,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+     "wikidata": "Q1587164",
+     "source": "Hindu temples in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-anna-memorial",
+     "parentName": "Anna Memorial",
+     "name": "M.G.R. and Amma Memorial",
+     "lat": 13.06417,
+     "lon": 80.285,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/M.G.R._and_Amma_Memorial",
+     "wikidata": "Q6715769",
+     "source": "Tourist attractions in Chennai",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
+     "parentName": "Adikesava Perumal temple, Mylapore",
+     "name": "Madhava Perumal temple, Mylapore",
+     "lat": 13.03778,
+     "lon": 80.27139,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhava_Perumal_temple,_Mylapore",
+     "wikidata": "Q24927947",
+     "source": "Perumal temples in Chennai district",
+     "nemtron": true,
+     "similarity": 0.791,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambattur Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Anna Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges and flyovers in Chennai"
+    },
+    {
+     "title": "Anna Nagar Ayyappan Koil, Chennai",
+     "reason": "non-tourist place",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Anna Nagar twin arches",
+     "reason": "non-tourist place",
+     "category": "Monuments and memorials in Chennai"
+    },
+    {
+     "title": "Arihant Majestic Towers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Residential buildings in Chennai"
+    },
+    {
+     "title": "Armenian Church, Chennai",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Churches in Chennai"
+    },
+    {
+     "title": "Bharat Insurance Building",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Big Mosque, Poonamallee",
+     "reason": "merged into Parthasarathy Temple, Chennai",
+     "category": "Mosques in Chennai"
+    },
+    {
+     "title": "Chennai Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "Chennai Trade Centre",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "Chepauk Palace",
+     "reason": "merged into Anna Memorial",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Chromepet Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges and flyovers in Chennai"
+    },
+    {
+     "title": "Consulate General of the United States, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in Chennai"
+    },
+    {
+     "title": "Covelong",
+     "reason": "merged into Malik ibn Dinar Mosque",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Crowne Plaza Chennai Adyar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "DLF Cybercity Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Software technology parks in Chennai"
+    },
+    {
+     "title": "Dare House",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Office buildings in Chennai"
+    },
+    {
+     "title": "Deputy High Commission of Sri Lanka, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in Chennai"
+    },
+    {
+     "title": "Deputy High Commission of the United Kingdom, Chennai",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Cultural centres in Chennai"
+    },
+    {
+     "title": "Dr. Annie Besant Park",
+     "reason": "merged into Marina Beach",
+     "category": "Parks in Chennai"
+    },
+    {
+     "title": "Edward Elliot's Beach",
+     "reason": "merged into Annai Velankanni Shrine, Chennai",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Elite Grand Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "Equestrian statue of Thomas Munro",
+     "reason": "merged into Bodyguard Muniswaran Temple",
+     "category": "Monuments and memorials in Chennai"
+    },
+    {
+     "title": "Ettampadai Temple",
+     "reason": "merged into Parthasarathy Temple, Chennai",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "GMR Vasavi Diesel Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "General Post Office, Chennai",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Hafiz Ahmad Khan Mosque",
+     "reason": "merged into Parthasarathy Temple, Chennai",
+     "category": "Mosques in Chennai"
+    },
+    {
+     "title": "Higginbotham's",
+     "reason": "merged into Bahram Jung Mosque",
+     "category": "Heritage sites in Chennai"
+    },
+    {
+     "title": "Hiranandani Parks, Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Skyscrapers in Chennai"
+    },
+    {
+     "title": "Hyatt Regency Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "ITC Grand Chola Hotel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "International Tech Park, Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Software technology parks in Chennai"
+    },
+    {
+     "title": "Kachchaleswarar Temple",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Kaj Schmidt Memorial",
+     "reason": "merged into Annai Velankanni Shrine, Chennai",
+     "category": "Monuments and memorials in Chennai"
+    },
+    {
+     "title": "Kalikambal Temple",
+     "reason": "merged into Anderson Church, Chennai",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Kapaleeshwarar Temple",
+     "reason": "merged into Adikesava Perumal temple, Mylapore",
+     "category": "Hindu temples in Chennai"
+    },
+    {
+     "title": "Kathipara Junction",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges and flyovers in Chennai"
+    },
+    {
+     "title": "Korattur Aeri",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Chennai"
+    },
+    {
+     "title": "Le Royal Meridien, Chennai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Hotels in Chennai"
+    },
+    {
+     "title": "M. Singaravelar Maligai",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chennai"
+    },
+    {
+     "title": "M.G.R. and Amma Memorial",
+     "reason": "merged into Anna Memorial",
+     "category": "Tourist attractions in Chennai"
+    },
+    {
+     "title": "Madhava Perumal temple, Mylapore",
+     "reason": "similar 79% merged into Adikesava Perumal temple, Mylapore",
+     "category": "Perumal temples in Chennai district"
+    },
+    {
+     "title": "Chembarambakkam Lake",
+     "reason": "district mismatch (Tiruvallur)",
+     "category": "Lakes of Chennai"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 260,
+ "merged": 278,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
