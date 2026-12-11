@@ -957,10 +957,183 @@
      "category": "Tourism in Andhra Pradesh: Tourist destinations"
     }
    ]
+  },
+  "andhra-pradesh:Visakhapatnam": {
+   "state": "andhra-pradesh",
+   "district": "Visakhapatnam",
+   "candidates": 57,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "TU 142 Aircraft Museum",
+     "lat": 17.718,
+     "lon": 83.32981,
+     "category": "Museum",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/TU_142_Aircraft_Museum",
+     "wikidata": "Q60743815",
+     "source": "Museums in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-biodiversity-park-visakhapatnam",
+     "parentName": "Biodiversity Park, Visakhapatnam",
+     "name": "VUDA Park",
+     "lat": 17.72408,
+     "lon": 83.33928,
+     "category": "Garden",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/VUDA_Park",
+     "wikidata": "Q24945964",
+     "source": "Parks in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Victory at Sea Memorial",
+     "lat": 17.7187,
+     "lon": 83.3322,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Victory_at_Sea_Memorial",
+     "wikidata": "Q38479267",
+     "source": "Tourist attractions in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Visakha Museum",
+     "lat": 17.72071,
+     "lon": 83.33383,
+     "category": "Museum",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Visakha_Museum",
+     "wikidata": "Q17027516",
+     "source": "Museums in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-children-s-arena",
+     "parentName": "Children's Arena",
+     "name": "Gurajada Kalakshetram, Visakhapatnam",
+     "lat": 17.72032,
+     "lon": 83.31847,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurajada_Kalakshetram,_Visakhapatnam",
+     "wikidata": "Q97185043",
+     "source": "Buildings and structures in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-rk-beach",
+     "parentName": "RK Beach",
+     "name": "Kali Temple, Visakhapatnam",
+     "lat": 17.71245,
+     "lon": 83.3186,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Temple,_Visakhapatnam",
+     "wikidata": "Q85773380",
+     "source": "Hindu temples in Visakhapatnam district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Rajiv Smruthi Bhavan",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "TU 142 Aircraft Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "Telugu Thalli Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "VMRDA Health Arena",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Parks in Visakhapatnam"
+    },
+    {
+     "title": "VUDA Park",
+     "reason": "merged into Biodiversity Park, Visakhapatnam",
+     "category": "Parks in Visakhapatnam"
+    },
+    {
+     "title": "Varaha Lakshmi Narasimha temple, Simhachalam",
+     "reason": "duplicate of Simhachalam Temple (93% duplicate - already available)",
+     "category": "Tourist attractions in Visakhapatnam"
+    },
+    {
+     "title": "Victory at Sea Memorial",
+     "reason": "merged into INS Kursura",
+     "category": "Tourist attractions in Visakhapatnam"
+    },
+    {
+     "title": "Visakha Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (nemtron: same place (identical temple different word order))",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    },
+    {
+     "title": "Gurajada Kalakshetram, Visakhapatnam",
+     "reason": "merged into Children's Arena",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Kala Bharati",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Kali Temple, Visakhapatnam",
+     "reason": "merged into RK Beach",
+     "category": "Hindu temples in Visakhapatnam district"
+    },
+    {
+     "title": "Millennium IT Towers",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "St. Stephen's Orthodox Church, Visakhapatnam",
+     "reason": "nemtron: place - Active church, not a leisure tourism site",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Visakhapatnam Town Hall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Beach",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Tourist destinations"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 8,
+ "merged": 14,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
