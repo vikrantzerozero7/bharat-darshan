@@ -4280,10 +4280,86 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "maharashtra:Thane": {
+   "state": "maharashtra",
+   "district": "Thane",
+   "candidates": 15,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 621,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-kopineshwar-mandir-thane",
+     "parentName": "Kopineshwar Mandir, Thane",
+     "name": "Masunda Lake",
+     "lat": 19.193,
+     "lon": 72.974,
+     "category": "Lake",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Masunda_Lake",
+     "wikidata": "Q60754378",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-tulshi-dam",
+     "parentName": "Tulshi Dam",
+     "name": "Tulsi Lake",
+     "lat": 19.1901,
+     "lon": 72.9179,
+     "category": "Lake",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Lake",
+     "wikidata": "Q3630420",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Masunda Lake",
+     "reason": "merged into Kopineshwar Mandir, Thane",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Salsette Island",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tulsi Lake",
+     "reason": "merged into Tulshi Dam",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vihar Lake",
+     "reason": "duplicate",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Lake Shore Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "2013 Thane building collapse",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panchpakhadi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 21,
- "merged": 120,
+ "merged": 122,
  "review": 723,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
