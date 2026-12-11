@@ -21855,10 +21855,48 @@
      "category": "Buildings and structures in Surat"
     }
    ]
+  },
+  "gujarat:Surendranagar": {
+   "state": "gujarat",
+   "district": "Surendranagar",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-madhavav",
+     "parentName": "Madhavav",
+     "name": "Ranakdevi's Temple",
+     "lat": 22.7136,
+     "lon": 71.6761,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranakdevi%27s_Temple",
+     "wikidata": "Q63347592",
+     "source": "Tourist attractions in Surendranagar district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ranakdevi's Temple",
+     "reason": "merged into Madhavav",
+     "category": "Tourist attractions in Surendranagar district"
+    },
+    {
+     "title": "Wadhwan",
+     "reason": "nemtron: town - Town not a tourist attraction",
+     "category": "Tourist attractions in Surendranagar district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 506,
+ "merged": 507,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
