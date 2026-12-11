@@ -21741,10 +21741,48 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Rajkot": {
+   "state": "gujarat",
+   "district": "Rajkot",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-mahatma-gandhi-museum-rajkot",
+     "parentName": "Mahatma Gandhi Museum, Rajkot",
+     "name": "Kaba Gandhi No Delo",
+     "lat": 22.29707,
+     "lon": 70.805,
+     "category": "Museum",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
+     "wikidata": "Q6343704",
+     "source": "Tourist attractions in Rajkot district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Crystal Mall Rajkot",
+     "reason": "nemtron: place - Shopping mall not a tourist attraction",
+     "category": "Buildings and structures in Rajkot"
+    },
+    {
+     "title": "Kaba Gandhi No Delo",
+     "reason": "merged into Mahatma Gandhi Museum, Rajkot",
+     "category": "Tourist attractions in Rajkot district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 503,
+ "merged": 504,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
