@@ -5094,10 +5094,140 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Kannur": {
+   "state": "kerala",
+   "district": "Kannur",
+   "candidates": 47,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 721,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-kallarkutty-dam",
+     "parentName": "Kallarkutty Dam",
+     "name": "Pazhassi Dam",
+     "lat": 11.97833,
+     "lon": 75.61194,
+     "category": "Nature",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pazhassi_Dam",
+     "wikidata": "Q16137945",
+     "source": "Buildings and structures in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-overbury-s-folly",
+     "parentName": "Overbury's Folly",
+     "name": "Tellicherry Fort",
+     "lat": 11.74829,
+     "lon": 75.48613,
+     "category": "Fort",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tellicherry_Fort",
+     "wikidata": "Q3523380",
+     "source": "Tourist attractions in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-rajarajeshwara-temple",
+     "parentName": "Rajarajeshwara Temple",
+     "name": "Kapalikulangara Sree Mahavishnu Temple",
+     "lat": 12.05241,
+     "lon": 75.35648,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapalikulangara_Sree_Mahavishnu_Temple",
+     "wikidata": "Q19459410",
+     "source": "Hindu temples in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sri-lakshmi-narasimha-temple-thalassery",
+     "parentName": "Sri Lakshmi Narasimha Temple, Thalassery",
+     "name": "Odathil Mosque",
+     "lat": 11.74861,
+     "lon": 75.49,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Odathil_Mosque",
+     "wikidata": "Q7077280",
+     "source": "Religious buildings and structures in Kannur district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-sri-lakshmi-narasimha-temple-thalassery",
+     "parentName": "Sri Lakshmi Narasimha Temple, Thalassery",
+     "name": "Sree Sundareswara Temple",
+     "lat": 11.74611,
+     "lon": 75.49194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sree_Sundareswara_Temple",
+     "wikidata": "Q17027372",
+     "source": "Hindu temples in Kannur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ezhimala",
+     "reason": "outside state (Karnataka)",
+     "category": "Tourist attractions in Kannur district"
+    },
+    {
+     "title": "Pazhassi Dam",
+     "reason": "merged into Kallarkutty Dam",
+     "category": "Buildings and structures in Kannur district"
+    },
+    {
+     "title": "Roman Catholic Diocese of Kannur",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Kannur district"
+    },
+    {
+     "title": "Tellicherry Fort",
+     "reason": "merged into Overbury's Folly",
+     "category": "Tourist attractions in Kannur district"
+    },
+    {
+     "title": "Thavakkara Bus Terminal Kannur",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kannur"
+    },
+    {
+     "title": "Archeparchy of Tellicherry",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Churches in Kannur district"
+    },
+    {
+     "title": "Kapalikulangara Sree Mahavishnu Temple",
+     "reason": "merged into Rajarajeshwara Temple",
+     "category": "Hindu temples in Kannur district"
+    },
+    {
+     "title": "Odathil Mosque",
+     "reason": "merged into Sri Lakshmi Narasimha Temple, Thalassery",
+     "category": "Religious buildings and structures in Kannur district"
+    },
+    {
+     "title": "Sree Sundareswara Temple",
+     "reason": "merged into Sri Lakshmi Narasimha Temple, Thalassery",
+     "category": "Hindu temples in Kannur district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 143,
+ "merged": 148,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
