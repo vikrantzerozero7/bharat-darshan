@@ -301,10 +301,58 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "bihar:Madhubani": {
+   "state": "bihar",
+   "district": "Madhubani",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 123,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-navlakha-palace",
+     "parentName": "Navlakha Palace",
+     "name": "Naulakha Palace",
+     "lat": 26.40278,
+     "lon": 86.17056,
+     "category": "Palace",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Naulakha_Palace",
+     "wikidata": "Q23128848",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Naulakha Palace",
+     "reason": "merged into Navlakha Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 9,
+ "merged": 10,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
