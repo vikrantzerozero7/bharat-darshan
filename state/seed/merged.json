@@ -132,7 +132,7 @@
    "addedAt": "2026-12-11"
   }
  ],
- "updated": "2026-12-11T10:46:17",
+ "updated": "2026-12-11T11:17:04",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -961,19 +961,49 @@
    "addedAt": "2026-12-07"
   },
   {
-   "parent": "rajasthan-city-palace-udaipur",
-   "parentName": "City Palace, Udaipur",
-   "name": "Karni Mata, Udaipur",
-   "lat": 24.56586,
-   "lon": 73.6883,
-   "category": "Temple",
-   "distanceKm": 0.46,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Karni_Mata,_Udaipur",
-   "wikidata": "Q24948316",
-   "source": "Hindu temples in Udaipur",
+   "parent": "rajasthan-city-palace-jaipur",
+   "parentName": "City Palace, Jaipur",
+   "name": "Rambagh Palace, Jaipur",
+   "lat": 26.8981,
+   "lon": 75.8081,
+   "category": "Palace",
+   "distanceKm": 0.66,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
+   "wikidata": "Q7289168",
+   "source": "Wikipedia geosearch",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-10"
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "rajasthan-city-palace-jaipur",
+   "parentName": "City Palace, Jaipur",
+   "name": "Diggi Palace",
+   "lat": 26.91,
+   "lon": 75.81254,
+   "category": "Palace",
+   "distanceKm": 0.66,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Diggi_Palace",
+   "wikidata": "Q5275656",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "rajasthan-city-park-jaipur",
+   "parentName": "City Park, Jaipur",
+   "name": "Jaipur Zoo",
+   "lat": 26.91224,
+   "lon": 75.82144,
+   "category": "Wildlife",
+   "distanceKm": 0.2,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Jaipur_Zoo",
+   "wikidata": "Q15229182",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-11"
   }
  ],
  "assam": [
@@ -1676,21 +1706,6 @@
    "source": "Hindu temples in Sitamarhi district",
    "nemtron": true,
    "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-lokeshwar-nath-mahadev-mandir",
-   "parentName": "Lokeshwar Nath Mahadev Mandir",
-   "name": "Shukeshwar Nath Mahadev Mandir",
-   "lat": 26.76899,
-   "lon": 85.37722,
-   "category": "Temple",
-   "distanceKm": 18.44,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Shukeshwar_Nath_Mahadev_Mandir",
-   "wikidata": "Q123411799",
-   "source": "Shiva temples in Sitamarhi district",
-   "nemtron": true,
-   "similarity": 0.791,
-   "addedAt": "2026-12-11"
   }
  ],
  "arunachal-pradesh": [
@@ -3298,6 +3313,20 @@
    "source": "Hindu temples in Bengaluru",
    "nemtron": true,
    "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "karnataka-dodda-ganeshana-gudi",
+   "parentName": "Dodda Ganeshana Gudi",
+   "name": "Basavanagudi inscriptions and hero stones",
+   "lat": 12.94199,
+   "lon": 77.56827,
+   "category": "Monument",
+   "distanceKm": 0.1,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Basavanagudi_inscriptions_and_hero_stones",
+   "wikidata": "Q131319950",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
   }
  ],
  "maharashtra": [
@@ -4533,6 +4562,34 @@
    "source": "Tourist attractions in Pune",
    "nemtron": true,
    "addedAt": "2026-12-10"
+  },
+  {
+   "parent": "maharashtra-sarasbaug",
+   "parentName": "Sarasbaug",
+   "name": "Sarasbaug Ganpati",
+   "lat": 18.50088,
+   "lon": 73.85301,
+   "category": "Temple",
+   "distanceKm": 0.01,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sarasbaug_Ganpati",
+   "wikidata": "Q7423203",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "maharashtra-dashabhuja-ganapati-temple-pune",
+   "parentName": "Dashabhuja Ganapati Temple, Pune",
+   "name": "Joshi's Museum of Miniature Railway",
+   "lat": 18.50163,
+   "lon": 73.82221,
+   "category": "Museum",
+   "distanceKm": 0.6,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Joshi%27s_Museum_of_Miniature_Railway",
+   "wikidata": "Q15229762",
+   "source": "Review queue retry",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
   }
  ],
  "andhra-pradesh": [
@@ -5729,6 +5786,20 @@
    "source": "Tourist attractions in Ahmedabad",
    "nemtron": true,
    "addedAt": "2026-12-10"
+  },
+  {
+   "parent": "gujarat-calico-museum-of-textiles",
+   "parentName": "Calico Museum of Textiles",
+   "name": "Shahibaug",
+   "lat": 23.058,
+   "lon": 72.593,
+   "category": "Palace",
+   "distanceKm": 0.53,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shahibaug",
+   "wikidata": "Q7461621",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
   }
  ],
  "himachal-pradesh": [
@@ -11088,6 +11159,20 @@
    "source": "Parks in Hyderabad, India",
    "nemtron": true,
    "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "telangana-all-saints-church-secunderabad",
+   "parentName": "All Saints Church, Secunderabad",
+   "name": "Centenary Methodist Church, Hyderabad",
+   "lat": 17.39444,
+   "lon": 78.47211,
+   "category": "Monument",
+   "distanceKm": 0.54,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Centenary_Methodist_Church,_Hyderabad",
+   "wikidata": "Q5059084",
+   "source": "Review queue retry",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
   }
  ],
  "uttarakhand": [
@@ -12285,111 +12370,6 @@
    "nemtron": true,
    "similarity": 0.708,
    "addedAt": "2026-12-09"
-  },
-  {
-   "parent": "uttar-pradesh-sant-ravidas-ghat",
-   "parentName": "Sant Ravidas Ghat",
-   "name": "Jain Ghat",
-   "lat": 25.29309,
-   "lon": 83.00693,
-   "category": "Monument",
-   "distanceKm": 0.38,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Jain_Ghat",
-   "wikidata": "Q141309188",
-   "source": "Ghats in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-varanasi",
-   "parentName": "Varanasi",
-   "name": "Jantar Mantar, Varanasi",
-   "lat": 25.30772,
-   "lon": 83.0107,
-   "category": "Monument",
-   "distanceKm": 0.34,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Varanasi",
-   "wikidata": "Q21069423",
-   "source": "Tourist attractions in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-sant-ravidas-ghat",
-   "parentName": "Sant Ravidas Ghat",
-   "name": "Lalita Ghat",
-   "lat": 25.31001,
-   "lon": 83.01328,
-   "category": "Monument",
-   "distanceKm": 0.28,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Ghat",
-   "wikidata": "Q24913614",
-   "source": "Ghats in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-sant-ravidas-ghat",
-   "parentName": "Sant Ravidas Ghat",
-   "name": "Manikarnika Ghat",
-   "lat": 25.31087,
-   "lon": 83.01409,
-   "category": "Monument",
-   "distanceKm": 0.35,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Manikarnika_Ghat",
-   "wikidata": "Q3630417",
-   "source": "Tourist attractions in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-sant-ravidas-ghat",
-   "parentName": "Sant Ravidas Ghat",
-   "name": "Munshi Ghat",
-   "lat": 25.30569,
-   "lon": 83.00991,
-   "category": "Monument",
-   "distanceKm": 0.57,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Munshi_Ghat",
-   "wikidata": "Q15983446",
-   "source": "Ghats in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-sant-ravidas-ghat",
-   "parentName": "Sant Ravidas Ghat",
-   "name": "Scindia Ghat",
-   "lat": 25.31215,
-   "lon": 83.01342,
-   "category": "Monument",
-   "distanceKm": 0.32,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Scindia_Ghat",
-   "wikidata": "Q7433927",
-   "source": "Ghats in Varanasi",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "uttar-pradesh-varanasi",
-   "parentName": "Varanasi",
-   "name": "Sarnath",
-   "lat": 25.378,
-   "lon": 83.0251,
-   "category": "Monument",
-   "distanceKm": 0.32,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath",
-   "wikidata": "",
-   "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
   }
  ],
  "west-bengal": [
@@ -13722,19 +13702,18 @@
    "addedAt": "2026-12-10"
   },
   {
-   "parent": "west-bengal-christ-church-bardhaman",
-   "parentName": "Christ Church Bardhaman",
-   "name": "Bardhaman",
-   "lat": 23.23333,
-   "lon": 87.86667,
-   "category": "Heritage Town",
-   "distanceKm": 0.79,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Bardhaman",
-   "wikidata": "",
-   "source": "Tourism in West Bengal: Pilgrimages",
+   "parent": "west-bengal-zakaria-street",
+   "parentName": "Zakaria Street",
+   "name": "Nakhoda Mosque",
+   "lat": 22.57639,
+   "lon": 88.35583,
+   "category": "Dargah",
+   "distanceKm": 0.25,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Nakhoda_Mosque",
+   "wikidata": "Q12062296",
+   "source": "Wikipedia geosearch",
    "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-10"
+   "addedAt": "2026-12-11"
   }
  ],
  "jammu-kashmir": [
@@ -15582,6 +15561,63 @@
    "source": "Hindu temples in Thrissur",
    "nemtron": true,
    "addedAt": "2026-12-10"
+  },
+  {
+   "parent": "kerala-kanakakkunnu-palace",
+   "parentName": "Kanakakkunnu Palace",
+   "name": "Belhaven Palace",
+   "lat": 8.51556,
+   "lon": 76.95667,
+   "category": "Palace",
+   "distanceKm": 0.57,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Belhaven_Palace",
+   "wikidata": "Q85746430",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "kerala-neyyar-wildlife-sanctuary",
+   "parentName": "Neyyar Wildlife Sanctuary",
+   "name": "Kottur Elephant Sanctuary and Rehabilitation Centre",
+   "lat": 8.4,
+   "lon": 77.16,
+   "category": "Wildlife",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kottur_Elephant_Sanctuary_and_Rehabilitation_Centre",
+   "wikidata": "Q105806882",
+   "source": "Review queue retry",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "kerala-shakthan-thampuran-palace",
+   "parentName": "Shakthan Thampuran Palace",
+   "name": "Thiruvambadi Sri Krishna Temple",
+   "lat": 10.5334,
+   "lon": 76.2116,
+   "category": "Temple",
+   "distanceKm": 0.57,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvambadi_Sri_Krishna_Temple",
+   "wikidata": "Q7785496",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "kerala-archaeological-museum-thrissur",
+   "parentName": "Archaeological Museum, Thrissur",
+   "name": "East Fort, Thrissur",
+   "lat": 10.52278,
+   "lon": 76.22556,
+   "category": "Fort",
+   "distanceKm": 0.23,
+   "wikiUrl": "https://en.wikipedia.org/wiki/East_Fort,_Thrissur",
+   "wikidata": "Q18389059",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-11"
   }
  ],
  "haryana": [
@@ -18033,6 +18069,146 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Hafiz_Ahmad_Khan_Mosque",
    "wikidata": "Q5638358",
    "source": "Mosques in Chennai",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-natesan-park",
+   "parentName": "Natesan Park",
+   "name": "Sri Venkateswara Swamy Temple, T. Nagar",
+   "lat": 13.0357,
+   "lon": 80.2364,
+   "category": "Temple",
+   "distanceKm": 0.2,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sri_Venkateswara_Swamy_Temple,_T._Nagar",
+   "wikidata": "Q7585801",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-st-andrew-s-church-chennai",
+   "parentName": "St. Andrew's Church, Chennai",
+   "name": "Tamil Nadu Police Museum, Chennai",
+   "lat": 13.07412,
+   "lon": 80.26261,
+   "category": "Museum",
+   "distanceKm": 0.64,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tamil_Nadu_Police_Museum,_Chennai",
+   "wikidata": "Q108807889",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+   "parentName": "Malleeswarar Temple, Mylapore",
+   "name": "Thiruvalluvar Temple, Mylapore",
+   "lat": 13.03981,
+   "lon": 80.27107,
+   "category": "Temple",
+   "distanceKm": 0.21,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvalluvar_Temple,_Mylapore",
+   "wikidata": "Q7785491",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-st-george-s-cathedral-chennai",
+   "parentName": "St. George's Cathedral, Chennai",
+   "name": "Thousand Lights Mosque",
+   "lat": 13.055,
+   "lon": 80.255,
+   "category": "Dargah",
+   "distanceKm": 0.45,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Thousand_Lights_Mosque",
+   "wikidata": "Q3535254",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-jewish-cemetery-chennai",
+   "parentName": "Jewish cemetery, Chennai",
+   "name": "Tirttapaleeswarar Temple, Triplicane",
+   "lat": 13.04798,
+   "lon": 80.27436,
+   "category": "Temple",
+   "distanceKm": 0.14,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tirttapaleeswarar_Temple,_Triplicane",
+   "wikidata": "Q61064578",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-annai-velankanni-shrine-chennai",
+   "parentName": "Annai Velankanni Shrine, Chennai",
+   "name": "Varasiddhi Vinayaka Temple",
+   "lat": 13.0004,
+   "lon": 80.267,
+   "category": "Temple",
+   "distanceKm": 0.67,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Varasiddhi_Vinayaka_Temple",
+   "wikidata": "Q7915473",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+   "parentName": "Malleeswarar Temple, Mylapore",
+   "name": "Virupakshiswarar Temple, Mylapore",
+   "lat": 13.03874,
+   "lon": 80.27412,
+   "category": "Temple",
+   "distanceKm": 0.15,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Virupakshiswarar_Temple,_Mylapore",
+   "wikidata": "Q112133892",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-malleeswarar-temple-mylapore",
+   "parentName": "Malleeswarar Temple, Mylapore",
+   "name": "Apparswami Temple",
+   "lat": 13.04028,
+   "lon": 80.26747,
+   "category": "Temple",
+   "distanceKm": 0.59,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Apparswami_Temple",
+   "wikidata": "Q4780945",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-parasuramalingeswarar-temple",
+   "parentName": "Parasuramalingeswarar Temple",
+   "name": "Ayanavaram Kariyamanikka Perumal Temple",
+   "lat": 13.09733,
+   "lon": 80.22587,
+   "category": "Temple",
+   "distanceKm": 0.04,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Ayanavaram_Kariyamanikka_Perumal_Temple",
+   "wikidata": "Q120102525",
+   "source": "Wikipedia geosearch",
+   "nemtron": true,
+   "addedAt": "2026-12-11"
+  },
+  {
+   "parent": "tamil-nadu-ayodhya-mandapam",
+   "parentName": "Ayodhya Mandapam",
+   "name": "Kasi Viswanatha Temple, West Mambalam",
+   "lat": 13.03589,
+   "lon": 80.22519,
+   "category": "Temple",
+   "distanceKm": 0.58,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kasi_Viswanatha_Temple,_West_Mambalam",
+   "wikidata": "Q6374499",
+   "source": "Wikipedia geosearch",
    "nemtron": true,
    "addedAt": "2026-12-11"
   }
