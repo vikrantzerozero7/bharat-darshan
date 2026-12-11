@@ -21411,10 +21411,138 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Kutch": {
+   "state": "gujarat",
+   "district": "Kutch",
+   "candidates": 30,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 195,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Bhujia Hill",
+     "lat": 23.24655,
+     "lon": 69.69074,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhujia_Hill",
+     "wikidata": "Q24950052",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "New Swaminarayan temple, Bhuj",
+     "lat": 23.24611,
+     "lon": 69.66444,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Swaminarayan_temple,_Bhuj",
+     "wikidata": "Q7503874",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-aina-mahal",
+     "parentName": "Aina Mahal",
+     "name": "Prag Mahal",
+     "lat": 23.25479,
+     "lon": 69.66833,
+     "category": "Palace",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prag_Mahal",
+     "wikidata": "Q2764994",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Swaminarayan Mandir, Bhuj",
+     "lat": 23.24635,
+     "lon": 69.66432,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Swaminarayan_Mandir,_Bhuj",
+     "wikidata": "Q7503875",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Hamirsar Lake",
+     "lat": 23.25139,
+     "lon": 69.66417,
+     "category": "Lake",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hamirsar_Lake",
+     "wikidata": "Q5645334",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Smritivan Earthquake Memorial and Museum",
+     "lat": 23.24206,
+     "lon": 69.69134,
+     "category": "Museum",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Smritivan_Earthquake_Memorial_and_Museum",
+     "wikidata": "Q113649401",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhujia Hill",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "New Swaminarayan temple, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Prag Mahal",
+     "reason": "merged into Aina Mahal",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Swaminarayan Mandir, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Hamirsar Lake",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Smritivan Earthquake Memorial and Museum",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Tuna Port",
+     "reason": "nemtron: place - Commercial port, not a tourist attraction",
+     "category": "Tourist attractions in Kutch district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 494,
+ "merged": 500,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
