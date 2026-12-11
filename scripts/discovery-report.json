@@ -2001,11 +2001,58 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "karnataka:Mysore": {
+   "state": "karnataka",
+   "district": "Mysore",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 344,
+   "added": [
+    {
+     "name": "Nugu Wildlife Sanctuary",
+     "district": "Mysore",
+     "category": "Wildlife",
+     "wikidata": "Q110078279",
+     "lat": 11.93056,
+     "lon": 76.45556,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "nemtron: belongs to Tamil Nadu, not Karnataka",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Group of temples at Talakadu, Karnataka",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nugu Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Group of temples at Talakadu, Karnataka",
+     "reason": "district mismatch (Mysuru)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 6,
+ "written": 7,
  "merged": 66,
- "review": 733,
+ "review": 732,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
