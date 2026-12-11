@@ -8035,10 +8035,122 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Murshidabad": {
+   "state": "west-bengal",
+   "district": "Murshidabad",
+   "candidates": 18,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 251,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-bhavaniswar-mandir",
+     "parentName": "Bhavaniswar Mandir",
+     "name": "Char Bangla Temples",
+     "lat": 24.2521,
+     "lon": 88.2436,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Char_Bangla_Temples",
+     "wikidata": "Q56378952",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Madina Mosque",
+     "lat": 24.18744,
+     "lon": 88.26827,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madina_Mosque_(Bengal)",
+     "wikidata": "Q6727776",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Yellow Mosque",
+     "lat": 24.1873,
+     "lon": 88.2679,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yellow_Mosque",
+     "wikidata": "Q56380183",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jafarganj-cemetery",
+     "parentName": "Jafarganj Cemetery",
+     "name": "Tomb of Azimunissa Begum",
+     "lat": 24.1987,
+     "lon": 88.2647,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Azimunissa_Begum",
+     "wikidata": "Q56374510",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Char Bangla Temples",
+     "reason": "merged into Bhavaniswar Mandir",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Madina Mosque",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Yellow Mosque",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Tomb of Azimunissa Begum",
+     "reason": "merged into Jafarganj Cemetery",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 37,
- "merged": 210,
+ "merged": 214,
  "review": 716,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
