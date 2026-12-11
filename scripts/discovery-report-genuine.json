@@ -5718,10 +5718,124 @@
      "category": "Hindu temples in Kollam district"
     }
    ]
+  },
+  "kerala:Kottayam": {
+   "state": "kerala",
+   "district": "Kottayam",
+   "candidates": 78,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 721,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Talikotta Mahadeva Temple",
+     "lat": 9.59633,
+     "lon": 76.5066,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Talikotta_Mahadeva_Temple",
+     "wikidata": "Q13112423",
+     "source": "Hindu temples in Kottayam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Thazhathangady Juma Mosque",
+     "lat": 9.59861,
+     "lon": 76.50556,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque",
+     "wikidata": "Q7711587",
+     "source": "Religious buildings and structures in Kottayam district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-changanassery",
+     "parentName": "Changanassery",
+     "name": "Holy Family Syro-Malabar Church, Mannila",
+     "lat": 9.46667,
+     "lon": 76.55,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Family_Syro-Malabar_Church,_Mannila",
+     "wikidata": "Q5885456",
+     "source": "Churches in Kottayam district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Diocese of Vijayapuram",
+     "reason": "nemtron: organisation - Administrative office, not tourist site",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Elamgulam Sree Dharma Shastha Temple",
+     "reason": "duplicate of Elamgulam Sree Dharma Sastha Temple (99% duplicate - already available)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Kottayam",
+     "reason": "nemtron: generic name (Administrative center, not a tourist attraction)",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Pala, Kerala",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "St. Mary's Orthodox Church, Maikavu",
+     "reason": "duplicate",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Talikotta Mahadeva Temple",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Thazhathangady Juma Mosque",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Religious buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Vaikom Sree Mahadeva Temple",
+     "reason": "duplicate of Vaikom Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Kottayam district"
+    },
+    {
+     "title": "Holy Family Syro-Malabar Church, Mannila",
+     "reason": "merged into Changanassery",
+     "category": "Churches in Kottayam district"
+    },
+    {
+     "title": "Kottayam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kottayam district"
+    },
+    {
+     "title": "Teekoy",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Kottayam district"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 168,
+ "merged": 171,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
