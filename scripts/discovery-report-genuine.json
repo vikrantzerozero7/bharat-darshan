@@ -11895,10 +11895,177 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Nilgiris": {
+   "state": "tamil-nadu",
+   "district": "Nilgiris",
+   "candidates": 40,
+   "considered": 20,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 750,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ooty",
+     "parentName": "Ooty",
+     "name": "Holy Trinity Church, Ooty",
+     "lat": 11.41344,
+     "lon": 76.70206,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
+     "wikidata": "Q5886565",
+     "source": "Churches in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-frog-hill-view-point",
+     "parentName": "Frog Hill View Point",
+     "name": "Needle Rock View Point",
+     "lat": 11.49917,
+     "lon": 76.52139,
+     "category": "Nature",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+     "wikidata": "Q6986589",
+     "source": "Tourist attractions in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ooty",
+     "parentName": "Ooty",
+     "name": "St. Stephen's Church, Udhagamandalam",
+     "lat": 11.41469,
+     "lon": 76.70206,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Udhagamandalam",
+     "wikidata": "Q7591741",
+     "source": "Churches in Nilgiris district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-ooty-racecourse",
+     "parentName": "Ooty Racecourse",
+     "name": "Western Catchments",
+     "lat": 11.40418,
+     "lon": 76.69462,
+     "category": "Nature",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Western_Catchments",
+     "wikidata": "Q7987696",
+     "source": "Tourist attractions in Nilgiris district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Holy Trinity Church, Ooty",
+     "reason": "merged into Ooty",
+     "category": "Churches in Nilgiris district"
+    },
+    {
+     "title": "Kundah Power House",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Moyar hydro-electric power house",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nilgiris district"
+    },
+    {
+     "title": "Mukurthi National Park",
+     "reason": "outside state (Kerala)",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Needle Rock View Point",
+     "reason": "merged into Frog Hill View Point",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Sim's Park, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "St. Stephen's Church, Udhagamandalam",
+     "reason": "merged into Ooty",
+     "category": "Churches in Nilgiris district"
+    },
+    {
+     "title": "Wellington, Tamil Nadu",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Western Catchments",
+     "reason": "merged into Ooty Racecourse",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Droog Fort, Coonoor",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Wellington Cantonment",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Nilgiris district"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 351,
+ "merged": 355,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
