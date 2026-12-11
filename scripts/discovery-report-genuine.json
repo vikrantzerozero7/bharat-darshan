@@ -24267,10 +24267,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Anuppur": {
+   "state": "madhya-pradesh",
+   "district": "Anuppur",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-amarkantak",
+     "parentName": "Amarkantak",
+     "name": "Sarvodaya Jain temple",
+     "lat": 22.67917,
+     "lon": 81.75972,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarvodaya_Jain_temple",
+     "wikidata": "",
+     "source": "Anuppur district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khajuraho",
+     "reason": "duplicate",
+     "category": "Tourism in Madhya Pradesh: World heritage sites"
+    },
+    {
+     "title": "Sarvodaya Jain temple",
+     "reason": "merged into Amarkantak",
+     "category": "Anuppur district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 535,
+ "merged": 536,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
