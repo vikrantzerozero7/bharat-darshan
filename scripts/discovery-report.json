@@ -2385,10 +2385,76 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Kottayam": {
+   "state": "kerala",
+   "district": "Kottayam",
+   "candidates": 11,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 721,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Talikotta Mahadeva Temple",
+     "lat": 9.59633,
+     "lon": 76.5066,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Talikotta_Mahadeva_Temple",
+     "wikidata": "Q13112423",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-st-mary-s-orthodox-church-kottayam",
+     "parentName": "St. Mary's Orthodox Church, Kottayam",
+     "name": "Thazhathangady Juma Mosque",
+     "lat": 9.59861,
+     "lon": 76.50556,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thazhathangady_Juma_Mosque",
+     "wikidata": "Q7711587",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Pentecostal Theological Seminary, Kottayam",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Talikotta Mahadeva Temple",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thazhathangady Juma Mosque",
+     "reason": "merged into St. Mary's Orthodox Church, Kottayam",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Diocese of Vijayapuram",
+     "reason": "nemtron: organisation - Administrative office, not tourist site",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 8,
- "merged": 70,
+ "merged": 72,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
