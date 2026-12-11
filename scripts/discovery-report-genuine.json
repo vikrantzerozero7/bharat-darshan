@@ -8849,10 +8849,60 @@
      "category": "Dams in Satara district"
     }
    ]
+  },
+  "maharashtra:Sindhudurg": {
+   "state": "maharashtra",
+   "district": "Sindhudurg",
+   "candidates": 20,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 621,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-sindhudurg-fort",
+     "parentName": "Sindhudurg Fort",
+     "name": "Vijaydurg Fort",
+     "lat": 16.56083,
+     "lon": 73.33333,
+     "category": "Fort",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vijaydurg_Fort",
+     "wikidata": "Q3827850",
+     "source": "Forts in Sindhudurg district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tarkarli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Sindhudurg district"
+    },
+    {
+     "title": "Vijaydurg Fort",
+     "reason": "similar 71% merged into Sindhudurg Fort",
+     "category": "Forts in Sindhudurg district"
+    },
+    {
+     "title": "Vijaydurg Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Sindhudurg district"
+    },
+    {
+     "title": "Mahamadwadi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Sindhudurg district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 258,
+ "merged": 259,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
