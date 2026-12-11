@@ -3321,10 +3321,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "maharashtra:Ahmednagar": {
+   "state": "maharashtra",
+   "district": "Ahmednagar",
+   "candidates": 3,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 621,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-cavalry-tank-museum-ahmednagar",
+     "parentName": "Cavalry Tank Museum, Ahmednagar",
+     "name": "Farah Bagh",
+     "lat": 19.06828,
+     "lon": 74.75202,
+     "category": "Palace",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Farah_Bagh",
+     "wikidata": "Q15217339",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Farah Bagh",
+     "reason": "merged into Cavalry Tank Museum, Ahmednagar",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 14,
- "merged": 98,
+ "merged": 99,
  "review": 730,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
