@@ -5832,10 +5832,141 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Kozhikode": {
+   "state": "kerala",
+   "district": "Kozhikode",
+   "candidates": 48,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 721,
+   "added": [],
+   "merged": [
+    {
+     "parent": "kerala-marine-cemetery",
+     "parentName": "Marine Cemetery",
+     "name": "Beypore Lighthouse",
+     "lat": 11.15827,
+     "lon": 75.80585,
+     "category": "Monument",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Beypore_Lighthouse",
+     "wikidata": "Q16137790",
+     "source": "Buildings and structures in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-kozhikkode-lighthouse",
+     "parentName": "Kozhikkode Lighthouse",
+     "name": "Kozhikode Beach",
+     "lat": 11.25607,
+     "lon": 75.7694,
+     "category": "Nature",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kozhikode_Beach",
+     "wikidata": "Q56240718",
+     "source": "Tourist attractions in Kozhikode",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "kerala-lulu-mall-kozhikode",
+     "parentName": "Lulu Mall, Kozhikode",
+     "name": "Valayanad Devi Temple",
+     "lat": 11.24385,
+     "lon": 75.8039,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Valayanad_Devi_Temple",
+     "wikidata": "Q7909295",
+     "source": "Hindu temples in Kozhikode district",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-muchundi-mosque",
+     "parentName": "Muchundi Mosque",
+     "name": "Kuttichira Beach",
+     "lat": 11.24289,
+     "lon": 75.77927,
+     "category": "Nature",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuttichira_Beach",
+     "wikidata": "Q7780984",
+     "source": "Kozhikode beach",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-mishkal-mosque",
+     "parentName": "Mishkal Mosque",
+     "name": "Samoothiri Tower",
+     "lat": 11.25,
+     "lon": 75.77,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samoothiri_Tower",
+     "wikidata": "Q7410024",
+     "source": "Buildings and structures in Kozhikode",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Archdiocese of Calicut",
+     "reason": "nemtron: organisation - Ecclesiastical jurisdiction, not a tourist site",
+     "category": "Churches in Kozhikode district"
+    },
+    {
+     "title": "Beypore Lighthouse",
+     "reason": "merged into Marine Cemetery",
+     "category": "Buildings and structures in Kozhikode district"
+    },
+    {
+     "title": "Kozhikode Beach",
+     "reason": "similar 71% merged into Kozhikkode Lighthouse",
+     "category": "Tourist attractions in Kozhikode"
+    },
+    {
+     "title": "Payyanakkal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Sree Kattayattu Bhagavathi Kshethram",
+     "reason": "outside state (Tamil Nadu)",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Urumi 2 Weir",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Kozhikode district"
+    },
+    {
+     "title": "Valayanad Devi Temple",
+     "reason": "merged into Lulu Mall, Kozhikode",
+     "category": "Hindu temples in Kozhikode district"
+    },
+    {
+     "title": "Kuttichira Beach",
+     "reason": "merged into Muchundi Mosque",
+     "category": "Kozhikode beach"
+    },
+    {
+     "title": "Samoothiri Tower",
+     "reason": "merged into Mishkal Mosque",
+     "category": "Buildings and structures in Kozhikode"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 171,
+ "merged": 176,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
