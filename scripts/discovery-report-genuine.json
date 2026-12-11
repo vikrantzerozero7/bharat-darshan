@@ -8759,10 +8759,48 @@
      "category": "Tourist attractions in Parbhani district"
     }
    ]
+  },
+  "maharashtra:Ratnagiri": {
+   "state": "maharashtra",
+   "district": "Ratnagiri",
+   "candidates": 31,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 621,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-fattegad",
+     "parentName": "Fattegad",
+     "name": "Goa Fort",
+     "lat": 17.81553,
+     "lon": 73.09061,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Goa_Fort",
+     "wikidata": "Q13116997",
+     "source": "Forts in Ratnagiri district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Goa Fort",
+     "reason": "merged into Fattegad",
+     "category": "Forts in Ratnagiri district"
+    },
+    {
+     "title": "Guhagar",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Ratnagiri district"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 257,
+ "merged": 258,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
