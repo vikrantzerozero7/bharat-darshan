@@ -123,10 +123,127 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "andhra-pradesh:Visakhapatnam": {
+   "state": "andhra-pradesh",
+   "district": "Visakhapatnam",
+   "candidates": 13,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "TU 142 Aircraft Museum",
+     "lat": 17.718,
+     "lon": 83.32981,
+     "category": "Museum",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/TU_142_Aircraft_Museum",
+     "wikidata": "Q60743815",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Victory at Sea Memorial",
+     "lat": 17.7187,
+     "lon": 83.3322,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Victory_at_Sea_Memorial",
+     "wikidata": "Q38479267",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Visakha Museum",
+     "lat": 17.72071,
+     "lon": 83.33383,
+     "category": "Museum",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Visakha_Museum",
+     "wikidata": "Q17027516",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-rk-beach",
+     "parentName": "RK Beach",
+     "name": "Kali Temple, Visakhapatnam",
+     "lat": 17.71245,
+     "lon": 83.3186,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Temple,_Visakhapatnam",
+     "wikidata": "Q85773380",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Daba Gardens",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sagar Nagar",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Suryabagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "TU 142 Aircraft Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Varaha Lakshmi Narasimha temple, Simhachalam",
+     "reason": "duplicate of Simhachalam Temple (93% duplicate - already available)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Victory at Sea Memorial",
+     "reason": "merged into INS Kursura",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Visakha Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kali Temple, Visakhapatnam",
+     "reason": "merged into RK Beach",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sri TVS Rao Srikrishna Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "St. Stephen's Orthodox Church, Visakhapatnam",
+     "reason": "nemtron: place - Active church, not a leisure tourism site",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3,
+ "merged": 7,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
