@@ -2946,11 +2946,309 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "kerala:Thrissur": {
+   "state": "kerala",
+   "district": "Thrissur",
+   "candidates": 43,
+   "considered": 30,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 418,
+   "added": [
+    {
+     "name": "Trikkur Mahadeva Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q7841958",
+     "lat": 10.46186,
+     "lon": 76.27094,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Ayyanthole Karthyayani Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q7602876",
+     "lat": 10.53307,
+     "lon": 76.18803,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Kuttumuck Siva Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q6448618",
+     "lat": 10.54899,
+     "lon": 76.24034,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Mithranandapuram Vamanamoorthy Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q6881666",
+     "lat": 10.44648,
+     "lon": 76.20547,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thanikkudam Bhagavathi Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q7710399",
+     "lat": 10.57398,
+     "lon": 76.25975,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Thiruvullakkavu Sree Dharma Sastha Temple",
+     "district": "Thrissur",
+     "category": "Temple",
+     "wikidata": "Q7785567",
+     "lat": 10.44518,
+     "lon": 76.21594,
+     "sources": [
+      "geosearch",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "kerala-poonkunnam-siva-temple",
+     "parentName": "Poonkunnam Siva Temple",
+     "name": "Kuttankulangara Sri Krishna Temple",
+     "lat": 10.53729,
+     "lon": 76.207,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kuttankulangara_Sri_Krishna_Temple",
+     "wikidata": "Q15240904",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-vadakkunnathan-temple-thrissur",
+     "parentName": "Vadakkunnathan Temple, Thrissur",
+     "name": "Paramekkavu Bagavathi Temple",
+     "lat": 10.5247,
+     "lon": 76.2178,
+     "category": "Temple",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Paramekkavu_Bagavathi_Temple",
+     "wikidata": "Q7135186",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-shakthan-thampuran-palace",
+     "parentName": "Shakthan Thampuran Palace",
+     "name": "Thiruvambadi Sri Krishna Temple",
+     "lat": 10.5334,
+     "lon": 76.2116,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvambadi_Sri_Krishna_Temple",
+     "wikidata": "Q7785496",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "kerala-archaeological-museum-thrissur",
+     "parentName": "Archaeological Museum, Thrissur",
+     "name": "Thrissur Zoo",
+     "lat": 10.52997,
+     "lon": 76.22275,
+     "category": "Wildlife",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thrissur_Zoo",
+     "wikidata": "Q7798287",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-archaeological-museum-thrissur",
+     "parentName": "Archaeological Museum, Thrissur",
+     "name": "Chembukkavu Bhagavathy Temple",
+     "lat": 10.5317,
+     "lon": 76.224,
+     "category": "Temple",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chembukkavu_Bhagavathy_Temple",
+     "wikidata": "Q16257887",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "kerala-archaeological-museum-thrissur",
+     "parentName": "Archaeological Museum, Thrissur",
+     "name": "East Fort, Thrissur",
+     "lat": 10.52278,
+     "lon": 76.22556,
+     "category": "Fort",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/East_Fort,_Thrissur",
+     "wikidata": "Q18389059",
+     "source": "Wikipedia geosearch",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-11"
+    },
+    {
+     "parent": "kerala-poonkunnam-siva-temple",
+     "parentName": "Poonkunnam Siva Temple",
+     "name": "Punkunnam Seetha Ramaswamy Temple",
+     "lat": 10.53852,
+     "lon": 76.20152,
+     "category": "Temple",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Punkunnam_Seetha_Ramaswamy_Temple",
+     "wikidata": "Q7228733",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 11,
+   "rejected": [
+    {
+     "title": "Kuttankulangara Sri Krishna Temple",
+     "reason": "merged into Poonkunnam Siva Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Paramekkavu Bagavathi Temple",
+     "reason": "merged into Vadakkunnathan Temple, Thrissur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thiruvambadi Sri Krishna Temple",
+     "reason": "merged into Shakthan Thampuran Palace",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thrissur Zoo",
+     "reason": "merged into Archaeological Museum, Thrissur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Ayyanthole Karthyayani Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Bhavan's Vidya Mandir, Poochatty",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chembukkavu Bhagavathy Temple",
+     "reason": "merged into Archaeological Museum, Thrissur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "East Fort, Thrissur",
+     "reason": "similar 71% merged into Archaeological Museum, Thrissur",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kuttumuck Siva Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mary Matha Major Seminary",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Mithranandapuram Vamanamoorthy Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Punkunnam Seetha Ramaswamy Temple",
+     "reason": "merged into Poonkunnam Siva Temple",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thanikkudam Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Thiruvullakkavu Sree Dharma Sastha Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vadakke Madham Brahmaswam Vedic Research Centre",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Viyyoor Shiva Temple",
+     "reason": "no reusable photo",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Adi Annamalaiyar Temple, Adi Annamalai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Kerala",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanoor Sreekanteswaram Mahadeva Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chiravarampathukavu Bhagavathi Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Divine Retreat Centre, Muringoor",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jerusalem Retreat Center",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kanimangalam Sastha Temple",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 8,
- "merged": 91,
- "review": 732,
+ "written": 14,
+ "merged": 98,
+ "review": 730,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
