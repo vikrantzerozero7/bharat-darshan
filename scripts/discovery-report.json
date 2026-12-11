@@ -1106,10 +1106,88 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "haryana:Hisar": {
+   "state": "haryana",
+   "district": "Hisar",
+   "candidates": 13,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 62,
+   "added": [],
+   "merged": [
+    {
+     "parent": "haryana-st-thomas-church-hisar",
+     "parentName": "St. Thomas Church, Hisar",
+     "name": "Pranpir Badshah tomb",
+     "lat": 29.1477,
+     "lon": 75.7165,
+     "category": "Monument",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pranpir_Badshah_tomb",
+     "wikidata": "Q24950573",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Pranpir Badshah tomb",
+     "reason": "merged into St. Thomas Church, Hisar",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Central Sheep Breeding Farm",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Government Livestock Farm, Hisar",
+     "reason": "nemtron: organisation - Research institute, not tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Haryana Space Applications Centre, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Indo-Israeli Centre of Excellence for Animal Husbandary & Dairying, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Research Centre on Equines",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "National Research Centre on Plant Biotechnology, Hisar",
+     "reason": "nemtron: organisation - Research institute, not a tourist attraction",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tigrana, Bhiwani",
+     "reason": "nemtron: village - Not a tourist destination; archaeological village",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 41,
+ "merged": 42,
  "review": 738,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
