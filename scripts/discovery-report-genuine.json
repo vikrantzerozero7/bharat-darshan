@@ -4032,10 +4032,53 @@
      "category": "Churches in Mysore"
     }
    ]
+  },
+  "karnataka:Mysuru": {
+   "state": "karnataka",
+   "district": "Mysuru",
+   "candidates": 9,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 369,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "",
+     "source": "Tourism in Karnataka: Forts",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "Tourism in Karnataka: Palaces"
+    },
+    {
+     "title": "Aihole",
+     "reason": "duplicate",
+     "category": "Tourism in Karnataka: Caves"
+    },
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Tourism in Karnataka: Forts"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 111,
+ "merged": 112,
  "review": 733,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
