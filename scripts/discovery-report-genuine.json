@@ -13318,10 +13318,124 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Khandwa": {
+   "state": "madhya-pradesh",
+   "district": "Khandwa",
+   "candidates": 13,
+   "considered": 12,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 244,
+   "added": [
+    {
+     "name": "Indirasagar Dam",
+     "district": "Khandwa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 22.28389,
+     "lon": 76.47139,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Dada Darbar",
+     "district": "Khandwa",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 21.81861,
+     "lon": 76.33361,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-mamleshwar-temple",
+     "parentName": "Mamleshwar Temple",
+     "name": "Mandhata",
+     "lat": 22.25,
+     "lon": 76.15,
+     "category": "Temple",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandhata",
+     "wikidata": "",
+     "source": "Khandwa district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Omkareshwar Dam",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Omkareshwar Temple",
+     "reason": "duplicate of Omkareshwar (100% duplicate - already available)",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Mandhata",
+     "reason": "merged into Mamleshwar Temple",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Narmada Nagar",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Khandwa district"
+    },
+    {
+     "title": "Dada Darbar",
+     "reason": "no reusable photo",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Scenic Sailani Island",
+     "reason": "district unconfirmed by online api",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Khandwa Town",
+     "reason": "list-model: not a tourist place",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Sant Singaji Dham",
+     "reason": "district unconfirmed by online api",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Jain Temple Sidhwarkut",
+     "reason": "district unconfirmed by online api",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Khandwa Fort",
+     "reason": "district unconfirmed by online api",
+     "category": "Khandwa district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 45,
- "merged": 232,
+ "written": 47,
+ "merged": 233,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
