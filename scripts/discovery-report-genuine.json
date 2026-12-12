@@ -3805,10 +3805,60 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Meerut": {
+   "state": "uttar-pradesh",
+   "district": "Meerut",
+   "candidates": 13,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-clock-tower-meerut",
+     "parentName": "Clock Tower, Meerut",
+     "name": "Meerut",
+     "lat": 28.98,
+     "lon": 77.71,
+     "category": "Heritage Town",
+     "distanceKm": 1.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Meerut",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Meerut",
+     "reason": "similar 71% merged into Clock Tower, Meerut",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Dr. Bhimrao Ambedkar Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Meerut"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 11,
- "merged": 63,
+ "merged": 64,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
