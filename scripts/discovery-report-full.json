@@ -12637,11 +12637,43 @@
      "category": "Museums in Mysore"
     }
    ]
+  },
+  "karnataka:Mysuru": {
+   "state": "karnataka",
+   "district": "Mysuru",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 380,
+   "added": [
+    {
+     "name": "Group of temples at Talakadu, Karnataka",
+     "district": "Mysuru",
+     "category": "Temple",
+     "wikidata": "Q17054032",
+     "lat": 12.19468,
+     "lon": 77.03054,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Group of temples at Talakadu, Karnataka",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 11,
+ "written": 12,
  "merged": 250,
- "review": 708,
+ "review": 707,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -12930,6 +12962,7 @@
   "karnataka:Koppal",
   "karnataka:Mandya",
   "karnataka:Mangaluru",
-  "karnataka:Mysore"
+  "karnataka:Mysore",
+  "karnataka:Mysuru"
  ]
 }
