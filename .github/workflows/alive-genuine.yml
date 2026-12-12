@@ -1,0 +1,119 @@
+name: Alive Genuine check (Nemtron)
+
+# Genuine check ka revive/chain controller.
+#
+# Trigger:
+#   - Manual: jab chaho tab chalao (workflow_dispatch).
+#   - Auto: "Genuine check (Nemtron)" successful full-India run ke baad signal
+#     bhejta hai (reason=auto), taake agla genuine run turant shuru ho.
+#
+# Koi cron nahi. Normal tracker/state/district workflows ko chhoota hi nahi.
+#
+# Kaam: agar "Genuine check" ka koi run pehle se chalu/queued nahi hai to
+# agla genuine run dispatch kar do. Auto mode me current run ke khatam hone
+# ka thoda intezaar karta hai (signal uske aakhri step me aata hai).
+#
+# Chain tabhi chalti hai jab genuine run full-India ho, success ho aur round
+# poora na hua ho (round complete par genuine khud signal nahi bhejta).
+# Failure/cancel par chain ruk jaati hai (manually chala kar resume karo).
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "Optional targeted state slug (khaali = poora India)"
+        default: ""
+        required: false
+      district:
+        description: "Optional targeted district (state ke saath)"
+        default: ""
+        required: false
+      limit:
+        description: "Max places per district"
+        default: "6"
+        required: false
+      batch:
+        description: "Nemtron batch size (13 recommended)"
+        default: "13"
+        required: false
+      reason:
+        description: "manual / auto"
+        default: "manual"
+        required: false
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: bd-refresh-alive-genuine
+  cancel-in-progress: false
+
+jobs:
+  revive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Dispatch next genuine check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_STATE: ${{ github.event.inputs.state || '' }}
+          TARGET_DISTRICT: ${{ github.event.inputs.district || '' }}
+          LIMIT: ${{ github.event.inputs.limit || '6' }}
+          BATCH: ${{ github.event.inputs.batch || '13' }}
+          REASON: ${{ github.event.inputs.reason || 'manual' }}
+        run: |
+          set -euo pipefail
+          echo "=== Alive Genuine check (Nemtron) ==="
+          echo "reason  : $REASON"
+          echo "state   : ${TARGET_STATE:-all}"
+          echo "district: ${TARGET_DISTRICT:-all}"
+          echo "limit   : $LIMIT (batch $BATCH)"
+
+          count_running() {
+          gh api "repos/$REPO/actions/workflows/genuine-check.yml/runs?per_page=50" \
+            --jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued")] | length' \
+            2>/dev/null || echo 0
+          }
+
+          RUNNING=$(count_running)
+          echo "genuine-check chalu/queued: $RUNNING"
+
+          if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+            if [ "$REASON" != "auto" ]; then
+              echo "Genuine run pehle se chal rahi hai - naya nahi bhejenge."
+              exit 0
+            fi
+            # Auto chain: genuine apne aakhri step me signal bhejta hai, us
+            # waqt wo run khud abhi in_progress hota hai. Uske complete hone
+            # ka intezaar karo, phir next run dispatch karo.
+            for i in $(seq 1 30); do
+              sleep 15
+              RUNNING=$(count_running)
+              echo "wait $i/30: genuine-check chalu/queued: $RUNNING"
+              if [ "$RUNNING" -eq 0 ] 2>/dev/null; then
+                break
+              fi
+            done
+            if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+              echo "Purana run 7.5 min me khatam nahi hua - next run skip (manual chalao)."
+              exit 0
+            fi
+          fi
+
+          DISPATCH=(gh workflow run genuine-check.yml
+            -f limit="$LIMIT"
+            -f batch="$BATCH")
+          if [ -n "$TARGET_STATE" ]; then
+            DISPATCH+=(-f state="$TARGET_STATE")
+          fi
+          if [ -n "$TARGET_DISTRICT" ]; then
+            DISPATCH+=(-f district="$TARGET_DISTRICT")
+          fi
+          "${DISPATCH[@]}"
+
+          sleep 5
+          gh api "repos/$REPO/actions/workflows/genuine-check.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "naya run: #\(.run_number) (\(.status))"' || true

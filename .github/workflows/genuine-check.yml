@@ -7,6 +7,11 @@ name: Genuine check (Nemtron)
 # Pehle sab bd-refresh me the - scheduled run ke trigger par GitHub purana
 # run cancel kar deta tha (schedule + same group). Ab koi auto-cancel nahi;
 # sab apne group me chalte hain aur data safety gate overwrite rokta hai.
+#
+# Chain: successful full-India run "Alive Genuine check (Nemtron)" ko signal
+# karta hai, jo agla genuine run dispatch karta hai. Round complete hone par
+# signal nahi jaata (khaali runs ka infinite loop na bane). Targeted state/
+# district aur dry-run chain nahi karte.
 
 on:
   workflow_dispatch:
@@ -126,6 +131,7 @@ jobs:
           echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
 
       - name: Genuine check (list -> nemtron -> seed -> build)
+        id: genuine
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
@@ -141,7 +147,16 @@ jobs:
           if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
           fi
-          python scripts/genuine_check.py $ARGS
+          rc=0
+          python scripts/genuine_check.py $ARGS || rc=$?
+          if [ "$rc" -eq 3 ]; then
+            # Exit 3 = is round me koi pending district nahi. Normal failure
+            # nahi - chain ko aage nahi badhana hai.
+            echo "round_done=1" >> "$GITHUB_OUTPUT"
+            echo "[genuine] round complete - alive chain yahin rukegi"
+            exit 0
+          fi
+          exit "$rc"
 
       - name: Record run schedule
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
@@ -232,3 +247,16 @@ jobs:
             -f reason="finished" \
             -f run_id="${{ github.run_id }}" || echo "tracker signal skip (expected if already queued)"
           echo "signal step done"
+
+      - name: Signal Alive Genuine check (next run)
+        # Sirf successful full-India run ke baad chain. Round complete hone par
+        # genuine step round_done=1 set karta hai - tab chain nahi badhti.
+        if: ${{ success() && github.event.inputs.dry_run != 'true' && !github.event.inputs.state && !github.event.inputs.district && steps.genuine.outputs.round_done != '1' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run alive-genuine.yml -f reason=auto
+          sleep 5
+          gh api "repos/${{ github.repository }}/actions/workflows/alive-genuine.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "alive genuine: #\(.run_number) (\(.status))"' || true
