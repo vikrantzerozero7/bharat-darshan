@@ -13264,9 +13264,63 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Katni": {
+   "state": "madhya-pradesh",
+   "district": "Katni",
+   "candidates": 6,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 242,
+   "added": [
+    {
+     "name": "Vijayraghavgarh Fort",
+     "district": "Katni",
+     "category": "Fort",
+     "wikidata": "",
+     "lat": 23.9667,
+     "lon": 80.4167,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Roopnath Dham",
+     "reason": "district unconfirmed by online api",
+     "category": "Katni district: tourism section"
+    },
+    {
+     "title": "Vijayraghavgarh Fort",
+     "reason": "no reusable photo",
+     "category": "Katni district: tourism section"
+    },
+    {
+     "title": "Sharda mata Mandir Vijayraghavgarh",
+     "reason": "district unconfirmed by online api",
+     "category": "Katni district: tourism section"
+    },
+    {
+     "title": "Vasudha Fall - water falls.",
+     "reason": "district unconfirmed by online api",
+     "category": "Katni district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 44,
+ "written": 45,
  "merged": 232,
  "review": 700,
  "scannedScopes": [
