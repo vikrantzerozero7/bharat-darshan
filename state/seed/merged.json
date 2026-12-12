@@ -132,7 +132,7 @@
    "addedAt": "2026-12-12"
   }
  ],
- "updated": "2026-12-12T12:11:08",
+ "updated": "2026-12-12T17:32:15",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -1691,6 +1691,21 @@
    "source": "Hindu temples in Sitamarhi district",
    "nemtron": true,
    "addedAt": "2026-12-05"
+  },
+  {
+   "parent": "bihar-chatta-masjid",
+   "parentName": "Chatta Masjid",
+   "name": "Sitamarhi Cave",
+   "lat": 24.9,
+   "lon": 85.28,
+   "category": "Cave",
+   "distanceKm": 16.84,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sitamarhi_Cave",
+   "wikidata": "",
+   "source": "Tourism in Bihar: Ecological tourism",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-12"
   }
  ],
  "arunachal-pradesh": [
@@ -3352,6 +3367,20 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Dufferin_Clock_Tower",
    "wikidata": "Q24884744",
    "source": "Tourist attractions in Mysore",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "karnataka-marikamba-temple-sagara",
+   "parentName": "Marikamba Temple, Sagara",
+   "name": "Sagara, Karnataka",
+   "lat": 14.1667,
+   "lon": 75.0333,
+   "category": "Heritage Town",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka",
+   "wikidata": "",
+   "source": "Tourism in Karnataka: National parks and wildlife",
    "nemtron": true,
    "addedAt": "2026-12-12"
   }
@@ -6081,21 +6110,6 @@
    "source": "Buildings and structures in Kangra district",
    "nemtron": true,
    "addedAt": "2026-12-06"
-  },
-  {
-   "parent": "himachal-pradesh-annadale-shimla",
-   "parentName": "Annadale, Shimla",
-   "name": "Lower Bazaar, Shimla",
-   "lat": 31.10383,
-   "lon": 77.17347,
-   "category": "Heritage Town",
-   "distanceKm": 0.13,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Lower_Bazaar,_Shimla",
-   "wikidata": "Q131747795",
-   "source": "Tourist attractions in Shimla",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-12"
   }
  ],
  "madhya-pradesh": [
@@ -15837,20 +15851,6 @@
    "addedAt": "2026-12-12"
   },
   {
-   "parent": "kerala-nellikunnu-muhyaddin-juma-masjid",
-   "parentName": "Nellikunnu Muhyaddin Juma Masjid",
-   "name": "Pallikkara beach",
-   "lat": 12.5,
-   "lon": 74.9833,
-   "category": "Nature",
-   "distanceKm": 0.47,
-   "wikiUrl": "",
-   "wikidata": "",
-   "source": "Kasaragod district: tourism section",
-   "nemtron": true,
-   "addedAt": "2026-12-12"
-  },
-  {
    "parent": "kerala-amaramkavu",
    "parentName": "Amaramkavu",
    "name": "Ilaveezha Poonchira",
@@ -18511,6 +18511,135 @@
    "wikidata": "Q6352668",
    "source": "Hindu temples in Chennai",
    "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-fort-st-david",
+   "parentName": "Fort St. David",
+   "name": "Silver Beach",
+   "lat": 11.7393,
+   "lon": 79.7865,
+   "category": "Nature",
+   "distanceKm": 0.6,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Silver_Beach_(India)",
+   "wikidata": "",
+   "source": "Cuddalore district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-begumpur-mosque-dindigul",
+   "parentName": "Begumpur Mosque, Dindigul",
+   "name": "Dindigul Fort",
+   "lat": 10.36056,
+   "lon": 77.96306,
+   "category": "Fort",
+   "distanceKm": 0.5,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Dindigul_Fort",
+   "wikidata": "Q3534110",
+   "source": "Dindigul district: tourism section",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-kodumudi-magudeswarar-temple",
+   "parentName": "Kodumudi Magudeswarar Temple",
+   "name": "Kodumudi",
+   "lat": 11.0788,
+   "lon": 77.8867,
+   "category": "Temple",
+   "distanceKm": 0.38,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Kodumudi",
+   "wikidata": "",
+   "source": "Erode district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-adi-annamalaiyar-temple-adi-annamalai",
+   "parentName": "Adi Annamalaiyar Temple, Adi Annamalai",
+   "name": "Suruli Falls",
+   "lat": 9.66444,
+   "lon": 77.30333,
+   "category": "Waterfall",
+   "distanceKm": 0.04,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Suruli_Falls",
+   "wikidata": "Q38191",
+   "source": "Madurai district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-kallalagar-temple",
+   "parentName": "Kallalagar Temple",
+   "name": "Alagar Kovil",
+   "lat": 10.07485,
+   "lon": 78.2131,
+   "category": "Temple",
+   "distanceKm": 0.16,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Alagar_Kovil",
+   "wikidata": "",
+   "source": "Madurai district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-ramanathaswamy-temple",
+   "parentName": "Ramanathaswamy Temple",
+   "name": "Rameswaram",
+   "lat": 9.288,
+   "lon": 79.313,
+   "category": "Temple",
+   "distanceKm": 0.47,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Rameswaram",
+   "wikidata": "",
+   "source": "Ramanathapuram district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-vanmeekanathar-temple-tiruvetriyur",
+   "parentName": "Vanmeekanathar Temple, Tiruvetriyur",
+   "name": "Thiruvetriyur",
+   "lat": 9.70806,
+   "lon": 78.94944,
+   "category": "Temple",
+   "distanceKm": 0.29,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvetriyur_(Ramanathapuram)",
+   "wikidata": "",
+   "source": "Ramanathapuram district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-sivaganga-palace",
+   "parentName": "Sivaganga Palace",
+   "name": "Thirupuvanam, Sivaganga",
+   "lat": 9.855,
+   "lon": 78.27444,
+   "category": "Temple",
+   "distanceKm": 3.68,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Thirupuvanam,_Sivaganga",
+   "wikidata": "",
+   "source": "Sivaganga district: tourism section",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "tamil-nadu-sivaganga-palace",
+   "parentName": "Sivaganga Palace",
+   "name": "Tiruppattur, Sivaganga",
+   "lat": 10.13,
+   "lon": 78.62,
+   "category": "Temple",
+   "distanceKm": 0.52,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tiruppattur,_Sivaganga",
+   "wikidata": "",
+   "source": "Sivaganga district: tourism section",
+   "nemtron": true,
+   "similarity": 0.708,
    "addedAt": "2026-12-12"
   }
  ]
