@@ -15010,9 +15010,73 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Balotra": {
+   "state": "rajasthan",
+   "district": "Balotra",
+   "candidates": 10,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 250,
+   "added": [
+    {
+     "name": "Brahma Temple, Asotra",
+     "district": "Balotra",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 25.8256,
+     "lon": 72.2372,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "'''Bhimgoda Tirth'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "'''Peepalun Village and Chhappan Hills'''",
+     "reason": "nemtron: village - Village not a tourist destination",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "'''Nakoda Jain Pilgrimage'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "'''Bithuja Temple'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "'''Nagnechi Mata Temple'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "'''Rani Rupade Mata Temple'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Balotra district: tourism section"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 56,
+ "written": 57,
  "merged": 287,
  "review": 698,
  "scannedScopes": [
