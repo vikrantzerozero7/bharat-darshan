@@ -49261,11 +49261,85 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Anantnag": {
+   "state": "jammu-kashmir",
+   "district": "Anantnag",
+   "candidates": 19,
+   "considered": 7,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 108,
+   "added": [
+    {
+     "name": "Daksum",
+     "district": "Anantnag",
+     "category": "Nature",
+     "wikidata": "Q5210101",
+     "lat": 33.61,
+     "lon": 75.43,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Rajparian Wildlife Sanctuary",
+     "district": "Anantnag",
+     "category": "Wildlife",
+     "wikidata": "Q17138383",
+     "lat": 33.65833,
+     "lon": 75.47222,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Daksum",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rajparian Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 28,
+ "written": 30,
  "merged": 1200,
- "review": 701,
+ "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -49525,6 +49599,7 @@
   "himachal-pradesh:Sirmaur",
   "himachal-pradesh:Solan",
   "himachal-pradesh:Una",
+  "jammu-kashmir:Anantnag",
   "jharkhand:Bokaro",
   "jharkhand:Chatra",
   "jharkhand:Deoghar",
