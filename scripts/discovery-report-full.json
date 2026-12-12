@@ -17647,6 +17647,25 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Gondia": {
+   "state": "maharashtra",
+   "district": "Gondia",
+   "candidates": 11,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 628,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sirpur Dam",
+     "reason": "online api: outside state (Chhattisgarh, osm-reverse)",
+     "category": "Dams in Gondia district"
+    }
+   ]
   }
  },
  "written": 17,
@@ -18034,6 +18053,7 @@
   "maharashtra:Chhatrapati Sambhajinagar",
   "maharashtra:Dharashiv",
   "maharashtra:Dhule",
-  "maharashtra:Gadchiroli"
+  "maharashtra:Gadchiroli",
+  "maharashtra:Gondia"
  ]
 }
