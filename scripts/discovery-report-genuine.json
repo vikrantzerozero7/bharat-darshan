@@ -12552,10 +12552,103 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Datia": {
+   "state": "madhya-pradesh",
+   "district": "Datia",
+   "candidates": 7,
+   "considered": 6,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 240,
+   "added": [
+    {
+     "name": "Sonagiri",
+     "district": "Datia",
+     "category": "Temple",
+     "wikidata": "Q7560738",
+     "lat": 23.25107,
+     "lon": 77.46965,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Unao Balaji Sun Temple",
+     "district": "Datia",
+     "category": "Temple",
+     "wikidata": "Q7882292",
+     "lat": 25.57615,
+     "lon": 78.59976,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Ratangarh Mata Temple",
+     "district": "Datia",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 26.09611,
+     "lon": 78.625,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-datia-palace",
+     "parentName": "Datia Palace",
+     "name": "Pitambara Peeth",
+     "lat": 25.67,
+     "lon": 78.45,
+     "category": "Temple",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pitambara_Peeth",
+     "wikidata": "",
+     "source": "Datia district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Seondha",
+     "reason": "list-model: not a tourist place",
+     "category": "Datia district: tourism section"
+    },
+    {
+     "title": "Ratangarh Mata Temple",
+     "reason": "no reusable photo",
+     "category": "Datia district: tourism section"
+    },
+    {
+     "title": "Pitambara Peeth",
+     "reason": "merged into Datia Palace",
+     "category": "Datia district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 40,
- "merged": 218,
+ "written": 43,
+ "merged": 219,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
