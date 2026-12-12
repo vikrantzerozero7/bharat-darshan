@@ -2999,9 +2999,58 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Hardoi": {
+   "state": "uttar-pradesh",
+   "district": "Hardoi",
+   "candidates": 6,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 208,
+   "added": [
+    {
+     "name": "Sandi Bird Sanctuary",
+     "district": "Hardoi",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 27.25,
+     "lon": 79.91667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Prahlad Ghat",
+     "reason": "district unconfirmed by online api",
+     "category": "Hardoi district: tourism section"
+    },
+    {
+     "title": "Tomb of Nawab Diler Khan",
+     "reason": "district unconfirmed by online api",
+     "category": "Hardoi district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 8,
+ "written": 9,
  "merged": 50,
  "review": 698,
  "scannedScopes": [
