@@ -1,25 +1,25 @@
 # Coverage report
 
-Generated: 2026-12-12T10:55:31
+Generated: 2026-12-12T12:22:12
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 180 | 164 | 26/28 | 12 | 23 | 52/238 |
+| Andhra Pradesh | 187 | 171 | 26/28 | 13 | 23 | 52/238 |
 | Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
 | Assam | 75 | 72 | 21/35 | 8 | 7 | 21/153 |
-| Bihar | 121 | 99 | 27/37 | 12 | 8 | 31/84 |
-| Chhattisgarh | 97 | 66 | 27/33 | 13 | 21 | 35/126 |
+| Bihar | 122 | 100 | 27/37 | 12 | 8 | 31/84 |
+| Chhattisgarh | 101 | 68 | 28/33 | 13 | 21 | 36/126 |
 | Goa | 94 | 90 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 192 | 164 | 33/34 | 14 | 13 | 62/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
-| Himachal Pradesh | 108 | 101 | 10/12 | 10 | 9 | 19/48 |
+| Himachal Pradesh | 115 | 107 | 10/12 | 10 | 9 | 19/48 |
 | Jharkhand | 55 | 52 | 16/24 | 9 | 7 | 20/54 |
-| Karnataka | 388 | 336 | 34/30 | 13 | 40 | 63/150 |
-| Kerala | 725 | 644 | 14/14 | 13 | 32 | 23/60 |
+| Karnataka | 408 | 352 | 34/30 | 13 | 40 | 63/150 |
+| Kerala | 734 | 652 | 14/14 | 13 | 32 | 24/60 |
 | Madhya Pradesh | 233 | 205 | 47/57 | 13 | 21 | 71/247 |
-| Maharashtra | 624 | 454 | 39/36 | 15 | 57 | 105/221 |
+| Maharashtra | 634 | 463 | 39/36 | 15 | 57 | 106/221 |
 | Manipur | 28 | 25 | 9/17 | 8 | 25 | 7/35 |
 | Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -46,7 +46,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Konaseema, Polavaram
 
-**Categories missing entirely:** Palace, Stepwell, Desert, Heritage Town
+**Categories missing entirely:** Palace, Stepwell, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -127,7 +127,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Chhattisgarh
 
-**Districts with zero published places:** Baloda Bazar-Bhatapara, Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma, Surajpur
+**Districts with zero published places:** Baloda Bazar-Bhatapara, Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma
 
 **Categories missing entirely:** Stepwell, Dargah, Desert, Heritage Town
 
