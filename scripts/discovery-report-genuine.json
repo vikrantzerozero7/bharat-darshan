@@ -15015,10 +15015,50 @@
      "category": "Buildings and structures in Imphal"
     }
    ]
+  },
+  "manipur:Imphal East": {
+   "state": "manipur",
+   "district": "Imphal East",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 28,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-imphal-war-cemetery",
+     "parentName": "Imphal War Cemetery",
+     "name": "Imphal",
+     "lat": 24.8074,
+     "lon": 93.9384,
+     "category": "Heritage Town",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imphal",
+     "wikidata": "",
+     "source": "Tourism in Manipur: Reserved forest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Imphal",
+     "reason": "similar 71% merged into Imphal War Cemetery",
+     "category": "Tourism in Manipur: Reserved forest"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 59,
- "merged": 247,
+ "merged": 248,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
