@@ -2599,11 +2599,90 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Etah": {
+   "state": "uttar-pradesh",
+   "district": "Etah",
+   "candidates": 11,
+   "considered": 10,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 206,
+   "added": [
+    {
+     "name": "Patna Bird Sanctuary",
+     "district": "Etah",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 27.51806,
+     "lon": 78.28056,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Arsh Gurukul",
+     "reason": "list-model: not a tourist place",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Arya Samaj Himmatpur Kakamai",
+     "reason": "list-model: not a tourist place",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Awagarh Fort",
+     "reason": "district unconfirmed by online api",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Atranji Khera",
+     "reason": "district unconfirmed by online api",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Ram Darbaar",
+     "reason": "district unconfirmed by online api",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Kali Mandir",
+     "reason": "no reusable photo",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Mehta Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Etah district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kali Mandir",
+     "reason": "nemtron: different district",
+     "category": "Etah district: tourism section"
+    }
+   ]
   }
  },
- "written": 6,
+ "written": 7,
  "merged": 49,
- "review": 697,
+ "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
