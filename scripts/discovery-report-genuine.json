@@ -9753,9 +9753,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "gujarat:Narmada": {
+   "state": "gujarat",
+   "district": "Narmada",
+   "candidates": 4,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 201,
+   "added": [
+    {
+     "name": "Statue of Unity",
+     "district": "Narmada",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": 21.838,
+     "lon": 73.7191,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhadbhut barrage",
+     "reason": "nemtron: place - Barrage is infrastructure, not a leisure destination.",
+     "category": "Dams on the Narmada River"
+    }
+   ]
   }
  },
- "written": 30,
+ "written": 31,
  "merged": 184,
  "review": 700,
  "scannedScopes": [
