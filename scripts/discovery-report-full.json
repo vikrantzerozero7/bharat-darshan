@@ -9299,6 +9299,25 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "himachal-pradesh:Hamirpur": {
+   "state": "himachal-pradesh",
+   "district": "Hamirpur",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Himachal Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 4,
@@ -9531,6 +9550,7 @@
   "haryana:Sonipat",
   "haryana:Yamunanagar",
   "himachal-pradesh:Bilaspur",
-  "himachal-pradesh:Chamba"
+  "himachal-pradesh:Chamba",
+  "himachal-pradesh:Hamirpur"
  ]
 }
