@@ -3321,9 +3321,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Kaushambi": {
+   "state": "uttar-pradesh",
+   "district": "Kaushambi",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 210,
+   "added": [
+    {
+     "name": "Kosambi",
+     "district": "Kaushambi",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": 25.33898,
+     "lon": 81.3929,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 10,
+ "written": 11,
  "merged": 53,
  "review": 698,
  "scannedScopes": [
