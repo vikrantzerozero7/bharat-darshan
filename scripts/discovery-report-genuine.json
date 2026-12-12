@@ -18273,10 +18273,108 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "odisha:Boudh": {
+   "state": "odisha",
+   "district": "Boudh",
+   "candidates": 18,
+   "considered": 14,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-chari-sambhu-temple",
+     "parentName": "Chari Sambhu Temple",
+     "name": "Harihara Deula",
+     "lat": 20.87523,
+     "lon": 84.20533,
+     "category": "Temple",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Harihara_Deula",
+     "wikidata": "Q5657388",
+     "source": "Hindu temples in Boudh",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Purunakatak",
+     "reason": "list-model: not a tourist place",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Harihara Deula",
+     "reason": "merged into Chari Sambhu Temple",
+     "category": "Hindu temples in Boudh"
+    },
+    {
+     "title": "Buddha Statues",
+     "reason": "list-model: not a tourist place",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Ramanath Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Jogindra Villa Palace",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Hanuman Temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Chandra Chuda and Matengeswar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Swapnewar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Padmatola Sanctuary",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Dambarugada Mountains",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Nayakpada Cave",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Marjakud Island",
+     "reason": "district unconfirmed by online api",
+     "category": "Boudh district: tourism section"
+    },
+    {
+     "title": "Khandikanpa",
+     "reason": "list-model: not a tourist place",
+     "category": "Boudh district: tourism section"
+    }
+   ]
   }
  },
  "written": 59,
- "merged": 250,
+ "merged": 251,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
