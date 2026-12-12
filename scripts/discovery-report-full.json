@@ -124,6 +124,45 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "andhra-pradesh:East Godavari": {
+   "state": "andhra-pradesh",
+   "district": "East Godavari",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 185,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jegurupadu Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in East Godavari district"
+    },
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dharmaraya Swamy Temple",
+     "reason": "nemtron: belongs to Karnataka, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
@@ -135,6 +174,7 @@
   "andhra-pradesh:Anantapur",
   "andhra-pradesh:Annamayya",
   "andhra-pradesh:Bapatla",
-  "andhra-pradesh:Chittoor"
+  "andhra-pradesh:Chittoor",
+  "andhra-pradesh:East Godavari"
  ]
 }
