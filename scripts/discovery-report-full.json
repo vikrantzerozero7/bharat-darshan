@@ -37482,6 +37482,30 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Bageshwar": {
+   "state": "uttarakhand",
+   "district": "Bageshwar",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 23,
@@ -38211,6 +38235,7 @@
   "uttar-pradesh:Sultanpur",
   "uttar-pradesh:Unnao",
   "uttar-pradesh:Varanasi",
-  "uttarakhand:Almora"
+  "uttarakhand:Almora",
+  "uttarakhand:Bageshwar"
  ]
 }
