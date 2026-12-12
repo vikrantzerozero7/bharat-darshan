@@ -8087,6 +8087,35 @@
      "category": "Tourist attractions in Vav-Tharad district"
     }
    ]
+  },
+  "haryana:Ambala": {
+   "state": "haryana",
+   "district": "Ambala",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 63,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Laxminarayan Temple",
+     "reason": "online api: outside state (Delhi, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 2,
