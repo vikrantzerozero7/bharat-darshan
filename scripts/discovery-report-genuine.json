@@ -9205,9 +9205,82 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Gandhinagar": {
+   "state": "gujarat",
+   "district": "Gandhinagar",
+   "candidates": 8,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 200,
+   "added": [
+    {
+     "name": "Sarita Udyan",
+     "district": "Gandhinagar",
+     "category": "Garden",
+     "wikidata": "",
+     "lat": 23.2239,
+     "lon": 72.6394,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Hanumanji Temple",
+     "district": "Gandhinagar",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Kadi Sarva Vishwavidyalaya",
+     "reason": "nemtron: organisation - University campus, not a tourist attraction",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Lok Bhavan, Gandhinagar",
+     "reason": "nemtron: organisation - Government residence, not a tourist site.",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Sarita Udyan",
+     "reason": "no reusable photo",
+     "category": "Gandhinagar district: tourism section"
+    },
+    {
+     "title": "Capital Complex",
+     "reason": "non-tourist place",
+     "category": "Gandhinagar district: tourism section"
+    },
+    {
+     "title": "Hanumanji Temple",
+     "reason": "no reusable photo",
+     "category": "Gandhinagar district: tourism section"
+    },
+    {
+     "title": "Children's Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Gandhinagar district: tourism section"
+    }
+   ]
   }
  },
- "written": 28,
+ "written": 30,
  "merged": 167,
  "review": 700,
  "scannedScopes": [
