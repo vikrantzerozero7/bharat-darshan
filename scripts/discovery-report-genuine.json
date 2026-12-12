@@ -18465,10 +18465,159 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Erode": {
+   "state": "tamil-nadu",
+   "district": "Erode",
+   "candidates": 35,
+   "considered": 15,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 750,
+   "added": [
+    {
+     "name": "Kunderipallam Dam",
+     "district": "Erode",
+     "category": "Lake",
+     "wikidata": "Q15240788",
+     "lat": 11.5625,
+     "lon": 77.36944,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Sathyamangalam Tiger Reserve",
+     "district": "Erode",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 11.64,
+     "lon": 77.22611,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Vijayamangalam Jain temple",
+     "district": "Erode",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 11.24944,
+     "lon": 77.50292,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-kodumudi-magudeswarar-temple",
+     "parentName": "Kodumudi Magudeswarar Temple",
+     "name": "Kodumudi",
+     "lat": 11.0788,
+     "lon": 77.8867,
+     "category": "Temple",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kodumudi",
+     "wikidata": "",
+     "source": "Erode district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "tamil-nadu-erode-fort",
+     "parentName": "Erode Fort",
+     "name": "VOC Park, Erode",
+     "lat": 11.352,
+     "lon": 77.719,
+     "category": "Garden",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/VOC_Park,_Erode",
+     "wikidata": "Q28174143",
+     "source": "Tourist attractions around Erode",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bannari Mariamman Temple",
+     "reason": "duplicate of Bannari Amman Temple (69% duplicate - already available)",
+     "category": "Hindu temples in Erode district"
+    },
+    {
+     "title": "Kodumudi",
+     "reason": "merged into Kodumudi Magudeswarar Temple",
+     "category": "Erode district: tourism section"
+    },
+    {
+     "title": "VOC Park, Erode",
+     "reason": "similar 71% merged into Erode Fort",
+     "category": "Tourist attractions around Erode"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 67,
- "merged": 366,
+ "written": 70,
+ "merged": 368,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
