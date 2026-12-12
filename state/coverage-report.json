@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:30:44",
+ "generatedAt": "2026-12-12T08:20:18",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -1008,8 +1008,8 @@
   "assam": {
    "state": "Assam",
    "slug": "assam",
-   "places": 73,
-   "photos": 70,
+   "places": 75,
+   "photos": 72,
    "districtsCovered": 21,
    "districtsReference": 35,
    "districts": {
@@ -1021,9 +1021,9 @@
     "Nagaon": 5,
     "Tinsukia": 5,
     "Golaghat": 4,
+    "Guwahati": 4,
     "Kokrajhar": 3,
     "Dibrugarh": 2,
-    "Guwahati": 2,
     "Karbi Anglong": 2,
     "Bajali": 1,
     "Barpeta": 1,
@@ -1056,12 +1056,12 @@
     "Guwahati"
    ],
    "categories": {
-    "Temple": 27,
+    "Temple": 28,
     "Wildlife": 16,
     "Monument": 16,
     "Lake": 9,
+    "Museum": 2,
     "Heritage Town": 2,
-    "Museum": 1,
     "Garden": 1,
     "Fort": 1
    },
@@ -1079,9 +1079,9 @@
     "Temple": {
      "Kamrup Metropolitan": 7,
      "Sonitpur": 4,
+     "Guwahati": 3,
      "Kamrup": 3,
      "Nagaon": 3,
-     "Guwahati": 2,
      "Jorhat": 2,
      "Bajali": 1,
      "Bongaigaon": 1,
@@ -1121,12 +1121,13 @@
      "Nagaon": 1,
      "Tinsukia": 1
     },
+    "Museum": {
+     "Golaghat": 1,
+     "Guwahati": 1
+    },
     "Heritage Town": {
      "Jorhat": 1,
      "Tinsukia": 1
-    },
-    "Museum": {
-     "Golaghat": 1
     },
     "Garden": {
      "Kamrup Metropolitan": 1
@@ -1141,7 +1142,7 @@
     "cellsWithPlaces": 21,
     "cellsWithCandidates": 25
    },
-   "reviewQueue": 8,
+   "reviewQueue": 7,
    "famousGaps": [
     {
      "name": "Baghdoba",
@@ -1190,22 +1191,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Chaul_Kora,_Sivasagar",
      "lat": 26.9905,
      "lon": 94.5945
-    },
-    {
-     "name": "Shree Shyam Mandir, Guwahati",
-     "district": "Guwahati",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shree_Shyam_Mandir,_Guwahati",
-     "lat": 26.17904,
-     "lon": 91.74361
     },
     {
      "name": "Aokora Mosjid",
@@ -1275,7 +1260,7 @@
    "places": 121,
    "photos": 99,
    "districtsCovered": 27,
-   "districtsReference": 34,
+   "districtsReference": 37,
    "districts": {
     "Patna": 18,
     "Madhubani": 16,
@@ -1309,6 +1294,7 @@
     "Arwal",
     "Banka",
     "East Champaran",
+    "Gopalganj",
     "Katihar",
     "Khagaria",
     "Kishanganj",
@@ -1316,10 +1302,7 @@
     "Sheikhpura",
     "Vaishali"
    ],
-   "extraDistricts": [
-    "Aurangabad",
-    "Bhojpur"
-   ],
+   "extraDistricts": [],
    "categories": {
     "Temple": 64,
     "Monument": 26,
@@ -1567,19 +1550,19 @@
    "places": 95,
    "photos": 66,
    "districtsCovered": 26,
-   "districtsReference": 30,
+   "districtsReference": 33,
    "districts": {
-    "Jashpur": 17,
+    "Jashpur": 14,
     "Bastar": 10,
+    "Bilaspur": 6,
     "Durg": 6,
     "Raipur": 6,
-    "Bilaspur": 5,
     "Balod": 4,
+    "Bijapur": 4,
+    "Gariaband": 4,
     "Kabirdham": 4,
-    "Bijapur": 3,
     "Dantewada": 3,
     "Dhamtari": 3,
-    "Gariaband": 3,
     "Janjgir–Champa": 3,
     "Kanker": 3,
     "Korba": 3,
@@ -1598,6 +1581,7 @@
    },
    "missingDistricts": [
     "Baloda Bazar-Bhatapara",
+    "Balrampur",
     "Bemetara",
     "Gaurela-Pendra-Marwahi",
     "Mohla-Manpur-Ambagarh Chowki",
@@ -1606,9 +1590,7 @@
     "Surajpur"
    ],
    "extraDistricts": [
-    "Baloda Bazar",
-    "Bijapur",
-    "Bilaspur"
+    "Baloda Bazar"
    ],
    "categories": {
     "Temple": 30,
@@ -1684,9 +1666,10 @@
      "Surguja": 1
     },
     "Cave": {
-     "Jashpur": 3,
      "Bastar": 2,
+     "Jashpur": 2,
      "Balod": 1,
+     "Bijapur": 1,
      "Khairagarh-Chhuikhadan-Gandai": 1
     },
     "Monument": {
@@ -1696,8 +1679,9 @@
      "Mahasamund": 1
     },
     "Lake": {
-     "Jashpur": 2,
+     "Bilaspur": 1,
      "Dhamtari": 1,
+     "Gariaband": 1,
      "Khairagarh-Chhuikhadan-Gandai": 1
     },
     "Palace": {
@@ -1944,40 +1928,6 @@
      "lon": 80.83333
     },
     {
-     "name": "Semarsot Wildlife Sanctuary",
-     "district": "Jashpur",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "article",
-      "nemtron check",
-      "wikipedia"
-     ],
-     "score": 3,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Semarsot_Wildlife_Sanctuary",
-     "lat": 23.54,
-     "lon": 83.53
-    },
-    {
-     "name": "Udanti Wildlife Sanctuary",
-     "district": "Jashpur",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "article",
-      "nemtron check",
-      "wikipedia"
-     ],
-     "score": 3,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Udanti_Wildlife_Sanctuary",
-     "lat": 20.12,
-     "lon": 82.37
-    },
-    {
      "name": "Usur Cave",
      "district": "Jashpur",
      "category": "Cave",
@@ -2098,6 +2048,36 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Lankeswari_Temple",
      "lat": 20.84931,
      "lon": 83.91431
+    },
+    {
+     "name": "Semarsot Wildlife Sanctuary",
+     "district": "Balrampur",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Semarsot_Wildlife_Sanctuary",
+     "lat": 23.54,
+     "lon": 83.53
+    },
+    {
+     "name": "Udanti Wildlife Sanctuary",
+     "district": "Gariaband",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Udanti_Wildlife_Sanctuary",
+     "lat": 20.12,
+     "lon": 82.37
     }
    ]
   },
@@ -2317,10 +2297,10 @@
   "gujarat": {
    "state": "Gujarat",
    "slug": "gujarat",
-   "places": 191,
-   "photos": 163,
+   "places": 192,
+   "photos": 164,
    "districtsCovered": 33,
-   "districtsReference": 33,
+   "districtsReference": 34,
    "districts": {
     "Ahmedabad": 37,
     "Kutch": 18,
@@ -2331,11 +2311,11 @@
     "Rajkot": 9,
     "Banaskantha": 7,
     "Bhavnagar": 6,
+    "Gandhinagar": 6,
     "Kachchh": 6,
     "Sabarkantha": 6,
     "Surendranagar": 6,
     "Valsad": 6,
-    "Gandhinagar": 5,
     "Jamnagar": 5,
     "Kheda": 5,
     "Patan": 5,
@@ -2362,7 +2342,6 @@
     "Vav-Tharad"
    ],
    "extraDistricts": [
-    "Dang",
     "Kachchh",
     "Mahesana"
    ],
@@ -2371,7 +2350,7 @@
     "Temple": 33,
     "Wildlife": 21,
     "Lake": 15,
-    "Museum": 13,
+    "Museum": 14,
     "Nature": 13,
     "Palace": 9,
     "Stepwell": 6,
@@ -2460,6 +2439,7 @@
     },
     "Museum": {
      "Ahmedabad": 5,
+     "Gandhinagar": 1,
      "Kachchh": 1,
      "Kutch": 1,
      "Mehsana": 1,
@@ -2523,7 +2503,7 @@
     "cellsWithPlaces": 62,
     "cellsWithCandidates": 64
    },
-   "reviewQueue": 14,
+   "reviewQueue": 13,
    "famousGaps": [
     {
      "name": "Crystal Mall Rajkot",
@@ -2731,29 +2711,14 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple",
      "lat": 20.70538,
      "lon": 70.95663
-    },
-    {
-     "name": "Indroda Dinosaur and Fossil Park",
-     "district": "Gandhinagar",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Indroda_Dinosaur_and_Fossil_Park",
-     "lat": 23.192,
-     "lon": 72.648
     }
    ]
   },
   "haryana": {
    "state": "Haryana",
    "slug": "haryana",
-   "places": 62,
-   "photos": 59,
+   "places": 63,
+   "photos": 60,
    "districtsCovered": 18,
    "districtsReference": 23,
    "districts": {
@@ -2765,12 +2730,12 @@
     "Kaithal": 3,
     "Nuh": 3,
     "Ambala": 2,
+    "Gurgaon": 2,
     "Jind": 2,
     "Karnal": 2,
     "Panipat": 2,
     "Yamunanagar": 2,
     "Fatehabad": 1,
-    "Gurgaon": 1,
     "Jhajjar": 1,
     "Rewari": 1,
     "Rohtak": 1,
@@ -2792,9 +2757,9 @@
     "Temple": 13,
     "Wildlife": 8,
     "Lake": 6,
+    "Garden": 4,
     "Museum": 4,
     "Fort": 3,
-    "Garden": 3,
     "Nature": 2,
     "Heritage Town": 1,
     "Stepwell": 1,
@@ -2846,6 +2811,11 @@
      "Kurukshetra": 1,
      "Rohtak": 1
     },
+    "Garden": {
+     "Hisar": 2,
+     "Gurgaon": 1,
+     "Panchkula": 1
+    },
     "Museum": {
      "Gurugram": 2,
      "Hisar": 2
@@ -2854,10 +2824,6 @@
      "Ambala": 1,
      "Hisar": 1,
      "Kaithal": 1
-    },
-    "Garden": {
-     "Hisar": 2,
-     "Panchkula": 1
     },
     "Nature": {
      "Faridabad": 1,
@@ -2885,7 +2851,7 @@
     "cellsWithPlaces": 18,
     "cellsWithCandidates": 20
    },
-   "reviewQueue": 37,
+   "reviewQueue": 36,
    "famousGaps": [
     {
      "name": "Lotus Temple",
@@ -3182,22 +3148,6 @@
      "lon": 76.78194
     },
     {
-     "name": "Appu Ghar",
-     "district": "Gurgaon",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Appu_Ghar_(Gurgaon)",
-     "lat": 28.46026,
-     "lon": 77.07206
-    },
-    {
      "name": "Central Sheep Breeding Farm",
      "district": "Hisar",
      "category": "Monument",
@@ -3369,6 +3319,21 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Chandigarh_Bird_Park",
      "lat": 30.74861,
      "lon": 76.81028
+    },
+    {
+     "name": "Garden of Silence",
+     "district": "Panchkula",
+     "category": "Garden",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Garden_of_Silence",
+     "lat": 30.7385,
+     "lon": 76.82967
     }
    ]
   },
@@ -3378,7 +3343,7 @@
    "places": 108,
    "photos": 101,
    "districtsCovered": 10,
-   "districtsReference": 10,
+   "districtsReference": 12,
    "districts": {
     "Shimla": 22,
     "Kangra": 17,
@@ -3391,7 +3356,10 @@
     "Kinnaur": 3,
     "Una": 2
    },
-   "missingDistricts": [],
+   "missingDistricts": [
+    "Bilaspur",
+    "Hamirpur"
+   ],
    "extraDistricts": [],
    "categories": {
     "Temple": 37,
@@ -3869,21 +3837,22 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 375,
-   "photos": 324,
+   "places": 388,
+   "photos": 336,
    "districtsCovered": 34,
-   "districtsReference": 29,
+   "districtsReference": 30,
    "districts": {
     "Bengaluru Urban": 56,
     "Uttara Kannada": 31,
     "Hassan": 20,
     "Udupi": 18,
     "Kodagu": 17,
+    "Belagavi": 16,
     "Chikmagalur": 16,
     "Mandya": 16,
     "Tumakuru": 16,
-    "Belagavi": 15,
-    "Mysore": 14,
+    "Mysore": 15,
+    "Shimoga": 14,
     "Dakshina Kannada": 12,
     "Bidar": 11,
     "Kalaburagi": 10,
@@ -3891,25 +3860,25 @@
     "Chamarajanagar": 9,
     "Gadag": 9,
     "Kolar": 9,
-    "Shimoga": 9,
     "Bagalkot": 8,
+    "Mysuru": 8,
     "Raichur": 8,
     "Vijayanagara": 8,
-    "Mysuru": 7,
+    "Bengaluru North": 6,
     "Davanagere": 6,
     "Dharwad": 6,
     "Haveri": 6,
-    "Bengaluru North": 5,
     "Koppal": 5,
+    "Bengaluru": 4,
+    "Bengaluru South": 4,
     "Chikkaballapura": 4,
     "Chitradurga": 4,
-    "Bengaluru South": 3,
     "Yadgir": 3,
     "Coorg": 2,
-    "Shivamogga": 2,
-    "Bengaluru": 1
+    "Shivamogga": 2
    },
    "missingDistricts": [
+    "Bijapur",
     "Mangaluru"
    ],
    "extraDistricts": [
@@ -3921,16 +3890,16 @@
     "Uttara Kannada"
    ],
    "categories": {
-    "Temple": 188,
-    "Monument": 75,
-    "Fort": 23,
+    "Temple": 194,
+    "Monument": 77,
+    "Fort": 24,
     "Lake": 18,
     "Waterfall": 16,
     "Wildlife": 14,
-    "Nature": 12,
-    "Palace": 9,
+    "Nature": 13,
+    "Palace": 10,
     "Hill Station": 8,
-    "Museum": 4,
+    "Museum": 6,
     "Garden": 4,
     "Dargah": 3,
     "Heritage Town": 1
@@ -3949,6 +3918,7 @@
      "Mandya": 11,
      "Uttara Kannada": 11,
      "Dakshina Kannada": 9,
+     "Shimoga": 8,
      "Gadag": 7,
      "Bagalkot": 6,
      "Bidar": 6,
@@ -3958,20 +3928,19 @@
      "Dharwad": 5,
      "Haveri": 5,
      "Koppal": 5,
-     "Shimoga": 5,
      "Belagavi": 4,
      "Chamarajanagar": 4,
      "Chikmagalur": 4,
      "Davanagere": 4,
      "Kalaburagi": 4,
-     "Mysuru": 3,
+     "Mysuru": 4,
+     "Bengaluru North": 3,
      "Raichur": 3,
      "Ballari": 2,
-     "Bengaluru North": 2,
+     "Bengaluru South": 2,
      "Chikkaballapura": 2,
      "Chitradurga": 2,
      "Kodagu": 2,
-     "Bengaluru South": 1,
      "Shivamogga": 1
     },
     "Monument": {
@@ -3990,17 +3959,18 @@
      "Bengaluru South": 2,
      "Chikkaballapura": 2,
      "Gadag": 2,
+     "Mysore": 2,
      "Shimoga": 2,
      "Bagalkot": 1,
      "Ballari": 1,
+     "Bengaluru": 1,
      "Dharwad": 1,
      "Kodagu": 1,
-     "Mysore": 1,
      "Tumakuru": 1,
      "Udupi": 1
     },
     "Fort": {
-     "Belagavi": 5,
+     "Belagavi": 6,
      "Uttara Kannada": 3,
      "Ballari": 2,
      "Raichur": 2,
@@ -4052,7 +4022,8 @@
      "Ballari": 1,
      "Belagavi": 1,
      "Chikmagalur": 1,
-     "Hassan": 1
+     "Hassan": 1,
+     "Shimoga": 1
     },
     "Palace": {
      "Mysore": 3,
@@ -4060,6 +4031,7 @@
      "Bengaluru": 1,
      "Bengaluru Urban": 1,
      "Kodagu": 1,
+     "Shimoga": 1,
      "Udupi": 1
     },
     "Hill Station": {
@@ -4071,6 +4043,7 @@
      "Udupi": 1
     },
     "Museum": {
+     "Bengaluru": 2,
      "Ballari": 1,
      "Bengaluru Urban": 1,
      "Dakshina Kannada": 1,
@@ -4093,10 +4066,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 150,
-    "cellsWithPlaces": 62,
-    "cellsWithCandidates": 67
+    "cellsWithPlaces": 63,
+    "cellsWithCandidates": 68
    },
-   "reviewQueue": 47,
+   "reviewQueue": 40,
    "famousGaps": [
     {
      "name": "Sarakki lake",
@@ -4342,22 +4315,6 @@
      "lon": 77.1625
     },
     {
-     "name": "Bhimgad Fort",
-     "district": "Belgaum",
-     "category": "Fort",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Bhimgad_Fort",
-     "lat": 15.525,
-     "lon": 74.2825
-    },
-    {
      "name": "Diesel & Electric Loco Shed, Krishnarajapuram",
      "district": "Bengaluru Urban",
      "category": "Monument",
@@ -4388,22 +4345,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Documentation_Research_and_Training_Centre",
      "lat": 12.9326,
      "lon": 77.50376
-    },
-    {
-     "name": "East Parade Church",
-     "district": "Bengaluru",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/East_Parade_Church",
-     "lat": 12.974,
-     "lon": 77.61456
     },
     {
      "name": "Embassy TechVillage",
@@ -4454,22 +4395,6 @@
      "lon": 77.50429
     },
     {
-     "name": "Group of temples at Magadi, Karnataka",
-     "district": "Bengaluru South",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka",
-     "lat": 12.96214,
-     "lon": 77.2105
-    },
-    {
      "name": "Hogenakkal Falls",
      "district": "Chamarajanagar",
      "category": "Monument",
@@ -4502,22 +4427,6 @@
      "lon": 77.36862
     },
     {
-     "name": "Linganamakki Dam",
-     "district": "Shimoga",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Linganamakki_Dam",
-     "lat": 14.17559,
-     "lon": 74.84627
-    },
-    {
      "name": "Magadi",
      "district": "Bengaluru Urban",
      "category": "Monument",
@@ -4532,22 +4441,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Magadi",
      "lat": 12.97,
      "lon": 77.23
-    },
-    {
-     "name": "Marikamba Temple, Sagara",
-     "district": "Shimoga",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Marikamba_Temple,_Sagara",
-     "lat": 14.1667,
-     "lon": 75.0333
     },
     {
      "name": "Mayo Hall",
@@ -4566,7 +4459,71 @@
      "lon": 77.61063
     },
     {
-     "name": "Nageshvara Temple, Begur",
+     "name": "Naradagadde",
+     "district": "Raichur",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Naradagadde",
+     "lat": 16.34091,
+     "lon": 77.59421
+    },
+    {
+     "name": "Pavagada Solar Park",
+     "district": "Tumakuru",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park",
+     "lat": 14.25,
+     "lon": 77.45
+    },
+    {
+     "name": "Peninsular Gneiss",
+     "district": "Bengaluru Urban",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Peninsular_Gneiss",
+     "lat": 12.94861,
+     "lon": 77.58917
+    },
+    {
+     "name": "Public Utility Building, Bengaluru",
+     "district": "Bengaluru Urban",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Public_Utility_Building,_Bengaluru",
+     "lat": 12.97415,
+     "lon": 77.60971
+    },
+    {
+     "name": "Turahalli Forest",
      "district": "Bengaluru North",
      "category": "Temple",
      "reasons": [
@@ -4577,9 +4534,25 @@
       "wikipedia"
      ],
      "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nageshvara_Temple,_Begur",
-     "lat": 12.87674,
-     "lon": 77.62671
+     "wikiUrl": "https://en.wikipedia.org/wiki/Turahalli_Forest",
+     "lat": 12.88168,
+     "lon": 77.52498
+    },
+    {
+     "name": "Udupi Power Plant",
+     "district": "Udupi",
+     "category": "Monument",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "category",
+      "wikipedia"
+     ],
+     "score": 4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Udupi_Power_Plant",
+     "lat": 13.15972,
+     "lon": 74.8
     }
    ]
   },
@@ -5255,7 +5228,7 @@
    "places": 233,
    "photos": 205,
    "districtsCovered": 47,
-   "districtsReference": 56,
+   "districtsReference": 57,
    "districts": {
     "Bhopal": 17,
     "Indore": 17,
@@ -5319,7 +5292,6 @@
     "Sidhi"
    ],
    "extraDistricts": [
-    "Dhar",
     "Narmadapuram"
    ],
    "categories": {
@@ -5844,13 +5816,13 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 623,
-   "photos": 453,
+   "places": 624,
+   "photos": 454,
    "districtsCovered": 39,
-   "districtsReference": 35,
+   "districtsReference": 36,
    "districts": {
     "Pune": 87,
-    "Nashik": 66,
+    "Nashik": 67,
     "Raigad": 44,
     "Mumbai": 37,
     "Satara": 31,
@@ -5889,7 +5861,9 @@
     "Jalna": 2,
     "Bhandara": 1
    },
-   "missingDistricts": [],
+   "missingDistricts": [
+    "Aurangabad"
+   ],
    "extraDistricts": [
     "Ahilyanagar",
     "Chhatrapati Sambhajinagar",
@@ -5903,7 +5877,7 @@
     "Monument": 76,
     "Nature": 39,
     "Wildlife": 21,
-    "Museum": 14,
+    "Museum": 15,
     "Cave": 12,
     "Garden": 9,
     "Hill Station": 8,
@@ -6065,10 +6039,10 @@
      "Pune": 5,
      "Mumbai": 2,
      "Mumbai City": 2,
+     "Nashik": 2,
      "Ahmednagar": 1,
      "Jalgaon": 1,
      "Nagpur": 1,
-     "Nashik": 1,
      "Washim": 1
     },
     "Cave": {
@@ -6616,7 +6590,7 @@
    "places": 28,
    "photos": 25,
    "districtsCovered": 9,
-   "districtsReference": 16,
+   "districtsReference": 17,
    "districts": {
     "Bishnupur": 12,
     "Imphal West": 5,
@@ -6638,9 +6612,7 @@
     "Noney",
     "Pherzawl"
    ],
-   "extraDistricts": [
-    "Bishnupur"
-   ],
+   "extraDistricts": [],
    "categories": {
     "Monument": 7,
     "Temple": 6,
@@ -7087,15 +7059,15 @@
   "meghalaya": {
    "state": "Meghalaya",
    "slug": "meghalaya",
-   "places": 34,
-   "photos": 29,
+   "places": 35,
+   "photos": 30,
    "districtsCovered": 8,
    "districtsReference": 12,
    "districts": {
     "East Khasi Hills": 16,
     "West Jaintia Hills": 5,
+    "West Garo Hills": 4,
     "South Garo Hills": 3,
-    "West Garo Hills": 3,
     "East Jaintia Hills": 2,
     "Ri-Bhoi": 2,
     "West Khasi Hills": 2,
@@ -7116,8 +7088,8 @@
     "Nature": 3,
     "Hill Station": 3,
     "Lake": 2,
-    "Garden": 1,
-    "Temple": 1
+    "Temple": 2,
+    "Garden": 1
    },
    "missingCategories": [
     "Fort",
@@ -7164,20 +7136,21 @@
      "East Khasi Hills": 1,
      "West Jaintia Hills": 1
     },
+    "Temple": {
+     "West Garo Hills": 1,
+     "West Jaintia Hills": 1
+    },
     "Garden": {
      "South Garo Hills": 1
-    },
-    "Temple": {
-     "West Jaintia Hills": 1
     }
    },
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 28,
-    "cellsWithPlaces": 11,
+    "cellsWithPlaces": 12,
     "cellsWithCandidates": 18
    },
-   "reviewQueue": 22,
+   "reviewQueue": 21,
    "famousGaps": [
     {
      "name": "Basistha Temple",
@@ -7386,21 +7359,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Borail_Wildlife_Sanctuary",
      "lat": 25.082,
      "lon": 92.678
-    },
-    {
-     "name": "Dhamrai Jagannath Roth",
-     "district": "East Garo Hills",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Dhamrai_Rathayatra",
-     "lat": 25.91833,
-     "lon": 90.21139
     },
     {
      "name": "Dora Beel",
@@ -8901,10 +8859,10 @@
   "rajasthan": {
    "state": "Rajasthan",
    "slug": "rajasthan",
-   "places": 256,
-   "photos": 235,
-   "districtsCovered": 38,
-   "districtsReference": 49,
+   "places": 258,
+   "photos": 236,
+   "districtsCovered": 39,
+   "districtsReference": 50,
    "districts": {
     "Jaipur": 33,
     "Udaipur": 27,
@@ -8938,6 +8896,7 @@
     "Deeg": 2,
     "Dungarpur": 2,
     "Khairthal-Tijara": 2,
+    "Pratapgarh": 2,
     "Baran": 1,
     "Bhilwara": 1,
     "Dholpur": 1,
@@ -8965,10 +8924,10 @@
     "Fort": 33,
     "Lake": 18,
     "Palace": 18,
-    "Wildlife": 11,
+    "Wildlife": 12,
     "Museum": 9,
     "Garden": 8,
-    "Nature": 4,
+    "Nature": 5,
     "Heritage Town": 3,
     "Waterfall": 2,
     "Hill Station": 2,
@@ -9092,6 +9051,7 @@
      "Jaipur": 1,
      "Jaisalmer": 1,
      "Kota": 1,
+     "Pratapgarh": 1,
      "Sawai Madhopur": 1,
      "Udaipur": 1
     },
@@ -9110,7 +9070,8 @@
     "Nature": {
      "Jaipur": 2,
      "Jaisalmer": 1,
-     "Jodhpur": 1
+     "Jodhpur": 1,
+     "Pratapgarh": 1
     },
     "Heritage Town": {
      "Jaisalmer": 1,
@@ -9136,8 +9097,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 285,
-    "cellsWithPlaces": 70,
-    "cellsWithCandidates": 73
+    "cellsWithPlaces": 71,
+    "cellsWithCandidates": 74
    },
    "reviewQueue": 8,
    "famousGaps": [
@@ -9518,8 +9479,8 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 756,
-   "photos": 690,
+   "places": 757,
+   "photos": 691,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
@@ -9530,7 +9491,7 @@
     "Tiruchirappalli": 39,
     "Kanchipuram": 36,
     "Kanyakumari": 33,
-    "Coimbatore": 29,
+    "Coimbatore": 30,
     "Cuddalore": 27,
     "Madurai": 24,
     "Nilgiris": 23,
@@ -9565,7 +9526,7 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 583,
+    "Temple": 584,
     "Monument": 77,
     "Nature": 16,
     "Lake": 14,
@@ -9597,7 +9558,7 @@
      "Tiruvallur": 21,
      "Kanyakumari": 19,
      "Nagapattinam": 19,
-     "Coimbatore": 16,
+     "Coimbatore": 17,
      "Madurai": 15,
      "Thoothukudi": 15,
      "Viluppuram": 15,
@@ -9745,7 +9706,7 @@
     "cellsWithPlaces": 58,
     "cellsWithCandidates": 63
    },
-   "reviewQueue": 21,
+   "reviewQueue": 20,
    "famousGaps": [
     {
      "name": "Sarada Mutt",
@@ -10068,31 +10029,16 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kattubava_Mosque",
      "lat": 10.19282,
      "lon": 78.69654
-    },
-    {
-     "name": "Arulmigu Manneaswarar Temple, Annur",
-     "district": "Ariyalur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Arulmigu_Manneaswarar_Temple,_Annur",
-     "lat": 11.23268,
-     "lon": 77.10364
     }
    ]
   },
   "telangana": {
    "state": "Telangana",
    "slug": "telangana",
-   "places": 147,
-   "photos": 137,
-   "districtsCovered": 24,
-   "districtsReference": 31,
+   "places": 148,
+   "photos": 138,
+   "districtsCovered": 25,
+   "districtsReference": 32,
    "districts": {
     "Hyderabad": 70,
     "Hanamkonda": 9,
@@ -10114,6 +10060,7 @@
     "Sangareddy": 2,
     "Suryapet": 2,
     "Mancherial": 1,
+    "Medchal-Malkajgiri": 1,
     "Nirmal": 1,
     "Peddapalli": 1,
     "Vikarabad": 1,
@@ -10126,18 +10073,16 @@
     "Kamareddy",
     "Mahabubabad",
     "Mahabubnagar",
-    "Medchal-Malkajgiri",
     "Narayanpet",
     "Rajanna Sircilla"
    ],
    "extraDistricts": [
-    "Hyderabad",
     "Yadadri Bhuvanagiri"
    ],
    "categories": {
     "Temple": 42,
     "Monument": 38,
-    "Lake": 20,
+    "Lake": 21,
     "Wildlife": 9,
     "Garden": 8,
     "Palace": 8,
@@ -10195,6 +10140,7 @@
      "Khammam": 2,
      "Adilabad": 1,
      "Hanamkonda": 1,
+     "Medchal-Malkajgiri": 1,
      "Mulugu": 1,
      "Ranga Reddy": 1
     },
@@ -10252,7 +10198,7 @@
     "cellsWithPlaces": 33,
     "cellsWithCandidates": 34
    },
-   "reviewQueue": 12,
+   "reviewQueue": 11,
    "famousGaps": [
     {
      "name": "Kolleru Lake",
@@ -10394,21 +10340,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Sai_Baba_Temple,_Dilsukhnagar",
      "lat": 17.36786,
      "lon": 78.52728
-    },
-    {
-     "name": "Shamirpet Lake",
-     "district": "Adilabad",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Shamirpet_Lake",
-     "lat": 17.61,
-     "lon": 78.563
     },
     {
      "name": "Shrine of Our Lady of Health, Hyderabad",
@@ -10866,7 +10797,7 @@
    "places": 195,
    "photos": 175,
    "districtsCovered": 43,
-   "districtsReference": 70,
+   "districtsReference": 75,
    "districts": {
     "Varanasi": 21,
     "Agra": 19,
@@ -10917,6 +10848,8 @@
     "Auraiya",
     "Azamgarh",
     "Bahraich",
+    "Balrampur",
+    "Banda",
     "Barabanki",
     "Basti",
     "Bhadohi",
@@ -10928,6 +10861,7 @@
     "Firozabad",
     "Ghazipur",
     "Gonda",
+    "Hamirpur",
     "Hapur",
     "Jalaun",
     "Kannauj",
@@ -10945,8 +10879,6 @@
     "Unnao"
    ],
    "extraDistricts": [
-    "Lalitpur",
-    "Pratapgarh",
     "Sant Ravidas Nagar"
    ],
    "categories": {
@@ -11585,13 +11517,13 @@
   "west-bengal": {
    "state": "West Bengal",
    "slug": "west-bengal",
-   "places": 247,
-   "photos": 226,
+   "places": 248,
+   "photos": 227,
    "districtsCovered": 22,
    "districtsReference": 22,
    "districts": {
     "Kolkata": 37,
-    "Darjeeling": 34,
+    "Darjeeling": 35,
     "Bankura": 20,
     "Murshidabad": 18,
     "Hooghly": 14,
@@ -11618,7 +11550,7 @@
    "categories": {
     "Temple": 78,
     "Monument": 66,
-    "Nature": 30,
+    "Nature": 31,
     "Wildlife": 20,
     "Museum": 20,
     "Hill Station": 9,
@@ -11675,7 +11607,7 @@
      "Cooch Behar": 1
     },
     "Nature": {
-     "Darjeeling": 14,
+     "Darjeeling": 15,
      "Purba Medinipur": 5,
      "Bankura": 4,
      "Kalimpong": 2,
@@ -11753,7 +11685,7 @@
     "cellsWithPlaces": 38,
     "cellsWithCandidates": 44
    },
-   "reviewQueue": 14,
+   "reviewQueue": 13,
    "famousGaps": [
     {
      "name": "Ahalya Sthan",
@@ -11946,21 +11878,6 @@
      "lon": 89.1128
     },
     {
-     "name": "Lebong Valley",
-     "district": "Alipurduar",
-     "category": "Hill Station",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Lebong_Valley",
-     "lat": 27.05944,
-     "lon": 88.27861
-    },
-    {
      "name": "Mittheswarnath Shiv Temple",
      "district": "Alipurduar",
      "category": "Temple",
@@ -11980,22 +11897,22 @@
   "andaman-nicobar": {
    "state": "Andaman and Nicobar Islands",
    "slug": "andaman-nicobar",
-   "places": 41,
-   "photos": 37,
+   "places": 44,
+   "photos": 38,
    "districtsCovered": 4,
    "districtsReference": 4,
    "districts": {
-    "South Andaman": 18,
+    "South Andaman": 19,
+    "North and Middle Andaman": 11,
     "Nicobar": 9,
-    "North and Middle Andaman": 9,
     "Port Blair": 5
    },
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Wildlife": 13,
+    "Wildlife": 15,
+    "Nature": 12,
     "Hill Station": 12,
-    "Nature": 11,
     "Monument": 1,
     "Heritage Town": 1,
     "Lake": 1,
@@ -12014,21 +11931,21 @@
    ],
    "matrix": {
     "Wildlife": {
-     "South Andaman": 6,
+     "South Andaman": 7,
+     "North and Middle Andaman": 4,
      "Nicobar": 3,
-     "North and Middle Andaman": 3,
      "Port Blair": 1
+    },
+    "Nature": {
+     "Nicobar": 4,
+     "North and Middle Andaman": 4,
+     "Port Blair": 2,
+     "South Andaman": 2
     },
     "Hill Station": {
      "South Andaman": 7,
      "North and Middle Andaman": 3,
      "Nicobar": 2
-    },
-    "Nature": {
-     "Nicobar": 4,
-     "North and Middle Andaman": 3,
-     "Port Blair": 2,
-     "South Andaman": 2
     },
     "Monument": {
      "Port Blair": 1
@@ -12049,8 +11966,8 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 102,
-    "cellsWithPlaces": 9,
-    "cellsWithCandidates": 9
+    "cellsWithPlaces": 10,
+    "cellsWithCandidates": 10
    },
    "reviewQueue": 2,
    "famousGaps": [
@@ -12172,16 +12089,14 @@
    "places": 7,
    "photos": 7,
    "districtsCovered": 3,
-   "districtsReference": 2,
+   "districtsReference": 3,
    "districts": {
     "Diu": 4,
     "Daman": 2,
     "Dadra and Nagar Haveli": 1
    },
    "missingDistricts": [],
-   "extraDistricts": [
-    "Daman"
-   ],
+   "extraDistricts": [],
    "categories": {
     "Fort": 3,
     "Palace": 2,
@@ -12413,14 +12328,14 @@
   "delhi": {
    "state": "Delhi",
    "slug": "delhi",
-   "places": 72,
-   "photos": 69,
+   "places": 73,
+   "photos": 70,
    "districtsCovered": 10,
    "districtsReference": 11,
    "districts": {
     "Old Delhi": 26,
     "New Delhi": 22,
-    "Delhi": 8,
+    "Delhi": 9,
     "Central Delhi": 5,
     "South Delhi": 5,
     "South West Delhi": 2,
@@ -12439,7 +12354,7 @@
     "Old Delhi"
    ],
    "categories": {
-    "Monument": 24,
+    "Monument": 25,
     "Museum": 15,
     "Temple": 13,
     "Garden": 7,
@@ -12462,8 +12377,8 @@
     "Monument": {
      "New Delhi": 9,
      "Old Delhi": 9,
+     "Delhi": 3,
      "Central Delhi": 2,
-     "Delhi": 2,
      "North West Delhi": 1,
      "South East Delhi": 1
     },
@@ -12575,25 +12490,26 @@
   "jammu-kashmir": {
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
-   "places": 111,
-   "photos": 99,
-   "districtsCovered": 16,
-   "districtsReference": 19,
+   "places": 116,
+   "photos": 102,
+   "districtsCovered": 17,
+   "districtsReference": 20,
    "districts": {
     "Srinagar": 31,
-    "Anantnag": 17,
+    "Anantnag": 19,
     "Ganderbal": 11,
     "Jammu": 11,
     "Doda": 8,
+    "Baramulla": 6,
     "Bandipore": 5,
-    "Baramulla": 5,
     "Reasi": 5,
+    "Kathua": 4,
     "Pulwama": 4,
-    "Kathua": 3,
     "Udhampur": 3,
     "Budgam": 2,
     "Kishtwar": 2,
     "Kulgam": 2,
+    "Poonch": 1,
     "Rajouri": 1,
     "Samba": 1
    },
@@ -12606,17 +12522,17 @@
    "categories": {
     "Temple": 23,
     "Lake": 21,
-    "Nature": 14,
-    "Garden": 10,
+    "Nature": 15,
+    "Garden": 11,
+    "Wildlife": 11,
     "Hill Station": 10,
     "Monument": 10,
-    "Wildlife": 9,
     "Fort": 5,
     "Palace": 3,
     "Dargah": 2,
     "Museum": 2,
-    "Cave": 1,
-    "Waterfall": 1
+    "Waterfall": 2,
+    "Cave": 1
    },
    "missingCategories": [
     "Stepwell",
@@ -12647,7 +12563,7 @@
     },
     "Nature": {
      "Doda": 7,
-     "Anantnag": 3,
+     "Anantnag": 4,
      "Kathua": 2,
      "Ganderbal": 1,
      "Kishtwar": 1
@@ -12656,7 +12572,17 @@
      "Srinagar": 7,
      "Anantnag": 1,
      "Ganderbal": 1,
+     "Kathua": 1,
      "Reasi": 1
+    },
+    "Wildlife": {
+     "Anantnag": 2,
+     "Baramulla": 2,
+     "Jammu": 2,
+     "Srinagar": 2,
+     "Kishtwar": 1,
+     "Kulgam": 1,
+     "Pulwama": 1
     },
     "Hill Station": {
      "Anantnag": 4,
@@ -12669,15 +12595,6 @@
      "Srinagar": 8,
      "Baramulla": 1,
      "Doda": 1
-    },
-    "Wildlife": {
-     "Jammu": 2,
-     "Srinagar": 2,
-     "Anantnag": 1,
-     "Baramulla": 1,
-     "Kishtwar": 1,
-     "Kulgam": 1,
-     "Pulwama": 1
     },
     "Fort": {
      "Jammu": 2,
@@ -12697,11 +12614,12 @@
      "Jammu": 1,
      "Srinagar": 1
     },
+    "Waterfall": {
+     "Poonch": 1,
+     "Rajouri": 1
+    },
     "Cave": {
      "Pulwama": 1
-    },
-    "Waterfall": {
-     "Rajouri": 1
     }
    },
    "grid": {
@@ -12710,7 +12628,7 @@
     "cellsWithPlaces": 17,
     "cellsWithCandidates": 20
    },
-   "reviewQueue": 15,
+   "reviewQueue": 11,
    "famousGaps": [
     {
      "name": "Gil Sar",
@@ -12814,38 +12732,6 @@
      "lon": 74.82
     },
     {
-     "name": "Daksum",
-     "district": "Anantnag",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Daksum",
-     "lat": 33.61,
-     "lon": 75.43
-    },
-    {
-     "name": "Limber Wildlife Sanctuary",
-     "district": "Baramulla",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Limber_Wildlife_Sanctuary",
-     "lat": 34.18722,
-     "lon": 74.16
-    },
-    {
      "name": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts",
      "district": "Kargil",
      "category": "Museum",
@@ -12862,22 +12748,6 @@
      "lon": 76.123
     },
     {
-     "name": "Nandan Sar Lake",
-     "district": "Poonch",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nandan_Sar_Lake",
-     "lat": 33.5589,
-     "lon": 74.5258
-    },
-    {
      "name": "Narayanbagh Lake",
      "district": "Jammu",
      "category": "Lake",
@@ -12892,38 +12762,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Narayanbagh_Lake",
      "lat": 34.19,
      "lon": 74.68
-    },
-    {
-     "name": "Noori Chamb",
-     "district": "Poonch",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Noori_Chamb",
-     "lat": 33.6086,
-     "lon": 74.4181
-    },
-    {
-     "name": "Rajparian Wildlife Sanctuary",
-     "district": "Anantnag",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Rajparian_Wildlife_Sanctuary",
-     "lat": 33.65833,
-     "lon": 75.47222
     },
     {
      "name": "Waskura Lake",
@@ -12943,7 +12781,7 @@
     },
     {
      "name": "Kol Khandoli",
-     "district": "Kathua",
+     "district": "Jammu",
      "category": "Temple",
      "reasons": [
       "no reusable photo"
@@ -12955,6 +12793,21 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kol_Khandoli",
      "lat": 32.7968,
      "lon": 74.9149
+    },
+    {
+     "name": "Nandan Sar Lake",
+     "district": "Kulgam",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "review-retry"
+     ],
+     "score": 0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nandan_Sar_Lake",
+     "lat": 33.5589,
+     "lon": 74.5258
     }
    ]
   },
@@ -13774,10 +13627,10 @@
   }
  },
  "totals": {
-  "places": 5346,
-  "photos": 4679,
-  "reviewQueue": 608,
-  "districtsCovered": 635,
-  "districtsReference": 768
+  "places": 5379,
+  "photos": 4706,
+  "reviewQueue": 590,
+  "districtsCovered": 638,
+  "districtsReference": 790
  }
 }
