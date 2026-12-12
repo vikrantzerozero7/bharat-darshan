@@ -8078,11 +8078,279 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:South Goa": {
+   "state": "goa",
+   "district": "South Goa",
+   "candidates": 58,
+   "considered": 32,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 111,
+   "added": [
+    {
+     "name": "Baina Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.3833,
+     "lon": 73.8,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Hansa Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Hollant Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.3894,
+     "lon": 73.7922,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Cansaulim Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.3833,
+     "lon": 73.8667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Velsao Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.3833,
+     "lon": 73.8667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Arossim Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.3833,
+     "lon": 73.8667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "goa-sinquerim",
+     "parentName": "Sinquerim",
+     "name": "Taj Fort Aguada Resort",
+     "lat": 15.49728,
+     "lon": 73.76722,
+     "category": "Fort",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+     "wikidata": "Q7767915",
+     "source": "Buildings and structures in South Goa district",
+     "nemtron": true
+    }
+   ],
+   "review": 8,
+   "rejected": [
+    {
+     "title": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+     "reason": "duplicate of Bhagwan Mahaveer Sanctuary (97% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Damodar Sansthaan",
+     "reason": "duplicate of Shri Damodar Sansthaan, Goa (100% duplicate - already available)",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "INS Hansa",
+     "reason": "nemtron: organisation - Military air station, not tourist site",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Igreja de Nossa Senhora das Neves",
+     "reason": "duplicate",
+     "category": "Churches in South Goa district"
+    },
+    {
+     "title": "Palolem Beach",
+     "reason": "online api: outside state (Karnataka, wikidata-p131)",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Taj Fort Aguada Resort",
+     "reason": "merged into Sinquerim",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Three Kings Chapel",
+     "reason": "duplicate of Three Kings Chapel, Goa (100% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Betul, Goa",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Loliem-Polem",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Mormugao",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Quepem",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Carmona, Goa",
+     "reason": "nemtron: village - Residential village, not a tourist attraction",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "IIT Goa",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Canacona",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Baina Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Hansa Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Hollant Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Cansaulim Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Velsao Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Arossim Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Betalbatim Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Canaiguinim Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Kakolem Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Dharvalem Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Patnem Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Rajbag Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Talpona Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "online api: outside state (Karnataka, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rajbag Beach",
+     "reason": "district mismatch (Kushavati)",
+     "category": "Tourism in Goa: Beaches"
+    }
+   ]
   }
  },
- "written": 20,
- "merged": 133,
- "review": 698,
+ "written": 26,
+ "merged": 134,
+ "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
