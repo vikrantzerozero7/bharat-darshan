@@ -7199,11 +7199,58 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Gandhinagar": {
+   "state": "gujarat",
+   "district": "Gandhinagar",
+   "candidates": 7,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 196,
+   "added": [
+    {
+     "name": "Indroda Dinosaur and Fossil Park",
+     "district": "Gandhinagar",
+     "category": "Museum",
+     "wikidata": "Q6027142",
+     "lat": 23.192,
+     "lon": 72.648,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Akshardham Temple attack",
+     "reason": "nemtron: generic name (Historical event, not a tourist place)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kadi Sarva Vishwavidyalaya",
+     "reason": "nemtron: organisation - University campus, not a tourist attraction",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Lok Bhavan, Gandhinagar",
+     "reason": "nemtron: organisation - Government residence, not a tourist site.",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Indroda Dinosaur and Fossil Park",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 2,
+ "written": 3,
  "merged": 118,
- "review": 714,
+ "review": 713,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -7381,6 +7428,7 @@
   "gujarat:Chhota Udaipur",
   "gujarat:Dahod",
   "gujarat:Dang",
-  "gujarat:Devbhumi Dwarka"
+  "gujarat:Devbhumi Dwarka",
+  "gujarat:Gandhinagar"
  ]
 }
