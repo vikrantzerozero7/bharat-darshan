@@ -13854,9 +13854,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Panna": {
+   "state": "madhya-pradesh",
+   "district": "Panna",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 249,
+   "added": [
+    {
+     "name": "Nachna Hindu temples",
+     "district": "Panna",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.39925,
+     "lon": 80.44756,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 51,
+ "written": 52,
  "merged": 234,
  "review": 700,
  "scannedScopes": [
