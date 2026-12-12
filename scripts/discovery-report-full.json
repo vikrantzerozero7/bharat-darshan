@@ -26785,9 +26785,60 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Pratapgarh": {
+   "state": "rajasthan",
+   "district": "Pratapgarh",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 249,
+   "added": [
+    {
+     "name": "Sita Mata Wildlife Sanctuary",
+     "district": "Pratapgarh",
+     "category": "Wildlife",
+     "wikidata": "Q7531584",
+     "lat": 24.224,
+     "lon": 74.5073,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Jakham Dam",
+     "district": "Pratapgarh",
+     "category": "Nature",
+     "wikidata": "Q17058587",
+     "lat": 24.16994,
+     "lon": 74.59098,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jakham Dam",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Pratapgarh district, Rajasthan"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 19,
+ "written": 21,
  "merged": 536,
  "review": 704,
  "scannedScopes": [
@@ -27341,6 +27392,7 @@
   "rajasthan:Nagaur",
   "rajasthan:Neem Ka Thana",
   "rajasthan:Pali",
-  "rajasthan:Phalodi"
+  "rajasthan:Phalodi",
+  "rajasthan:Pratapgarh"
  ]
 }
