@@ -13702,9 +13702,108 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Neemuch": {
+   "state": "madhya-pradesh",
+   "district": "Neemuch",
+   "candidates": 7,
+   "considered": 6,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 248,
+   "added": [
+    {
+     "name": "Aantri Mata",
+     "district": "Neemuch",
+     "category": "Temple",
+     "wikidata": "Q104854304",
+     "lat": 24.3141,
+     "lon": 75.23,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Bhadwamata",
+     "district": "Neemuch",
+     "category": "Temple",
+     "wikidata": "Q104853657",
+     "lat": 24.4724,
+     "lon": 75.0443,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Nava Toran Temple",
+     "district": "Neemuch",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.593,
+     "lon": 74.8175,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Sukhanand Sagar Dam",
+     "district": "Neemuch",
+     "category": "Lake",
+     "wikidata": "Q55634184",
+     "lat": 24.67613,
+     "lon": 74.8486,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 3,
+   "rejected": [
+    {
+     "title": "Aantri Mata",
+     "reason": "no reusable photo",
+     "category": "Neemuch district: tourism section"
+    },
+    {
+     "title": "Bhadwamata",
+     "reason": "no reusable photo",
+     "category": "Neemuch district: tourism section"
+    },
+    {
+     "title": "Sukhanand Sagar Dam",
+     "reason": "no reusable photo",
+     "category": "Neemuch district: tourism section"
+    },
+    {
+     "title": "Sukhanand Dham",
+     "reason": "district unconfirmed by online api",
+     "category": "Neemuch district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 47,
+ "written": 51,
  "merged": 234,
  "review": 700,
  "scannedScopes": [
