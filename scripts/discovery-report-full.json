@@ -4117,6 +4117,85 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "chhattisgarh:Balod": {
+   "state": "chhattisgarh",
+   "district": "Balod",
+   "candidates": 16,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 95,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gajapati Palace",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ghughua Fossil Park",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Indralath Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Katiki falls",
+     "reason": "online api: outside state (Andhra Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kharligarh",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lankeswari Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 2,
@@ -4250,6 +4329,7 @@
   "bihar:Siwan",
   "bihar:Supaul",
   "bihar:Vaishali",
-  "bihar:West Champaran"
+  "bihar:West Champaran",
+  "chhattisgarh:Balod"
  ]
 }
