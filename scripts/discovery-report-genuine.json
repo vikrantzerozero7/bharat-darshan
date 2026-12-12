@@ -13586,10 +13586,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Nagda": {
+   "state": "madhya-pradesh",
+   "district": "Nagda",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-regional-science-centre-bhopal",
+     "parentName": "Regional Science Centre, Bhopal",
+     "name": "Birla Mandir",
+     "lat": 23.2599,
+     "lon": 77.4126,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Birla_Mandir",
+     "wikidata": "",
+     "source": "Nagda district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nagda hills",
+     "reason": "district unconfirmed by online api",
+     "category": "Nagda district: tourism section"
+    },
+    {
+     "title": "Birla Mandir",
+     "reason": "merged into Regional Science Centre, Bhopal",
+     "category": "Nagda district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 47,
- "merged": 233,
+ "merged": 234,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
