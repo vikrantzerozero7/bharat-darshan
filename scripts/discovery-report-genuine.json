@@ -11912,9 +11912,50 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Balaghat": {
+   "state": "madhya-pradesh",
+   "district": "Balaghat",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 233,
+   "added": [
+    {
+     "name": "Dhuty Dam",
+     "district": "Balaghat",
+     "category": "Lake",
+     "wikidata": "Q5269929",
+     "lat": 22.11778,
+     "lon": 80.055,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kanha Tiger Reserve",
+     "reason": "duplicate of Kanha National Park (nemtron: same place (same reserve, different official names))",
+     "category": "Balaghat district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 35,
+ "written": 36,
  "merged": 207,
  "review": 700,
  "scannedScopes": [
