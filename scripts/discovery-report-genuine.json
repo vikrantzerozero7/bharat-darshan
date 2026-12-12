@@ -15376,9 +15376,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Deeg": {
+   "state": "rajasthan",
+   "district": "Deeg",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 251,
+   "added": [
+    {
+     "name": "Kaman, Rajasthan",
+     "district": "Deeg",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 27.65333,
+     "lon": 77.26972,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Kaman, Rajasthan",
+     "reason": "no reusable photo",
+     "category": "Deeg district: tourism section"
+    },
+    {
+     "title": "Braj Kedarnath Dham",
+     "reason": "district unconfirmed by online api",
+     "category": "Deeg district: tourism section"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 57,
+ "written": 58,
  "merged": 290,
  "review": 698,
  "scannedScopes": [
