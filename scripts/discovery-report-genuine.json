@@ -16500,9 +16500,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Sikar": {
+   "state": "rajasthan",
+   "district": "Sikar",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 255,
+   "added": [
+    {
+     "name": "Shakambhari",
+     "district": "Sikar",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 27.5489,
+     "lon": 75.1422,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 61,
+ "written": 62,
  "merged": 308,
  "review": 698,
  "scannedScopes": [
