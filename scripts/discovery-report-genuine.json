@@ -855,11 +855,88 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Mancherial": {
+   "state": "telangana",
+   "district": "Mancherial",
+   "candidates": 7,
+   "considered": 5,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 146,
+   "added": [
+    {
+     "name": "Gudem Gutta Shree Satyanarayana Swamy Temple",
+     "district": "Mancherial",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 18.9059,
+     "lon": 79.17228,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Pranahita Wildlife Sanctuary",
+     "district": "Mancherial",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 19.02561,
+     "lon": 79.90535,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Shivaram Wildlife Sanctuary",
+     "district": "Mancherial",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 18.705,
+     "lon": 79.697,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Pranahita Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Mancherial district: tourism section"
+    },
+    {
+     "title": "Shivaram Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Mancherial district: tourism section"
+    },
+    {
+     "title": "Gadpur Jungle Safari",
+     "reason": "district unconfirmed by online api",
+     "category": "Mancherial district: tourism section"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 0,
+ "written": 3,
  "merged": 19,
- "review": 698,
+ "review": 697,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
