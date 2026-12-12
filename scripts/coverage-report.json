@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:09:55",
+ "generatedAt": "2026-12-12T10:55:31",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -1547,9 +1547,9 @@
   "chhattisgarh": {
    "state": "Chhattisgarh",
    "slug": "chhattisgarh",
-   "places": 95,
+   "places": 97,
    "photos": 66,
-   "districtsCovered": 26,
+   "districtsCovered": 27,
    "districtsReference": 33,
    "districts": {
     "Jashpur": 14,
@@ -1557,9 +1557,9 @@
     "Bilaspur": 6,
     "Durg": 6,
     "Raipur": 6,
+    "Gariaband": 5,
     "Balod": 4,
     "Bijapur": 4,
-    "Gariaband": 4,
     "Kabirdham": 4,
     "Dantewada": 3,
     "Dhamtari": 3,
@@ -1572,6 +1572,7 @@
     "Surguja": 3,
     "Baloda Bazar": 2,
     "Khairagarh-Chhuikhadan-Gandai": 2,
+    "Balrampur": 1,
     "Kondagaon": 1,
     "Mahasamund": 1,
     "Manendragarh-Chirmiri-Bharatpur": 1,
@@ -1581,7 +1582,6 @@
    },
    "missingDistricts": [
     "Baloda Bazar-Bhatapara",
-    "Balrampur",
     "Bemetara",
     "Gaurela-Pendra-Marwahi",
     "Mohla-Manpur-Ambagarh Chowki",
@@ -1595,7 +1595,7 @@
    "categories": {
     "Temple": 30,
     "Waterfall": 19,
-    "Wildlife": 12,
+    "Wildlife": 14,
     "Fort": 9,
     "Cave": 7,
     "Monument": 6,
@@ -1646,9 +1646,11 @@
     "Wildlife": {
      "Bijapur": 2,
      "Baloda Bazar": 1,
+     "Balrampur": 1,
      "Bastar": 1,
      "Bilaspur": 1,
      "Dhamtari": 1,
+     "Gariaband": 1,
      "Jashpur": 1,
      "Kabirdham": 1,
      "Koriya": 1,
@@ -1707,10 +1709,10 @@
    "grid": {
     "cellDeg": 0.5,
     "totalCells": 126,
-    "cellsWithPlaces": 33,
+    "cellsWithPlaces": 35,
     "cellsWithCandidates": 48
    },
-   "reviewQueue": 23,
+   "reviewQueue": 21,
    "famousGaps": [
     {
      "name": "Eturnagaram Wildlife Sanctuary",
@@ -2048,36 +2050,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Lankeswari_Temple",
      "lat": 20.84931,
      "lon": 83.91431
-    },
-    {
-     "name": "Semarsot Wildlife Sanctuary",
-     "district": "Balrampur",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Semarsot_Wildlife_Sanctuary",
-     "lat": 23.54,
-     "lon": 83.53
-    },
-    {
-     "name": "Udanti Wildlife Sanctuary",
-     "district": "Gariaband",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Udanti_Wildlife_Sanctuary",
-     "lat": 20.12,
-     "lon": 82.37
     }
    ]
   },
@@ -12490,7 +12462,7 @@
   "jammu-kashmir": {
    "state": "Jammu and Kashmir",
    "slug": "jammu-kashmir",
-   "places": 116,
+   "places": 117,
    "photos": 102,
    "districtsCovered": 17,
    "districtsReference": 20,
@@ -12505,10 +12477,10 @@
     "Reasi": 5,
     "Kathua": 4,
     "Pulwama": 4,
+    "Kulgam": 3,
     "Udhampur": 3,
     "Budgam": 2,
     "Kishtwar": 2,
-    "Kulgam": 2,
     "Poonch": 1,
     "Rajouri": 1,
     "Samba": 1
@@ -12521,7 +12493,7 @@
    "extraDistricts": [],
    "categories": {
     "Temple": 23,
-    "Lake": 21,
+    "Lake": 22,
     "Nature": 15,
     "Garden": 11,
     "Wildlife": 11,
@@ -12555,9 +12527,9 @@
      "Ganderbal": 5,
      "Anantnag": 3,
      "Srinagar": 3,
+     "Kulgam": 2,
      "Budgam": 1,
      "Jammu": 1,
-     "Kulgam": 1,
      "Reasi": 1,
      "Samba": 1
     },
@@ -12628,7 +12600,7 @@
     "cellsWithPlaces": 17,
     "cellsWithCandidates": 20
    },
-   "reviewQueue": 11,
+   "reviewQueue": 10,
    "famousGaps": [
     {
      "name": "Gil Sar",
@@ -12793,21 +12765,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Kol_Khandoli",
      "lat": 32.7968,
      "lon": 74.9149
-    },
-    {
-     "name": "Nandan Sar Lake",
-     "district": "Kulgam",
-     "category": "Lake",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nandan_Sar_Lake",
-     "lat": 33.5589,
-     "lon": 74.5258
     }
    ]
   },
@@ -13627,10 +13584,10 @@
   }
  },
  "totals": {
-  "places": 5379,
+  "places": 5382,
   "photos": 4706,
-  "reviewQueue": 590,
-  "districtsCovered": 638,
+  "reviewQueue": 587,
+  "districtsCovered": 639,
   "districtsReference": 790
  }
 }
