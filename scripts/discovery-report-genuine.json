@@ -2905,10 +2905,75 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Gorakhpur": {
+   "state": "uttar-pradesh",
+   "district": "Gorakhpur",
+   "candidates": 9,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 207,
+   "added": [
+    {
+     "name": "Chauri Chaura",
+     "district": "Gorakhpur",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": 26.651,
+     "lon": 83.581,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-gorakhnath-math",
+     "parentName": "Gorakhnath Math",
+     "name": "Gorakhpur",
+     "lat": 26.76372,
+     "lon": 83.40391,
+     "category": "Temple",
+     "distanceKm": 3.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gorakhpur",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Gorakhpur",
+     "reason": "similar 71% merged into Gorakhnath Math",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Chauri Chaura",
+     "reason": "no reusable photo",
+     "category": "Gorakhpur district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 7,
- "merged": 49,
+ "written": 8,
+ "merged": 50,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
