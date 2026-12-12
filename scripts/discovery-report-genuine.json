@@ -20754,10 +20754,368 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Sivaganga": {
+   "state": "tamil-nadu",
+   "district": "Sivaganga",
+   "candidates": 68,
+   "considered": 57,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 756,
+   "added": [
+    {
+     "name": "Kalaiyar Kovil",
+     "district": "Sivaganga",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 9.8457,
+     "lon": 78.6314,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Karaikudi",
+     "district": "Sivaganga",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 10.0735,
+     "lon": 78.7732,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Keezhadi excavation site",
+     "district": "Sivaganga",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": 9.86307,
+     "lon": 78.18209,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-sivaganga-palace",
+     "parentName": "Sivaganga Palace",
+     "name": "Thirupuvanam, Sivaganga",
+     "lat": 9.855,
+     "lon": 78.27444,
+     "category": "Temple",
+     "distanceKm": 3.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thirupuvanam,_Sivaganga",
+     "wikidata": "",
+     "source": "Sivaganga district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "tamil-nadu-sivaganga-palace",
+     "parentName": "Sivaganga Palace",
+     "name": "Tiruppattur, Sivaganga",
+     "lat": 10.13,
+     "lon": 78.62,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tiruppattur,_Sivaganga",
+     "wikidata": "",
+     "source": "Sivaganga district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Devakottai",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Idaikattur",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Ilaiyangudi",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kallal, Tamil Nadu",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kundrakudi",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Manamadurai",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Nattarasankottai",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Pallichandai Silaiman",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Thayamangalam",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Thirupuvanam, Sivaganga",
+     "reason": "similar 71% merged into Sivaganga Palace",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Tiruppattur, Sivaganga",
+     "reason": "similar 71% merged into Sivaganga Palace",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Thirukoshtiyur",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Sivaganga district"
+    },
+    {
+     "title": "Madapuram",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Paramakudi",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Singampunari",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Poolankurichi Archeological Inscription Site",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Thirumalai Cave Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Elanthakarai Archeological excavation site",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Tamizhl Thai Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Jallikattu",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Marudhupandiyar Fort",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Sangarapathi Fort",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Velunatchiyar memorial hall",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kaviarasu Kannadasan Memorial hall",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Vallal Alagappa Chettiyar Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Natchiyappa Swamigal Chettinad Heritage Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Vintage Maha Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Chettinad vintage car and bike Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Sri Malaikoluntheeswarar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Shri Thiruvengadamudaiyan Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Vairava Swmay & Poomalachiyamman Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Maranadu karuppanaswamy Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Sree Sornamoortheeshwarar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kollangudi Vettudaiyar Kaliamman Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kannathal Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kollakalaiamman Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Sarugani Scared Hearts Church",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Eriyur Malai Marudheeswarar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Kilapungudi Shivan koil",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Pattamangalam Gurubagavan Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Vediyerendal Sri Angala Parameswari Amman Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Manomaya Buddha Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Thiruppachethi",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Sivaganga is also famous for its first quality graphite powder.",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Coir",
+     "reason": "list-model: not a tourist place",
+     "category": "Sivaganga district: tourism section"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 73,
- "merged": 423,
+ "written": 76,
+ "merged": 425,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
