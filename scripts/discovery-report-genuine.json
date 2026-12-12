@@ -19052,11 +19052,75 @@
      "category": "Puri district: tourism section"
     }
    ]
+  },
+  "odisha:Rayagada": {
+   "state": "odisha",
+   "district": "Rayagada",
+   "candidates": 15,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-nilakantheswar-temple",
+     "parentName": "Nilakantheswar Temple",
+     "name": "Padmapur, Rayagada",
+     "lat": 19.24278,
+     "lon": 83.81806,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Padmapur,_Rayagada",
+     "wikidata": "",
+     "source": "Rayagada district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Paikapada, Rayagada",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Padmapur, Rayagada",
+     "reason": "merged into Nilakantheswar Temple",
+     "category": "Rayagada district: tourism section"
+    },
+    {
+     "title": "Kumudabali",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hindu temples in Rayagada district"
+    },
+    {
+     "title": "Devagiri Hill",
+     "reason": "no reusable photo",
+     "category": "Rayagada district: tourism section"
+    },
+    {
+     "title": "Chaiti Festival, Rayagada",
+     "reason": "list-model: not a tourist place",
+     "category": "Rayagada district: tourism section"
+    },
+    {
+     "title": "Parsali",
+     "reason": "list-model: not a tourist place",
+     "category": "Rayagada district: tourism section"
+    },
+    {
+     "title": "Devagiri Hill",
+     "reason": "district mismatch (Gajapati)",
+     "category": "Rayagada district: tourism section"
+    }
+   ]
   }
  },
  "written": 60,
- "merged": 264,
- "review": 701,
+ "merged": 265,
+ "review": 702,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
