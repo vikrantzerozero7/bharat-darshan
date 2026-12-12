@@ -13674,10 +13674,202 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Chhatrapati Sambhajinagar": {
+   "state": "maharashtra",
+   "district": "Chhatrapati Sambhajinagar",
+   "candidates": 30,
+   "considered": 27,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 629,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-jejuri",
+     "parentName": "Jejuri",
+     "name": "Khandoba Temple, Jejuri",
+     "lat": 18.27238,
+     "lon": 74.16042,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khandoba_Temple,_Jejuri",
+     "wikidata": "Q110823714",
+     "source": "Chhatrapati Sambhajinagar district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "maharashtra-ajanta-caves",
+     "parentName": "Ajanta Caves",
+     "name": "Aurangabad Caves",
+     "lat": 19.917,
+     "lon": 75.312,
+     "category": "Cave",
+     "distanceKm": 15.87,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aurangabad_Caves",
+     "wikidata": "",
+     "source": "Chhatrapati Sambhajinagar district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "maharashtra-ellora-caves",
+     "parentName": "Ellora Caves",
+     "name": "Kailasa Temple, Ellora",
+     "lat": 20.02389,
+     "lon": 75.17917,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+     "wikidata": "",
+     "source": "Chhatrapati Sambhajinagar district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khandoba Temple, Jejuri",
+     "reason": "merged into Jejuri",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Aurangabad Caves",
+     "reason": "similar 71% merged into Ajanta Caves",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Ghrishneshwar Temple",
+     "reason": "duplicate of Grishneshwar temple (nemtron: same place (spelling variation of same temple))",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Kailasa Temple, Ellora",
+     "reason": "merged into Ellora Caves",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Khadakeshwar temple.",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Vitthal Mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Renukamata mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Sansthan Ganapati mandir.",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Siddhivinayak mandir.",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Pavan Ganesh mandir.",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Sai Tekadi",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Hanuman Tekadi",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Sant Dnyaneshwar Mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Eknath Maharaj Mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Savata Maharaj Mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Mahalakshmi Mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Sant Danshower Maharaj Sansthan.",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Mhasoba Maharaj Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Sindhi mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Shree Chakradhar Swami Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Panchavati Mahadev mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Ekmukhi Datt Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Bhairavnath Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Munjoba mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Mahamuni Agasti Maharaj Warkari Shikshan Sansthan",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Bajarangbali mandir",
+     "reason": "list-model: not a tourist place",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    },
+    {
+     "title": "Jagrut Siddhivinayak temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatrapati Sambhajinagar district: tourism section"
+    }
+   ]
   }
  },
  "written": 53,
- "merged": 272,
+ "merged": 275,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
