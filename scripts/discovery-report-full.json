@@ -12707,11 +12707,133 @@
      "category": "Tourist attractions in Raichur district"
     }
    ]
+  },
+  "karnataka:Shimoga": {
+   "state": "karnataka",
+   "district": "Shimoga",
+   "candidates": 18,
+   "considered": 8,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 385,
+   "added": [
+    {
+     "name": "Linganamakki Dam",
+     "district": "Shimoga",
+     "category": "Nature",
+     "wikidata": "Q3536409",
+     "lat": 14.17559,
+     "lon": 74.84627,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Marikamba Temple, Sagara",
+     "district": "Shimoga",
+     "category": "Temple",
+     "wikidata": "Q16894645",
+     "lat": 14.1667,
+     "lon": 75.0333,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Rameshvara Temple, Koodli",
+     "district": "Shimoga",
+     "category": "Temple",
+     "wikidata": "Q15271611",
+     "lat": 14.00681,
+     "lon": 75.67458,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Shivappa Nayaka Palace, Shimoga",
+     "district": "Shimoga",
+     "category": "Palace",
+     "wikidata": "Q20715819",
+     "lat": 13.9275,
+     "lon": 75.5833,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    },
+    {
+     "name": "Talagunda",
+     "district": "Shimoga",
+     "category": "Temple",
+     "wikidata": "Q11950804",
+     "lat": 14.42,
+     "lon": 75.26,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "karnataka-tripurantaka-temple",
+     "parentName": "Tripurantaka Temple",
+     "name": "Kedareshvara Temple, Balligavi",
+     "lat": 14.39393,
+     "lon": 75.24426,
+     "category": "Temple",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kedareshvara_Temple,_Balligavi",
+     "wikidata": "Q6382538",
+     "source": "Hindu temples in Shimoga district",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-jog-falls",
+     "parentName": "Jog Falls",
+     "name": "Christ the King Church, Jog Falls",
+     "lat": 14.22889,
+     "lon": 74.81194,
+     "category": "Monument",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Christ_the_King_Church,_Jog_Falls",
+     "wikidata": "Q18111265",
+     "source": "Buildings and structures in Shimoga district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kedareshvara Temple, Balligavi",
+     "reason": "merged into Tripurantaka Temple",
+     "category": "Hindu temples in Shimoga district"
+    },
+    {
+     "title": "Christ the King Church, Jog Falls",
+     "reason": "merged into Jog Falls",
+     "category": "Buildings and structures in Shimoga district"
+    },
+    {
+     "title": "Yellamma Temple, Saundatti",
+     "reason": "nemtron: different district",
+     "category": "Hindu temples in Shimoga district"
+    }
+   ]
   }
  },
- "written": 12,
- "merged": 251,
- "review": 707,
+ "written": 17,
+ "merged": 253,
+ "review": 705,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -13002,6 +13124,7 @@
   "karnataka:Mangaluru",
   "karnataka:Mysore",
   "karnataka:Mysuru",
-  "karnataka:Raichur"
+  "karnataka:Raichur",
+  "karnataka:Shimoga"
  ]
 }
