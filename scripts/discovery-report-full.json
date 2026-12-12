@@ -19184,10 +19184,63 @@
      "category": "Dams in Satara district"
     }
    ]
+  },
+  "maharashtra:Sindhudurg": {
+   "state": "maharashtra",
+   "district": "Sindhudurg",
+   "candidates": 19,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 629,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-rameshwar-wadi",
+     "parentName": "Rameshwar Wadi",
+     "name": "Vijaydurg Fort",
+     "lat": 16.56083,
+     "lon": 73.33333,
+     "category": "Fort",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vijaydurg_Fort",
+     "wikidata": "Q3827850",
+     "source": "Forts in Sindhudurg district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tarkarli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Sindhudurg district"
+    },
+    {
+     "title": "Vijaydurg Fort",
+     "reason": "merged into Rameshwar Wadi",
+     "category": "Forts in Sindhudurg district"
+    },
+    {
+     "title": "Vijaydurg Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Sindhudurg district"
+    },
+    {
+     "title": "Mahamadwadi Dam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Dams in Sindhudurg district"
+    },
+    {
+     "title": "Oros, Sindhudurg",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Wikipedia geosearch"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 427,
+ "merged": 428,
  "review": 694,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
