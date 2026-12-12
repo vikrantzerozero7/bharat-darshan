@@ -2678,6 +2678,45 @@
      "category": "Etah district: tourism section"
     }
    ]
+  },
+  "uttar-pradesh:Etawah": {
+   "state": "uttar-pradesh",
+   "district": "Etawah",
+   "candidates": 9,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "National Chambal Sanctuary",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Etawah district: tourism section"
+    },
+    {
+     "title": "Kedareshwar Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Etawah district: tourism section"
+    },
+    {
+     "title": "Kundeshwar Mahadev Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Etawah district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 7,
