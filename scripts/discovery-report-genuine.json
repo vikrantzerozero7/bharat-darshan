@@ -20679,11 +20679,106 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "sikkim:Gangtok": {
+   "state": "sikkim",
+   "district": "Gangtok",
+   "candidates": 17,
+   "considered": 13,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 39,
+   "added": [
+    {
+     "name": "Kupup",
+     "district": "Gangtok",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 27.3434,
+     "lon": 88.8407,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Lake Tsomgo",
+     "reason": "duplicate of Tsomgo Lake (100% duplicate - already available)",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Lok Bhavan, Gangtok",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Gangtok"
+    },
+    {
+     "title": "Manju Lake",
+     "reason": "no reusable photo",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Mulkharka Lake",
+     "reason": "district unconfirmed by online api",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Nathula Lake",
+     "reason": "duplicate of Nathu La (100% duplicate - already available)",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Gnathang Heart Lake",
+     "reason": "district unconfirmed by online api",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Yalk-la Lake. etc.",
+     "reason": "district unconfirmed by online api",
+     "category": "Gangtok district: tourism section"
+    },
+    {
+     "title": "Q1279649",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q31848759",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Q31848800",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sumin Reserve Forest",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tibetan Refugee Self Help Centre Museum",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manju Lake",
+     "reason": "nemtron: different district",
+     "category": "Gangtok district: tourism section"
+    }
+   ]
   }
  },
- "written": 60,
+ "written": 61,
  "merged": 310,
- "review": 702,
+ "review": 703,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
