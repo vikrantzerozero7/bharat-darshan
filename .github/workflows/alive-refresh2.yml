@@ -1,10 +1,21 @@
 name: Alive refresh 2 (full discovery chain)
 
-# Manual twin of the old alive-refresh. Koi cron nahi - jab chaho tab chalao.
+# Full-discovery chain ka "revive" step.
+#
+# Trigger:
+#   - Manual: jab chaho tab chalao (workflow_dispatch).
+#   - Auto: "District discovery 2" successful full pass ke baad signal bhejta
+#     hai (reason=auto), taake agla full pass apne aap shuru ho.
+#
+# Koi cron nahi. Normal tracker/state/district workflows ko chhoota hi nahi -
+# poori tarah independent.
 #
 # Kaam: agar "District discovery 2" ka koi run pehle se chalu/queued nahi hai
-# to agla full-discovery run dispatch kar do. Normal tracker/state/district
-# workflows ko chhoota hi nahi - poori tarah independent.
+# to agla full-discovery run dispatch kar do. Auto mode me current run ke
+# khatam hone ka thoda intezaar karta hai (signal uske aakhri steps me aata hai).
+#
+# Chain tabhi chalta hai jab district2 full India pass ho aur success ho.
+# Failure/cancel par chain ruk jaata hai (manually chala kar resume karo).
 #
 # Use:
 #   1. Alive refresh 2 chalao  -> full pass start/continue
@@ -118,7 +129,8 @@ jobs:
           echo "state  : ${TARGET_STATE:-all}"
           echo "district: ${TARGET_DISTRICT:-all}"
 
-          RUNNING=$(python - <<'PY'
+          count_running() {
+          python - <<'PY'
           import json, os, subprocess
           repo = os.environ["REPO"]
           wf = "district-discovery2.yml"
@@ -136,12 +148,31 @@ jobs:
                   n += 1
           print(n)
           PY
-          )
+          }
+
+          RUNNING=$(count_running)
           echo "district-discovery2 chalu/queued: $RUNNING"
 
           if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
-            echo "Full discovery run pehle se chal rahi hai - naya nahi bhejenge."
-            exit 0
+            if [ "$REASON" != "auto" ]; then
+              echo "Full discovery run pehle se chal rahi hai - naya nahi bhejenge."
+              exit 0
+            fi
+            # Auto chain: district2 apne aakhri step me signal bhejta hai, us
+            # waqt wo run khud abhi in_progress hota hai. Uske complete hone
+            # ka intezaar karo, phir next pass dispatch karo.
+            for i in $(seq 1 30); do
+              sleep 15
+              RUNNING=$(count_running)
+              echo "wait $i/30: district-discovery2 chalu/queued: $RUNNING"
+              if [ "$RUNNING" -eq 0 ] 2>/dev/null; then
+                break
+              fi
+            done
+            if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+              echo "Purana run 7.5 min me khatam nahi hua - next pass skip (manual chalao)."
+              exit 0
+            fi
           fi
 
           if [ -n "$TARGET_STATE" ] && [ -n "$TARGET_DISTRICT" ]; then
