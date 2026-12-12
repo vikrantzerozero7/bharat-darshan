@@ -37418,6 +37418,35 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Pithoragarh": {
+   "state": "uttarakhand",
+   "district": "Pithoragarh",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 2,
