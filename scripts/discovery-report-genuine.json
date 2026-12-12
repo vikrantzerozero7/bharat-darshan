@@ -4437,9 +4437,62 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Shravasti": {
+   "state": "uttar-pradesh",
+   "district": "Shravasti",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 213,
+   "added": [
+    {
+     "name": "Shobhnath temple",
+     "district": "Shravasti",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 27.51486,
+     "lon": 82.04294,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Shravasti",
+     "district": "Shravasti",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 27.51708,
+     "lon": 82.05061,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 12,
+ "written": 14,
  "merged": 73,
  "review": 698,
  "scannedScopes": [
