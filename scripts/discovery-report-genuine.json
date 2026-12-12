@@ -12309,10 +12309,141 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Chhatarpur": {
+   "state": "madhya-pradesh",
+   "district": "Chhatarpur",
+   "candidates": 14,
+   "considered": 10,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 237,
+   "added": [
+    {
+     "name": "Bhimkund",
+     "district": "Chhatarpur",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 24.43833,
+     "lon": 79.37608,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Hanuman Tauria",
+     "district": "Chhatarpur",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.911,
+     "lon": 79.58,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Maharaja Chhatrasal Museum",
+     "district": "Chhatarpur",
+     "category": "Museum",
+     "wikidata": "",
+     "lat": 25.00798,
+     "lon": 79.47971,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Nainagiri",
+     "district": "Chhatarpur",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.139,
+     "lon": 79.119,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-devi-jagadambi-temple",
+     "parentName": "Devi Jagadambi Temple",
+     "name": "Khajuraho Group of Monuments",
+     "lat": 24.85442,
+     "lon": 79.92143,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+     "wikidata": "",
+     "source": "Chhatarpur district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "madhya-pradesh-lakshmana-temple-khajuraho",
+     "parentName": "Lakshmana Temple, Khajuraho",
+     "name": "Matangeshvara Temple, Khajuraho",
+     "lat": 24.85193,
+     "lon": 79.92169,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Matangeshvara_Temple,_Khajuraho",
+     "wikidata": "",
+     "source": "Chhatarpur district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kalinjar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Chhatarpur district: tourism section"
+    },
+    {
+     "title": "Jatashankar",
+     "reason": "duplicate of Jata Shankar (100% duplicate - already available)",
+     "category": "Chhatarpur district: tourism section"
+    },
+    {
+     "title": "Khajuraho Group of Monuments",
+     "reason": "merged into Devi Jagadambi Temple",
+     "category": "Chhatarpur district: tourism section"
+    },
+    {
+     "title": "Matangeshvara Temple, Khajuraho",
+     "reason": "merged into Lakshmana Temple, Khajuraho",
+     "category": "Chhatarpur district: tourism section"
+    },
+    {
+     "title": "Bambar Baini",
+     "reason": "district unconfirmed by online api",
+     "category": "Chhatarpur district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 36,
- "merged": 215,
+ "written": 40,
+ "merged": 217,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
