@@ -9127,10 +9127,75 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "gujarat:Dang": {
+   "state": "gujarat",
+   "district": "Dang",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 198,
+   "added": [
+    {
+     "name": "Saputara",
+     "district": "Dang",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 20.57972,
+     "lon": 73.74667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Surat",
+     "lat": 21.205,
+     "lon": 72.84,
+     "category": "",
+     "distanceKm": 1.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surat",
+     "wikidata": "",
+     "source": "Dang district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surat",
+     "reason": "similar 71% merged into Surat Castle",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Botanical garden",
+     "reason": "list-model: not a tourist place",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Rupgadh Fort",
+     "reason": "nemtron: different district",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Waghai",
+     "reason": "district mismatch (Navsari)",
+     "category": "Dang district: tourism section"
+    }
+   ]
   }
  },
- "written": 27,
- "merged": 166,
+ "written": 28,
+ "merged": 167,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
