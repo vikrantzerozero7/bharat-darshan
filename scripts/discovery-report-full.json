@@ -49369,11 +49369,92 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Baramulla": {
+   "state": "jammu-kashmir",
+   "district": "Baramulla",
+   "candidates": 10,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 109,
+   "added": [
+    {
+     "name": "Limber Wildlife Sanctuary",
+     "district": "Baramulla",
+     "category": "Wildlife",
+     "wikidata": "Q111181101",
+     "lat": 34.18722,
+     "lon": 74.16,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Gulmarg Golf Club",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Gondola",
+     "reason": "merged into Gulmarg",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Limber Wildlife Sanctuary",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 30,
- "merged": 1200,
- "review": 699,
+ "written": 31,
+ "merged": 1201,
+ "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -49635,6 +49716,7 @@
   "himachal-pradesh:Una",
   "jammu-kashmir:Anantnag",
   "jammu-kashmir:Bandipore",
+  "jammu-kashmir:Baramulla",
   "jharkhand:Bokaro",
   "jharkhand:Chatra",
   "jharkhand:Deoghar",
