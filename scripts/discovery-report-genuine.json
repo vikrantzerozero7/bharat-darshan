@@ -18272,10 +18272,203 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Dindigul": {
+   "state": "tamil-nadu",
+   "district": "Dindigul",
+   "candidates": 33,
+   "considered": 27,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 747,
+   "added": [
+    {
+     "name": "Berijam Lake",
+     "district": "Dindigul",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": 10.18333,
+     "lon": 77.39556,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Palani",
+     "district": "Dindigul",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 10.45,
+     "lon": 77.5161,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Sirumalai",
+     "district": "Dindigul",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 10.2,
+     "lon": 78,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-begumpur-mosque-dindigul",
+     "parentName": "Begumpur Mosque, Dindigul",
+     "name": "Dindigul Fort",
+     "lat": 10.36056,
+     "lon": 77.96306,
+     "category": "Fort",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dindigul_Fort",
+     "wikidata": "Q3534110",
+     "source": "Dindigul district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dindigul Fort",
+     "reason": "similar 71% merged into Begumpur Mosque, Dindigul",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Athoor",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Kalthurai",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Mandavadi",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Mannavanur",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Odaipatty",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Parumarathupatti",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Veerachinnampatty",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Velampatty",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Vembarpatti",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Pandrimalai",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Thirumalaigoundenvalasu",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Asankodai",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Narikkalpatti",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Viruveedu",
+     "reason": "list-model: not a tourist place",
+     "category": "Dindigul district: tourism section"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 64,
- "merged": 365,
+ "written": 67,
+ "merged": 366,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
