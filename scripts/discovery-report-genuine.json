@@ -14057,10 +14057,91 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Satna": {
+   "state": "madhya-pradesh",
+   "district": "Satna",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 250,
+   "added": [
+    {
+     "name": "Tulsi Peeth",
+     "district": "Satna",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 25.16333,
+     "lon": 80.8675,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-chitrakoot",
+     "parentName": "Chitrakoot",
+     "name": "Chitrakoot, Madhya Pradesh",
+     "lat": 25,
+     "lon": 80.83,
+     "category": "Heritage Town",
+     "distanceKm": 19.79,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chitrakoot,_Madhya_Pradesh",
+     "wikidata": "",
+     "source": "Satna district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chitrakoot, Madhya Pradesh",
+     "reason": "similar 71% merged into Chitrakoot",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Madhavgarh",
+     "reason": "list-model: not a tourist place",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Venktesh Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Shiv Temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Tulsi Sangralya",
+     "reason": "district unconfirmed by online api",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Ma Sharda Mata",
+     "reason": "district unconfirmed by online api",
+     "category": "Satna district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 52,
- "merged": 235,
+ "written": 53,
+ "merged": 236,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
