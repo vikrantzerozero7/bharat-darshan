@@ -37035,6 +37035,35 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 8,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 73,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
