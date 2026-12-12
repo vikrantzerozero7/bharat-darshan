@@ -3937,9 +3937,74 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Pilibhit": {
+   "state": "uttar-pradesh",
+   "district": "Pilibhit",
+   "candidates": 10,
+   "considered": 8,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 211,
+   "added": [
+    {
+     "name": "Pilibhit Tiger Reserve",
+     "district": "Pilibhit",
+     "category": "Wildlife",
+     "wikidata": "Q7193996",
+     "lat": 28.71881,
+     "lon": 80.07197,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bifurcation Point",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Bhiramchari Ghaat",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Gauri Shankar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Yashvantri Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Dargah Shahji Mohammad Sher Miya",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 11,
+ "written": 12,
  "merged": 64,
  "review": 698,
  "scannedScopes": [
