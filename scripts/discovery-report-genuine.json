@@ -18045,10 +18045,178 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Cuddalore": {
+   "state": "tamil-nadu",
+   "district": "Cuddalore",
+   "candidates": 44,
+   "considered": 18,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 744,
+   "added": [
+    {
+     "name": "Veeranam Lake",
+     "district": "Cuddalore",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": 11.33611,
+     "lon": 79.54444,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Nataraja Temple, Chidambaram",
+     "lat": 11.39944,
+     "lon": 79.69333,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nataraja_Temple,_Chidambaram",
+     "wikidata": "Q1966341",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-sivapuri-uchinathar-temple",
+     "parentName": "Sivapuri Uchinathar Temple",
+     "name": "Tirukkazhippalai Palvannanathar Temple",
+     "lat": 11.37097,
+     "lon": 79.71411,
+     "category": "Temple",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tirukkazhippalai_Palvannanathar_Temple",
+     "wikidata": "Q16312953",
+     "source": "Shiva temples in Cuddalore district",
+     "nemtron": true
+    },
+    {
+     "parent": "tamil-nadu-fort-st-david",
+     "parentName": "Fort St. David",
+     "name": "Silver Beach",
+     "lat": 11.7393,
+     "lon": 79.7865,
+     "category": "Nature",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Silver_Beach_(India)",
+     "wikidata": "",
+     "source": "Cuddalore district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "tamil-nadu-govindaraja-perumal-temple",
+     "parentName": "Govindaraja Perumal Temple",
+     "name": "Thillai Kali Temple, Chidambaram",
+     "lat": 11.39792,
+     "lon": 79.69551,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thillai_Kali_Temple,_Chidambaram",
+     "wikidata": "Q7784173",
+     "source": "Hindu temples in Cuddalore district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nataraja Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Tirukkazhippalai Palvannanathar Temple",
+     "reason": "merged into Sivapuri Uchinathar Temple",
+     "category": "Shiva temples in Cuddalore district"
+    },
+    {
+     "title": "Silver Beach",
+     "reason": "merged into Fort St. David",
+     "category": "Cuddalore district: tourism section"
+    },
+    {
+     "title": "Virudhachalam",
+     "reason": "list-model: not a tourist place",
+     "category": "Cuddalore district: tourism section"
+    },
+    {
+     "title": "Thillai Kali Temple, Chidambaram",
+     "reason": "merged into Govindaraja Perumal Temple",
+     "category": "Hindu temples in Cuddalore district"
+    },
+    {
+     "title": "Marine biology",
+     "reason": "list-model: not a tourist place",
+     "category": "Cuddalore district: tourism section"
+    },
+    {
+     "title": "Saamiyaarpettai Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "Cuddalore district: tourism section"
+    },
+    {
+     "title": "Chidambaram Natarajar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Cuddalore district: tourism section"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 63,
- "merged": 361,
+ "written": 64,
+ "merged": 365,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
