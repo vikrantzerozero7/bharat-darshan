@@ -23050,10 +23050,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "odisha:Angul": {
+   "state": "odisha",
+   "district": "Angul",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 161,
+   "added": [],
+   "merged": [
+    {
+     "parent": "odisha-black-diamond-museum-angul",
+     "parentName": "Black Diamond Museum, Angul",
+     "name": "Jagannath Temple, Angul",
+     "lat": 20.844,
+     "lon": 85.1515,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Angul",
+     "wikidata": "Q139761986",
+     "source": "temple in Angul",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jagannath Temple, Angul",
+     "reason": "merged into Black Diamond Museum, Angul",
+     "category": "temple in Angul"
+    }
+   ]
   }
  },
  "written": 19,
- "merged": 440,
+ "merged": 441,
  "review": 704,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -23522,6 +23555,7 @@
   "nagaland:Tseminyü",
   "nagaland:Tuensang",
   "nagaland:Wokha",
-  "nagaland:Zünheboto"
+  "nagaland:Zünheboto",
+  "odisha:Angul"
  ]
 }
