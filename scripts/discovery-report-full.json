@@ -12669,10 +12669,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "karnataka:Raichur": {
+   "state": "karnataka",
+   "district": "Raichur",
+   "candidates": 10,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 376,
+   "added": [],
+   "merged": [
+    {
+     "parent": "karnataka-raichur-fort",
+     "parentName": "Raichur Fort",
+     "name": "Malliabad",
+     "lat": 16.2,
+     "lon": 77.37,
+     "category": "Fort",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malliabad",
+     "wikidata": "Q15244269",
+     "source": "Buildings and structures in Raichur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Malliabad",
+     "reason": "merged into Raichur Fort",
+     "category": "Buildings and structures in Raichur district"
+    },
+    {
+     "title": "Naradagadde",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Tourist attractions in Raichur district"
+    }
+   ]
   }
  },
  "written": 12,
- "merged": 250,
+ "merged": 251,
  "review": 707,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
@@ -12963,6 +13001,7 @@
   "karnataka:Mandya",
   "karnataka:Mangaluru",
   "karnataka:Mysore",
-  "karnataka:Mysuru"
+  "karnataka:Mysuru",
+  "karnataka:Raichur"
  ]
 }
