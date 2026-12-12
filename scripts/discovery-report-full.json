@@ -8271,11 +8271,83 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "haryana:Gurgaon": {
+   "state": "haryana",
+   "district": "Gurgaon",
+   "candidates": 11,
+   "considered": 7,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 63,
+   "added": [
+    {
+     "name": "Appu Ghar",
+     "district": "Gurgaon",
+     "category": "Garden",
+     "wikidata": "Q30623293",
+     "lat": 28.46026,
+     "lon": 77.07206,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "haryana-iskate",
+     "parentName": "ISKATE",
+     "name": "Ambience Mall Gurgaon",
+     "lat": 28.50364,
+     "lon": 77.09734,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ambience_Mall_Gurgaon",
+     "wikidata": "Q28153963",
+     "source": "Buildings and structures in Gurgaon",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambience Mall Gurgaon",
+     "reason": "merged into ISKATE",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "The Oberoi, Gurgaon",
+     "reason": "nemtron: organisation - Hotel, not a leisure sightseeing spot",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radha Damodar Temple, Vrindavan",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Haryana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kingdom of Dreams",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon"
+    },
+    {
+     "title": "Pataudi Palace",
+     "reason": "district mismatch (Gurugram)",
+     "category": "Buildings and structures in Gurgaon district"
+    }
+   ]
   }
  },
- "written": 3,
- "merged": 144,
- "review": 713,
+ "written": 4,
+ "merged": 145,
+ "review": 712,
  "scannedScopes": [
   "andhra-pradesh:Alluri Sitharama Raju",
   "andhra-pradesh:Anakapalli",
@@ -8482,6 +8554,7 @@
   "haryana:Bhiwani",
   "haryana:Charkhi Dadri",
   "haryana:Faridabad",
-  "haryana:Fatehabad"
+  "haryana:Fatehabad",
+  "haryana:Gurgaon"
  ]
 }
