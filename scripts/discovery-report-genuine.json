@@ -16303,9 +16303,44 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Pali": {
+   "state": "rajasthan",
+   "district": "Pali",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 254,
+   "added": [
+    {
+     "name": "Om Banna",
+     "district": "Pali",
+     "category": "Temple",
+     "wikidata": "Q7089334",
+     "lat": 25.89126,
+     "lon": 73.1987,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 60,
+ "written": 61,
  "merged": 306,
  "review": 698,
  "scannedScopes": [
