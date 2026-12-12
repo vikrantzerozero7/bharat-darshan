@@ -7074,11 +7074,80 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "assam:Dima Hasao": {
+   "state": "assam",
+   "district": "Dima Hasao",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 82,
+   "added": [
+    {
+     "name": "Maibang",
+     "district": "Dima Hasao",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 25.29528,
+     "lon": 93.13944,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Umrangso",
+     "district": "Dima Hasao",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 25.51357,
+     "lon": 92.73704,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Jatinga",
+     "reason": "list-model: not a tourist place",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Garampani'''",
+     "reason": "no reusable photo",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Panimur waterfall'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Tumjang Peak'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Garampani'''",
+     "reason": "district mismatch (Golaghat)",
+     "category": "Dima Hasao district: tourism section"
+    }
+   ]
   }
  },
- "written": 14,
+ "written": 16,
  "merged": 116,
- "review": 698,
+ "review": 699,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
