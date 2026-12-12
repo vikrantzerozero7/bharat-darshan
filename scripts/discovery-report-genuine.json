@@ -932,10 +932,50 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Medak": {
+   "state": "telangana",
+   "district": "Medak",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 149,
+   "added": [],
+   "merged": [
+    {
+     "parent": "telangana-medak-fort",
+     "parentName": "Medak Fort",
+     "name": "Medak Cathedral",
+     "lat": 18.0537,
+     "lon": 78.2671,
+     "category": "Monument",
+     "distanceKm": 1.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Medak_Cathedral",
+     "wikidata": "",
+     "source": "Tourism in Telangana: Major tourist destinations",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Medak Cathedral",
+     "reason": "similar 71% merged into Medak Fort",
+     "category": "Tourism in Telangana: Major tourist destinations"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 3,
- "merged": 19,
+ "merged": 20,
  "review": 697,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
