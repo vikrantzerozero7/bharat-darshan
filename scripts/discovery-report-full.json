@@ -49916,9 +49916,67 @@
      "category": "Hindu temples in Jammu and Kashmir"
     }
    ]
+  },
+  "jammu-kashmir:Kathua": {
+   "state": "jammu-kashmir",
+   "district": "Kathua",
+   "candidates": 6,
+   "considered": 6,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 110,
+   "added": [
+    {
+     "name": "K.K. Birla Garden",
+     "district": "Kathua",
+     "category": "Garden",
+     "wikidata": "Q125186287",
+     "lat": 32.39472,
+     "lon": 75.51528,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kol Khandoli",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kol Khandoli",
+     "reason": "district mismatch (Jammu)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 31,
+ "written": 32,
  "merged": 1212,
  "review": 698,
  "scannedScopes": [
@@ -50187,6 +50245,7 @@
   "jammu-kashmir:Doda",
   "jammu-kashmir:Ganderbal",
   "jammu-kashmir:Jammu",
+  "jammu-kashmir:Kathua",
   "jharkhand:Bokaro",
   "jharkhand:Chatra",
   "jharkhand:Deoghar",
