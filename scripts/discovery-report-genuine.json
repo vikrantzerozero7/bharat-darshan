@@ -20413,10 +20413,213 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tamil-nadu:Ramanathapuram": {
+   "state": "tamil-nadu",
+   "district": "Ramanathapuram",
+   "candidates": 34,
+   "considered": 26,
+   "accepted": 3,
+   "picked": 3,
+   "seedTotal": 753,
+   "added": [
+    {
+     "name": "Alagankulam",
+     "district": "Ramanathapuram",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": 9.35472,
+     "lon": 78.96917,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Chitrangudi Bird Sanctuary",
+     "district": "Ramanathapuram",
+     "category": "Wildlife",
+     "wikidata": "",
+     "lat": 9.32278,
+     "lon": 78.48667,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Dhanushkodi",
+     "district": "Ramanathapuram",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 9.15201,
+     "lon": 79.44585,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "tamil-nadu-ramanathaswamy-temple",
+     "parentName": "Ramanathaswamy Temple",
+     "name": "Rameswaram",
+     "lat": 9.288,
+     "lon": 79.313,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rameswaram",
+     "wikidata": "",
+     "source": "Ramanathapuram district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "tamil-nadu-vanmeekanathar-temple-tiruvetriyur",
+     "parentName": "Vanmeekanathar Temple, Tiruvetriyur",
+     "name": "Thiruvetriyur",
+     "lat": 9.70806,
+     "lon": 78.94944,
+     "category": "Temple",
+     "distanceKm": 0.29,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thiruvetriyur_(Ramanathapuram)",
+     "wikidata": "",
+     "source": "Ramanathapuram district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kamuthi",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Periyapattinam",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Ramanathapuram",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Rameswaram",
+     "reason": "merged into Ramanathaswamy Temple",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Thangachimadam",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Thiruvetriyur",
+     "reason": "merged into Vanmeekanathar Temple, Tiruvetriyur",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Paramakudi",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Kundhukal - Vivekananda Memorial",
+     "reason": "district unconfirmed by online api",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "R S Madai",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Pasumpon",
+     "reason": "district unconfirmed by online api",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Melselvanur-Keelselvanur Bird Sanctuary",
+     "reason": "district unconfirmed by online api",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Irumeni village - sweet water wells",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Panaikkulam",
+     "reason": "list-model: not a tourist place",
+     "category": "Ramanathapuram district: tourism section"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chitlapakkam Lake",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gandhari Amman Kovil",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kanjirankulam Bird Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "Ramanathapuram district: tourism section"
+    }
+   ]
   }
  },
- "written": 70,
- "merged": 421,
+ "written": 73,
+ "merged": 423,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
