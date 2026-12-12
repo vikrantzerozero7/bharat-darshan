@@ -11201,9 +11201,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Chatra": {
+   "state": "jharkhand",
+   "district": "Chatra",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 57,
+   "added": [
+    {
+     "name": "Kunda, Chatra",
+     "district": "Chatra",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 24.20972,
+     "lon": 84.65528,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sandhi",
+     "reason": "list-model: not a tourist place",
+     "category": "Chatra district: tourism section"
+    },
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 31,
+ "written": 32,
  "merged": 206,
  "review": 700,
  "scannedScopes": [
