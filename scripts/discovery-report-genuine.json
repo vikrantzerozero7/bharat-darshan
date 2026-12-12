@@ -3695,10 +3695,96 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Mathura": {
+   "state": "uttar-pradesh",
+   "district": "Mathura",
+   "candidates": 19,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 204,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-barsana",
+     "parentName": "Barsana",
+     "name": "Radha Rani Temple",
+     "lat": 27.65028,
+     "lon": 77.37361,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Rani_Temple",
+     "wikidata": "Q106946645",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-vishram-ghat",
+     "parentName": "Vishram Ghat",
+     "name": "Mathura",
+     "lat": 27.4925,
+     "lon": 77.67361,
+     "category": "Temple",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mathura",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "uttar-pradesh-kans-quila",
+     "parentName": "Kans Quila",
+     "name": "Dwarkadhish Temple, Mathura",
+     "lat": 27.50512,
+     "lon": 77.68502,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple,_Mathura",
+     "wikidata": "Q24932536",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Krishna Janmasthan Temple Complex",
+     "reason": "duplicate of Krishna Janmabhoomi (42% duplicate - already available)",
+     "category": "Tourist attractions in Mathura"
+    },
+    {
+     "title": "Radha Rani Temple",
+     "reason": "merged into Barsana",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Mathura",
+     "reason": "similar 71% merged into Vishram Ghat",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Dwarkadhish Temple, Mathura",
+     "reason": "merged into Kans Quila",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 11,
- "merged": 60,
+ "merged": 63,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
