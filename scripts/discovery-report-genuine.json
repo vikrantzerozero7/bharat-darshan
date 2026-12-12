@@ -15492,10 +15492,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Dungarpur": {
+   "state": "rajasthan",
+   "district": "Dungarpur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 260,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-udai-bilas-palace",
+     "parentName": "Udai Bilas Palace",
+     "name": "Gaib Sagar Lake",
+     "lat": 23.839,
+     "lon": 73.719,
+     "category": "Lake",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gaib_Sagar_Lake",
+     "wikidata": "Q111914780",
+     "source": "Tourist attractions in Dungarpur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gaib Sagar Lake",
+     "reason": "merged into Udai Bilas Palace",
+     "category": "Tourist attractions in Dungarpur district"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 58,
- "merged": 290,
+ "merged": 291,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
