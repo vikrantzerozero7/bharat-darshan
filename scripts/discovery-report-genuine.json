@@ -14684,10 +14684,82 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Vidisha": {
+   "state": "madhya-pradesh",
+   "district": "Vidisha",
+   "candidates": 14,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-bajramath-temple",
+     "parentName": "Bajramath Temple",
+     "name": "Maladevi Temple",
+     "lat": 23.65892,
+     "lon": 78.11364,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maladevi_Temple",
+     "wikidata": "",
+     "source": "Vidisha district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "madhya-pradesh-lat-mosque",
+     "parentName": "Lat Mosque",
+     "name": "Tughluq Shāhī Mosque",
+     "lat": 22.584,
+     "lon": 75.298,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tughluq_Sh%C4%81h%C4%AB_Mosque",
+     "wikidata": "Q124607416",
+     "source": "Tourist attractions in Vidisha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jain temples, Vidisha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Maladevi Temple",
+     "reason": "merged into Bajramath Temple",
+     "category": "Vidisha district: tourism section"
+    },
+    {
+     "title": "Udaypur, Madhya Pradesh",
+     "reason": "list-model: not a tourist place",
+     "category": "Vidisha district: tourism section"
+    },
+    {
+     "title": "Vidisha",
+     "reason": "duplicate of Vidisha Museum (100% duplicate - already available)",
+     "category": "Vidisha district: tourism section"
+    },
+    {
+     "title": "Tughluq Shāhī Mosque",
+     "reason": "merged into Lat Mosque",
+     "category": "Tourist attractions in Vidisha district"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 59,
- "merged": 240,
+ "merged": 242,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
