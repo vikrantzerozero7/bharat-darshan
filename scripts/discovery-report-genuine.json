@@ -1045,9 +1045,82 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "telangana:Nagarkurnool": {
+   "state": "telangana",
+   "district": "Nagarkurnool",
+   "candidates": 8,
+   "considered": 7,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 148,
+   "added": [
+    {
+     "name": "Kollapur",
+     "district": "Nagarkurnool",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 16.18306,
+     "lon": 78.34056,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Maddimadugu",
+     "district": "Nagarkurnool",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bijinapalle",
+     "reason": "list-model: not a tourist place",
+     "category": "Nagarkurnool district: tourism section"
+    },
+    {
+     "title": "Telkapalle",
+     "reason": "list-model: not a tourist place",
+     "category": "Nagarkurnool district: tourism section"
+    },
+    {
+     "title": "Saleswaram",
+     "reason": "district unconfirmed by online api",
+     "category": "Nagarkurnool district: tourism section"
+    },
+    {
+     "title": "Maddimadugu",
+     "reason": "no reusable photo",
+     "category": "Nagarkurnool district: tourism section"
+    },
+    {
+     "title": "Loddi Mallayya",
+     "reason": "district unconfirmed by online api",
+     "category": "Nagarkurnool district: tourism section"
+    },
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 3,
+ "written": 5,
  "merged": 20,
  "review": 697,
  "scannedScopes": [
