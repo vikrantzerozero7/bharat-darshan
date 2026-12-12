@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-12T10:09:55
+Generated: 2026-12-12T10:55:31
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -10,7 +10,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
 | Assam | 75 | 72 | 21/35 | 8 | 7 | 21/153 |
 | Bihar | 121 | 99 | 27/37 | 12 | 8 | 31/84 |
-| Chhattisgarh | 95 | 66 | 26/33 | 13 | 23 | 33/126 |
+| Chhattisgarh | 97 | 66 | 27/33 | 13 | 21 | 35/126 |
 | Goa | 94 | 90 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 192 | 164 | 33/34 | 14 | 13 | 62/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
@@ -38,7 +38,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/3 | 4 | 12 | 3/10 |
 | Delhi | 73 | 70 | 10/11 | 11 | 3 | 3/4 |
-| Jammu and Kashmir | 116 | 102 | 17/20 | 13 | 11 | 17/126 |
+| Jammu and Kashmir | 117 | 102 | 17/20 | 13 | 10 | 17/126 |
 | Ladakh | 18 | 17 | 4/8 | 9 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
@@ -127,7 +127,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Chhattisgarh
 
-**Districts with zero published places:** Baloda Bazar-Bhatapara, Balrampur, Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma, Surajpur
+**Districts with zero published places:** Baloda Bazar-Bhatapara, Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma, Surajpur
 
 **Categories missing entirely:** Stepwell, Dargah, Desert, Heritage Town
 
@@ -731,7 +731,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Narayanbagh Lake | Jammu | Lake | category, wikipedia |
 | Waskura Lake | Jammu | Lake | category, wikipedia |
 | Kol Khandoli | Jammu | Temple | review-retry |
-| Nandan Sar Lake | Kulgam | Lake | review-retry |
 
 ## Ladakh
 
