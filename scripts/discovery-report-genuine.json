@@ -14314,9 +14314,43 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Shivpuri": {
+   "state": "madhya-pradesh",
+   "district": "Shivpuri",
+   "candidates": 5,
+   "considered": 2,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 253,
+   "added": [
+    {
+     "name": "Shivpuri",
+     "district": "Shivpuri",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 25.43,
+     "lon": 77.65,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 55,
+ "written": 56,
  "merged": 236,
  "review": 700,
  "scannedScopes": [
