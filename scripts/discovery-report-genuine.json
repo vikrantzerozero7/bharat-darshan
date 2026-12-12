@@ -14187,9 +14187,59 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Seoni": {
+   "state": "madhya-pradesh",
+   "district": "Seoni",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 251,
+   "added": [
+    {
+     "name": "Bheemgarh Dam",
+     "district": "Seoni",
+     "category": "Lake",
+     "wikidata": "Q2221841",
+     "lat": 22.38083,
+     "lon": 79.65556,
+     "sources": [
+      "article",
+      "wikipedia",
+      "wikidata",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Pench Tiger Reserve",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Seoni district: tourism section"
+    },
+    {
+     "title": "Dhanora, Seoni",
+     "reason": "list-model: not a tourist place",
+     "category": "Seoni district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shri Kala Bhairava Nath Swami Temple",
+     "reason": "nemtron: different district",
+     "category": "Seoni district: tourism section"
+    }
+   ]
   }
  },
- "written": 53,
+ "written": 54,
  "merged": 236,
  "review": 700,
  "scannedScopes": [
