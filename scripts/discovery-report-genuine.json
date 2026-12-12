@@ -16534,10 +16534,73 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "rajasthan:Sirohi": {
+   "state": "rajasthan",
+   "district": "Sirohi",
+   "candidates": 11,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 260,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-mount-abu",
+     "parentName": "Mount Abu",
+     "name": "Brahma Kumaris International Headquarters",
+     "lat": 24.5925,
+     "lon": 72.7083,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Kumaris_International_Headquarters",
+     "wikidata": "Q140478076",
+     "source": "Tourist attractions in Sirohi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Abu Raj",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Sirohi district"
+    },
+    {
+     "title": "Brahma Kumaris International Headquarters",
+     "reason": "merged into Mount Abu",
+     "category": "Tourist attractions in Sirohi district"
+    },
+    {
+     "title": "Sirohi",
+     "reason": "list-model: not a tourist place",
+     "category": "Sirohi district: tourism section"
+    },
+    {
+     "title": "Amarnath Mahadev Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sirohi district: tourism section"
+    },
+    {
+     "title": "Saraneshwar Mahadev Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Sirohi district: tourism section"
+    },
+    {
+     "title": "Ambeshawar Mahadev Temple Sirohi",
+     "reason": "district unconfirmed by online api",
+     "category": "Sirohi district: tourism section"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 62,
- "merged": 308,
+ "merged": 309,
  "review": 698,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
