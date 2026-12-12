@@ -11428,9 +11428,77 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jharkhand:Gumla": {
+   "state": "jharkhand",
+   "district": "Gumla",
+   "candidates": 8,
+   "considered": 6,
+   "accepted": 2,
+   "picked": 2,
+   "seedTotal": 60,
+   "added": [
+    {
+     "name": "Navratangarh",
+     "district": "Gumla",
+     "category": "Fort",
+     "wikidata": "",
+     "lat": 23.10993,
+     "lon": 84.78367,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Nagfeni",
+     "district": "Gumla",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 23.12532,
+     "lon": 84.68127,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Nagfeni",
+     "reason": "no reusable photo",
+     "category": "Gumla district: tourism section"
+    },
+    {
+     "title": "Khokhra Chieftaincy",
+     "reason": "list-model: not a tourist place",
+     "category": "Gumla district: tourism section"
+    },
+    {
+     "title": "Hanuman",
+     "reason": "list-model: not a tourist place",
+     "category": "Gumla district: tourism section"
+    },
+    {
+     "title": "Temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Gumla district: tourism section"
+    },
+    {
+     "title": "Mayurbhanj Palace",
+     "reason": "nemtron: generic name (Wrong state; palace is in Odisha)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 33,
+ "written": 35,
  "merged": 206,
  "review": 700,
  "scannedScopes": [
