@@ -12216,10 +12216,84 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "madhya-pradesh:Burhanpur": {
+   "state": "madhya-pradesh",
+   "district": "Burhanpur",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 234,
+   "added": [],
+   "merged": [
+    {
+     "parent": "madhya-pradesh-shahi-qila-burhanpur",
+     "parentName": "Shahi Qila, Burhanpur",
+     "name": "Ahukhana",
+     "lat": 21.31,
+     "lon": 76.23,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Burhanpur district: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-12"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Shahi KIla",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Asiragarh Fort",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Raja Jai Singh's Chatri",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Black Tajmahal",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Ahukhana",
+     "reason": "merged into Shahi Qila, Burhanpur",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Hammam or The Royal Bath",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Dargah-e-Hakimi",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Icchadevi Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Burhanpur district: tourism section"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "nemtron: belongs to Gujarat, not Madhya Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 36,
- "merged": 214,
+ "merged": 215,
  "review": 700,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
