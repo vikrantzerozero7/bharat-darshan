@@ -288,6 +288,65 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "andhra-pradesh:Krishna": {
+   "state": "andhra-pradesh",
+   "district": "Krishna",
+   "candidates": 12,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 192,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "ISKCON Temple, Bengaluru",
+     "reason": "nemtron: belongs to Karnataka, not Andhra Pradesh",
+     "category": "Radha Krishna temples"
+    },
+    {
+     "title": "ISKCON Temple, Chennai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Radha Krishna temples"
+    },
+    {
+     "title": "Koil Sagar",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Nagarjuna Sagar Dam",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Pandava Thoothar Perumal Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Krishna temples"
+    },
+    {
+     "title": "R. Vidyasagar Rao Dindi Lift Irrigation Scheme",
+     "reason": "nemtron: place - Infrastructure project, not a tourist spot",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Srisailam Dam",
+     "reason": "online api: outside state (Telangana, wikidata-p131)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Venugopalaswami Temple, Kaliappettai",
+     "reason": "online api: outside state (Tamil Nadu, )",
+     "category": "Krishna temples"
+    },
+    {
+     "title": "Wyra Reservoir",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    }
+   ]
   }
  },
  "written": 0,
