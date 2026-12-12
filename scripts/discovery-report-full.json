@@ -50076,11 +50076,89 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "jammu-kashmir:Poonch": {
+   "state": "jammu-kashmir",
+   "district": "Poonch",
+   "candidates": 9,
+   "considered": 9,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 111,
+   "added": [
+    {
+     "name": "Noori Chamb",
+     "district": "Poonch",
+     "category": "Waterfall",
+     "wikidata": "Q60753064",
+     "lat": 33.6086,
+     "lon": 74.4181,
+     "sources": [
+      "category",
+      "wikipedia",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 2,
+   "rejected": [
+    {
+     "title": "Banjosa Lake, Rawalakot",
+     "reason": "online api: outside state (Azad Kashmir, osm-reverse)",
+     "category": "lake in Poonch"
+    },
+    {
+     "title": "Noori Chamb",
+     "reason": "no reusable photo",
+     "category": "Tourist attractions in Poonch District, India"
+    },
+    {
+     "title": "Surankote",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Poonch District, India"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nandan Sar Lake",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pir Panjal Pass",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Poonch District, India"
+    },
+    {
+     "title": "Nandan Sar Lake",
+     "reason": "district mismatch (Kulgam)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 32,
+ "written": 33,
  "merged": 1212,
- "review": 698,
+ "review": 697,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
@@ -50351,6 +50429,7 @@
   "jammu-kashmir:Kishtwar",
   "jammu-kashmir:Kulgam",
   "jammu-kashmir:Kupwara",
+  "jammu-kashmir:Poonch",
   "jharkhand:Bokaro",
   "jharkhand:Chatra",
   "jharkhand:Deoghar",
