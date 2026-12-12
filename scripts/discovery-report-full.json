@@ -17130,10 +17130,138 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Aurangabad": {
+   "state": "maharashtra",
+   "district": "Aurangabad",
+   "candidates": 38,
+   "considered": 37,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 629,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-ajanta-caves",
+     "parentName": "Ajanta Caves",
+     "name": "Aurangabad Caves",
+     "lat": 19.917,
+     "lon": 75.312,
+     "category": "Cave",
+     "distanceKm": 15.87,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aurangabad_Caves",
+     "wikidata": "Q4362303",
+     "source": "Tourist attractions in Aurangabad",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-12"
+    },
+    {
+     "parent": "maharashtra-ellora-caves",
+     "parentName": "Ellora Caves",
+     "name": "Kailasa Temple, Ellora",
+     "lat": 20.02389,
+     "lon": 75.17917,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+     "wikidata": "Q1268562",
+     "source": "Tourist attractions in Aurangabad district, Maharashtra",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aurangabad Caves",
+     "reason": "similar 71% merged into Ajanta Caves",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Gates in Aurangabad",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Ghrishneshwar Temple",
+     "reason": "duplicate of Grishneshwar temple (99% duplicate - already available)",
+     "category": "Tourist attractions in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Kailasa Temple, Ellora",
+     "reason": "merged into Ellora Caves",
+     "category": "Tourist attractions in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Prozone Mall, Aurangabad",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Aurangabad"
+    },
+    {
+     "title": "Antur Fort",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Bhadkal Gate",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Bibi Ka Maqbara",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Daulatabad Fort",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Buildings and structures in Aurangabad"
+    },
+    {
+     "title": "Jama Mosque, Aurangabad",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Mosques in Aurangabad"
+    },
+    {
+     "title": "Jayakwadi Dam",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Dams in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Jnaneshwar Udyan",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Khuldabad",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Naukhanda palace",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Panchakki",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Tourist attractions in Aurangabad"
+    },
+    {
+     "title": "Pitalkhora",
+     "reason": "district mismatch (Jalgaon)",
+     "category": "Tourist attractions in Aurangabad district, Maharashtra"
+    },
+    {
+     "title": "Qila-e-Ark",
+     "reason": "district mismatch (Chhatrapati Sambhajinagar)",
+     "category": "Buildings and structures in Aurangabad"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 371,
+ "merged": 373,
  "review": 694,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
