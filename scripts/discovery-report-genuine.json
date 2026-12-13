@@ -22826,9 +22826,84 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 15,
+   "considered": 10,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 74,
+   "added": [
+    {
+     "name": "Jageshwar",
+     "district": "Almora",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": 29.63731,
+     "lon": 79.85469,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hindus",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Hindu temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "circuit house",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Vaikuntha Chaturdashi",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Lal Bazaar is a shopping centre for local crafts",
+     "reason": "district unconfirmed by online api",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Chand dynasty",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 62,
+ "written": 63,
  "merged": 336,
  "review": 703,
  "scannedScopes": [
