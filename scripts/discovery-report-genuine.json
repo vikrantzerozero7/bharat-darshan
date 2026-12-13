@@ -25929,10 +25929,153 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "west-bengal:Paschim Medinipur": {
+   "state": "west-bengal",
+   "district": "Paschim Medinipur",
+   "candidates": 34,
+   "considered": 23,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 252,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chandrakona-jorbangla-temple",
+     "parentName": "Chandrakona Jorbangla Temple",
+     "name": "Malleswara Shiva Temple",
+     "lat": 22.7225,
+     "lon": 87.5126,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswara_Shiva_Temple",
+     "wikidata": "Q98546200",
+     "source": "Tourist attractions in Paschim Medinipur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Arabari",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "merged into Chandrakona Jorbangla Temple",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Patachitra Village",
+     "reason": "list-model: not a tourist place",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gopegarh Heritage Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Hatibari Forest banglow and Jhilli Pakhiralay",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gurguripal Heritage Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Parimalkanan park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gangani Garhbeta",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Kriya Yoga Ashram",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Raj Rajeswar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Rameshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gourya Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Bisnu Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Rashikananda Memorial",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Birthplace of Iswar Chandra Vidyasagar",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Mogolmari Boudhabihar",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Prayag Film City",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vidyasagar Vidyapith",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 70,
- "merged": 410,
+ "merged": 411,
  "review": 703,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
