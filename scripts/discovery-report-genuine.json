@@ -3071,6 +3071,40 @@
      "category": "Tourism in Delhi: Parks and gardens"
     }
    ]
+  },
+  "delhi:West Delhi": {
+   "state": "delhi",
+   "district": "West Delhi",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 75,
+   "added": [],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Bharat Darshan Park",
+     "reason": "no reusable photo",
+     "category": "Tourism in Delhi: Parks and gardens"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najafgarh drain bird sanctuary",
+     "reason": "online api: outside state (Haryana, wikidata-p131)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bharat Darshan Park",
+     "reason": "district mismatch (Old Delhi)",
+     "category": "Tourism in Delhi: Parks and gardens"
+    }
+   ]
   }
  },
  "written": 4,
