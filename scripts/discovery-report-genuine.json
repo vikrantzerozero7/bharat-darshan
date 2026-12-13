@@ -1851,10 +1851,48 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "delhi:Central Delhi": {
+   "state": "delhi",
+   "district": "Central Delhi",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 75,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-teen-murti-bhavan",
+     "parentName": "Teen Murti Bhavan",
+     "name": "National Police Memorial",
+     "lat": 28.60447,
+     "lon": 77.19363,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Police_Memorial_(India)",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Memorials",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "National Police Memorial",
+     "reason": "merged into Teen Murti Bhavan",
+     "category": "Tourism in Delhi: Memorials"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 4,
- "merged": 33,
+ "merged": 34,
  "review": 702,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
