@@ -2588,10 +2588,78 @@
      "category": "Tourist attractions in Delhi"
     }
    ]
+  },
+  "delhi:East Delhi": {
+   "state": "delhi",
+   "district": "East Delhi",
+   "candidates": 9,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 75,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-wall-of-truth",
+     "parentName": "Wall of Truth",
+     "name": "Cathedral Church of the Redemption",
+     "lat": 28.61804,
+     "lon": 77.20198,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_Church_of_the_Redemption",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Places of worship",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Yamuna Sports Complex",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Cathedral Church of the Redemption",
+     "reason": "merged into Wall of Truth",
+     "category": "Tourism in Delhi: Places of worship"
+    },
+    {
+     "title": "Gandhi Nagar, Delhi",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Swaminarayan Akshardham",
+     "reason": "nemtron: belongs to Gujarat, not Delhi",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Lal Quarter Market",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "V3S Mall",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Chota Bazaar",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 4,
- "merged": 65,
+ "merged": 66,
  "review": 702,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
