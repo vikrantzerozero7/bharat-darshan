@@ -23149,9 +23149,95 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttarakhand:Pithoragarh": {
+   "state": "uttarakhand",
+   "district": "Pithoragarh",
+   "candidates": 11,
+   "considered": 7,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 78,
+   "added": [
+    {
+     "name": "Berinag",
+     "district": "Pithoragarh",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 29.8,
+     "lon": 80.07,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Chaukori",
+     "district": "Pithoragarh",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 29.84124,
+     "lon": 80.03059,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Munsiari",
+     "district": "Pithoragarh",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 30.06741,
+     "lon": 80.23856,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Pithoragarh",
+     "district": "Pithoragarh",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": 29.58,
+     "lon": 80.22,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 63,
+ "written": 67,
  "merged": 339,
  "review": 703,
  "scannedScopes": [
