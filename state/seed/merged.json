@@ -132,7 +132,7 @@
    "addedAt": "2026-12-12"
   }
  ],
- "updated": "2026-12-14T04:01:22",
+ "updated": "2026-12-14T20:13:38",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -973,7 +973,7 @@
    "source": "Hindu temples in Udaipur",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-12"
+   "addedAt": "2026-12-14"
   }
  ],
  "assam": [
@@ -1135,21 +1135,6 @@
    "nemtron": true,
    "similarity": 0.708,
    "addedAt": "2026-12-09"
-  },
-  {
-   "parent": "assam-charul-kora-sivasagar",
-   "parentName": "Charul Kora, Sivasagar",
-   "name": "Sivasagar Lake",
-   "lat": 26.9932,
-   "lon": 94.6334,
-   "category": "Lake",
-   "distanceKm": 0.73,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Sivasagar_Lake",
-   "wikidata": "Q107299090",
-   "source": "Wikipedia geosearch",
-   "nemtron": true,
-   "similarity": 0.708,
-   "addedAt": "2026-12-14"
   }
  ],
  "bihar": [
@@ -1497,20 +1482,6 @@
    "addedAt": "2026-12-05"
   },
   {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Gurdwara Gobind Ghat",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gobind_Ghat",
-   "wikidata": "Q5619954",
-   "source": "Religious buildings and structures in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
    "parent": "bihar-lok-bhavan-patna",
    "parentName": "Lok Bhavan, Patna",
    "name": "Patna Zoo",
@@ -1520,20 +1491,6 @@
    "distanceKm": 0.61,
    "wikiUrl": "https://en.wikipedia.org/wiki/Patna_Zoo",
    "wikidata": "Q7418426",
-   "source": "Tourist attractions in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Shaheed Smarak Patna",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Monument",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Shaheed_Smarak_Patna",
-   "wikidata": "Q6777702",
    "source": "Tourist attractions in Patna",
    "nemtron": true,
    "addedAt": "2026-12-05"
@@ -1563,62 +1520,6 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/Gandhi_Sangrahalaya,_Patna",
    "wikidata": "Q17003366",
    "source": "Tourist attractions in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Gurdwara Bal Lila Maini Sangat",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Bal_Lila_Maini_Sangat",
-   "wikidata": "Q5619949",
-   "source": "Religious buildings and structures in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Gurdwara Gai Ghat",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gai_Ghat",
-   "wikidata": "Q5619953",
-   "source": "Religious buildings and structures in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Gurdwara Guru ka Bagh",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Guru_ka_Bagh",
-   "wikidata": "Q5619957",
-   "source": "Religious buildings and structures in Patna",
-   "nemtron": true,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "bihar-gandhi-maidan",
-   "parentName": "Gandhi Maidan",
-   "name": "Gurdwara Handi Sahib",
-   "lat": 25.60799,
-   "lon": 85.16752,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Handi_Sahib",
-   "wikidata": "Q5619961",
-   "source": "Religious buildings and structures in Patna",
    "nemtron": true,
    "addedAt": "2026-12-05"
   },
@@ -1691,6 +1592,105 @@
    "source": "Hindu temples in Sitamarhi district",
    "nemtron": true,
    "addedAt": "2026-12-05"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Gurdwara Gobind Ghat",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gobind_Ghat",
+   "wikidata": "Q5619954",
+   "source": "Religious buildings and structures in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Shaheed Smarak Patna",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Monument",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Shaheed_Smarak_Patna",
+   "wikidata": "Q6777702",
+   "source": "Tourist attractions in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Gurdwara Bal Lila Maini Sangat",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Bal_Lila_Maini_Sangat",
+   "wikidata": "Q5619949",
+   "source": "Religious buildings and structures in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Gurdwara Gai Ghat",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gai_Ghat",
+   "wikidata": "Q5619953",
+   "source": "Religious buildings and structures in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Gurdwara Guru ka Bagh",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Guru_ka_Bagh",
+   "wikidata": "Q5619957",
+   "source": "Religious buildings and structures in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-gandhi-maidan@patna",
+   "parentName": "Gandhi Maidan",
+   "name": "Gurdwara Handi Sahib",
+   "lat": 25.60799,
+   "lon": 85.16752,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Handi_Sahib",
+   "wikidata": "Q5619961",
+   "source": "Religious buildings and structures in Patna",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "bihar-chatta-masjid",
+   "parentName": "Chatta Masjid",
+   "name": "Sitamarhi Cave",
+   "lat": 24.9,
+   "lon": 85.28,
+   "category": "Cave",
+   "distanceKm": 16.84,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Sitamarhi_Cave",
+   "wikidata": "",
+   "source": "Tourism in Bihar: Ecological tourism",
+   "nemtron": true,
+   "similarity": 0.708,
+   "addedAt": "2026-12-14"
   }
  ],
  "arunachal-pradesh": [
@@ -1995,20 +1995,6 @@
    "wikidata": "Q5037708",
    "source": "Beaches of North Goa district",
    "nemtron": false,
-   "addedAt": "2026-12-05"
-  },
-  {
-   "parent": "goa-rachol-seminary",
-   "parentName": "Rachol Seminary",
-   "name": "Rachol Fort",
-   "lat": 15.309,
-   "lon": 74.001,
-   "category": "Fort",
-   "distanceKm": 0.12,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Rachol_Fort",
-   "wikidata": "Q10283882",
-   "source": "Wikipedia geosearch",
-   "nemtron": true,
    "addedAt": "2026-12-05"
   },
   {
@@ -4353,20 +4339,6 @@
    "addedAt": "2026-12-10"
   },
   {
-   "parent": "maharashtra-experimental-theatre",
-   "parentName": "Experimental Theatre",
-   "name": "National Centre for the Performing Arts",
-   "lat": 18.9251,
-   "lon": 72.8206,
-   "category": "Museum",
-   "distanceKm": 0.07,
-   "wikiUrl": "https://en.wikipedia.org/wiki/National_Centre_for_the_Performing_Arts_(India)",
-   "wikidata": "Q17057162",
-   "source": "Buildings and structures in Mumbai",
-   "nemtron": true,
-   "addedAt": "2026-12-10"
-  },
-  {
    "parent": "maharashtra-gateway-of-india",
    "parentName": "Gateway of India",
    "name": "National Gallery of Modern Art, Mumbai",
@@ -4475,20 +4447,6 @@
    "wikiUrl": "https://en.wikipedia.org/wiki/St._Thomas_Cathedral,_Mumbai",
    "wikidata": "Q7591927",
    "source": "Churches in Mumbai",
-   "nemtron": true,
-   "addedAt": "2026-12-10"
-  },
-  {
-   "parent": "maharashtra-experimental-theatre",
-   "parentName": "Experimental Theatre",
-   "name": "Tata Theatre",
-   "lat": 18.92541,
-   "lon": 72.81916,
-   "category": "Monument",
-   "distanceKm": 0.08,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Tata_Theatre",
-   "wikidata": "Q7687836",
-   "source": "Theatres in Mumbai",
    "nemtron": true,
    "addedAt": "2026-12-10"
   },
@@ -4911,20 +4869,6 @@
    "addedAt": "2026-12-05"
   },
   {
-   "parent": "andhra-pradesh-christian-medical-centre",
-   "parentName": "Christian Medical Centre",
-   "name": "Pithapuram",
-   "lat": 17.1167,
-   "lon": 82.2667,
-   "category": "Temple",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Pithapuram",
-   "wikidata": "",
-   "source": "East Godavari district: tourism section",
-   "nemtron": true,
-   "addedAt": "2026-12-12"
-  },
-  {
    "parent": "andhra-pradesh-kumararama",
    "parentName": "Kumararama",
    "name": "Samarlakota",
@@ -4937,6 +4881,20 @@
    "source": "East Godavari district: tourism section",
    "nemtron": true,
    "addedAt": "2026-12-12"
+  },
+  {
+   "parent": "andhra-pradesh-christian-medical-centre@kakinada",
+   "parentName": "Christian Medical Centre",
+   "name": "Pithapuram",
+   "lat": 17.1167,
+   "lon": 82.2667,
+   "category": "Temple",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Pithapuram",
+   "wikidata": "",
+   "source": "East Godavari district: tourism section",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
   }
  ],
  "gujarat": [
@@ -6937,7 +6895,7 @@
    "source": "Tourism in Manipur: Reserved forest",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-12"
+   "addedAt": "2026-12-14"
   }
  ],
  "meghalaya": [
@@ -10214,19 +10172,6 @@
    "addedAt": "2026-12-04"
   },
   {
-   "parent": "punjab-tomb-of-anarkali",
-   "parentName": "Tomb of Anarkali",
-   "name": "Cypress Tomb",
-   "lat": 31.5809,
-   "lon": 74.3641,
-   "category": "Monument",
-   "distanceKm": 0.26,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Cypress_Tomb",
-   "wikidata": "Q19891235",
-   "source": "Tourist attractions in Lahore",
-   "addedAt": "2026-12-04"
-  },
-  {
    "parent": "punjab-haveli-of-nau-nihal-singh",
    "parentName": "Haveli of Nau Nihal Singh",
    "name": "Data Darbar",
@@ -10590,20 +10535,6 @@
    "addedAt": "2026-12-07"
   },
   {
-   "parent": "punjab-tomb-of-anarkali",
-   "parentName": "Tomb of Anarkali",
-   "name": "Tomb of Ali Mardan Khan",
-   "lat": 31.5738,
-   "lon": 74.3633,
-   "category": "Monument",
-   "distanceKm": 0.54,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ali_Mardan_Khan",
-   "wikidata": "Q19898660",
-   "source": "Tombs in Lahore",
-   "nemtron": true,
-   "addedAt": "2026-12-07"
-  },
-  {
    "parent": "punjab-badshahi-mosque",
    "parentName": "Badshahi Mosque",
    "name": "Tomb of Allama Iqbal",
@@ -10627,20 +10558,6 @@
    "distanceKm": 0.32,
    "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan",
    "wikidata": "Q17026167",
-   "source": "Tombs in Lahore",
-   "nemtron": true,
-   "addedAt": "2026-12-07"
-  },
-  {
-   "parent": "punjab-tomb-of-anarkali",
-   "parentName": "Tomb of Anarkali",
-   "name": "Tomb of Dai Anga",
-   "lat": 31.57861,
-   "lon": 74.36389,
-   "category": "Monument",
-   "distanceKm": 0.0,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Dai_Anga",
-   "wikidata": "Q27490182",
    "source": "Tombs in Lahore",
    "nemtron": true,
    "addedAt": "2026-12-07"
@@ -10786,6 +10703,20 @@
    "addedAt": "2026-12-10"
   },
   {
+   "parent": "punjab-tomb-of-anarkali@lahore-district",
+   "parentName": "Tomb of Anarkali",
+   "name": "Cypress Tomb",
+   "lat": 31.5809,
+   "lon": 74.3641,
+   "category": "Monument",
+   "distanceKm": 0.26,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Cypress_Tomb",
+   "wikidata": "Q19891235",
+   "source": "Tombs in Lahore",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
    "parent": "punjab-lahore-fort",
    "parentName": "Lahore Fort",
    "name": "Lahore Zoo",
@@ -10798,7 +10729,7 @@
    "source": "Lahore Zoo",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-12"
+   "addedAt": "2026-12-14"
   },
   {
    "parent": "punjab-lahore-museum",
@@ -10813,7 +10744,35 @@
    "source": "Walled City of Lahore",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-12"
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "punjab-tomb-of-anarkali@lahore-district",
+   "parentName": "Tomb of Anarkali",
+   "name": "Tomb of Ali Mardan Khan",
+   "lat": 31.5738,
+   "lon": 74.3633,
+   "category": "Monument",
+   "distanceKm": 0.54,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ali_Mardan_Khan",
+   "wikidata": "Q19898660",
+   "source": "Tombs in Lahore",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
+  },
+  {
+   "parent": "punjab-tomb-of-anarkali@lahore-district",
+   "parentName": "Tomb of Anarkali",
+   "name": "Tomb of Dai Anga",
+   "lat": 31.57861,
+   "lon": 74.36389,
+   "category": "Monument",
+   "distanceKm": 0.0,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Dai_Anga",
+   "wikidata": "Q27490182",
+   "source": "Tombs in Lahore",
+   "nemtron": true,
+   "addedAt": "2026-12-14"
   },
   {
    "parent": "punjab-lahore-fort",
@@ -10828,7 +10787,7 @@
    "source": "Walled City of Lahore",
    "nemtron": true,
    "similarity": 0.708,
-   "addedAt": "2026-12-12"
+   "addedAt": "2026-12-14"
   }
  ],
  "telangana": [
@@ -16089,21 +16048,6 @@
    "source": "Malappuram district: tourism section",
    "nemtron": true,
    "addedAt": "2026-12-12"
-  },
-  {
-   "parent": "kerala-st-mary-s-syriac-orthodox-church-maikave",
-   "parentName": "St. Mary's Syriac Orthodox Church, Maikave",
-   "name": "St. Mary's Orthodox Church, Maikavu",
-   "lat": 11.4029,
-   "lon": 75.9776,
-   "category": "Temple",
-   "distanceKm": 0.93,
-   "wikiUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Orthodox_Church,_Maikavu",
-   "wikidata": "Q7590377",
-   "source": "Churches in Kottayam district",
-   "nemtron": true,
-   "similarity": 0.782,
-   "addedAt": "2026-12-14"
   }
  ],
  "haryana": [
