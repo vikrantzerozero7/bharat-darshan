@@ -5831,11 +5831,53 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "goa:Kushavati": {
+   "state": "goa",
+   "district": "Kushavati",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 115,
+   "added": [
+    {
+     "name": "Rajbag Beach",
+     "district": "Kushavati",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.0167,
+     "lon": 74.0333,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rajbag Beach",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 0,
+ "written": 1,
  "merged": 69,
- "review": 703,
+ "review": 702,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
