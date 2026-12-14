@@ -130,6 +130,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "300"
+          # Seed provenance: naye places me workflowSource field.
+          BD_WORKFLOW_SOURCE: "state discovery"
           # Nemtron (NVIDIA NIM) - state refresh me bhi places verify honge.
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           BD_NEMTRON: "1"

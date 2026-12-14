@@ -148,6 +148,8 @@ jobs:
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "330"
           BD_RUN_TOTAL: ${{ github.event.inputs.run_total || '0' }}
+          # Seed provenance: naye places me workflowSource field.
+          BD_WORKFLOW_SOURCE: "district discovery"
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           BD_NEMTRON: "1"
           BD_NEMTRON_BATCH: "13"

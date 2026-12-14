@@ -141,6 +141,8 @@ jobs:
           BD_DEADLINE_MIN: "330"
           # Khaali chhodo par 0 = deadline tak; warna itne places milte hi run done.
           BD_RUN_TOTAL: ${{ github.event.inputs.run_total || '0' }}
+          # Seed provenance: naye places me workflowSource field.
+          BD_WORKFLOW_SOURCE: "district discovery"
           # Nemtron (NVIDIA NIM) - places ka cross-check (category/district/
           # coords). Secret na ho to layer chupchaap skip ho jaati hai.
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}

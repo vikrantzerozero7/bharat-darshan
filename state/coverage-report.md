@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-12T12:22:12
+Generated: 2026-12-14T07:22:44
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -8,38 +8,38 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---:|---:|---:|---:|---:|---:|
 | Andhra Pradesh | 187 | 171 | 26/28 | 13 | 23 | 52/238 |
 | Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
-| Assam | 75 | 72 | 21/35 | 8 | 7 | 21/153 |
+| Assam | 78 | 75 | 22/35 | 10 | 7 | 23/153 |
 | Bihar | 122 | 100 | 27/37 | 12 | 8 | 31/84 |
 | Chhattisgarh | 101 | 68 | 28/33 | 13 | 21 | 36/126 |
-| Goa | 94 | 90 | 3/3 | 10 | 8 | 5/6 |
-| Gujarat | 192 | 164 | 33/34 | 14 | 13 | 62/130 |
+| Goa | 106 | 99 | 3/3 | 10 | 9 | 5/6 |
+| Gujarat | 197 | 168 | 33/34 | 15 | 13 | 62/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
 | Himachal Pradesh | 115 | 107 | 10/12 | 10 | 9 | 19/48 |
-| Jharkhand | 55 | 52 | 16/24 | 9 | 7 | 20/54 |
-| Karnataka | 408 | 352 | 34/30 | 13 | 40 | 63/150 |
-| Kerala | 734 | 652 | 14/14 | 13 | 32 | 24/60 |
-| Madhya Pradesh | 233 | 205 | 47/57 | 13 | 21 | 71/247 |
+| Jharkhand | 59 | 55 | 17/24 | 9 | 7 | 22/54 |
+| Karnataka | 411 | 355 | 34/30 | 13 | 40 | 63/150 |
+| Kerala | 735 | 653 | 14/14 | 13 | 32 | 24/60 |
+| Madhya Pradesh | 257 | 226 | 50/57 | 13 | 21 | 76/247 |
 | Maharashtra | 634 | 463 | 39/36 | 15 | 57 | 106/221 |
 | Manipur | 28 | 25 | 9/17 | 8 | 25 | 7/35 |
 | Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 29 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 161 | 140 | 29/30 | 12 | 7 | 47/130 |
+| Odisha | 162 | 141 | 29/30 | 12 | 9 | 47/130 |
 | Punjab | 68 | 66 | 14/14 | 9 | 11 | 14/49 |
-| Rajasthan | 258 | 236 | 39/50 | 15 | 8 | 71/285 |
-| Sikkim | 37 | 32 | 6/6 | 10 | 10 | 8/6 |
-| Tamil Nadu | 757 | 691 | 38/38 | 14 | 20 | 58/99 |
-| Telangana | 148 | 138 | 25/32 | 12 | 11 | 33/81 |
-| Tripura | 23 | 22 | 8/8 | 8 | 22 | 6/12 |
-| Uttar Pradesh | 195 | 175 | 43/75 | 12 | 14 | 56/224 |
-| Uttarakhand | 73 | 71 | 12/13 | 8 | 9 | 19/56 |
-| West Bengal | 248 | 227 | 22/22 | 12 | 13 | 38/108 |
+| Rajasthan | 264 | 242 | 39/50 | 15 | 8 | 73/285 |
+| Sikkim | 38 | 33 | 6/6 | 10 | 11 | 8/6 |
+| Tamil Nadu | 771 | 705 | 38/38 | 14 | 20 | 58/99 |
+| Telangana | 154 | 140 | 25/32 | 12 | 10 | 34/81 |
+| Tripura | 24 | 23 | 8/8 | 9 | 22 | 6/12 |
+| Uttar Pradesh | 203 | 183 | 45/75 | 12 | 15 | 58/224 |
+| Uttarakhand | 80 | 78 | 12/13 | 8 | 9 | 19/56 |
+| West Bengal | 250 | 229 | 22/22 | 12 | 13 | 38/108 |
 | Andaman and Nicobar Islands | 44 | 38 | 4/4 | 8 | 2 | 10/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/3 | 4 | 12 | 3/10 |
-| Delhi | 73 | 70 | 10/11 | 11 | 3 | 3/4 |
+| Delhi | 73 | 70 | 10/11 | 11 | 4 | 3/4 |
 | Jammu and Kashmir | 117 | 102 | 17/20 | 13 | 10 | 17/126 |
-| Ladakh | 18 | 17 | 4/8 | 9 | 16 | 10/88 |
+| Ladakh | 19 | 18 | 5/8 | 9 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
 ## Andhra Pradesh
@@ -90,9 +90,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Assam
 
-**Districts with zero published places:** Baksa, Biswanath, Cachar, Chirang, Dhemaji, Dhubri, Dima Hasao, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
+**Districts with zero published places:** Baksa, Biswanath, Cachar, Chirang, Dhemaji, Dhubri, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
 
-**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Dargah, Desert, Nature
+**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Dargah, Desert, Nature
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -127,7 +127,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Chhattisgarh
 
-**Districts with zero published places:** Baloda Bazar-Bhatapara, Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma
+**Districts with zero published places:** Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma
 
 **Categories missing entirely:** Stepwell, Dargah, Desert, Heritage Town
 
@@ -165,13 +165,14 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Carmona, Goa | South Goa | Nature | category, wikipedia |
 | INS Hansa | South Goa | Monument | category, wikipedia |
 | Zagor | North Goa | Monument | category, wikipedia |
+| Rajbag Beach | Kushavati | Nature | article, nemtron check, wikipedia |
 | Vajrapoha Falls | South Goa | Waterfall | review-retry |
 
 ## Gujarat
 
 **Districts with zero published places:** Chhota Udaipur, Navsari, Vav-Tharad
 
-**Categories missing entirely:** Hill Station, Dargah
+**Categories missing entirely:** Dargah
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -235,7 +236,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Jharkhand
 
-**Districts with zero published places:** Dumka, Garhwa, Godda, Gumla, Jamtara, Lohardaga, Pakur, Sahebganj
+**Districts with zero published places:** Dumka, Garhwa, Godda, Jamtara, Lohardaga, Pakur, Sahebganj
 
 **Categories missing entirely:** Palace, Cave, Stepwell, Garden, Dargah, Desert, Heritage Town
 
@@ -299,7 +300,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Madhya Pradesh
 
-**Districts with zero published places:** Alirajpur, Balaghat, Chachaura, Harda, Mauganj, Nagda, Neemuch, Pandhurna, Rajgarh, Shajapur, Sidhi
+**Districts with zero published places:** Alirajpur, Chachaura, Harda, Mauganj, Nagda, Pandhurna, Rajgarh, Shajapur
 
 **Categories missing entirely:** Stepwell, Dargah, Desert
 
@@ -452,6 +453,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kumudabali | Rayagada | Temple | category, wikipedia |
 | Sisua village | Cuttack | Monument | category, wikipedia |
 | Sitalsasthi | Sambalpur | Monument | category, wikipedia |
+| Amareswar Temple | Puri | Temple | article, nemtron check, wikipedia |
+| Devagiri Hill | Gajapati | Nature | article, nemtron check, wikipedia |
 
 ## Punjab
 
@@ -505,6 +508,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Sumin Reserve Forest | — | Wildlife | wikidata, wikipedia |
+| Manju Lake | Gangtok | Lake | article, nemtron check, wikipedia |
 | Q1279649 | — | Lake | wikidata |
 | Q31848759 | — | Lake | wikidata |
 | Q31848800 | — | Lake | wikidata |
@@ -555,7 +559,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | The St. John's | Hyderabad | Monument | category, wikipedia |
 | Neredmet Moodu Gullu | Hyderabad | Temple | review-retry |
 | Parsi Fire Temple, Secunderabad | Hyderabad | Monument | review-retry |
-| Pranahita Wildlife Sanctuary | Hyderabad | Monument | review-retry |
 | Sai Baba Temple, Dilsukhnagar | Hyderabad | Temple | review-retry |
 | Shrine of Our Lady of Health, Hyderabad | Hyderabad | Monument | review-retry |
 | State Gallery of Art, Chitramayee | Hyderabad | Museum | review-retry |
@@ -564,7 +567,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Waterfall, Museum, Cave, Stepwell, Garden, Hill Station, Dargah, Desert
+**Categories missing entirely:** Waterfall, Museum, Cave, Stepwell, Hill Station, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -585,7 +588,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Uttar Pradesh
 
-**Districts with zero published places:** Amroha, Auraiya, Azamgarh, Bahraich, Balrampur, Banda, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Farrukhabad, Fatehpur, Firozabad, Ghazipur, Gonda, Hamirpur, Hapur, Jalaun, Kannauj, Kasganj, Kaushambi, Mainpuri, Mau, Moradabad, Shahjahanpur, Shamli, Shravasti, Siddharthnagar, Sitapur, Sultanpur, Unnao
+**Districts with zero published places:** Amroha, Auraiya, Azamgarh, Bahraich, Balrampur, Banda, Barabanki, Basti, Bhadohi, Bijnor, Budaun, Deoria, Farrukhabad, Fatehpur, Firozabad, Ghazipur, Gonda, Hamirpur, Hapur, Jalaun, Kannauj, Kasganj, Mainpuri, Mau, Moradabad, Shahjahanpur, Shamli, Siddharthnagar, Sitapur, Sultanpur, Unnao
 
 **Categories missing entirely:** Cave, Stepwell, Hill Station, Desert
 
@@ -604,7 +607,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Dr. Bhimrao Ambedkar Airstrip | Meerut | Monument | category, wikipedia |
 | Rawatpura, Kulpahar | Mahoba | Monument | category, wikipedia |
 | Renusagar Power Plant | Sonbhadra | Monument | category, wikipedia |
-| Dhua Kund | Chandauli | Waterfall | review-retry |
+| Kali Mandir | Etah | Temple | article, nemtron check, wikipedia |
 
 ## Uttarakhand
 
@@ -709,6 +712,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 |---|---|---|---|
 | Okhla Sanctuary | Delhi | Monument | category, geosearch, wikidata, wikipedia |
 | Baoli Ghaus Ali Shah | — | Stepwell | wikidata, wikipedia |
+| Bharat Darshan Park | Old Delhi | Garden | article, nemtron check, wikipedia |
 | Najafgarh drain bird sanctuary | South West Delhi | Monument | review-retry |
 
 ## Jammu and Kashmir
@@ -728,13 +732,13 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | 1998 Wandhama massacre | Ganderbal | Temple | geosearch, wikipedia |
 | Kendriya Vidyalaya, Bantalab | Jammu | Lake | geosearch, wikipedia |
 | Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts | Kargil | Museum | category, wikipedia |
-| Narayanbagh Lake | Jammu | Lake | category, wikipedia |
-| Waskura Lake | Jammu | Lake | category, wikipedia |
+| Narayanbagh Lake | Bandipore | Lake | article, nemtron check, wikipedia |
+| Waskura Lake | Bandipore | Lake | article, nemtron check, wikipedia |
 | Kol Khandoli | Jammu | Temple | review-retry |
 
 ## Ladakh
 
-**Districts with zero published places:** Changthang, Nubra, Sankoo, Sham
+**Districts with zero published places:** Changthang, Sankoo, Sham
 
 **Categories missing entirely:** Fort, Waterfall, Museum, Cave, Stepwell, Garden, Dargah, Desert
 

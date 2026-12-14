@@ -168,6 +168,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BD_CHECKPOINT: ${{ github.event.inputs.mode == 'pr' && '0' || '1' }}
           BD_DEADLINE_MIN: "300"
+          # Seed provenance: naye places me workflowSource field.
+          BD_WORKFLOW_SOURCE: "tourism refresh"
         run: |
           if [ -n "$CROP_STATE" ]; then
             echo "crop-only state: $CROP_STATE (OCR ke liye 'Watermark OCR refresh' use karo)"
