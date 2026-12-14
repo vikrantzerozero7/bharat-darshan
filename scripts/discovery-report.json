@@ -1040,11 +1040,254 @@
    "merged": [],
    "review": 0,
    "rejected": []
+  },
+  "maharashtra:Pune": {
+   "state": "maharashtra",
+   "district": "Pune",
+   "candidates": 30,
+   "considered": 17,
+   "accepted": 9,
+   "picked": 6,
+   "seedTotal": 504,
+   "added": [
+    {
+     "name": "Kune Falls",
+     "district": "Pune",
+     "category": "Waterfall",
+     "wikidata": "Q38752",
+     "lat": 18.7625,
+     "lon": 73.38139,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Manaranjan Fort",
+     "district": "Pune",
+     "category": "Fort",
+     "wikidata": "Q19810177",
+     "lat": 18.83164,
+     "lon": 73.39224,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Narayangad",
+     "district": "Pune",
+     "category": "Fort",
+     "wikidata": "Q6965545",
+     "lat": 19.11507,
+     "lon": 74.03366,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Nazare Dam",
+     "district": "Pune",
+     "category": "Lake",
+     "wikidata": "Q6983265",
+     "lat": 18.29956,
+     "lon": 74.18717,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Niradevghar Dam",
+     "district": "Pune",
+     "category": "Lake",
+     "wikidata": "Q13118343",
+     "lat": 18.10017,
+     "lon": 73.72137,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Peacock Bay",
+     "district": "Pune",
+     "category": "Nature",
+     "wikidata": "Q16979476",
+     "lat": 18.43725,
+     "lon": 73.75066,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Dagadusheth Halwai Ganapati Temple",
+     "lat": 18.51639,
+     "lon": 73.85611,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
+     "wikidata": "Q5208445",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-bal-gandharva-ranga-mandir",
+     "parentName": "Bal Gandharva Ranga Mandir",
+     "name": "Pataleshwar Caves",
+     "lat": 18.527,
+     "lon": 73.84978,
+     "category": "Cave",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pataleshwar_Caves",
+     "wikidata": "Q7144204",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-sarasbaug",
+     "parentName": "Sarasbaug",
+     "name": "Sarasbaug Ganpati",
+     "lat": 18.50088,
+     "lon": 73.85301,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarasbaug_Ganpati",
+     "wikidata": "Q7423203",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-raja-dinkar-kelkar-museum",
+     "parentName": "Raja Dinkar Kelkar Museum",
+     "name": "Shrimati Lakshmibai Dagdusheth Halwai Datta Temple, Pune",
+     "lat": 18.51465,
+     "lon": 73.85664,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shrimati_Lakshmibai_Dagdusheth_Halwai_Datta_Temple,_Pune",
+     "wikidata": "Q141304990",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Vishrambaug Wada",
+     "lat": 18.52028,
+     "lon": 73.85667,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vishrambaug_Wada",
+     "wikidata": "Q7936017",
+     "source": "Wikipedia geosearch",
+     "nemtron": true
+    }
+   ],
+   "review": 10,
+   "rejected": [
+    {
+     "title": "Bund Garden metro station",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Chhatrapati Sambhaji Udyan metro station",
+     "reason": "non-tourist place",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Dagadusheth Halwai Ganapati Temple",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Pataleshwar Caves",
+     "reason": "merged into Bal Gandharva Ranga Mandir",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Sarasbaug Ganpati",
+     "reason": "merged into Sarasbaug",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Shrimati Lakshmibai Dagdusheth Halwai Datta Temple, Pune",
+     "reason": "merged into Raja Dinkar Kelkar Museum",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Vishrambaug Wada",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Kune Falls",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manaranjan Fort",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manikdoh Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Narayangad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nazare Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Niradevghar Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Peacock Bay",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pimpalgaon Joge Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raireshwar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shetfal Dam",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Manikdoh Dam",
+     "reason": "nemtron: different district",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 7,
- "merged": 31,
- "review": 696,
+ "written": 13,
+ "merged": 36,
+ "review": 690,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
