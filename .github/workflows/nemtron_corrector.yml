@@ -1,0 +1,220 @@
+name: Nemtron corrector (state/district)
+
+# ALAG SYSTEM: har committed seed place ka state/district Nemtron se
+# cross-check karo. Sirf confident mismatch par data badalta hai:
+#   * state galat    -> place sahi state ke seed me move
+#   * district galat -> usi state me district update
+#   * place sahi     -> kuch nahi (koi diff nahi)
+#
+# Ye discovery / genuine / category scan nahi hai - sirf geography verify.
+# Seed fix ke baad affected states build hote hain, phir index + explore +
+# state pages + coverage regenerate hote hain. Isliye galat district/state
+# wala place UI me apne aap sahi jagah chala jaata hai.
+#
+# Rate limit: genuine/state-refresh jaisa hi single-flight + 8s gap.
+# Deadline 330 min (job timeout 359) - scan ruk kar build/commit ho jaata hai.
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "State slug (khaali = saare states)"
+        default: ""
+        required: false
+      limit:
+        description: "Max places scan (0 = saare)"
+        default: "0"
+        required: false
+      batch:
+        description: "Nemtron batch size (max 20)"
+        default: "20"
+        required: false
+      min_confidence:
+        description: "Itni confidence se kam par sirf review"
+        type: choice
+        options:
+          - high
+          - medium
+          - low
+        default: high
+        required: false
+      dry_run:
+        description: "Sirf report (seed/build/commit nahi)"
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bd-refresh-corrector
+  cancel-in-progress: false
+
+jobs:
+  corrector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    env:
+      PYTHONIOENCODING: utf-8
+      BD_NEMTRON: "1"
+      BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '20' }}
+      BD_NEMTRON_GAP: "8.0"
+      BD_NEMTRON_CONCURRENCY: "1"
+      # 5h job timeout se pehle scan stop -> build/commit ho jaaye.
+      BD_DEADLINE_MIN: "330"
+      # Naye places ke provenance ke liye (corrector khud place add nahi karta).
+      BD_WORKFLOW_SOURCE: "nemtron corrector"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace (public state + private code)
+        run: |
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in coverage-report.json coverage-report.md run-schedule.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+          echo "code files: $(find scripts -maxdepth 1 -name '*.py' | wc -l)"
+          echo "seed files: $(find scripts/seed -maxdepth 1 -name '*.json' | wc -l)"
+          echo "district-seed files: $(find scripts/district-seed -maxdepth 1 -name '*.json' | wc -l)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+
+      - name: Nemtron key check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::error::NVIDIA_API_KEY missing - corrector bina key ke nahi chalta"
+            exit 1
+          fi
+          echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+
+      - name: Ensure all-India seeds
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/seed_all_india.py
+
+      - name: Cross-check places (Nemtron)
+        id: correct
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.state || '' }}" ]; then
+            ARGS="$ARGS --state ${{ github.event.inputs.state }}"
+          fi
+          if [ "${{ github.event.inputs.limit || '0' }}" != "0" ]; then
+            ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"
+          fi
+          ARGS="$ARGS --batch ${{ github.event.inputs.batch || '20' }}"
+          ARGS="$ARGS --min-confidence ${{ github.event.inputs.min_confidence || 'high' }}"
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          echo "python scripts/nemtron_corrector.py $ARGS"
+          python scripts/nemtron_corrector.py $ARGS
+
+      - name: Read corrector report
+        id: report
+        if: ${{ always() }}
+        run: |
+          if [ -f scripts/nemtron-corrector-report.json ]; then
+            CORRECTED=$(python -c "import json;r=json.load(open('scripts/nemtron-corrector-report.json'));print(len(r.get('corrected') or []))")
+            SCANNED=$(python -c "import json;r=json.load(open('scripts/nemtron-corrector-report.json'));print(r.get('scanned',0))")
+            REVIEW=$(python -c "import json;r=json.load(open('scripts/nemtron-corrector-report.json'));print(len(r.get('review') or []))")
+          else
+            CORRECTED=0; SCANNED=0; REVIEW=0
+          fi
+          echo "corrected=$CORRECTED" >> "$GITHUB_OUTPUT"
+          echo "scanned=$SCANNED" >> "$GITHUB_OUTPUT"
+          echo "review=$REVIEW" >> "$GITHUB_OUTPUT"
+          echo "corrector: scanned=$SCANNED corrected=$CORRECTED review=$REVIEW"
+
+      - name: Rebuild UI pages + coverage
+        if: ${{ success() && steps.report.outputs.corrected != '0' }}
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python scripts/coverage_audit.py --offline
+          python scripts/build_pages.py
+          python scripts/build_state_pages.py
+
+      - name: Persist seeds + reports (runs even on cancel)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          # scripts/ authoritative hai: district fix apply, moved place naye
+          # state me add, purane state se hatao. State-only (concurrent run ke)
+          # places nahi girte.
+          REPORT_ARG=""
+          if [ -f scripts/nemtron-corrector-report.json ]; then
+            REPORT_ARG="--reconcile-report scripts/nemtron-corrector-report.json"
+            if [ "${{ steps.report.outputs.corrected || '0' }}" != "0" ]; then
+              cp scripts/nemtron-corrector-report.json state/nemtron-corrector-report.json
+            fi
+          fi
+          python3 scripts/nemtron_corrector.py --sync \
+            --seed-root state --sync-source scripts $REPORT_ARG
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in coverage-report.json coverage-report.md; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          # Overwrite guard (read-only): move ke liye count drop expected hai,
+          # isliye --fix nahi (warna poora seed reformat ho jaata). Violations
+          # sirf log hote hain; build ka apna data-drop guard alag hai.
+          python3 scripts/safety_check.py --against origin/main \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Kuch naya nahi - commit skip"
+            exit 0
+          fi
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          SUMMARY="scanned ${{ steps.report.outputs.scanned || '0' }}, fixed ${{ steps.report.outputs.corrected || '0' }}, review ${{ steps.report.outputs.review || '0' }}"
+          git commit -m "data: nemtron corrector - $SUMMARY"
+          pushed=0
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict - commit skip"
+              break
+            fi
+            if git push origin HEAD:main; then pushed=1; break; fi
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "Push retry bhi fail hua"
+            exit 1
+          fi
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml || true
