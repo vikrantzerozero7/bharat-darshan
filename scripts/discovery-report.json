@@ -2028,11 +2028,148 @@
      "category": "Wikipedia geosearch"
     }
    ]
+  },
+  "telangana:Hyderabad": {
+   "state": "telangana",
+   "district": "Hyderabad",
+   "candidates": 11,
+   "considered": 8,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 93,
+   "added": [
+    {
+     "name": "Neredmet Moodu Gullu",
+     "district": "Hyderabad",
+     "category": "Temple",
+     "wikidata": "Q56291127",
+     "lat": 17.47144,
+     "lon": 78.53919,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Parsi Fire Temple, Secunderabad",
+     "district": "Hyderabad",
+     "category": "Temple",
+     "wikidata": "Q19895111",
+     "lat": 17.44028,
+     "lon": 78.48806,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "Shrine of Our Lady of Health, Hyderabad",
+     "district": "Hyderabad",
+     "category": "Monument",
+     "wikidata": "Q7504045",
+     "lat": 17.40697,
+     "lon": 78.45608,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    },
+    {
+     "name": "State Gallery of Art, Chitramayee",
+     "district": "Hyderabad",
+     "category": "Museum",
+     "wikidata": "Q134375877",
+     "lat": 17.43656,
+     "lon": 78.39783,
+     "sources": [
+      "nemtron check",
+      "review-retry"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "telangana-premamati-mosque",
+     "parentName": "Premamati Mosque",
+     "name": "Taramati Baradari",
+     "lat": 17.37608,
+     "lon": 78.37812,
+     "category": "Monument",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taramati_Baradari",
+     "wikidata": "Q7685364",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-14"
+    },
+    {
+     "parent": "telangana-secunderabad-clock-tower",
+     "parentName": "Secunderabad Clock Tower",
+     "name": "The St. John's",
+     "lat": 17.4448,
+     "lon": 78.50005,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/The_St._John%27s_(Secunderabad)",
+     "wikidata": "Q132069604",
+     "source": "Review queue retry",
+     "nemtron": true,
+     "addedAt": "2026-12-14"
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Kolleru Lake",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Telangana",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Neredmet Moodu Gullu",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Parsi Fire Temple, Secunderabad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sai Baba Temple, Dilsukhnagar",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shrine of Our Lady of Health, Hyderabad",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "State Gallery of Art, Chitramayee",
+     "reason": "no reusable photo",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Taramati Baradari",
+     "reason": "merged into Premamati Mosque",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "The St. John's",
+     "reason": "merged into Secunderabad Clock Tower",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sai Baba Temple, Dilsukhnagar",
+     "reason": "district mismatch (Ranga Reddy)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 19,
- "merged": 65,
- "review": 690,
+ "written": 23,
+ "merged": 67,
+ "review": 684,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
