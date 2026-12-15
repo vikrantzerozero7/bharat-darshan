@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T08:54:13",
+ "generatedAt": "2026-12-15T09:04:29",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 2000,
+ "scanned": 2500,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -814,6 +814,523 @@
    "sources": [
     "seed"
    ]
+  },
+  {
+   "name": "Aga Khan's Maqbara",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Mazgaon, South Mumbai, which falls under Mumbai City district, not Mumbai Suburban",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chaitya Bhoomi",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Dadar, which falls under Mumbai City district, not Mumbai Suburban",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Sion is in Mumbai City district, not Mumbai Suburban",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dhobi Ghat",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Main Dhobi Ghat at Mahalaxmi is in Mumbai City district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahalaxmi metro station",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Mahalaxmi area of South Mumbai, Mumbai City district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Pandavleni",
+   "fromState": "maharashtra",
+   "fromDistrict": "Nandurbar",
+   "toState": "maharashtra",
+   "toDistrict": "Nashik",
+   "confidence": "high",
+   "reason": "Pandavleni Caves are in Nashik city, Nashik district, not Nandurbar",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sanjay Gandhi National Park",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Sanjay Gandhi National Park is primarily located in Mumbai Suburban district (Borivali), though it extends into Thane district; the main headquarters and core area are in Mumbai Suburban.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bhandardara",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Bhandardara is located in Akole taluka, Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Cavalry Tank Museum, Ahmednagar",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Cavalry Tank Museum is located in Ahmednagar city, Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ghatghar Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Ghatghar Dam is located in Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kalsubai",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Kalsubai Peak is located in Akole taluka, Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "All Saints' Church, Malabar Hill",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Malabar Hill is located in South Mumbai, which falls under Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ballard Bunder Gatehouse",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Ballard Bunder is in the Ballard Estate area of South Mumbai, part of Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Banaji Limji Agiary",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "This historic fire temple is located in the Fort area of South Mumbai, within Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bandra Talao",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Bandra is a suburb in the western part of Mumbai, falling under Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Banganga Tank",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Banganga Tank is located in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Christ Church, Byculla",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Christ Church, Byculla is located in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Colaba Woods",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Colaba Woods is located in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dr. Bhau Daji Lad Museum",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Dr. Bhau Daji Lad Museum is located in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Emmanuel Church, Mumbai",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Emmanuel Church is located in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "EsselWorld",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "EsselWorld is located in Gorai, which falls under Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Hanga Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Hanga Dam is located in Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Khairi Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Khairi Dam is located in Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Kunjargad",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Kunjargad is located in Ahilyanagar (Ahmednagar) district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Jama Masjid, Nerul",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Thane",
+   "confidence": "high",
+   "reason": "Nerul is a node in Navi Mumbai, which falls under Thane district, not Mumbai district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Gose Khurd Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Nagpur",
+   "toState": "maharashtra",
+   "toDistrict": "Bhandara",
+   "confidence": "high",
+   "reason": "Gose Khurd Dam is located in Bhandara district, Maharashtra, not Nagpur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Jain Temple Kohima",
+   "fromState": "manipur",
+   "fromDistrict": "Senapati",
+   "toState": "nagaland",
+   "toDistrict": "Kohima",
+   "confidence": "high",
+   "reason": "Kohima is the capital of Nagaland, not in Manipur",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Living Root Bridges",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Jaintia Hills",
+   "toState": "meghalaya",
+   "toDistrict": "East Khasi Hills",
+   "confidence": "high",
+   "reason": "The most famous living root bridges (e.g., Double Decker in Nongriat) are located near Cherrapunji in East Khasi Hills district; the current assignment to West Jaintia Hills is incorrect for the prima",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Balpakram National Park",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Khasi Hills",
+   "toState": "meghalaya",
+   "toDistrict": "South Garo Hills",
+   "confidence": "high",
+   "reason": "Balpakram National Park is located in South Garo Hills district; the current assignment to West Khasi Hills is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "North Karbi-Anglong Wildlife Sanctuary",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Jaintia Hills",
+   "toState": "assam",
+   "toDistrict": "Karbi Anglong",
+   "confidence": "high",
+   "reason": "Sanctuary is in Assam's Karbi Anglong district, not Meghalaya",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Thorangtlang Wildlife Sanctuary",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "mizoram",
+   "toDistrict": "Lunglei",
+   "confidence": "high",
+   "reason": "Thorangtlang Wildlife Sanctuary is located in Lunglei district of Mizoram, not Aizawl district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Tokalo Wildlife Sanctuary",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "mizoram",
+   "toDistrict": "Saiha",
+   "confidence": "high",
+   "reason": "Tokalo Wildlife Sanctuary is located in Saiha district (now Siaha district) of Mizoram, not Aizawl district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Vaipuanpho Falls",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "mizoram",
+   "toDistrict": "Champhai",
+   "confidence": "high",
+   "reason": "Vaipuanpho Falls is located near Champhai town in Champhai district of Mizoram, not Aizawl district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Fakim Wildlife Sanctuary",
+   "fromState": "nagaland",
+   "fromDistrict": "Kohima",
+   "toState": "nagaland",
+   "toDistrict": "Kiphire",
+   "confidence": "high",
+   "reason": "Fakim Wildlife Sanctuary is located in Kiphire district of Nagaland, not Kohima district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lake Shilloi",
+   "fromState": "nagaland",
+   "fromDistrict": "Meluri district",
+   "toState": "nagaland",
+   "toDistrict": "Phek",
+   "confidence": "high",
+   "reason": "Lake Shilloi (Shilloi Lake) is located in Phek district, near Meluri sub-division. Meluri is a sub-division, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -827,6 +1344,11 @@
   "jharkhand",
   "karnataka",
   "kerala",
-  "madhya-pradesh"
+  "madhya-pradesh",
+  "maharashtra",
+  "manipur",
+  "meghalaya",
+  "mizoram",
+  "nagaland"
  ]
 }
