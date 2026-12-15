@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:15:27",
+ "generatedAt": "2026-12-15T09:30:21",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 3000,
+ "scanned": 3500,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -1438,6 +1438,286 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Kawal Wildlife Sanctuary",
+   "fromState": "telangana",
+   "fromDistrict": "Adilabad",
+   "toState": "telangana",
+   "toDistrict": "Mancherial",
+   "confidence": "high",
+   "reason": "Kawal Wildlife Sanctuary is located in Mancherial district (formerly part of Adilabad district before 2016 reorganization).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kuntala Waterfall",
+   "fromState": "telangana",
+   "fromDistrict": "Adilabad",
+   "toState": "telangana",
+   "toDistrict": "Nirmal",
+   "confidence": "high",
+   "reason": "Kuntala Waterfall is located in Nirmal district (formerly part of Adilabad district before 2016 reorganization).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahavir Harina Vanasthali National Park",
+   "fromState": "telangana",
+   "fromDistrict": "Yadadri Bhuvanagiri",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Mahavir Harina Vanasthali National Park is located in Rangareddy district, not Yadadri Bhuvanagiri.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Azizia Masjid, Hyderabad",
+   "fromState": "telangana",
+   "fromDistrict": "Ranga Reddy",
+   "toState": "telangana",
+   "toDistrict": "Hyderabad",
+   "confidence": "high",
+   "reason": "Azizia Masjid is in Mehdipatnam, Hyderabad city, Hyderabad district, Telangana; not Ranga Reddy.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Hayat Bakshi Mosque, Hayathnagar",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Hayathnagar is in Ranga Reddy district, Telangana; not Hyderabad district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Hyderabad Kalibari",
+   "fromState": "telangana",
+   "fromDistrict": "Ranga Reddy",
+   "toState": "telangana",
+   "toDistrict": "Hyderabad",
+   "confidence": "high",
+   "reason": "Hyderabad Kalibari is in Hyderabad city, Hyderabad district, Telangana; not Ranga Reddy.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Alwal Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Medchal-Malkajgiri",
+   "confidence": "high",
+   "reason": "Alwal is a locality in Medchal-Malkajgiri district, not Hyderabad district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Govindarajula Gutta",
+   "fromState": "telangana",
+   "fromDistrict": "Warangal",
+   "toState": "telangana",
+   "toDistrict": "Hanamkonda",
+   "confidence": "high",
+   "reason": "Govindarajula Gutta is located in Warangal city, which is now part of Hanumakonda district (formed 2021).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Edulabad Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Medchal-Malkajgiri",
+   "confidence": "high",
+   "reason": "Edulabad Lake is located in Edulabad village, Ghatkesar mandal, Medchal-Malkajgiri district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Fox Sagar Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Medchal-Malkajgiri",
+   "confidence": "high",
+   "reason": "Fox Sagar Lake (Jeedimetla Cheruvu) is located in Jeedimetla, Medchal-Malkajgiri district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Kapra Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Medchal-Malkajgiri",
+   "confidence": "high",
+   "reason": "Kapra Lake is located in Kapra municipality, Medchal-Malkajgiri district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Kothwalguda Eco Park",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Kothwalguda is a village in Maheshwaram mandal of Rangareddy district, Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Neknampur Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Neknampur Lake is situated in Neknampur village, which falls under Gandipet mandal of Rangareddy district, Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Neermahal",
+   "fromState": "tripura",
+   "fromDistrict": "West Tripura",
+   "toState": "tripura",
+   "toDistrict": "Gomati",
+   "confidence": "high",
+   "reason": "Neermahal (Water Palace) is situated in the middle of Rudrasagar Lake near Melaghar in Gomati district, Tripura.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Pilak, Tripura",
+   "fromState": "tripura",
+   "fromDistrict": "West Tripura",
+   "toState": "tripura",
+   "toDistrict": "Gomati",
+   "confidence": "high",
+   "reason": "Pilak archaeological site is located near Jolaibari in Gomati district (South Tripura region), Tripura.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Devtamura",
+   "fromState": "tripura",
+   "fromDistrict": "South Tripura",
+   "toState": "tripura",
+   "toDistrict": "Gomati",
+   "confidence": "high",
+   "reason": "Devtamura (Debtamura) hill carvings are located near Amarpur in Gomati district, Tripura.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Durga Mandir, Ramnagar",
+   "fromState": "uttar-pradesh",
+   "fromDistrict": "Chandauli",
+   "toState": "uttar-pradesh",
+   "toDistrict": "Varanasi",
+   "confidence": "high",
+   "reason": "Durga Mandir (Durga Temple) is located in Ramnagar, which is part of Varanasi district (not Chandauli).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Binsar Wildlife Sanctuary",
+   "fromState": "uttarakhand",
+   "fromDistrict": "Bageshwar",
+   "toState": "uttarakhand",
+   "toDistrict": "Almora",
+   "confidence": "high",
+   "reason": "Binsar Wildlife Sanctuary is located in Almora district, not Bageshwar district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kalinka Temple",
+   "fromState": "uttarakhand",
+   "fromDistrict": "Almora",
+   "toState": "uttarakhand",
+   "toDistrict": "Pauri Garhwal",
+   "confidence": "high",
+   "reason": "Kalinka Temple is located in Pauri Garhwal district, not Almora district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -1459,6 +1739,10 @@
   "nagaland",
   "odisha",
   "rajasthan",
-  "tamil-nadu"
+  "tamil-nadu",
+  "telangana",
+  "tripura",
+  "uttar-pradesh",
+  "uttarakhand"
  ]
 }
