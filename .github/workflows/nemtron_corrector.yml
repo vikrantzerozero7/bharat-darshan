@@ -64,6 +64,7 @@ jobs:
       BD_NEMTRON_CONCURRENCY: "1"
       # 5h job timeout se pehle scan stop -> build/commit ho jaaye.
       BD_DEADLINE_MIN: "330"
+      BD_CORRECTOR_PUSH_EVERY: "25"
       # Naye places ke provenance ke liye (corrector khud place add nahi karta).
       BD_WORKFLOW_SOURCE: "nemtron corrector"
 
