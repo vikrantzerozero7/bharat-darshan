@@ -103,7 +103,7 @@ jobs:
             fi
           fi
 
-          DISPATCH=(gh workflow run genuine-check.yml
+          DISPATCH=(gh workflow run -R "$REPO" genuine-check.yml
             -f limit="$LIMIT"
             -f batch="$BATCH")
           if [ -n "$TARGET_STATE" ]; then
