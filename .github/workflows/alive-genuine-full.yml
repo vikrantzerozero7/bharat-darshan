@@ -1,0 +1,116 @@
+name: Alive Genuine check full (Nemtron)2
+
+# Genuine check FULL ka revive/chain controller (alive-genuine.yml ka full twin).
+#
+# Trigger:
+#   - Manual: jab chaho tab chalao (workflow_dispatch).
+#   - Auto: "Genuine check full (Nemtron)2" successful full-India pass ke baad
+#     signal bhejta hai, taake agla full pass turant shuru ho.
+#
+# Koi cron nahi. Normal tracker/genuine/state workflows ko chhoota hi nahi -
+# apna alag concurrency group hai.
+#
+# Chain tabhi chalti hai jab full pass full-India ho, success ho. Full mode
+# me pass poora hone par buckets khud reset ho jaate hain (full_cycles +1),
+# isliye chain lagatar agla pass dispatch karti rehti hai - rokna ho to
+# is workflow ko disable kar do.
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "Optional targeted state slug (khaali = poora India)"
+        default: ""
+        required: false
+      district:
+        description: "Optional targeted district (state ke saath)"
+        default: ""
+        required: false
+      limit:
+        description: "Max places per district"
+        default: "6"
+        required: false
+      batch:
+        description: "Nemtron batch size (13 recommended)"
+        default: "13"
+        required: false
+      reason:
+        description: "manual / auto"
+        default: "manual"
+        required: false
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: bd-refresh-alive-genuine-full
+  cancel-in-progress: false
+
+jobs:
+  revive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Dispatch next genuine full pass
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_STATE: ${{ github.event.inputs.state || '' }}
+          TARGET_DISTRICT: ${{ github.event.inputs.district || '' }}
+          LIMIT: ${{ github.event.inputs.limit || '6' }}
+          BATCH: ${{ github.event.inputs.batch || '13' }}
+          REASON: ${{ github.event.inputs.reason || 'manual' }}
+        run: |
+          set -euo pipefail
+          echo "=== Alive Genuine check full (Nemtron)2 ==="
+          echo "reason  : $REASON"
+          echo "state   : ${TARGET_STATE:-all}"
+          echo "district: ${TARGET_DISTRICT:-all}"
+          echo "limit   : $LIMIT (batch $BATCH)"
+
+          count_running() {
+          gh api "repos/$REPO/actions/workflows/genuine-check-full.yml/runs?per_page=50" \
+            --jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued")] | length' \
+            2>/dev/null || echo 0
+          }
+
+          RUNNING=$(count_running)
+          echo "genuine-check-full chalu/queued: $RUNNING"
+
+          if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+            if [ "$REASON" != "auto" ]; then
+              echo "Full pass pehle se chal raha hai - naya nahi bhejenge."
+              exit 0
+            fi
+            # Auto chain: signal aakhri step me aata hai, us waqt run khud
+            # in_progress hota hai. Complete hone ka intezaar karo.
+            for i in $(seq 1 30); do
+              sleep 15
+              RUNNING=$(count_running)
+              echo "wait $i/30: genuine-check-full chalu/queued: $RUNNING"
+              if [ "$RUNNING" -eq 0 ] 2>/dev/null; then
+                break
+              fi
+            done
+            if [ "$RUNNING" -gt 0 ] 2>/dev/null; then
+              echo "Purana run 7.5 min me khatam nahi hua - next pass skip (manual chalao)."
+              exit 0
+            fi
+          fi
+
+          DISPATCH=(gh workflow run -R "$REPO" genuine-check-full.yml
+            -f limit="$LIMIT"
+            -f batch="$BATCH")
+          if [ -n "$TARGET_STATE" ]; then
+            DISPATCH+=(-f state="$TARGET_STATE")
+          fi
+          if [ -n "$TARGET_DISTRICT" ]; then
+            DISPATCH+=(-f district="$TARGET_DISTRICT")
+          fi
+          "${DISPATCH[@]}"
+
+          sleep 5
+          gh api "repos/$REPO/actions/workflows/genuine-check-full.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "naya full pass: #\(.run_number) (\(.status))"' || true

@@ -1,0 +1,253 @@
+name: Genuine check full (Nemtron)2
+
+# FULL twin of genuine-check.yml (jaise district-discovery2 district-refresh
+# ka full twin hai).
+#
+# Normal genuine check round model chalata hai:
+#   - done/empty districts agle round tak skip
+#   - round poora hone par naya round (sab districts)
+# Ye workflow wo sab ignore karta hai (BD_FULL_DISCOVERY=1):
+#   - har district is pass me ek baar scan hota hai - koi skip nahi
+#   - pass poora hone par buckets reset, full_cycles +1
+#
+# Bilkul independent state rakhta hai, taake normal genuine round/tracker par
+# koi asar na pade:
+#   state/discovery-progress-genuine-full.json
+#   state/discovery-report-genuine-full.json
+#   state/district-cursor-genuine-full.json
+#
+# Koi cron nahi, koi tracker signal nahi, run-schedule touch nahi hota.
+# Jab chaho tab chalao.
+#
+# Full India pass success hone par ye "Alive Genuine check full (Nemtron)2"
+# ko signal bhejta hai, jo agla full pass dispatch karta hai. Targeted
+# (state/district) run aur dry-run chain nahi karte.
+
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: "State slug (khaali = saare states, full pass)"
+        default: ""
+        required: false
+      district:
+        description: "District naam (state ke saath). Khaali = full pass"
+        default: ""
+        required: false
+      limit:
+        description: "Max places per district"
+        default: "6"
+        required: false
+      batch:
+        description: "Nemtron batch size (13 recommended)"
+        default: "13"
+        required: false
+      dry_run:
+        description: "Dry run (seed/build mat karo)"
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  # Normal genuine-check se alag - dono saath chal sakte hain, par apas me nahi.
+  group: bd-refresh-genuine-full
+  cancel-in-progress: false
+
+jobs:
+  genuine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    env:
+      PYTHONIOENCODING: utf-8
+      BD_NEMTRON: "1"
+      BD_NEMTRON_BATCH: ${{ github.event.inputs.batch || '13' }}
+      # District #137 jaisi pipeline (single-flight). Gap 8s = safer margin.
+      BD_NEMTRON_GAP: "8.0"
+      BD_NEMTRON_CONCURRENCY: "1"
+      # 5h job timeout se pehle discovery stop -> build/commit ho jaaye.
+      BD_DEADLINE_MIN: "330"
+      # Har district ke baad seed/progress push (cancel par bhi data safe).
+      BD_CHECKPOINT: "1"
+      BD_CHECKPOINT_PLACES: "50"
+      BD_GENUINE_ROTATE: "1"
+      # Seed provenance: naye places me workflowSource field.
+      BD_WORKFLOW_SOURCE: "genuine check full"
+      # Full-pass mode: done/empty/round skip off - har district scan hoga.
+      BD_FULL_DISCOVERY: "1"
+      # Independent state files (normal genuine se alag).
+      BD_PROGRESS_NAME: "discovery-progress-genuine-full.json"
+      BD_REPORT_NAME: "discovery-report-genuine-full.json"
+      BD_CURSOR_NAME: "district-cursor-genuine-full.json"
+      BD_CHECKPOINT_PREFIX: "genuine-full"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout private code
+        uses: actions/checkout@v4
+        with:
+          repository: vikrantzerozero7/bharat-darshan-private
+          token: ${{ secrets.PRIVATE_CODE_TOKEN }}
+          path: _code
+
+      - name: Assemble workspace
+        run: |
+          # Pichhla run cancel hua ho to uske checkpoint data public repo ke
+          # scripts/ me committed hote hain. Use recover karke state/ ke upar
+          # overlay karo - warna wo data rm -rf scripts me chala jaata tha.
+          mkdir -p _recover/seed _recover/district-seed _recover/cache _recover/meta
+          cp -a scripts/seed/. _recover/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. _recover/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. _recover/cache/ 2>/dev/null || true
+          for f in discovery-progress-genuine-full.json discovery-report-genuine-full.json district-cursor-genuine-full.json photo_ocr_cache.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "_recover/meta/$f"; fi
+          done
+          rm -rf scripts
+          cp -a _code/scripts ./scripts
+          mkdir -p scripts/seed scripts/cache scripts/district-seed
+          cp -a state/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a state/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a state/cache/. scripts/cache/ 2>/dev/null || true
+          for f in discovery-progress-genuine-full.json discovery-report-genuine-full.json district-cursor-genuine-full.json; do
+            if [ -f "state/$f" ]; then cp "state/$f" "scripts/$f"; fi
+          done
+          # Cancelled-run checkpoint data state/ se naya hai - overlay karo.
+          cp -a _recover/seed/. scripts/seed/ 2>/dev/null || true
+          cp -a _recover/district-seed/. scripts/district-seed/ 2>/dev/null || true
+          cp -a _recover/cache/. scripts/cache/ 2>/dev/null || true
+          cp -a _recover/meta/. scripts/ 2>/dev/null || true
+          rm -rf _recover
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image + OCR dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          python -m pip install -r scripts/requirements.txt -q
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin
+
+      - name: Nemtron key check
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          if [ -z "${NVIDIA_API_KEY:-}" ]; then
+            echo "::error::NVIDIA_API_KEY missing - genuine check bina key ke nahi chalta"
+            exit 1
+          fi
+          echo "Nemtron key present: ${#NVIDIA_API_KEY} chars"
+
+      - name: Genuine check full (list -> nemtron -> seed -> build)
+        id: genuine
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.state || '' }}" ]; then
+            ARGS="$ARGS --state ${{ github.event.inputs.state }}"
+          fi
+          if [ -n "${{ github.event.inputs.district || '' }}" ]; then
+            ARGS="$ARGS --district ${{ github.event.inputs.district }}"
+          fi
+          ARGS="$ARGS --limit ${{ github.event.inputs.limit || '6' }}"
+          ARGS="$ARGS --batch ${{ github.event.inputs.batch || '13' }}"
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          rc=0
+          python scripts/genuine_check.py $ARGS || rc=$?
+          if [ "$rc" -eq 3 ]; then
+            # Full pass me pending kabhi khaali nahi hota (auto-restart) -
+            # ye sirf registry khaali hone par aata hai. Safe side: chain roko.
+            echo "round_done=1" >> "$GITHUB_OUTPUT"
+            echo "[genuine-full] pass complete - alive chain yahin rukegi"
+            exit 0
+          fi
+          exit "$rc"
+
+      - name: Persist checkpoint state (runs even on cancel)
+        # Discovery ke dauran checkpoints scripts/ me data push karte hain.
+        # Cancel/timeout par ye step state/ me persist karke commit karta hai.
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        run: |
+          mkdir -p state/seed state/cache state/district-seed
+          # Duplication guard: state/seed ko scripts se add-only merge karo,
+          # count kabhi kam na ho aur spelling-variant duplicate na aaye.
+          python3 scripts/state_sync.py merge state scripts --prefer-source 2>/dev/null || true
+          cp -a scripts/seed/. state/seed/ 2>/dev/null || true
+          cp -a scripts/district-seed/. state/district-seed/ 2>/dev/null || true
+          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+          for f in discovery-progress-genuine-full.json discovery-report-genuine-full.json district-cursor-genuine-full.json photo_ocr_cache.json; do
+            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+          done
+          git rm -r -f --cached --quiet scripts 2>/dev/null || true
+          # Overwrite guard: pichhle commit se place count kam ya protected
+          # field badla ho to purani value wapas (non-blocking).
+          python3 scripts/safety_check.py --against origin/main --fix \
+            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+          git add -A -- tourism state 2>/dev/null || true
+          if git diff --cached --quiet; then
+            # Koi naya state nahi - par end commit push fail hua ho to local
+            # HEAD remote se aage ho sakta hai. Use bhi push karo.
+            git fetch origin main 2>/dev/null || true
+            if ! git merge-base --is-ancestor HEAD origin/main 2>/dev/null; then
+              git config user.name "bharat-darshan-bot"
+              git config user.email "bot@users.noreply.github.com"
+              for attempt in 1 2 3; do
+                git fetch origin main || exit 0
+                if ! git rebase -X ours origin/main; then
+                  git rebase --abort || true
+                  echo "Pending commit rebase conflict - checkpoint scripts/ me safe hai"
+                  exit 0
+                fi
+                if git push origin HEAD:main; then
+                  echo "pending end commit pushed"
+                  exit 0
+                fi
+              done
+            fi
+            echo "Kuch naya nahi - persist skip"
+            exit 0
+          fi
+          git config user.name "bharat-darshan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git commit -m "data: genuine-full checkpoint persist (run ${GITHUB_RUN_ID})"
+          for attempt in 1 2 3; do
+            git fetch origin main || exit 0
+            if ! git rebase -X ours origin/main; then
+              git rebase --abort || true
+              echo "Persist rebase conflict - checkpoint scripts/ me safe hai"
+              exit 0
+            fi
+            if git push origin HEAD:main; then
+              echo "checkpoint state persisted"
+              exit 0
+            fi
+          done
+          echo "persist push fail (checkpoint scripts/ me safe hai)"
+
+      - name: Trigger Cloudflare deploy after data push
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run cloudflare-pages-deploy.yml || true
+
+      - name: Signal Alive Genuine check full (next full pass)
+        # Sirf successful full-India run ke baad chain. Targeted state/
+        # district aur dry-run chain nahi karte.
+        if: ${{ success() && github.event.inputs.dry_run != 'true' && !github.event.inputs.state && !github.event.inputs.district && steps.genuine.outputs.round_done != '1' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run -R "${{ github.repository }}" alive-genuine-full.yml -f reason=auto
+          sleep 5
+          gh api "repos/${{ github.repository }}/actions/workflows/alive-genuine-full.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "alive genuine full: #\(.run_number) (\(.status))"' || true
