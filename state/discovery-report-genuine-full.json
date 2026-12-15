@@ -7215,11 +7215,837 @@
      "category": "Tourism in Chhattisgarh: Waterfalls"
     }
    ]
+  },
+  "chhattisgarh:Surajpur": {
+   "state": "chhattisgarh",
+   "district": "Surajpur",
+   "candidates": 14,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 108,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Basdei",
+     "reason": "list-model: not a tourist place",
+     "category": "Surajpur district: tourism section"
+    },
+    {
+     "title": "Bhaiyathan",
+     "reason": "list-model: not a tourist place",
+     "category": "Surajpur district: tourism section"
+    },
+    {
+     "title": "Prem Nagar, Chhattisgarh",
+     "reason": "list-model: not a tourist place",
+     "category": "Surajpur district: tourism section"
+    },
+    {
+     "title": "Sarasor",
+     "reason": "list-model: not a tourist place",
+     "category": "Surajpur district: tourism section"
+    },
+    {
+     "title": "Khatu Shyam Baba Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Surajpur district: tourism section"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Surguja": {
+   "state": "chhattisgarh",
+   "district": "Surguja",
+   "candidates": 23,
+   "considered": 21,
+   "accepted": 10,
+   "picked": 6,
+   "seedTotal": 164,
+   "added": [
+    {
+     "name": "Fish point waterfall",
+     "district": "Surguja",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Ghaghi waterfall",
+     "district": "Surguja",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Perwaghaghi waterfall",
+     "district": "Surguja",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Mahadevmuda waterfall",
+     "district": "Surguja",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Jama-labji waterfall",
+     "district": "Surguja",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Goddess Ambika temple",
+     "district": "Surguja",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "chhattisgarh-kudargarh",
+     "parentName": "Kudargarh",
+     "name": "Jogi-mara",
+     "lat": 23.1761,
+     "lon": 83.5755,
+     "category": "Cave",
+     "distanceKm": 0.0,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Chhattisgarh: Caves and archaeological sites",
+     "nemtron": true,
+     "addedAt": "2026-12-15"
+    }
+   ],
+   "review": 10,
+   "rejected": [
+    {
+     "title": "Fish point waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Ghaghi waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Perwaghaghi waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Mahadevmuda waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Jama-labji waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Goddess Ambika temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Shiv temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Deur temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Devi temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Group of temples",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Jogi-mara",
+     "reason": "merged into Kudargarh",
+     "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
+    },
+    {
+     "title": "Sita-bengra",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
+    },
+    {
+     "title": "Laxman Bengra",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
+    },
+    {
+     "title": "Haathi-pol",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "goa:Kushavati": {
+   "state": "goa",
+   "district": "Kushavati",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "goa:North Goa": {
+   "state": "goa",
+   "district": "North Goa",
+   "candidates": 64,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 109,
+   "added": [],
+   "merged": [
+    {
+     "parent": "goa-chapora-fort",
+     "parentName": "Chapora Fort",
+     "name": "Chapora Beach",
+     "lat": 15.60605,
+     "lon": 73.74017,
+     "category": "Nature",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chapora_Beach",
+     "wikidata": "Q5073350",
+     "source": "Beaches of North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-st-bartholomew-s-church",
+     "parentName": "St Bartholomew's Church",
+     "name": "Chorão",
+     "lat": 15.54742,
+     "lon": 73.87939,
+     "category": "Nature",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chor%C3%A3o_(island)",
+     "wikidata": "Q5104961",
+     "source": "Tourist attractions in North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-church-of-our-lady-of-the-rosary",
+     "parentName": "Church of Our Lady of the Rosary",
+     "name": "Convent of Our Lady of Grace, City of Goa",
+     "lat": 15.50042,
+     "lon": 73.90661,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Convent_of_Our_Lady_of_Grace,_City_of_Goa",
+     "wikidata": "Q30753669",
+     "source": "Tourist attractions in North Goa district",
+     "nemtron": true,
+     "similarity": 0.776
+    },
+    {
+     "parent": "goa-goa-science-centre",
+     "parentName": "Goa Science Centre",
+     "name": "Miramar, Goa",
+     "lat": 15.48306,
+     "lon": 73.80722,
+     "category": "Nature",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Miramar,_Goa",
+     "wikidata": "Q6872686",
+     "source": "Beaches of North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-church-of-our-lady-of-the-rosary",
+     "parentName": "Church of Our Lady of the Rosary",
+     "name": "Our Lady of the Immaculate Conception Church, Goa",
+     "lat": 15.49833,
+     "lon": 73.82944,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Immaculate_Conception_Church,_Goa",
+     "wikidata": "Q7111015",
+     "source": "Churches in North Goa district",
+     "nemtron": true,
+     "similarity": 0.782,
+     "addedAt": "2026-12-15"
+    },
+    {
+     "parent": "goa-se-cathedral",
+     "parentName": "Se Cathedral",
+     "name": "St. Cajetan Church",
+     "lat": 15.50569,
+     "lon": 73.91533,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Cajetan_Church",
+     "wikidata": "Q20053751",
+     "source": "Churches in North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-grand-hyatt-goa",
+     "parentName": "Grand Hyatt Goa",
+     "name": "Bambolim",
+     "lat": 15.45124,
+     "lon": 73.85278,
+     "category": "Nature",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bambolim",
+     "wikidata": "Q627037",
+     "source": "Beaches of North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-dona-paula",
+     "parentName": "Dona Paula",
+     "name": "Caranzalem",
+     "lat": 15.45,
+     "lon": 73.8,
+     "category": "Nature",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Caranzalem",
+     "wikidata": "Q5037708",
+     "source": "Beaches of North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-lakshmi-narayan-devasthan-kundaim",
+     "parentName": "Lakshmi Narayan Devasthan, Kundaim",
+     "name": "Navdurga Temple, Kundaim",
+     "lat": 15.44642,
+     "lon": 73.95749,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Navdurga_Temple,_Kundaim",
+     "wikidata": "Q140467926",
+     "source": "Hindu temples in North Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-chapora-fort",
+     "parentName": "Chapora Fort",
+     "name": "Kalacha Beach",
+     "lat": 15.6033,
+     "lon": 73.7358,
+     "category": "Nature",
+     "distanceKm": 0.32,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Goa: Beaches",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-chapora-fort",
+     "parentName": "Chapora Fort",
+     "name": "Ozran Beach",
+     "lat": 15.6033,
+     "lon": 73.7408,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Goa: Beaches",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-kegdole-beach",
+     "parentName": "Kegdole beach",
+     "name": "Vaiguinim Beach",
+     "lat": 15.4958,
+     "lon": 73.8156,
+     "category": "Nature",
+     "distanceKm": 0.61,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Goa: Beaches",
+     "nemtron": true,
+     "addedAt": "2026-12-15"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Anjuna",
+     "reason": "duplicate of Anjuna Beach (100% duplicate - already available)",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Chapora Beach",
+     "reason": "merged into Chapora Fort",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Chorão",
+     "reason": "merged into St Bartholomew's Church",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "Convent of Our Lady of Grace, City of Goa",
+     "reason": "similar 78% merged into Church of Our Lady of the Rosary",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "Mahalasa Narayani Temple, Mardol",
+     "reason": "duplicate",
+     "category": "Hindu temples in North Goa district"
+    },
+    {
+     "title": "Miramar, Goa",
+     "reason": "merged into Goa Science Centre",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Our Lady of the Immaculate Conception Church, Goa",
+     "reason": "similar 78% merged into Church of Our Lady of the Rosary",
+     "category": "Churches in North Goa district"
+    },
+    {
+     "title": "Pelourinho Novo",
+     "reason": "nemtron: generic name (Generic historical term, not a place)",
+     "category": "Buildings and structures in North Goa district"
+    },
+    {
+     "title": "Real Colégio de Educação de Chorão",
+     "reason": "nemtron: organisation - Educational institution not tourist attraction",
+     "category": "Buildings and structures in North Goa district"
+    },
+    {
+     "title": "Safa Mosque, Goa",
+     "reason": "duplicate of Safa Masjid (100% duplicate - already available)",
+     "category": "Buildings and structures in North Goa district"
+    },
+    {
+     "title": "St. Cajetan Church",
+     "reason": "merged into Se Cathedral",
+     "category": "Churches in North Goa district"
+    },
+    {
+     "title": "Pernem",
+     "reason": "list-model: Administrative town, not a tourist attraction",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Baga, Goa",
+     "reason": "duplicate of Baga Beach (100% duplicate - already available)",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Bambolim",
+     "reason": "merged into Grand Hyatt Goa",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Campal Indoor Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in North Goa district"
+    },
+    {
+     "title": "Caranzalem",
+     "reason": "merged into Dona Paula",
+     "category": "Beaches of North Goa district"
+    },
+    {
+     "title": "Navdurga Temple, Kundaim",
+     "reason": "merged into Lakshmi Narayan Devasthan, Kundaim",
+     "category": "Hindu temples in North Goa district"
+    },
+    {
+     "title": "Ronil Royale",
+     "reason": "nemtron: place - Hotel not tourist attraction",
+     "category": "Buildings and structures in North Goa district"
+    },
+    {
+     "title": "Zagor",
+     "reason": "nemtron: village - Not a tourist attraction",
+     "category": "Tourist attractions in North Goa district"
+    },
+    {
+     "title": "Kalacha Beach",
+     "reason": "merged into Chapora Fort",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Ozran Beach",
+     "reason": "merged into Chapora Fort",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Vaiguinim Beach",
+     "reason": "merged into Kegdole beach",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Epidemics in Chorão Island",
+     "reason": "nemtron: generic name (Historical topic, not a place)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "goa:South Goa": {
+   "state": "goa",
+   "district": "South Goa",
+   "candidates": 58,
+   "considered": 22,
+   "accepted": 4,
+   "picked": 4,
+   "seedTotal": 119,
+   "added": [
+    {
+     "name": "Canaiguinim Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.1761,
+     "lon": 73.9755,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Kakolem Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.0189,
+     "lon": 74.0214,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Dharvalem Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Talpona Beach",
+     "district": "South Goa",
+     "category": "Nature",
+     "wikidata": "",
+     "lat": 15.0167,
+     "lon": 74.0167,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "goa-sinquerim",
+     "parentName": "Sinquerim",
+     "name": "Taj Fort Aguada Resort",
+     "lat": 15.49728,
+     "lon": 73.76722,
+     "category": "Fort",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+     "wikidata": "Q7767915",
+     "source": "Buildings and structures in South Goa district",
+     "nemtron": true
+    },
+    {
+     "parent": "goa-rajbag-beach",
+     "parentName": "Rajbag Beach",
+     "name": "Patnem Beach",
+     "lat": 15.0183,
+     "lon": 74.0289,
+     "category": "Nature",
+     "distanceKm": 0.5,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Goa: Beaches",
+     "nemtron": true,
+     "addedAt": "2026-12-15"
+    }
+   ],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+     "reason": "duplicate of Bhagwan Mahaveer Sanctuary (97% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Damodar Sansthaan",
+     "reason": "duplicate",
+     "category": "Hindu temples in South Goa district"
+    },
+    {
+     "title": "INS Hansa",
+     "reason": "nemtron: organisation - Military air station, not tourist site",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Igreja de Nossa Senhora das Neves",
+     "reason": "duplicate",
+     "category": "Churches in South Goa district"
+    },
+    {
+     "title": "Palolem Beach",
+     "reason": "online api: outside state (Karnataka, wikidata-p131)",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "Taj Fort Aguada Resort",
+     "reason": "merged into Sinquerim",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Three Kings Chapel",
+     "reason": "duplicate of Three Kings Chapel, Goa (100% duplicate - already available)",
+     "category": "Tourist attractions in South Goa district"
+    },
+    {
+     "title": "Betul, Goa",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Loliem-Polem",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Mormugao",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Quepem",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Carmona, Goa",
+     "reason": "nemtron: village - Residential village, not a tourist attraction",
+     "category": "Beaches of South Goa district"
+    },
+    {
+     "title": "IIT Goa",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in South Goa district"
+    },
+    {
+     "title": "Canacona",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Canaiguinim Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Kakolem Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Dharvalem Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Patnem Beach",
+     "reason": "merged into Rajbag Beach",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Talpona Beach",
+     "reason": "no reusable photo",
+     "category": "Tourism in Goa: Beaches"
+    },
+    {
+     "title": "Anshi National Park",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhimgad Fort",
+     "reason": "nemtron: belongs to Karnataka, not Goa",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vajrapoha Falls",
+     "reason": "online api: outside state (Karnataka, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 51,
- "merged": 63,
- "review": 724,
+ "written": 61,
+ "merged": 78,
+ "review": 728,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
