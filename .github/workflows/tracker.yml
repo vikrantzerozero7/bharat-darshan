@@ -113,7 +113,7 @@ jobs:
           git commit -m "data: repair mojibake (tracker)"
           for attempt in 1 2 3; do
             git fetch origin main || exit 0
-            if ! git rebase origin/main; then git rebase --abort || true; exit 0; fi
+            if ! git rebase -X ours origin/main; then git rebase --abort || true; exit 0; fi
             if git push origin HEAD:main; then echo "repair pushed"; exit 0; fi
           done
           echo "repair push fail"
@@ -148,7 +148,7 @@ jobs:
             pushed=0
             for attempt in 1 2 3; do
               git fetch origin main || break
-              if ! git rebase origin/main; then git rebase --abort || true; break; fi
+              if ! git rebase -X ours origin/main; then git rebase --abort || true; break; fi
               if git push origin HEAD:main; then pushed=1; break; fi
             done
             if [ "$pushed" = "1" ]; then

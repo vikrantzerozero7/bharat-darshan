@@ -138,7 +138,7 @@ jobs:
           pushed=0
           for attempt in 1 2 3; do
             git fetch origin main || exit 1
-            if ! git rebase origin/main; then
+            if ! git rebase -X ours origin/main; then
               git rebase --abort || true
               echo "Rebase conflict - push skip"
               break
