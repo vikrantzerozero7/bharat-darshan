@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T08:43:41",
+ "generatedAt": "2026-12-15T08:54:13",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 1500,
+ "scanned": 2000,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -667,10 +667,157 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Munroe Lighthouse",
+   "fromState": "kerala",
+   "fromDistrict": "Kottayam",
+   "toState": "kerala",
+   "toDistrict": "Alappuzha",
+   "confidence": "high",
+   "reason": "Located on Munroe Island, Alappuzha district, Kerala",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Neelamperoor Palli Bhagavathi Temple",
+   "fromState": "kerala",
+   "fromDistrict": "Kottayam",
+   "toState": "kerala",
+   "toDistrict": "Alappuzha",
+   "confidence": "high",
+   "reason": "Located in Neelamperoor, Alappuzha district, Kerala",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Narsinghgarh State",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Damoh",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Rajgarh",
+   "confidence": "high",
+   "reason": "Narsinghgarh was a princely state with its capital at Narsinghgarh town, which is located in present-day Rajgarh district of Madhya Pradesh. Damoh is a different district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shree Siddhi Vinayak Ganesh Temple, Nagda",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Dewas",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Ujjain",
+   "confidence": "high",
+   "reason": "Nagda is a town and nagar palika in Ujjain district, Madhya Pradesh. Dewas is a neighbouring district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Maa Sharda Mandir, Maihar",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Maihar",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Satna",
+   "confidence": "high",
+   "reason": "Maihar is a town in Satna district; Maihar district was created in 2023 but revenue district for the temple remains Satna",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sethani Ghat",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Hoshangabad",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Narmadapuram",
+   "confidence": "high",
+   "reason": "Sethani Ghat is on the Narmada River in Narmadapuram (formerly Hoshangabad) city, Narmadapuram district, Madhya Pradesh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Adamgarh Hills",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Hoshangabad",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Narmadapuram",
+   "confidence": "high",
+   "reason": "Adamgarh Hills with prehistoric rock shelters are located near Narmadapuram city in Narmadapuram district, Madhya Pradesh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bori Wildlife Sanctuary",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Hoshangabad",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Narmadapuram",
+   "confidence": "high",
+   "reason": "Bori Wildlife Sanctuary is part of the Satpura Tiger Reserve in Narmadapuram district, Madhya Pradesh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tawa Reservoir",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Hoshangabad",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Narmadapuram",
+   "confidence": "high",
+   "reason": "Tawa Reservoir is formed by Tawa Dam on the Tawa River in Narmadapuram district, Madhya Pradesh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rajat Prapat",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Hoshangabad",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Narmadapuram",
+   "confidence": "high",
+   "reason": "Rajat Prapat (Silver Falls) is in Pachmarhi, which is in Narmadapuram district (formerly Hoshangabad district), Madhya Pradesh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
   }
  ],
  "review": [],
- "unresolved": 0,
+ "unresolved": 1,
  "statesTouched": [
   "andhra-pradesh",
   "assam",
@@ -678,6 +825,8 @@
   "haryana",
   "himachal-pradesh",
   "jharkhand",
-  "karnataka"
+  "karnataka",
+  "kerala",
+  "madhya-pradesh"
  ]
 }
