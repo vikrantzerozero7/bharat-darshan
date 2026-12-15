@@ -165,45 +165,59 @@ jobs:
       - name: Persist seeds + reports (runs even on cancel)
         if: ${{ always() && github.event.inputs.dry_run != 'true' }}
         run: |
-          mkdir -p state/seed state/cache state/district-seed
-          # scripts/ authoritative hai: district fix apply, moved place naye
-          # state me add, purane state se hatao. State-only (concurrent run ke)
-          # places nahi girte.
-          REPORT_ARG=""
-          if [ -f scripts/nemtron-corrector-report.json ]; then
-            REPORT_ARG="--reconcile-report scripts/nemtron-corrector-report.json"
-            if [ "${{ steps.report.outputs.corrected || '0' }}" != "0" ]; then
-              cp scripts/nemtron-corrector-report.json state/nemtron-corrector-report.json
+          # scripts/ authoritative hai aur untracked hai - isliye rebase kabhi
+          # bhi fail ho (modify/delete ya rename conflict), origin/main par
+          # reset karke sync dobara chala sakte hain. Isse fix kabhi nahi
+          # girti (run 49494850066 me checkpoint rebase conflict hua tha).
+          persist() {
+            mkdir -p state/seed state/cache state/district-seed
+            # scripts/ authoritative hai: district fix apply, moved place naye
+            # state me add, purane state se hatao. State-only (concurrent run
+            # ke) places nahi girte.
+            REPORT_ARG=""
+            if [ -f scripts/nemtron-corrector-report.json ]; then
+              REPORT_ARG="--reconcile-report scripts/nemtron-corrector-report.json"
+              if [ "${{ steps.report.outputs.corrected || '0' }}" != "0" ]; then
+                cp scripts/nemtron-corrector-report.json state/nemtron-corrector-report.json
+              fi
             fi
-          fi
-          python3 scripts/nemtron_corrector.py --sync \
-            --seed-root state --sync-source scripts $REPORT_ARG
-          cp -a scripts/cache/. state/cache/ 2>/dev/null || true
-          for f in coverage-report.json coverage-report.md; do
-            if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
-          done
-          git rm -r -f --cached --quiet scripts 2>/dev/null || true
-          # Overwrite guard (read-only): move ke liye count drop expected hai,
-          # isliye --fix nahi (warna poora seed reformat ho jaata). Violations
-          # sirf log hote hain; build ka apna data-drop guard alag hai.
-          python3 scripts/safety_check.py --against origin/main \
-            tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
-          git add -A -- tourism state 2>/dev/null || true
+            python3 scripts/nemtron_corrector.py --sync \
+              --seed-root state --sync-source scripts $REPORT_ARG
+            cp -a scripts/cache/. state/cache/ 2>/dev/null || true
+            for f in coverage-report.json coverage-report.md; do
+              if [ -f "scripts/$f" ]; then cp "scripts/$f" "state/$f"; fi
+            done
+            git rm -r -f --cached --quiet scripts 2>/dev/null || true
+            # Overwrite guard (read-only): move ke liye count drop expected
+            # hai, isliye --fix nahi (warna poora seed reformat ho jaata).
+            # Violations sirf log hote hain; build ka apna guard alag hai.
+            python3 scripts/safety_check.py --against origin/main \
+              tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
+            git add -A -- tourism state 2>/dev/null || true
+          }
+          SUMMARY="scanned ${{ steps.report.outputs.scanned || '0' }}, fixed ${{ steps.report.outputs.corrected || '0' }}, review ${{ steps.report.outputs.review || '0' }}"
+          persist
           if git diff --cached --quiet; then
             echo "Kuch naya nahi - commit skip"
             exit 0
           fi
           git config user.name "bharat-darshan-bot"
           git config user.email "bot@users.noreply.github.com"
-          SUMMARY="scanned ${{ steps.report.outputs.scanned || '0' }}, fixed ${{ steps.report.outputs.corrected || '0' }}, review ${{ steps.report.outputs.review || '0' }}"
           git commit -m "data: nemtron corrector - $SUMMARY"
           pushed=0
           for attempt in 1 2 3; do
             git fetch origin main || exit 0
             if ! git rebase -X ours origin/main; then
+              echo "Rebase conflict - origin/main par fresh commit try"
               git rebase --abort || true
-              echo "Rebase conflict - commit skip"
-              break
+              git reset --hard origin/main || exit 0
+              persist
+              if git diff --cached --quiet; then
+                echo "Sab kuch origin/main par already maujood"
+                exit 0
+              fi
+              git commit -m "data: nemtron corrector - $SUMMARY" || exit 0
+              continue
             fi
             if git push origin HEAD:main; then pushed=1; break; fi
           done
