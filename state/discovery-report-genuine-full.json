@@ -1,101 +1,2369 @@
 {
- "at": "2026-12-15T12:15:14",
+ "at": "2026-12-15T12:33:04",
  "sources": [
   "category"
  ],
  "target": {
   "states": [
-   "chhattisgarh"
+   "andhra-pradesh",
+   "arunachal-pradesh",
+   "assam",
+   "bihar",
+   "chhattisgarh",
+   "goa",
+   "gujarat",
+   "haryana",
+   "himachal-pradesh",
+   "jharkhand",
+   "karnataka",
+   "kerala",
+   "madhya-pradesh",
+   "maharashtra",
+   "manipur",
+   "meghalaya",
+   "mizoram",
+   "nagaland",
+   "odisha",
+   "punjab",
+   "rajasthan",
+   "sikkim",
+   "tamil-nadu",
+   "telangana",
+   "tripura",
+   "uttar-pradesh",
+   "uttarakhand",
+   "west-bengal",
+   "andaman-nicobar",
+   "chandigarh",
+   "dadra-nagar-haveli-daman-diu",
+   "delhi",
+   "jammu-kashmir",
+   "ladakh",
+   "puducherry"
   ],
-  "districts": [
-   "Dantewada"
-  ],
+  "districts": [],
   "districtCategories": true
  },
  "states": {
-  "chhattisgarh:Dantewada": {
-   "state": "chhattisgarh",
-   "district": "Dantewada",
-   "candidates": 17,
-   "considered": 15,
-   "accepted": 6,
-   "picked": 6,
-   "seedTotal": 111,
+  "andhra-pradesh:Alluri Sitharama Raju": {
+   "state": "andhra-pradesh",
+   "district": "Alluri Sitharama Raju",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Anakapalli": {
+   "state": "andhra-pradesh",
+   "district": "Anakapalli",
+   "candidates": 5,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Anantapur": {
+   "state": "andhra-pradesh",
+   "district": "Anantapur",
+   "candidates": 11,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Annamayya": {
+   "state": "andhra-pradesh",
+   "district": "Annamayya",
+   "candidates": 2,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Bapatla": {
+   "state": "andhra-pradesh",
+   "district": "Bapatla",
+   "candidates": 4,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Chittoor": {
+   "state": "andhra-pradesh",
+   "district": "Chittoor",
+   "candidates": 4,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:East Godavari": {
+   "state": "andhra-pradesh",
+   "district": "East Godavari",
+   "candidates": 30,
+   "considered": 22,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-christian-medical-centre@kakinada",
+     "parentName": "Christian Medical Centre",
+     "name": "Pithapuram",
+     "lat": 17.1167,
+     "lon": 82.2667,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pithapuram",
+     "wikidata": "",
+     "source": "East Godavari district: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-kumararama",
+     "parentName": "Kumararama",
+     "name": "Samarlakota",
+     "lat": 17.0531,
+     "lon": 82.1695,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Samarlakota",
+     "wikidata": "",
+     "source": "East Godavari district: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Annavaram",
+     "reason": "duplicate",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Amalapuram",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Antarvedi",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Kotipalli",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Maredumilli",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Pithapuram",
+     "reason": "merged into Christian Medical Centre",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Samarlakota",
+     "reason": "merged into Kumararama",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Tuni",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Jegurupadu Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in East Godavari district"
+    },
+    {
+     "title": "Someswaram",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Historical temples are located at:",
+     "reason": "list-model: Generic topic, not a specific place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "NTR Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Sir Arthur Cotton Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Ecotourism projects are located at:",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Rampa",
+     "reason": "list-model: not a tourist place",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Talupulamma lova is a temple in East Godavari.",
+     "reason": "district unconfirmed by online api",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Abaya Hastha Swayambu Sri Lakshmi Narasimha Swamy Temple, Agaram Village, Hosur",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dharmaraya Swamy Temple",
+     "reason": "nemtron: belongs to Karnataka, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Andhra Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ravishwarar Temple",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Papikonda National Park",
+     "reason": "district mismatch (Polavaram)",
+     "category": "East Godavari district: tourism section"
+    },
+    {
+     "title": "Draksharamam",
+     "reason": "district mismatch (Dr. B.R. Ambedkar Konaseema)",
+     "category": "East Godavari district: tourism section"
+    }
+   ]
+  },
+  "andhra-pradesh:Eluru": {
+   "state": "andhra-pradesh",
+   "district": "Eluru",
+   "candidates": 7,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Guntur": {
+   "state": "andhra-pradesh",
+   "district": "Guntur",
+   "candidates": 7,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Kadapa": {
+   "state": "andhra-pradesh",
+   "district": "Kadapa",
+   "candidates": 14,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-gandikota",
+     "parentName": "Gandikota",
+     "name": "Madhavaraya Temple, Gandikota",
+     "lat": 14.81306,
+     "lon": 78.28389,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madhavaraya_Temple,_Gandikota",
+     "wikidata": "Q17351044",
+     "source": "Hindu temples in Kadapa district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "K. C. Canal",
+     "reason": "nemtron: place - Infrastructure, not a leisure destination",
+     "category": "Buildings and structures in Kadapa district"
+    },
+    {
+     "title": "Madhavaraya Temple, Gandikota",
+     "reason": "merged into Gandikota",
+     "category": "Hindu temples in Kadapa district"
+    },
+    {
+     "title": "Kadapa Ultra Mega Solar Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kadapa district"
+    }
+   ]
+  },
+  "andhra-pradesh:Kakinada": {
+   "state": "andhra-pradesh",
+   "district": "Kakinada",
+   "candidates": 11,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-kumararama",
+     "parentName": "Kumararama",
+     "name": "Mandavya Narayana Swamy Temple",
+     "lat": 17.0531,
+     "lon": 82.1695,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mandavya_Narayana_Swamy_Temple",
+     "wikidata": "Q97489204",
+     "source": "Hindu temples in Kakinada district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Buckingham Canal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Kakinada district"
+    },
+    {
+     "title": "Mandavya Narayana Swamy Temple",
+     "reason": "merged into Kumararama",
+     "category": "Hindu temples in Kakinada district"
+    },
+    {
+     "title": "Gautami Combined Cycle Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Kakinada district"
+    }
+   ]
+  },
+  "andhra-pradesh:Konaseema": {
+   "state": "andhra-pradesh",
+   "district": "Konaseema",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Krishna": {
+   "state": "andhra-pradesh",
+   "district": "Krishna",
+   "candidates": 18,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "ISKCON Temple, Bengaluru",
+     "reason": "nemtron: belongs to Karnataka, not Andhra Pradesh",
+     "category": "Radha Krishna temples"
+    },
+    {
+     "title": "ISKCON Temple, Chennai",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Radha Krishna temples"
+    },
+    {
+     "title": "Koil Sagar",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Nagarjuna Sagar Dam",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Pandava Thoothar Perumal Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Andhra Pradesh",
+     "category": "Krishna temples"
+    },
+    {
+     "title": "R. Vidyasagar Rao Dindi Lift Irrigation Scheme",
+     "reason": "nemtron: place - Infrastructure project, not a tourist spot",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Srisailam Dam",
+     "reason": "online api: outside state (Telangana, wikidata-p131)",
+     "category": "Dams on the Krishna River"
+    },
+    {
+     "title": "Gudivada",
+     "reason": "list-model: not a tourist place",
+     "category": "Krishna district: tourism section"
+    },
+    {
+     "title": "Hamsaladeevi",
+     "reason": "list-model: not a tourist place",
+     "category": "Krishna district: tourism section"
+    },
+    {
+     "title": "Movva",
+     "reason": "list-model: not a tourist place",
+     "category": "Krishna district: tourism section"
+    },
+    {
+     "title": "Venugopalaswami Temple, Kaliappettai",
+     "reason": "online api: outside state (Tamil Nadu, )",
+     "category": "Krishna temples"
+    },
+    {
+     "title": "Wyra Reservoir",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Dams on the Krishna River"
+    }
+   ]
+  },
+  "andhra-pradesh:Kurnool": {
+   "state": "andhra-pradesh",
+   "district": "Kurnool",
+   "candidates": 9,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "K. C. Canal",
+     "reason": "nemtron: place - Infrastructure, not a leisure destination",
+     "category": "Buildings and structures in Kurnool district"
+    },
+    {
+     "title": "Kurnool Ultra Mega Solar Park",
+     "reason": "nemtron: organisation - Industrial power plant, not tourist site",
+     "category": "Buildings and structures in Kurnool district"
+    },
+    {
+     "title": "Sunkesula Barrage",
+     "reason": "nemtron: place - Barrage is infrastructure, not a leisure tourist spot.",
+     "category": "Buildings and structures in Kurnool district"
+    },
+    {
+     "title": "Rajolibanda Diversion Scheme",
+     "reason": "nemtron: place - Irrigation project, not a tourist attraction",
+     "category": "Buildings and structures in Kurnool district"
+    }
+   ]
+  },
+  "andhra-pradesh:Markapuram": {
+   "state": "andhra-pradesh",
+   "district": "Markapuram",
+   "candidates": 1,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Nandyal": {
+   "state": "andhra-pradesh",
+   "district": "Nandyal",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Srisailam Dam",
+     "reason": "online api: outside state (Telangana, wikidata-p131)",
+     "category": "Buildings and structures in Nandyal district"
+    },
+    {
+     "title": "Shiva",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    }
+   ]
+  },
+  "andhra-pradesh:Nellore": {
+   "state": "andhra-pradesh",
+   "district": "Nellore",
+   "candidates": 12,
+   "considered": 3,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 198,
    "added": [
     {
-     "name": "Malangir Waterfall",
-     "district": "Dantewada",
-     "category": "Waterfall",
-     "wikidata": "",
-     "lat": null,
-     "lon": null,
-     "sources": [
-      "article",
-      "wikipedia",
-      "nemtron check",
-      "genuine pass"
-     ]
-    },
-    {
-     "name": "Fulpaad Waterfall",
-     "district": "Dantewada",
-     "category": "Waterfall",
-     "wikidata": "",
-     "lat": null,
-     "lon": null,
-     "sources": [
-      "article",
-      "wikipedia",
-      "nemtron check",
-      "genuine pass"
-     ]
-    },
-    {
-     "name": "Pondum Falls",
-     "district": "Dantewada",
-     "category": "Waterfall",
-     "wikidata": "",
-     "lat": null,
-     "lon": null,
-     "sources": [
-      "article",
-      "wikipedia",
-      "nemtron check",
-      "genuine pass"
-     ]
-    },
-    {
-     "name": "Battisa Temple",
-     "district": "Dantewada",
+     "name": "Ranganayakula swami Temple in Nellore it is only Temple in world.",
+     "district": "Nellore",
      "category": "Temple",
      "wikidata": "",
-     "lat": null,
-     "lon": null,
+     "lat": 14.4426,
+     "lon": 79.9865,
      "sources": [
       "article",
       "wikipedia",
       "nemtron check",
       "genuine pass"
      ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Krishnapatnam Port",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Nellore district"
     },
     {
-     "name": "Samloor Mahadev Temple",
-     "district": "Dantewada",
-     "category": "Temple",
-     "wikidata": "",
-     "lat": null,
-     "lon": null,
-     "sources": [
-      "article",
-      "wikipedia",
-      "nemtron check",
-      "genuine pass"
-     ]
+     "title": "Meenakshi Power Plant Nellore",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Nellore district"
     },
     {
-     "name": "Chandraditya temple",
-     "district": "Dantewada",
+     "title": "Ranganayakula swami Temple in Nellore it is only Temple in world.",
+     "reason": "no reusable photo",
+     "category": "Tourism in Andhra Pradesh: Religious and pilgrimage sites"
+    }
+   ]
+  },
+  "andhra-pradesh:NTR": {
+   "state": "andhra-pradesh",
+   "district": "NTR",
+   "candidates": 5,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Palnadu": {
+   "state": "andhra-pradesh",
+   "district": "Palnadu",
+   "candidates": 11,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-archaeological-museum-amaravati",
+     "parentName": "Archaeological Museum, Amaravati",
+     "name": "Amaravati Stupa",
+     "lat": 16.5753,
+     "lon": 80.358,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+     "wikidata": "Q17351111",
+     "source": "Tourist attractions in Palnadu district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-amararama",
+     "parentName": "Amararama",
+     "name": "Dhyana Buddha statue",
+     "lat": 16.5789,
+     "lon": 80.3531,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dhyana_Buddha_statue",
+     "wikidata": "Q24948232",
+     "source": "Buildings and structures in Palnadu district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Amaravati Stupa",
+     "reason": "merged into Archaeological Museum, Amaravati",
+     "category": "Tourist attractions in Palnadu district"
+    },
+    {
+     "title": "Dhyana Buddha statue",
+     "reason": "merged into Amararama",
+     "category": "Buildings and structures in Palnadu district"
+    },
+    {
+     "title": "Nagarjuna Sagar Dam",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Tourist attractions in Palnadu district"
+    },
+    {
+     "title": "Nagarjuna Sagar tail pond",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Buildings and structures in Palnadu district"
+    }
+   ]
+  },
+  "andhra-pradesh:Parvathipuram Manyam": {
+   "state": "andhra-pradesh",
+   "district": "Parvathipuram Manyam",
+   "candidates": 1,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Polavaram": {
+   "state": "andhra-pradesh",
+   "district": "Polavaram",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Prakasam": {
+   "state": "andhra-pradesh",
+   "district": "Prakasam",
+   "candidates": 3,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Sri Sathya Sai": {
+   "state": "andhra-pradesh",
+   "district": "Sri Sathya Sai",
+   "candidates": 7,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Veerabhadra Temple, Lepakshi",
+     "reason": "duplicate of Veerabhadra Temple (96% duplicate - already available)",
+     "category": "Hindu temples in Sri Sathya Sai district"
+    }
+   ]
+  },
+  "andhra-pradesh:Srikakulam": {
+   "state": "andhra-pradesh",
+   "district": "Srikakulam",
+   "candidates": 3,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "andhra-pradesh:Tirupati": {
+   "state": "andhra-pradesh",
+   "district": "Tirupati",
+   "candidates": 20,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Govindaraja Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
      "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+     "wikidata": "Q24945876",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Kodandarama Temple, Tirupati",
+     "lat": 13.68325,
+     "lon": 79.34719,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Tirupati",
+     "wikidata": "Q16902235",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Natural Arch, Tirumala hills",
+     "lat": 13.68167,
+     "lon": 79.34611,
+     "category": "Nature",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Natural_Arch,_Tirumala_hills",
+     "wikidata": "Q6980431",
+     "source": "Buildings and structures in Tirupati",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-tirumala-venkateswara-temple",
+     "parentName": "Tirumala Venkateswara Temple",
+     "name": "Varahaswamy Temple",
+     "lat": 13.68489,
+     "lon": 79.34775,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varahaswamy_Temple",
+     "wikidata": "Q48731552",
+     "source": "Hindu temples in Tirupati district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Govindaraja Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Kodandarama Temple, Tirupati",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Natural Arch, Tirumala hills",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Buildings and structures in Tirupati"
+    },
+    {
+     "title": "Pallikondeswara Temple, Surutupalle",
+     "reason": "online api: outside state (Tamil Nadu, wikidata-p131)",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Varahaswamy Temple",
+     "reason": "merged into Tirumala Venkateswara Temple",
+     "category": "Hindu temples in Tirupati district"
+    },
+    {
+     "title": "Venkateswara Temple, Tirumala",
+     "reason": "duplicate of Tirumala Venkateswara Temple (100% duplicate - already available)",
+     "category": "Buildings and structures in Tirupati"
+    }
+   ]
+  },
+  "andhra-pradesh:Visakhapatnam": {
+   "state": "andhra-pradesh",
+   "district": "Visakhapatnam",
+   "candidates": 55,
+   "considered": 14,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "TU 142 Aircraft Museum",
+     "lat": 17.718,
+     "lon": 83.32981,
+     "category": "Museum",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/TU_142_Aircraft_Museum",
+     "wikidata": "Q60743815",
+     "source": "Museums in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-biodiversity-park-visakhapatnam",
+     "parentName": "Biodiversity Park, Visakhapatnam",
+     "name": "VUDA Park",
+     "lat": 17.72408,
+     "lon": 83.33928,
+     "category": "Garden",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/VUDA_Park",
+     "wikidata": "Q24945964",
+     "source": "Parks in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Victory at Sea Memorial",
+     "lat": 17.7187,
+     "lon": 83.3322,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Victory_at_Sea_Memorial",
+     "wikidata": "Q38479267",
+     "source": "Tourist attractions in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-ins-kursura",
+     "parentName": "INS Kursura",
+     "name": "Visakha Museum",
+     "lat": 17.72071,
+     "lon": 83.33383,
+     "category": "Museum",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Visakha_Museum",
+     "wikidata": "Q17027516",
+     "source": "Museums in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-children-s-arena",
+     "parentName": "Children's Arena",
+     "name": "Gurajada Kalakshetram, Visakhapatnam",
+     "lat": 17.72032,
+     "lon": 83.31847,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurajada_Kalakshetram,_Visakhapatnam",
+     "wikidata": "Q97185043",
+     "source": "Buildings and structures in Visakhapatnam",
+     "nemtron": true
+    },
+    {
+     "parent": "andhra-pradesh-rk-beach",
+     "parentName": "RK Beach",
+     "name": "Kali Temple, Visakhapatnam",
+     "lat": 17.71245,
+     "lon": 83.3186,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kali_Temple,_Visakhapatnam",
+     "wikidata": "Q85773380",
+     "source": "Hindu temples in Visakhapatnam district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Rajiv Smruthi Bhavan",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "TU 142 Aircraft Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "Telugu Thalli Flyover",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "VMRDA Health Arena",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Parks in Visakhapatnam"
+    },
+    {
+     "title": "VUDA Park",
+     "reason": "merged into Biodiversity Park, Visakhapatnam",
+     "category": "Parks in Visakhapatnam"
+    },
+    {
+     "title": "Varaha Lakshmi Narasimha temple, Simhachalam",
+     "reason": "duplicate of Simhachalam Temple (93% duplicate - already available)",
+     "category": "Tourist attractions in Visakhapatnam"
+    },
+    {
+     "title": "Victory at Sea Memorial",
+     "reason": "merged into INS Kursura",
+     "category": "Tourist attractions in Visakhapatnam"
+    },
+    {
+     "title": "Visakha Museum",
+     "reason": "merged into INS Kursura",
+     "category": "Museums in Visakhapatnam"
+    },
+    {
+     "title": "Gurajada Kalakshetram, Visakhapatnam",
+     "reason": "merged into Children's Arena",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Kala Bharati",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Kali Temple, Visakhapatnam",
+     "reason": "merged into RK Beach",
+     "category": "Hindu temples in Visakhapatnam district"
+    },
+    {
+     "title": "Millennium IT Towers",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "St. Stephen's Orthodox Church, Visakhapatnam",
+     "reason": "nemtron: place - Active church, not a leisure tourism site",
+     "category": "Buildings and structures in Visakhapatnam"
+    },
+    {
+     "title": "Visakhapatnam Town Hall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Visakhapatnam"
+    }
+   ]
+  },
+  "andhra-pradesh:Vizianagaram": {
+   "state": "andhra-pradesh",
+   "district": "Vizianagaram",
+   "candidates": 8,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Vizianagaram Estate",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Vizianagaram district"
+    },
+    {
+     "title": "Dr PVG Raju ACA Sports Complex",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Vizianagaram district"
+    }
+   ]
+  },
+  "andhra-pradesh:West Godavari": {
+   "state": "andhra-pradesh",
+   "district": "West Godavari",
+   "candidates": 3,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 191,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Anjaw": {
+   "state": "arunachal-pradesh",
+   "district": "Anjaw",
+   "candidates": 22,
+   "considered": 21,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ajan Peer Dargah",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anmu Cuo",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Assam, not Arunachal Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chenye Gompa",
+     "reason": "online api: outside state (Xizang, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chigu Co",
+     "reason": "online api: outside state (Xizang, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chikchar",
+     "reason": "nemtron: village - Remote border village, no tourism infrastructure",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dajielin Temple",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Fort Hertz",
+     "reason": "online api: outside state (Kachin State, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Geqen Co",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gyazakhang",
+     "reason": "nemtron: village - Not a tourist destination",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gyibugye Co",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jokai Reserve Forest",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kamarkuchi Than",
+     "reason": "online api: outside state (Samdrup Jongkhar District, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Keru Lhakhang",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lake of No Return",
+     "reason": "online api: outside state (Sagaing Region, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Maguri Motapung Beel",
+     "reason": "nemtron: belongs to Assam, not Arunachal Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Namphake Buddhist Monastery",
+     "reason": "nemtron: belongs to Assam, not Arunachal Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nara Yumco",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ngagung Tso",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pani Dihing Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Assam, not Arunachal Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sakteng Wildlife Sanctuary",
+     "reason": "online api: outside state (Trashigang District, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "arunachal-pradesh:Bichom": {
+   "state": "arunachal-pradesh",
+   "district": "Bichom",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Changlang": {
+   "state": "arunachal-pradesh",
+   "district": "Changlang",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Dibang Valley": {
+   "state": "arunachal-pradesh",
+   "district": "Dibang Valley",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:East Kameng": {
+   "state": "arunachal-pradesh",
+   "district": "East Kameng",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:East Siang": {
+   "state": "arunachal-pradesh",
+   "district": "East Siang",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Kamle": {
+   "state": "arunachal-pradesh",
+   "district": "Kamle",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Keyi Panyor": {
+   "state": "arunachal-pradesh",
+   "district": "Keyi Panyor",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Kra Daadi": {
+   "state": "arunachal-pradesh",
+   "district": "Kra Daadi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Kurung Kumey": {
+   "state": "arunachal-pradesh",
+   "district": "Kurung Kumey",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Lepa Rada": {
+   "state": "arunachal-pradesh",
+   "district": "Lepa Rada",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Lohit": {
+   "state": "arunachal-pradesh",
+   "district": "Lohit",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Longding": {
+   "state": "arunachal-pradesh",
+   "district": "Longding",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Lower Dibang Valley": {
+   "state": "arunachal-pradesh",
+   "district": "Lower Dibang Valley",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Lower Siang": {
+   "state": "arunachal-pradesh",
+   "district": "Lower Siang",
+   "candidates": 1,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Lower Subansiri": {
+   "state": "arunachal-pradesh",
+   "district": "Lower Subansiri",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Namsai": {
+   "state": "arunachal-pradesh",
+   "district": "Namsai",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Pakke-Kessang": {
+   "state": "arunachal-pradesh",
+   "district": "Pakke-Kessang",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Seppa",
+     "reason": "list-model: not a tourist place",
+     "category": "Pakke-Kessang district: tourism section"
+    },
+    {
+     "title": "Lumdung",
+     "reason": "list-model: not a tourist place",
+     "category": "Pakke-Kessang district: tourism section"
+    },
+    {
+     "title": "Pakke-Kessang",
+     "reason": "list-model: not a tourist place",
+     "category": "Pakke-Kessang district: tourism section"
+    }
+   ]
+  },
+  "arunachal-pradesh:Papum Pare": {
+   "state": "arunachal-pradesh",
+   "district": "Papum Pare",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Shi Yomi": {
+   "state": "arunachal-pradesh",
+   "district": "Shi Yomi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Siang": {
+   "state": "arunachal-pradesh",
+   "district": "Siang",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Thanga",
+     "reason": "nemtron: village - Not a tourist destination",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "arunachal-pradesh:Tawang": {
+   "state": "arunachal-pradesh",
+   "district": "Tawang",
+   "candidates": 2,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Tirap": {
+   "state": "arunachal-pradesh",
+   "district": "Tirap",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Upper Siang": {
+   "state": "arunachal-pradesh",
+   "district": "Upper Siang",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:Upper Subansiri": {
+   "state": "arunachal-pradesh",
+   "district": "Upper Subansiri",
+   "candidates": 1,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:West Kameng": {
+   "state": "arunachal-pradesh",
+   "district": "West Kameng",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "arunachal-pradesh:West Siang": {
+   "state": "arunachal-pradesh",
+   "district": "West Siang",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 98,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Thanga",
+     "reason": "nemtron: village - Not a tourist destination",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "assam:Bajali": {
+   "state": "assam",
+   "district": "Bajali",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aokora Mosjid",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Boro Kali Bari Temple",
+     "reason": "online api: outside state (Mymensingh Division, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Changey Falls",
+     "reason": "nemtron: belongs to Sikkim, not Assam",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Malinithan",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Assam",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "assam:Baksa": {
+   "state": "assam",
+   "district": "Baksa",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Barpeta": {
+   "state": "assam",
+   "district": "Barpeta",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Biswanath": {
+   "state": "assam",
+   "district": "Biswanath",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Bongaigaon": {
+   "state": "assam",
+   "district": "Bongaigaon",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Cachar": {
+   "state": "assam",
+   "district": "Cachar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Charaideo": {
+   "state": "assam",
+   "district": "Charaideo",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Chirang": {
+   "state": "assam",
+   "district": "Chirang",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kalamati",
+     "reason": "list-model: not a tourist place",
+     "category": "Chirang district: tourism section"
+    },
+    {
+     "title": "Nizlaguri Nizwra & Eco Tourism Picnic spot",
+     "reason": "district unconfirmed by online api",
+     "category": "Chirang district: tourism section"
+    },
+    {
+     "title": "Aipoali Picnic Spot",
+     "reason": "district unconfirmed by online api",
+     "category": "Chirang district: tourism section"
+    },
+    {
+     "title": "Indo-Bhutan Border Maoria Picnic spot % Eco Tourism",
+     "reason": "district unconfirmed by online api",
+     "category": "Chirang district: tourism section"
+    }
+   ]
+  },
+  "assam:Darrang": {
+   "state": "assam",
+   "district": "Darrang",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Dhemaji": {
+   "state": "assam",
+   "district": "Dhemaji",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Dhubri": {
+   "state": "assam",
+   "district": "Dhubri",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Dibrugarh": {
+   "state": "assam",
+   "district": "Dibrugarh",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Dima Hasao": {
+   "state": "assam",
+   "district": "Dima Hasao",
+   "candidates": 6,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jatinga",
+     "reason": "list-model: not a tourist place",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Panimur waterfall'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Dima Hasao district: tourism section"
+    },
+    {
+     "title": "'''Tumjang Peak'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Dima Hasao district: tourism section"
+    }
+   ]
+  },
+  "assam:Goalpara": {
+   "state": "assam",
+   "district": "Goalpara",
+   "candidates": 9,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Lakhipur, Goalpara",
+     "reason": "list-model: not a tourist place",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Pir Majhar is situated in Goalpara town",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Pir Majhar is situated in Katarihara",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Hulukanda hill is located at the center of Goalpara.",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Sri Tukreswari hill",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Paglartek Baba at Barbhita",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Urpod beel of Agia",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    },
+    {
+     "title": "Hulukanda Hill",
+     "reason": "district unconfirmed by online api",
+     "category": "Goalpara district: tourism section"
+    }
+   ]
+  },
+  "assam:Golaghat": {
+   "state": "assam",
+   "district": "Golaghat",
+   "candidates": 2,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Guwahati": {
+   "state": "assam",
+   "district": "Guwahati",
+   "candidates": 29,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-ugratara-devalaya",
+     "parentName": "Ugratara Devalaya",
+     "name": "Dighalipukhuri",
+     "lat": 26.188,
+     "lon": 91.751,
+     "category": "Lake",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dighalipukhuri",
+     "wikidata": "Q5275683",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-ugratara-devalaya",
+     "parentName": "Ugratara Devalaya",
+     "name": "Guwahati Planetarium",
+     "lat": 26.19153,
+     "lon": 91.75196,
+     "category": "Museum",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Guwahati_Planetarium",
+     "wikidata": "Q5622000",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-doul-govinda-temple",
+     "parentName": "Doul Govinda Temple",
+     "name": "Manikarneswar Devalaya",
+     "lat": 26.20714,
+     "lon": 91.748,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarneswar_Devalaya",
+     "wikidata": "Q121734000",
+     "source": "Hindu temples in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-sukreswar-temple",
+     "parentName": "Sukreswar Temple",
+     "name": "Northbrook Gate",
+     "lat": 26.1879,
+     "lon": 91.7387,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Northbrook_Gate",
+     "wikidata": "Q18667489",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    },
+    {
+     "parent": "assam-assam-state-museum",
+     "parentName": "Assam State Museum",
+     "name": "Nehru Park, Guwahati",
+     "lat": 26.18861,
+     "lon": 91.74729,
+     "category": "Garden",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nehru_Park,_Guwahati",
+     "wikidata": "Q120636437",
+     "source": "Tourist attractions in Guwahati",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dighalipukhuri",
+     "reason": "merged into Ugratara Devalaya",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati City Centre Mall",
+     "reason": "nemtron: place - Shopping mall, not a tourist attraction",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati Planetarium",
+     "reason": "merged into Ugratara Devalaya",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Lok Bhavan, Guwahati",
+     "reason": "nemtron: organisation - Government office building, not tourist site",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Manikarneswar Devalaya",
+     "reason": "merged into Doul Govinda Temple",
+     "category": "Hindu temples in Guwahati"
+    },
+    {
+     "title": "Northbrook Gate",
+     "reason": "merged into Sukreswar Temple",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Guwahati Central Jail",
+     "reason": "nemtron: organisation - Active prison, not a tourist attraction",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Nehru Park, Guwahati",
+     "reason": "merged into Assam State Museum",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Tezpur Central Jail",
+     "reason": "nemtron: organisation - Not a tourist attraction; operational prison",
+     "category": "Buildings and structures in Guwahati"
+    },
+    {
+     "title": "Bordowa Than",
+     "reason": "nemtron: different district",
+     "category": "Tourist attractions in Guwahati"
+    },
+    {
+     "title": "Saraighat War Memorial Park",
+     "reason": "district mismatch (Kamrup)",
+     "category": "Tourist attractions in Guwahati"
+    }
+   ]
+  },
+  "assam:Hailakandi": {
+   "state": "assam",
+   "district": "Hailakandi",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Hojai": {
+   "state": "assam",
+   "district": "Hojai",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Jorhat": {
+   "state": "assam",
+   "district": "Jorhat",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Kamrup": {
+   "state": "assam",
+   "district": "Kamrup",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [
+    {
+     "parent": "assam-hajo",
+     "parentName": "Hajo",
+     "name": "Hayagriva Madhava Temple",
+     "lat": 26.2427,
+     "lon": 91.5265,
+     "category": "Temple",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hayagriva_Madhava_Temple",
+     "wikidata": "Q6512504",
+     "source": "Hindu temples in Kamrup district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hayagriva Madhava Temple",
+     "reason": "merged into Hajo",
+     "category": "Hindu temples in Kamrup district"
+    },
+    {
+     "title": "Baghdoba",
+     "reason": "nemtron: village - No notable tourist attractions found",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "assam:Kamrup Metropolitan": {
+   "state": "assam",
+   "district": "Kamrup Metropolitan",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhangagarh",
+     "reason": "nemtron: town - Urban locality, not a tourist destination",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "assam:Karbi Anglong": {
+   "state": "assam",
+   "district": "Karbi Anglong",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Karimganj": {
+   "state": "assam",
+   "district": "Karimganj",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Kokrajhar": {
+   "state": "assam",
+   "district": "Kokrajhar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Lakhimpur": {
+   "state": "assam",
+   "district": "Lakhimpur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Majuli": {
+   "state": "assam",
+   "district": "Majuli",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Morigaon": {
+   "state": "assam",
+   "district": "Morigaon",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Nagaon": {
+   "state": "assam",
+   "district": "Nagaon",
+   "candidates": 1,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Nalbari": {
+   "state": "assam",
+   "district": "Nalbari",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Sivasagar": {
+   "state": "assam",
+   "district": "Sivasagar",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chaul Kora, Sivasagar",
+     "reason": "nemtron: village - Village, not a tourist attraction",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "assam:Sonitpur": {
+   "state": "assam",
+   "district": "Sonitpur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:South Salmara-Mankachar": {
+   "state": "assam",
+   "district": "South Salmara-Mankachar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Tamulpur": {
+   "state": "assam",
+   "district": "Tamulpur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:Tinsukia": {
+   "state": "assam",
+   "district": "Tinsukia",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "'''National Oil Park'''",
+     "reason": "list-model: Industrial facility not tourist attraction",
+     "category": "Tinsukia district: tourism section"
+    },
+    {
+     "title": "'''War Cemetery'''",
+     "reason": "district unconfirmed by online api",
+     "category": "Tinsukia district: tourism section"
+    },
+    {
+     "title": "'''Margherita'''",
+     "reason": "list-model: Industrial town, not a tourist spot",
+     "category": "Tinsukia district: tourism section"
+    },
+    {
+     "title": "'''Sports'''",
+     "reason": "list-model: Generic term, not a specific location",
+     "category": "Tinsukia district: tourism section"
+    }
+   ]
+  },
+  "assam:Udalguri": {
+   "state": "assam",
+   "district": "Udalguri",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "assam:West Karbi Anglong": {
+   "state": "assam",
+   "district": "West Karbi Anglong",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 79,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baithalangso",
+     "reason": "list-model: not a tourist place",
+     "category": "West Karbi Anglong district: tourism section"
+    },
+    {
+     "title": "Dongkamukam",
+     "reason": "list-model: not a tourist place",
+     "category": "West Karbi Anglong district: tourism section"
+    },
+    {
+     "title": "Hamren",
+     "reason": "list-model: not a tourist place",
+     "category": "West Karbi Anglong district: tourism section"
+    },
+    {
+     "title": "Shikdamakha",
+     "reason": "list-model: not a tourist place",
+     "category": "West Karbi Anglong district: tourism section"
+    },
+    {
+     "title": "Umswai",
+     "reason": "list-model: not a tourist place",
+     "category": "West Karbi Anglong district: tourism section"
+    }
+   ]
+  },
+  "bihar:Araria": {
+   "state": "bihar",
+   "district": "Araria",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Arwal": {
+   "state": "bihar",
+   "district": "Arwal",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Aurangabad": {
+   "state": "bihar",
+   "district": "Aurangabad",
+   "candidates": 8,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 125,
+   "added": [
+    {
+     "name": "Biodiversity Park",
+     "district": "Aurangabad",
+     "category": "Nature",
      "wikidata": "",
      "lat": null,
      "lon": null,
@@ -108,47 +2376,1875 @@
     }
    ],
    "merged": [],
-   "review": 7,
+   "review": 1,
    "rejected": [
     {
-     "title": "Jhara Lava Waterfall",
+     "title": "Biodiversity Park",
      "reason": "no reusable photo",
-     "category": "Tourism in Chhattisgarh: Waterfalls"
+     "category": "Tourism in Bihar: Ecological tourism"
     },
     {
-     "title": "Malangir Waterfall",
-     "reason": "no reusable photo",
-     "category": "Tourism in Chhattisgarh: Waterfalls"
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
     },
     {
-     "title": "Fulpaad Waterfall",
-     "reason": "no reusable photo",
-     "category": "Tourism in Chhattisgarh: Waterfalls"
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
     },
     {
-     "title": "Pondum Falls",
-     "reason": "no reusable photo",
-     "category": "Tourism in Chhattisgarh: Waterfalls"
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Banka": {
+   "state": "bihar",
+   "district": "Banka",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
     },
     {
-     "title": "Battisa Temple",
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Begusarai": {
+   "state": "bihar",
+   "district": "Begusarai",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Bhagalpur": {
+   "state": "bihar",
+   "district": "Bhagalpur",
+   "candidates": 8,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Budhanath Temple",
+     "reason": "duplicate of Burhanath temple (96% duplicate - already available)",
+     "category": "Hindu temples in Bhagalpur District"
+    },
+    {
+     "title": "Vikramashila",
+     "reason": "duplicate of Vikramshila University (42% duplicate - already available)",
+     "category": "Tourist attractions in Bhagalpur district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Bhojpur": {
+   "state": "bihar",
+   "district": "Bhojpur",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-aranya-devi-temple-arrah",
+     "parentName": "Aranya Devi Temple, Arrah",
+     "name": "Parashanatha temple, Arrah",
+     "lat": 25.56167,
+     "lon": 84.67306,
+     "category": "Temple",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parashanatha_temple,_Arrah",
+     "wikidata": "Q98966305",
+     "source": "Tourist attractions in Bhojpur district, India",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Parashanatha temple, Arrah",
+     "reason": "merged into Aranya Devi Temple, Arrah",
+     "category": "Tourist attractions in Bhojpur district, India"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Buxar": {
+   "state": "bihar",
+   "district": "Buxar",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Darbhanga": {
+   "state": "bihar",
+   "district": "Darbhanga",
+   "candidates": 11,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-darbhanga-fort",
+     "parentName": "Darbhanga Fort",
+     "name": "Darbhanga Planetarium",
+     "lat": 26.17171,
+     "lon": 85.89444,
+     "category": "Museum",
+     "distanceKm": 1.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Darbhanga_Planetarium",
+     "wikidata": "Q5222217",
+     "source": "Tourist attractions in Darbhanga district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-15"
+    },
+    {
+     "parent": "bihar-darbhanga-fort",
+     "parentName": "Darbhanga Fort",
+     "name": "Shyama Mai Temple",
+     "lat": 26.1605,
+     "lon": 85.89986,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyama_Mai_Temple",
+     "wikidata": "Q96405601",
+     "source": "Hindu temples in Darbhanga district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Darbhanga Planetarium",
+     "reason": "similar 71% merged into Darbhanga Fort",
+     "category": "Tourist attractions in Darbhanga district"
+    },
+    {
+     "title": "Shyama Mai Temple",
+     "reason": "merged into Darbhanga Fort",
+     "category": "Hindu temples in Darbhanga district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:East Champaran": {
+   "state": "bihar",
+   "district": "East Champaran",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Gaya": {
+   "state": "bihar",
+   "district": "Gaya",
+   "candidates": 14,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodh Gaya",
+     "lat": 24.695,
+     "lon": 84.9925,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+     "wikidata": "Q176767",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodhi tree",
+     "lat": 24.69591,
+     "lon": 84.99147,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodhi_tree",
+     "wikidata": "Q321437",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Vajrasana, Bodh Gaya",
+     "lat": 24.696,
+     "lon": 84.9912,
+     "category": "Monument",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vajrasana,_Bodh_Gaya",
+     "wikidata": "Q40888351",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-great-buddha",
+     "parentName": "Great Buddha",
+     "name": "Wat Thai Buddhagaya",
+     "lat": 24.69411,
+     "lon": 84.985,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wat_Thai_Buddhagaya",
+     "wikidata": "Q16004302",
+     "source": "Bodh Gaya",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Archaeological Museum, Bodh Gaya",
+     "lat": 24.6958,
+     "lon": 84.9914,
+     "category": "Museum",
+     "distanceKm": 0.02,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Bihar: Monuments and museums",
+     "nemtron": true,
+     "addedAt": "2026-12-15"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Bodhi tree",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Vajrasana, Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Wat Thai Buddhagaya",
+     "reason": "merged into Great Buddha",
+     "category": "Bodh Gaya"
+    },
+    {
+     "title": "Gautam Budha Wildlife Sanctuary",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Tourist attractions in Gaya district"
+    },
+    {
+     "title": "Archaeological Museum, Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Gopalganj": {
+   "state": "bihar",
+   "district": "Gopalganj",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Jamui": {
+   "state": "bihar",
+   "district": "Jamui",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Jehanabad": {
+   "state": "bihar",
+   "district": "Jehanabad",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Kaimur": {
+   "state": "bihar",
+   "district": "Kaimur",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Katihar": {
+   "state": "bihar",
+   "district": "Katihar",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Khagaria": {
+   "state": "bihar",
+   "district": "Khagaria",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Kishanganj": {
+   "state": "bihar",
+   "district": "Kishanganj",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Lakhisarai": {
+   "state": "bihar",
+   "district": "Lakhisarai",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 126,
+   "added": [
+    {
+     "name": "Lal Pahari Lakhisarai",
+     "district": "Lakhisarai",
+     "category": "Hill Station",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Lal Pahari Lakhisarai",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Madhepura": {
+   "state": "bihar",
+   "district": "Madhepura",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Madhubani": {
+   "state": "bihar",
+   "district": "Madhubani",
+   "candidates": 23,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-kalidas-dih",
+     "parentName": "Kalidas Dih",
+     "name": "Uchhaith",
+     "lat": 26.45,
+     "lon": 85.88,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Uchhaith",
+     "wikidata": "Q19672282",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-kapila-ashram",
+     "parentName": "Kapila Ashram",
+     "name": "Kapileshwar Temple, Bihar",
+     "lat": 26.35087,
+     "lon": 86.00047,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kapileshwar_Temple,_Bihar",
+     "wikidata": "Q19459419",
+     "source": "Shiva temples in Madhubani district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-basuki-nath-mahadev-mandir",
+     "parentName": "Basuki Nath Mahadev Mandir",
+     "name": "Maa Kali Mandir",
+     "lat": 26.59026,
+     "lon": 85.83567,
+     "category": "Temple",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maa_Kali_Mandir",
+     "wikidata": "Q134389639",
+     "source": "Hindu temples in Madhubani district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Phulhar",
+     "reason": "nemtron: village - Not a tourist attraction",
+     "category": "Tourist attractions in Madhubani district"
+    },
+    {
+     "title": "Uchhaith",
+     "reason": "merged into Kalidas Dih",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Kapileshwar Temple, Bihar",
+     "reason": "merged into Kapila Ashram",
+     "category": "Shiva temples in Madhubani district"
+    },
+    {
+     "title": "Maa Kali Mandir",
+     "reason": "merged into Basuki Nath Mahadev Mandir",
+     "category": "Hindu temples in Madhubani district"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Munger": {
+   "state": "bihar",
+   "district": "Munger",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Muzaffarpur": {
+   "state": "bihar",
+   "district": "Muzaffarpur",
+   "candidates": 4,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Nalanda": {
+   "state": "bihar",
+   "district": "Nalanda",
+   "candidates": 11,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-jal-mandir",
+     "parentName": "Jal Mandir",
+     "name": "Pawapuri",
+     "lat": 25.09167,
+     "lon": 85.53889,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pawapuri",
+     "wikidata": "Q3634793",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-son-bhandar-caves",
+     "parentName": "Son Bhandar Caves",
+     "name": "Saptaparni Cave",
+     "lat": 25.00718,
+     "lon": 85.41079,
+     "category": "Cave",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Saptaparni_Cave",
+     "wikidata": "Q7421148",
+     "source": "Tourist attractions in Nalanda district",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-nalanda",
+     "parentName": "Nalanda",
+     "name": "Archaeological Museum, Nalanda",
+     "lat": 25.1358,
+     "lon": 85.4453,
+     "category": "Museum",
+     "distanceKm": 0.19,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Bihar: Monuments and museums",
+     "nemtron": true,
+     "addedAt": "2026-12-15"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Nalanda mahavihara",
+     "reason": "duplicate of Nalanda (71% duplicate - already available)",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Pawapuri",
+     "reason": "merged into Jal Mandir",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Saptaparni Cave",
+     "reason": "merged into Son Bhandar Caves",
+     "category": "Tourist attractions in Nalanda district"
+    },
+    {
+     "title": "Archaeological Museum, Nalanda",
+     "reason": "merged into Nalanda",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Nawada": {
+   "state": "bihar",
+   "district": "Nawada",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Patna": {
+   "state": "bihar",
+   "district": "Patna",
+   "candidates": 51,
+   "considered": 32,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-mahavir-mandir",
+     "parentName": "Mahavir Mandir",
+     "name": "Buddha Smriti Park",
+     "lat": 25.60667,
+     "lon": 85.13611,
+     "category": "Garden",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Buddha_Smriti_Park",
+     "wikidata": "Q15205531",
+     "source": "Parks in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Gurdwara Gobind Ghat",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gobind_Ghat",
+     "wikidata": "Q5619954",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Patna Zoo",
+     "lat": 25.59651,
+     "lon": 85.0993,
+     "category": "Wildlife",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Patna_Zoo",
+     "wikidata": "Q7418426",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-15"
+    },
+    {
+     "parent": "bihar-golghar",
+     "parentName": "Golghar",
+     "name": "Sabhyata Dwar",
+     "lat": 25.62194,
+     "lon": 85.14389,
+     "category": "Monument",
+     "distanceKm": 0.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sabhyata_Dwar",
+     "wikidata": "Q53951722",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Shaheed Smarak Patna",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shaheed_Smarak_Patna",
+     "wikidata": "Q6777702",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Sher Shah Suri Mosque",
+     "lat": 25.611,
+     "lon": 85.144,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sher_Shah_Suri_Mosque",
+     "wikidata": "Q7494637",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-golghar",
+     "parentName": "Golghar",
+     "name": "Shitala Mata Temple, Patna",
+     "lat": 25.62222,
+     "lon": 85.13333,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shitala_Mata_Temple,_Patna",
+     "wikidata": "Q7499156",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Shrikrishna Science Centre",
+     "lat": 25.611,
+     "lon": 85.144,
+     "category": "Museum",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shrikrishna_Science_Centre",
+     "wikidata": "Q7586402",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Bharatiya Nritya Kala Mandir",
+     "lat": 25.61295,
+     "lon": 85.14017,
+     "category": "Museum",
+     "distanceKm": 0.43,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bharatiya_Nritya_Kala_Mandir",
+     "wikidata": "Q16951487",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-golghar",
+     "parentName": "Golghar",
+     "name": "Gandhi Sangrahalaya, Patna",
+     "lat": 25.6205,
+     "lon": 85.1422,
+     "category": "Museum",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gandhi_Sangrahalaya,_Patna",
+     "wikidata": "Q17003366",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Gurdwara Bal Lila Maini Sangat",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Bal_Lila_Maini_Sangat",
+     "wikidata": "Q5619949",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Gurdwara Gai Ghat",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Gai_Ghat",
+     "wikidata": "Q5619953",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Gurdwara Guru ka Bagh",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Guru_ka_Bagh",
+     "wikidata": "Q5619957",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Gurdwara Handi Sahib",
+     "lat": 25.60799,
+     "lon": 85.16752,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurdwara_Handi_Sahib",
+     "wikidata": "Q5619961",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahavir-mandir",
+     "parentName": "Mahavir Mandir",
+     "name": "ISKCON Temple, Patna",
+     "lat": 25.60806,
+     "lon": 85.13444,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Patna",
+     "wikidata": "Q17005925",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Indira Gandhi Planetarium",
+     "lat": 25.611,
+     "lon": 85.144,
+     "category": "Museum",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi_Planetarium",
+     "wikidata": "Q7145111",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Padri Ki Haveli",
+     "lat": 25.611,
+     "lon": 85.144,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Padri_Ki_Haveli",
+     "wikidata": "Q7123951",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-patna-museum",
+     "parentName": "Patna Museum",
+     "name": "Pathar Ki Mosque",
+     "lat": 25.611,
+     "lon": 85.144,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Ki_Mosque",
+     "wikidata": "Q7144710",
+     "source": "Religious buildings and structures in Patna",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biscomaun Bhawan",
+     "reason": "nemtron: organisation - Government office, not tourist attraction",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Buddha Smriti Park",
+     "reason": "merged into Mahavir Mandir",
+     "category": "Parks in Patna"
+    },
+    {
+     "title": "General Post Office, Patna",
+     "reason": "nemtron: organisation - Functional government office, not tourist attraction",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Gurdwara Gobind Ghat",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Patna High Court",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Patna Secretariat",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Patna Zoo",
+     "reason": "similar 71% merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Sabhyata Dwar",
+     "reason": "merged into Golghar",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Shaheed Smarak Patna",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Sher Shah Suri Mosque",
+     "reason": "merged into Patna Museum",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Shitala Mata Temple, Patna",
+     "reason": "merged into Golghar",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Shri Krishna Memorial Hall",
+     "reason": "nemtron: place - Not a leisure tourist attraction",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Shrikrishna Science Centre",
+     "reason": "merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Statue of Mahatma Gandhi, Gandhi Maidan",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "1, Aney Marg",
+     "reason": "nemtron: organisation - Government residence, not a tourist site",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Beur Central Jail",
+     "reason": "nemtron: organisation - Active prison, not a tourist site",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "Bharatiya Nritya Kala Mandir",
+     "reason": "merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Gandhi Maidan Marg",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Gandhi Sangrahalaya, Patna",
+     "reason": "merged into Golghar",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Gurdwara Bal Lila Maini Sangat",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Gurdwara Gai Ghat",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Gurdwara Guru ka Bagh",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Gurdwara Handi Sahib",
+     "reason": "merged into Gandhi Maidan",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "IIT Patna",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Patna"
+    },
+    {
+     "title": "ISKCON Temple, Patna",
+     "reason": "merged into Mahavir Mandir",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Indira Gandhi Planetarium",
+     "reason": "merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Padri Ki Haveli",
+     "reason": "merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Pathar Ki Mosque",
+     "reason": "similar 71% merged into Patna Museum",
+     "category": "Religious buildings and structures in Patna"
+    },
+    {
+     "title": "Sinha Library",
+     "reason": "nemtron: place - Library not a leisure tourist attraction",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Purnia": {
+   "state": "bihar",
+   "district": "Purnia",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Temple",
+     "reason": "nemtron: belongs to Jharkhand, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Satsang Ashram",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Rohtas": {
+   "state": "bihar",
+   "district": "Rohtas",
+   "candidates": 11,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dhua Kund",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Rohtas district: tourism section"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Saharsa": {
+   "state": "bihar",
+   "district": "Saharsa",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Samastipur": {
+   "state": "bihar",
+   "district": "Samastipur",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Saran": {
+   "state": "bihar",
+   "district": "Saran",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Sheikhpura": {
+   "state": "bihar",
+   "district": "Sheikhpura",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Sitamarhi": {
+   "state": "bihar",
+   "district": "Sitamarhi",
+   "candidates": 24,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [
+    {
+     "parent": "bihar-chatta-masjid",
+     "parentName": "Chatta Masjid",
+     "name": "Sitamarhi Cave",
+     "lat": 24.9,
+     "lon": 85.28,
+     "category": "Cave",
+     "distanceKm": 16.84,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sitamarhi_Cave",
+     "wikidata": "",
+     "source": "Tourism in Bihar: Ecological tourism",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-15"
+    },
+    {
+     "parent": "bihar-punaura-dham",
+     "parentName": "Punaura Dham",
+     "name": "Sita Kund",
+     "lat": 26.58645,
+     "lon": 85.46676,
+     "category": "Temple",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
+     "wikidata": "Q7531579",
+     "source": "Hindu temples in Sitamarhi district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sitamarhi Cave",
+     "reason": "similar 71% merged into Chatta Masjid",
+     "category": "Tourism in Bihar: Ecological tourism"
+    },
+    {
+     "title": "Shukeshwar Nath Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Shiva temples in Sitamarhi district"
+    },
+    {
+     "title": "Sita Kund",
+     "reason": "merged into Punaura Dham",
+     "category": "Hindu temples in Sitamarhi district"
+    },
+    {
+     "title": "Mithilapuri Jain Teerth",
+     "reason": "non-tourist place",
+     "category": "Sitamarhi district: tourism section"
+    },
+    {
+     "title": "Pundrik Ashram",
+     "reason": "district unconfirmed by online api",
+     "category": "Sitamarhi district: tourism section"
+    },
+    {
+     "title": "Sitamarhi Surya Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Sitamarhi district: tourism section"
+    },
+    {
+     "title": "Sitamarhi Dham Parikrama",
+     "reason": "list-model: not a tourist place",
+     "category": "Sitamarhi district: tourism section"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Siwan": {
+   "state": "bihar",
+   "district": "Siwan",
+   "candidates": 5,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Supaul": {
+   "state": "bihar",
+   "district": "Supaul",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "bihar:Vaishali": {
+   "state": "bihar",
+   "district": "Vaishali",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 127,
+   "added": [
+    {
+     "name": "Archaeological Museum, Vaishali",
+     "district": "Vaishali",
+     "category": "Museum",
+     "wikidata": "",
+     "lat": 25.9925,
+     "lon": 85.1375,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Archaeological Museum, Vaishali",
+     "reason": "no reusable photo",
+     "category": "Tourism in Bihar: Monuments and museums"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vaishali",
+     "reason": "district mismatch (Muzaffarpur)",
+     "category": "Tourism in Bihar: Monuments and museums"
+    }
+   ]
+  },
+  "bihar:West Champaran": {
+   "state": "bihar",
+   "district": "West Champaran",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 124,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandrika Devi Temple, Lucknow",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Raiganj Wildlife Sanctuary",
+     "reason": "nemtron: belongs to West Bengal, not Bihar",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Balod": {
+   "state": "chhattisgarh",
+   "district": "Balod",
+   "candidates": 22,
+   "considered": 19,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 112,
+   "added": [
+    {
+     "name": "Tandula Dam/reservoir",
+     "district": "Balod",
+     "category": "Lake",
+     "wikidata": "",
+     "lat": 20.8458,
+     "lon": 81.2083,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [],
+   "review": 4,
+   "rejected": [
+    {
+     "title": "Kukur dev temple",
      "reason": "no reusable photo",
      "category": "Tourism in Chhattisgarh: Ancient temples"
     },
     {
-     "title": "Goddess Danteshwari temple",
-     "reason": "duplicate of Danteshwari Temple (nemtron: same place (identical temple, minor wording difference))",
-     "category": "Tourism in Chhattisgarh: Ancient temples"
-    },
-    {
-     "title": "Samloor Mahadev Temple",
+     "title": "Jagannathpur Shiv temple",
      "reason": "no reusable photo",
      "category": "Tourism in Chhattisgarh: Ancient temples"
     },
     {
-     "title": "Chandraditya temple",
+     "title": "Kapileshwar Group of temples",
      "reason": "no reusable photo",
      "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Shiv temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Tandula Dam/reservoir",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Dams"
     },
     {
      "title": "Biodiversity Park, Visakhapatnam",
@@ -186,16 +4282,342 @@
      "category": "Review queue retry"
     },
     {
-     "title": "Jhara Lava Waterfall",
+     "title": "Gajapati Palace",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ghughua Fossil Park",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Indralath Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Katiki falls",
+     "reason": "online api: outside state (Andhra Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kharligarh",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lankeswari Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kukur dev temple",
      "reason": "nemtron: different district",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Jagannathpur Shiv temple",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Kapileshwar Group of temples",
+     "reason": "nemtron: different district",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    }
+   ]
+  },
+  "chhattisgarh:Baloda Bazar-Bhatapara": {
+   "state": "chhattisgarh",
+   "district": "Baloda Bazar-Bhatapara",
+   "candidates": 11,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 108,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ancient Ruined temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Balrampur": {
+   "state": "chhattisgarh",
+   "district": "Balrampur",
+   "candidates": 8,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 108,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Bastar": {
+   "state": "chhattisgarh",
+   "district": "Bastar",
+   "candidates": 36,
+   "considered": 29,
+   "accepted": 12,
+   "picked": 6,
+   "seedTotal": 118,
+   "added": [
+    {
+     "name": "Chitra Dhara Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Jhulna Darha Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Chik-Narra Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Shiv-Ganga Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Bhunbhuni Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Bijakasaa Falls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "chhattisgarh-tirathgarh-falls",
+     "parentName": "Tirathgarh Falls",
+     "name": "Teerathgarh Falls",
+     "lat": 18.9142,
+     "lon": 81.8653,
+     "category": "Waterfall",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Teerathgarh_Falls",
+     "wikidata": "",
+     "source": "Tourism in Chhattisgarh: Waterfalls",
+     "nemtron": true
+    }
+   ],
+   "review": 12,
+   "rejected": [
+    {
+     "title": "Teerathgarh Falls",
+     "reason": "merged into Tirathgarh Falls",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Chitra Dhara Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Jhulna Darha Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Chik-Narra Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Shiv-Ganga Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Bhunbhuni Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Bijakasaa Falls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Kanger Dhara Falls",
+     "reason": "duplicate of Kanger Valley National Park (100% duplicate - already available)",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Kunduru Nala Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Vijay Ghumar Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Topar Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Toyer Nala Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Lude Ghumar Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Dordori Waterfalls",
+     "reason": "no reusable photo",
      "category": "Tourism in Chhattisgarh: Waterfalls"
     }
    ]
   }
  },
- "written": 6,
- "merged": 0,
- "review": 698,
+ "written": 11,
+ "merged": 57,
+ "review": 707,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
