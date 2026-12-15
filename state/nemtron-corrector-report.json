@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T10:01:55",
+ "generatedAt": "2026-12-15T10:17:36",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 4500,
+ "scanned": 5000,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -2787,6 +2787,524 @@
    "sources": [
     "district-seed"
    ]
+  },
+  {
+   "name": "Karanja Sohol Wildlife Sanctuary",
+   "fromState": "maharashtra",
+   "fromDistrict": "Raigad",
+   "toState": "maharashtra",
+   "toDistrict": "Washim",
+   "confidence": "high",
+   "reason": "Karanja Sohol Wildlife Sanctuary is located near Karanja town in Washim district, Maharashtra, not Raigad.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Madh Island",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Madh Island is part of the Malad-Madh area in Mumbai Suburban district, Maharashtra (not Mumbai City district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahakali Caves",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Mahakali Caves are located in Andheri East, which is in Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahim Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Mahim Fort stands at Mahim Bay on the border of Mumbai City and Mumbai Suburban districts; the fort structure lies in Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mandapeshwar Caves",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Mandapeshwar Caves are situated in Borivali West, Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Marine Drive, Mumbai",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Marine Drive is a promenade in South Mumbai, falling within Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Marvé Beach",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Marvé Beach is in Malad West, which is part of Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mini Sabarimala",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Mini Sabarimala (Ayyappa Temple) is located in Goregaon West, Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "NaMo Grand Central Park",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Located in Thane district area but commonly associated with Mumbai metropolitan region; however, Thane is a separate district. The park is in Thane district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nariman House",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Colaba, South Mumbai, which falls under Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nehru Centre",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Worli, Mumbai, which is in Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nehru Science Centre",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Worli, Mumbai, which is in Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nita Mukesh Ambani Cultural Centre",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Bandra Kurla Complex, Bandra East, which falls under Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Powai Lake",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Located in Powai, which is in Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Prithvi Theatre",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Located in Juhu, which is in Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rajgruha",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Dr. Ambedkar's residence in Dadar, which is in Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sassoon Docks",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Colaba, South Mumbai, which is in Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sewri Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in Sewri, which is in Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "St. John the Baptist Church, Mumbai",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Located in SEEPZ, Andheri East, which is in Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jiri-Makru Wildlife Sanctuary",
+   "fromState": "manipur",
+   "fromDistrict": "Bishnupur",
+   "toState": "manipur",
+   "toDistrict": "Tamenglong",
+   "confidence": "high",
+   "reason": "Jiri-Makru Wildlife Sanctuary is located in Tamenglong district of Manipur, not Bishnupur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bhaitbari / Wadagokgre Excavation Site",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Garo Hills",
+   "toState": "meghalaya",
+   "toDistrict": "South West Garo Hills",
+   "confidence": "high",
+   "reason": "Bhaitbari archaeological site is located in South West Garo Hills district (created in 2012 from West Garo Hills).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Palak Dil",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "mizoram",
+   "toDistrict": "Siaha",
+   "confidence": "high",
+   "reason": "Palak Dil (Pala Lake) is located in Siaha district of Mizoram, not Aizawl.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tipaimukh Dam",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "manipur",
+   "toDistrict": "Pherzawl",
+   "confidence": "high",
+   "reason": "Tipaimukh Dam is located on the Barak River in Pherzawl district of Manipur (near Mizoram border), not in Mizoram.",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Satkosia Gorge",
+   "fromState": "odisha",
+   "fromDistrict": "Cuttack",
+   "toState": "odisha",
+   "toDistrict": "Angul",
+   "confidence": "high",
+   "reason": "Satkosia Gorge spans Angul, Nayagarh, and Boudh districts; primary administrative district is Angul, not Cuttack.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Devagiri Hill",
+   "fromState": "odisha",
+   "fromDistrict": "Gajapati",
+   "toState": "odisha",
+   "toDistrict": "Rayagada",
+   "confidence": "high",
+   "reason": "Devagiri Hill (with Devagiri Temple) is located in Rayagada district of Odisha, not Gajapati.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Amareswar Temple",
+   "fromState": "odisha",
+   "fromDistrict": "Puri",
+   "toState": "odisha",
+   "toDistrict": "Khordha",
+   "confidence": "high",
+   "reason": "Amareswar Temple is in Bhubaneswar, Khordha district, not Puri district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Devigarh",
+   "fromState": "rajasthan",
+   "fromDistrict": "Udaipur",
+   "toState": "rajasthan",
+   "toDistrict": "Rajsamand",
+   "confidence": "high",
+   "reason": "Devigarh (Delwara) is near Deogarh in Rajsamand district, not Udaipur",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lake Menmecho",
+   "fromState": "sikkim",
+   "fromDistrict": "Gangtok",
+   "toState": "sikkim",
+   "toDistrict": "Pakyong",
+   "confidence": "high",
+   "reason": "Menmecho Lake is situated near Zuluk in the Pakyong district of Sikkim.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kirateshwar Mahadev Temple",
+   "fromState": "sikkim",
+   "fromDistrict": "Gangtok",
+   "toState": "sikkim",
+   "toDistrict": "Namchi",
+   "confidence": "high",
+   "reason": "Kirateshwar Mahadev Temple is located in Legship, which is in West Sikkim district (Gyalshing), not Gangtok. Correction: Legship is in Gyalshing district (West Sikkim).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kupup",
+   "fromState": "sikkim",
+   "fromDistrict": "Gangtok",
+   "toState": "sikkim",
+   "toDistrict": "Pakyong",
+   "confidence": "high",
+   "reason": "Kupup is a high-altitude area near Jelep La pass, located in Pakyong district (East Sikkim).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Arignar Anna Zoological Park",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chennai",
+   "toState": "tamil-nadu",
+   "toDistrict": "Chengalpattu",
+   "confidence": "high",
+   "reason": "The zoo is located in Vandalur, which is in Chengalpattu district (formed from Kanchipuram in 2019).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "St. Joseph Shrine, Panagudi",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Thoothukudi",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirunelveli",
+   "confidence": "high",
+   "reason": "Panagudi is in Tirunelveli district (not Thoothukudi).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Thirukkadigai",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirupathur",
+   "confidence": "high",
+   "reason": "Thirukkadigai (Sholinghur) is located in Tirupathur district (formed from Vellore in 2019), Tamil Nadu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ratnagiri Murugan Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirupathur",
+   "confidence": "high",
+   "reason": "Ratnagiri Murugan Temple is in Tirupathur district (formerly Vellore district), Tamil Nadu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Somanatha Pashana Lingeswarar Temple, Timiri",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Ranipet",
+   "confidence": "high",
+   "reason": "Timiri is a town in Ranipet district (formed from Vellore in 2019), Tamil Nadu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tiger Cave",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Kanchipuram",
+   "toState": "tamil-nadu",
+   "toDistrict": "Chengalpattu",
+   "confidence": "high",
+   "reason": "Tiger Cave is located in Saluvankuppam near Mahabalipuram. This area was part of Kanchipuram district but is now in the newly formed Chengalpattu district (since 2019).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kamakshi Amman Temple, Mangadu",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chennai",
+   "toState": "tamil-nadu",
+   "toDistrict": "Kanchipuram",
+   "confidence": "high",
+   "reason": "Mangadu is in Kanchipuram district, not Chennai district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [
@@ -2800,7 +3318,7 @@
    "reason": "Multiple Lal Masjids exist; the notable one near Red Fort falls under Central Delhi district"
   }
  ],
- "unresolved": 1,
+ "unresolved": 2,
  "statesTouched": [
   "andaman-nicobar",
   "andhra-pradesh",
@@ -2822,6 +3340,7 @@
   "nagaland",
   "odisha",
   "rajasthan",
+  "sikkim",
   "tamil-nadu",
   "telangana",
   "tripura",
