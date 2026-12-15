@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T08:22:20",
+ "generatedAt": "2026-12-15T08:33:28",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 500,
+ "scanned": 1000,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -247,6 +247,201 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Nagueshi",
+   "fromState": "goa",
+   "fromDistrict": "South Goa",
+   "toState": "goa",
+   "toDistrict": "North Goa",
+   "confidence": "high",
+   "reason": "Nagueshi (Naguesh) is a village famous for the Nagueshi Temple, located in Ponda taluka, which is in North Goa district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Om Shanti Retreat Centre",
+   "fromState": "haryana",
+   "fromDistrict": "Gurgaon",
+   "toState": "haryana",
+   "toDistrict": "Gurugram",
+   "confidence": "high",
+   "reason": "Om Shanti Retreat Centre is located in Gurugram (Gurgaon) district, Haryana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Spiti Valley",
+   "fromState": "himachal-pradesh",
+   "fromDistrict": "Kinnaur",
+   "toState": "himachal-pradesh",
+   "toDistrict": "Lahaul and Spiti",
+   "confidence": "high",
+   "reason": "Spiti Valley is located in Lahaul and Spiti district, not Kinnaur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Baijnath Temple",
+   "fromState": "himachal-pradesh",
+   "fromDistrict": "Kullu",
+   "toState": "himachal-pradesh",
+   "toDistrict": "Kangra",
+   "confidence": "high",
+   "reason": "Baijnath Temple is in Baijnath town, Kangra district, not Kullu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dimna Lake",
+   "fromState": "jharkhand",
+   "fromDistrict": "Bokaro",
+   "toState": "jharkhand",
+   "toDistrict": "East Singhbhum",
+   "confidence": "high",
+   "reason": "Dimna Lake is an artificial reservoir located near Jamshedpur in East Singhbhum district, not Bokaro district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sadni Falls",
+   "fromState": "jharkhand",
+   "fromDistrict": "Bokaro",
+   "toState": "jharkhand",
+   "toDistrict": "Gumla",
+   "confidence": "high",
+   "reason": "Sadni Falls is located on the Sankh River near Netarhat in Gumla district, not Bokaro district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bangalore Palace",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Bangalore Palace is located in Bengaluru city, which falls under Bengaluru Urban district, Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Honnamana Kere",
+   "fromState": "karnataka",
+   "fromDistrict": "Coorg",
+   "toState": "karnataka",
+   "toDistrict": "Kodagu",
+   "confidence": "high",
+   "reason": "Honnamana Kere is located in Kodagu district (also known as Coorg) of Karnataka. The official district name is Kodagu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Devanahalli Fort",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Devanahalli is a town in Bengaluru Rural district, not Bengaluru North (which is a taluk/zone).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kavaledurga Fort",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Kavaledurga Fort is near Thirthahalli in Shivamogga district (formerly Shimoga).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Abbey Falls",
+   "fromState": "karnataka",
+   "fromDistrict": "Coorg",
+   "toState": "karnataka",
+   "toDistrict": "Kodagu",
+   "confidence": "high",
+   "reason": "Abbey Falls is near Madikeri in Kodagu district (official name; Coorg is the former name).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tripurantaka Temple",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Tripurantaka Temple is in Balligavi, Shivamogga district (Shimoga is the former name).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Virupaksha temple",
+   "fromState": "karnataka",
+   "fromDistrict": "Bagalkote",
+   "toState": "karnataka",
+   "toDistrict": "Vijayanagara",
+   "confidence": "high",
+   "reason": "The UNESCO Virupaksha Temple is in Hampi, which is in Vijayanagara district (not Bagalkote).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -254,6 +449,10 @@
  "statesTouched": [
   "andhra-pradesh",
   "assam",
-  "goa"
+  "goa",
+  "haryana",
+  "himachal-pradesh",
+  "jharkhand",
+  "karnataka"
  ]
 }
