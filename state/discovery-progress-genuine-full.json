@@ -1,8 +1,8 @@
 {
  "done": [],
- "in_progress": "",
- "in_progress_district": "",
- "in_progress_count": 0,
+ "in_progress": "chhattisgarh",
+ "in_progress_district": "Gariaband",
+ "in_progress_count": 5,
  "district_done": {
   "andhra-pradesh": [
    "Alluri Sitharama Raju",
@@ -115,7 +115,14 @@
    "West Champaran"
   ],
   "chhattisgarh": [
-   "Balod"
+   "Balod",
+   "Baloda Bazar-Bhatapara",
+   "Balrampur",
+   "Bijapur",
+   "Bilaspur",
+   "Dantewada",
+   "Dhamtari",
+   "Durg"
   ]
  },
  "district_empty": {
@@ -150,9 +157,16 @@
    "Kishanganj",
    "Saran",
    "Sheikhpura"
+  ],
+  "chhattisgarh": [
+   "Bemetara"
   ]
  },
- "district_partial": {},
+ "district_partial": {
+  "chhattisgarh": [
+   "Bastar"
+  ]
+ },
  "started": "",
  "district_checked_at": {
   "andhra-pradesh:Alluri Sitharama Raju": "2026-12-15T13:59:04",
@@ -283,7 +297,16 @@
   "bihar:Supaul": "2026-12-15T13:59:18",
   "bihar:Vaishali": "2026-12-15T13:59:18",
   "bihar:West Champaran": "2026-12-15T13:59:18",
-  "chhattisgarh:Balod": "2026-12-15T14:07:34"
+  "chhattisgarh:Balod": "2026-12-15T14:07:34",
+  "chhattisgarh:Baloda Bazar-Bhatapara": "2026-12-15T14:07:36",
+  "chhattisgarh:Balrampur": "2026-12-15T14:07:36",
+  "chhattisgarh:Bastar": "2026-12-15T14:15:53",
+  "chhattisgarh:Bemetara": "2026-12-15T14:15:53",
+  "chhattisgarh:Bijapur": "2026-12-15T14:15:53",
+  "chhattisgarh:Bilaspur": "2026-12-15T14:15:53",
+  "chhattisgarh:Dantewada": "2026-12-15T14:15:53",
+  "chhattisgarh:Dhamtari": "2026-12-15T14:15:53",
+  "chhattisgarh:Durg": "2026-12-15T14:15:53"
  },
  "full_cycles": 3,
  "full_cycle_completed_at": "2026-12-15T13:59:04"

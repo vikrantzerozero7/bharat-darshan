@@ -4234,11 +4234,814 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "chhattisgarh:Baloda Bazar-Bhatapara": {
+   "state": "chhattisgarh",
+   "district": "Baloda Bazar-Bhatapara",
+   "candidates": 11,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ancient Ruined temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Balrampur": {
+   "state": "chhattisgarh",
+   "district": "Balrampur",
+   "candidates": 8,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Bastar": {
+   "state": "chhattisgarh",
+   "district": "Bastar",
+   "candidates": 36,
+   "considered": 16,
+   "accepted": 6,
+   "picked": 6,
+   "seedTotal": 198,
+   "added": [
+    {
+     "name": "Maajur Tondri Waterfall",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Udli Bahar Waterfall",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Madhota Waterfalls",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Alwa Dongripara Waterfall",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Burungpal Waterfall",
+     "district": "Bastar",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Devarli temple",
+     "district": "Bastar",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "chhattisgarh-bhunbhuni-falls",
+     "parentName": "Bhunbhuni Falls",
+     "name": "Teerathgarh Falls",
+     "lat": 18.9142,
+     "lon": 81.8653,
+     "category": "Waterfall",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Teerathgarh_Falls",
+     "wikidata": "",
+     "source": "Tourism in Chhattisgarh: Waterfalls",
+     "nemtron": true
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Teerathgarh Falls",
+     "reason": "merged into Bhunbhuni Falls",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Kanger Dhara Falls",
+     "reason": "duplicate of Kanger Valley National Park (100% duplicate - already available)",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Maajur Tondri Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Udli Bahar Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Madhota Waterfalls",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Alwa Dongripara Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Burungpal Waterfall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Shiv temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Bemetara": {
+   "state": "chhattisgarh",
+   "district": "Bemetara",
+   "candidates": 7,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Bijapur": {
+   "state": "chhattisgarh",
+   "district": "Bijapur",
+   "candidates": 17,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Bilaspur": {
+   "state": "chhattisgarh",
+   "district": "Bilaspur",
+   "candidates": 16,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chhattisgarh-ratanpur",
+     "parentName": "Ratanpur",
+     "name": "Mahamaya Temple",
+     "lat": 22.2884,
+     "lon": 82.1599,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahamaya_Temple",
+     "wikidata": "",
+     "source": "Tourism in Chhattisgarh: Ancient temples",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mahamaya Temple",
+     "reason": "merged into Ratanpur",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Ancient Shiva Temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Shiv temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Dantewada": {
+   "state": "chhattisgarh",
+   "district": "Dantewada",
+   "candidates": 17,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Goddess Danteshwari temple",
+     "reason": "duplicate of Danteshwari Temple (nemtron: same place (identical temple, minor wording difference))",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Dhamtari": {
+   "state": "chhattisgarh",
+   "district": "Dhamtari",
+   "candidates": 15,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Narhara",
+     "reason": "list-model: No specific tourism place named Narhara found",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Rudri Pick-up Weir",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Chhattisgarh: Dams"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Durg": {
+   "state": "chhattisgarh",
+   "district": "Durg",
+   "candidates": 11,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 187,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hemchand Yadav Vishwavidyalaya",
+     "reason": "nemtron: organisation - University campus not a tourist attraction",
+     "category": "Buildings and structures in Durg"
+    },
+    {
+     "title": "Mahadev temple",
+     "reason": "list-model: Generic term, not a specific place",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "chhattisgarh:Gariaband": {
+   "state": "chhattisgarh",
+   "district": "Gariaband",
+   "candidates": 25,
+   "considered": 13,
+   "accepted": 5,
+   "picked": 5,
+   "seedTotal": 203,
+   "added": [
+    {
+     "name": "Sindurikhol Fall",
+     "district": "Gariaband",
+     "category": "Waterfall",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Lord Ramchandra temple",
+     "district": "Gariaband",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Lord Balkrishna temple",
+     "district": "Gariaband",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Goddess Mavli temple",
+     "district": "Gariaband",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    },
+    {
+     "name": "Kuleshwar Mahadev temple",
+     "district": "Gariaband",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "chhattisgarh-rajim",
+     "parentName": "Rajim",
+     "name": "Rajiv Lochan temple",
+     "lat": 20.964,
+     "lon": 81.8775,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rajiv_Lochan_Temple",
+     "wikidata": "",
+     "source": "Tourism in Chhattisgarh: Ancient temples",
+     "nemtron": true
+    }
+   ],
+   "review": 5,
+   "rejected": [
+    {
+     "title": "Rajiv Lochan temple",
+     "reason": "merged into Rajim",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Sindurikhol Fall",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Waterfalls"
+    },
+    {
+     "title": "Lord Ramchandra temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Lord Balkrishna temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Goddess Mavli temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Kuleshwar Mahadev temple",
+     "reason": "no reusable photo",
+     "category": "Tourism in Chhattisgarh: Ancient temples"
+    },
+    {
+     "title": "Biodiversity Park, Visakhapatnam",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Dokarichanchara",
+     "reason": "nemtron: village - Village not a tourist spot",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Eturnagaram Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Telangana, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Govind Ballabh Pant Sagar",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupteswar Cave",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Karlapat Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Odisha, not Chhattisgarh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Palamau Tiger Reserve",
+     "reason": "nemtron: belongs to Jharkhand, not Chhattisgarh",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
- "written": 2,
- "merged": 56,
- "review": 707,
+ "written": 13,
+ "merged": 59,
+ "review": 697,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
