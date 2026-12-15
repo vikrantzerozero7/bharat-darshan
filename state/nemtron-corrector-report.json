@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:44:10",
+ "generatedAt": "2026-12-15T10:01:55",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 4000,
+ "scanned": 4500,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -2474,6 +2474,314 @@
    "toDistrict": "South Goa",
    "confidence": "high",
    "reason": "Rajbag Beach is located near Canacona in South Goa district; Kushavati is a river, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "East Parade Church",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "East Parade Church is on MG Road in the Cantonment area of Bengaluru city, Bengaluru Urban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "HAL Aerospace Museum",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "HAL Aerospace Museum is on Old Airport Road, Vimanapura, Bengaluru city, Bengaluru Urban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "National Gallery of Modern Art, Bengaluru",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "NGMA Bengaluru is housed in the Manikyavelu Mansion on Palace Road, Bengaluru city, Bengaluru Urban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nageshvara Temple, Begur",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Begur is a locality in Bengaluru South taluk of Bengaluru Urban district; the Nageshvara Temple complex is located there.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Group of temples at Magadi, Karnataka",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru South",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Magadi is a town and taluk headquarters in Bengaluru Rural district; the temple group is located there.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "St. Bartholomew's Church, Mysore",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "St. Bartholomew's Church is on Nilgiri Road in Mysuru city, which is the headquarters of Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Linganamakki Dam",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Linganamakki Dam is built across the Sharavathi River in Sagara taluk of Shivamogga district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Marikamba Temple, Sagara",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Marikamba Temple is located in Sagara town, which is in Sagara taluk of Shivamogga district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rameshvara Temple, Koodli",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Koodli (Kudli) is a village near Shivamogga city in Shivamogga district, at the confluence of the Tunga and Bhadra rivers.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shivappa Nayaka Palace, Shimoga",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Shivappa Nayaka Palace is located in Shivamogga city, the headquarters of Shivamogga district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Talagunda",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Talagunda is a historic village in Shikaripura taluk of Shivamogga district, known for its ancient inscriptions.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Vembanad",
+   "fromState": "kerala",
+   "fromDistrict": "Ernakulam",
+   "toState": "kerala",
+   "toDistrict": "Alappuzha",
+   "confidence": "high",
+   "reason": "Vembanad Lake spans multiple districts; its primary tourism hub and largest stretch are in Alappuzha district, Kerala.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chennamangalam Temple",
+   "fromState": "kerala",
+   "fromDistrict": "Kozhikode",
+   "toState": "kerala",
+   "toDistrict": "Ernakulam",
+   "confidence": "high",
+   "reason": "Chennamangalam (Chendamangalam) is a historic village in North Paravur taluk, Ernakulam district, Kerala; current Kozhikode assignment is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kanjiramattam Sree Mahadeva Temple",
+   "fromState": "kerala",
+   "fromDistrict": "Idukki",
+   "toState": "kerala",
+   "toDistrict": "Ernakulam",
+   "confidence": "high",
+   "reason": "Kanjiramattam is a town in Ernakulam district, Kerala; current Idukki assignment is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Amritapuri",
+   "fromState": "kerala",
+   "fromDistrict": "Thiruvananthapuram",
+   "toState": "kerala",
+   "toDistrict": "Kollam",
+   "confidence": "high",
+   "reason": "Amritapuri (Mata Amritanandamayi Math) is in Vallikavu, Kollam district, Kerala, not Thiruvananthapuram",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mazhuvannur Maha Siva Kshethram",
+   "fromState": "kerala",
+   "fromDistrict": "Wayanad",
+   "toState": "kerala",
+   "toDistrict": "Ernakulam",
+   "confidence": "high",
+   "reason": "Mazhuvannur Maha Siva Kshethram is in Mazhuvannur, Ernakulam district, Kerala, not Wayanad",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Vagamon",
+   "fromState": "kerala",
+   "fromDistrict": "Kottayam",
+   "toState": "kerala",
+   "toDistrict": "Idukki",
+   "confidence": "high",
+   "reason": "Vagamon hill station is in Idukki district, Kerala, not Kottayam",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sharda Devi Temple",
+   "fromState": "madhya-pradesh",
+   "fromDistrict": "Maihar",
+   "toState": "madhya-pradesh",
+   "toDistrict": "Satna",
+   "confidence": "high",
+   "reason": "Sharda Devi Temple is located in Maihar town, which falls under Satna district (Maihar is a tehsil, not a district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kundlika Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Beed",
+   "toState": "maharashtra",
+   "toDistrict": "Raigad",
+   "confidence": "high",
+   "reason": "Kundlika Dam is on Kundlika River near Roha in Raigad district, not Beed",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jogeshwari Caves",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Jogeshwari Caves are in Jogeshwari, which falls under Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Juhu",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Juhu is a neighbourhood in the western suburbs, part of Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kanheri Caves",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Kanheri Caves are located inside Sanjay Gandhi National Park in Borivali, which falls under Mumbai Suburban district, not Thane.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
