@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T10:17:36",
+ "generatedAt": "2026-12-15T10:33:49",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 5000,
+ "scanned": 5500,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -3300,6 +3300,300 @@
    "toDistrict": "Kanchipuram",
    "confidence": "high",
    "reason": "Mangadu is in Kanchipuram district, not Chennai district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kishkinta",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chennai",
+   "toState": "tamil-nadu",
+   "toDistrict": "Chengalpattu",
+   "confidence": "high",
+   "reason": "Kishkinta theme park is located in Varadharajapuram, Chengalpattu district (formerly part of Kanchipuram)",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kundrathur Murugan Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chennai",
+   "toState": "tamil-nadu",
+   "toDistrict": "Kanchipuram",
+   "confidence": "high",
+   "reason": "Kundrathur is a town in Kanchipuram district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "MGM Dizzee World",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chennai",
+   "toState": "tamil-nadu",
+   "toDistrict": "Chengalpattu",
+   "confidence": "high",
+   "reason": "MGM Dizzee World is located on East Coast Road in Chengalpattu district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sthalasayana Perumal Temple, Tirusirupuliyur",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Tiruvarur",
+   "toState": "tamil-nadu",
+   "toDistrict": "Cuddalore",
+   "confidence": "high",
+   "reason": "Tirusirupuliyur (Thirupuliyur) is in Cuddalore district, not Tiruvarur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Saranathan Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Tiruvarur",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tiruchirappalli",
+   "confidence": "high",
+   "reason": "Saranathan Temple (Thirucherai) is in Tiruchirappalli district, not Tiruvarur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kakatiya Trikutalayam Mutharam",
+   "fromState": "telangana",
+   "fromDistrict": "Hanamkonda",
+   "toState": "telangana",
+   "toDistrict": "Jayashankar Bhupalpally",
+   "confidence": "high",
+   "reason": "Kakatiya Trikutalayam (Mutharam) is located in Mutharam village, Mahadevpur mandal, Jayashankar Bhupalpally district, Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ameenpur Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Sangareddy",
+   "confidence": "high",
+   "reason": "Ameenpur Lake is located in Ameenpur, Sangareddy district, Telangana (formerly part of Medak district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chilkoor Balaji Temple",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Chilkoor Balaji Temple is located in Chilkoor village, Moinabad mandal, Rangareddy district, Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kondagattu Anjaneya Swamy Temple",
+   "fromState": "telangana",
+   "fromDistrict": "Karimnagar",
+   "toState": "telangana",
+   "toDistrict": "Jagtial",
+   "confidence": "high",
+   "reason": "Kondagattu Anjaneya Swamy Temple is located in Kondagattu village, Jagtial district (formerly part of Karimnagar), Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lakshmi Narasimha Temple, Dharmapuri",
+   "fromState": "telangana",
+   "fromDistrict": "Karimnagar",
+   "toState": "telangana",
+   "toDistrict": "Jagtial",
+   "confidence": "high",
+   "reason": "Lakshmi Narasimha Temple is located in Dharmapuri town, Jagtial district (formerly part of Karimnagar), Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Raja Rajeswara Temple, Vemulawada",
+   "fromState": "telangana",
+   "fromDistrict": "Karimnagar",
+   "toState": "telangana",
+   "toDistrict": "Rajanna Sircilla",
+   "confidence": "high",
+   "reason": "Raja Rajeswara Temple is located in Vemulawada town, Rajanna Sircilla district (formerly part of Karimnagar), Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Himayat Sagar",
+   "fromState": "telangana",
+   "fromDistrict": "Hyderabad",
+   "toState": "telangana",
+   "toDistrict": "Ranga Reddy",
+   "confidence": "high",
+   "reason": "Himayat Sagar reservoir is located in Ranga Reddy district, Telangana.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Pocharam Lake",
+   "fromState": "telangana",
+   "fromDistrict": "Adilabad",
+   "toState": "telangana",
+   "toDistrict": "Medak",
+   "confidence": "high",
+   "reason": "Pocharam Reservoir is located near Pocharam village in Medak district, not Adilabad",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ranganathaswamy Temple, Jiyaguda",
+   "fromState": "telangana",
+   "fromDistrict": "Adilabad",
+   "toState": "telangana",
+   "toDistrict": "Hyderabad",
+   "confidence": "high",
+   "reason": "Jiyaguda is a locality in Hyderabad city, Hyderabad district, not Adilabad",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Pandavula Gutta",
+   "fromState": "telangana",
+   "fromDistrict": "Hanamkonda",
+   "toState": "telangana",
+   "toDistrict": "Jayashankar Bhupalpally",
+   "confidence": "high",
+   "reason": "Pandavula Gutta (Pandavula Gutha) is located near Regonda in Jayashankar Bhupalpally district, not Hanamkonda",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kaleshwara Mukteswara Swamy Temple",
+   "fromState": "telangana",
+   "fromDistrict": "Karimnagar",
+   "toState": "telangana",
+   "toDistrict": "Jayashankar Bhupalpally",
+   "confidence": "high",
+   "reason": "Kaleshwaram temple is at the confluence of Godavari and Pranahita in Kaleshwaram village, Jayashankar Bhupalpally district, not Karimnagar",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Trilinga Sanghameshwara Temple",
+   "fromState": "telangana",
+   "fromDistrict": "Karimnagar",
+   "toState": "telangana",
+   "toDistrict": "Jayashankar Bhupalpally",
+   "confidence": "high",
+   "reason": "Trilinga Sanghameshwara Temple is at Kaleshwaram in Jayashankar Bhupalpally district, not Karimnagar",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chaturdasha Temple",
+   "fromState": "tripura",
+   "fromDistrict": "Dhalai",
+   "toState": "tripura",
+   "toDistrict": "Gomati",
+   "confidence": "high",
+   "reason": "Chaturdasha Temple (Fourteen Goddess Temple) is located in Old Agartala, which is in Gomati district, not Dhalai.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rajbari National Park",
+   "fromState": "tripura",
+   "fromDistrict": "Dhalai",
+   "toState": "tripura",
+   "toDistrict": "Gomati",
+   "confidence": "high",
+   "reason": "Rajbari National Park (also known as Trishna Wildlife Sanctuary's Rajbari area) is located in Gomati district, not Dhalai.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Makhauda Dham",
+   "fromState": "uttar-pradesh",
+   "fromDistrict": "Ayodhya",
+   "toState": "uttar-pradesh",
+   "toDistrict": "Basti",
+   "confidence": "high",
+   "reason": "Makhauda Dham is located in Makhauda village, Basti district, not Ayodhya district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ramrekha Temple",
+   "fromState": "uttar-pradesh",
+   "fromDistrict": "Ayodhya",
+   "toState": "uttar-pradesh",
+   "toDistrict": "Basti",
+   "confidence": "high",
+   "reason": "Ramrekha Temple is located in Makhauda, Basti district, not Ayodhya district.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
