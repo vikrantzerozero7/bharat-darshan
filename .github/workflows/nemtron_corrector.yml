@@ -195,6 +195,10 @@ jobs:
               tourism/data/*.json state/seed/*.json state/district-seed/*.json 2>/dev/null || true
             git add -A -- tourism state 2>/dev/null || true
           }
+          # Stale git lock (killed process) -> add/commit/rebase sab fail.
+          # CI me koi doosra git process nahi chalta, isliye 2 min purana lock
+          # safe hata sakte hain.
+          find .git/index.lock -mmin +2 -delete 2>/dev/null || true
           SUMMARY="scanned ${{ steps.report.outputs.scanned || '0' }}, fixed ${{ steps.report.outputs.corrected || '0' }}, review ${{ steps.report.outputs.review || '0' }}"
           persist
           if git diff --cached --quiet; then
