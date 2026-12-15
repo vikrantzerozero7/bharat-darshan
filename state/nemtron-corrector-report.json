@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:04:29",
+ "generatedAt": "2026-12-15T09:15:27",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 2500,
+ "scanned": 3000,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -1331,6 +1331,113 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Chandaka Elephant Sanctuary",
+   "fromState": "odisha",
+   "fromDistrict": "Cuttack",
+   "toState": "odisha",
+   "toDistrict": "Khordha",
+   "confidence": "high",
+   "reason": "Chandaka Elephant Sanctuary (Chandaka-Dampara Wildlife Sanctuary) is located on the outskirts of Bhubaneswar in Khordha district, Odisha. The current assignment to Cuttack is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Baba Bhusandeswar Temple",
+   "fromState": "odisha",
+   "fromDistrict": "Cuttack",
+   "toState": "odisha",
+   "toDistrict": "Balasore",
+   "confidence": "high",
+   "reason": "Located in Bhograi block, Balasore district, Odisha (not Cuttack)",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Deeg Palace",
+   "fromState": "rajasthan",
+   "fromDistrict": "Deeg",
+   "toState": "rajasthan",
+   "toDistrict": "Bharatpur",
+   "confidence": "high",
+   "reason": "Deeg Palace is in Deeg town, Bharatpur district; Deeg is a tehsil, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dadhimati Mata Temple",
+   "fromState": "rajasthan",
+   "fromDistrict": "Banswara",
+   "toState": "rajasthan",
+   "toDistrict": "Nagaur",
+   "confidence": "high",
+   "reason": "Dadhimati Mata Temple (Got-Manglod) is located in Jayal tehsil, Nagaur district, Rajasthan; not Banswara.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Mukundara Hills Tiger Reserve",
+   "fromState": "rajasthan",
+   "fromDistrict": "Baran",
+   "toState": "rajasthan",
+   "toDistrict": "Kota",
+   "confidence": "high",
+   "reason": "Mukundara Hills Tiger Reserve spans Kota, Bundi, Chittorgarh, and Jhalawar districts; core area is in Kota district, Rajasthan.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Adi Annamalaiyar Temple, Adi Annamalai",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Theni",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tiruvannamalai",
+   "confidence": "high",
+   "reason": "Temple in Adi Annamalai village near Tiruvannamalai town, Tiruvannamalai district (not Theni)",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "seed",
+    "district-seed",
+    "district-seed",
+    "district-seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Aryankavu Sastha Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Tenkasi",
+   "toState": "kerala",
+   "toDistrict": "Kollam",
+   "confidence": "high",
+   "reason": "Temple located in Aryankavu, Kollam district, Kerala (not Tamil Nadu)",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -1349,6 +1456,9 @@
   "manipur",
   "meghalaya",
   "mizoram",
-  "nagaland"
+  "nagaland",
+  "odisha",
+  "rajasthan",
+  "tamil-nadu"
  ]
 }
