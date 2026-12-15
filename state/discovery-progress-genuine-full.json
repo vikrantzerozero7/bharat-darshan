@@ -664,7 +664,71 @@
    "Jalpaiguri",
    "Jhargram",
    "Kalimpong",
-   "Kolkata"
+   "Kolkata",
+   "Malda",
+   "Murshidabad",
+   "Nadia",
+   "North 24 Parganas",
+   "Paschim Bardhaman",
+   "Paschim Medinipur",
+   "Purba Bardhaman",
+   "Purba Medinipur",
+   "Purulia",
+   "Uttar Dinajpur"
+  ],
+  "andaman-nicobar": [
+   "Nicobar",
+   "North and Middle Andaman",
+   "South Andaman"
+  ],
+  "chandigarh": [
+   "Chandigarh"
+  ],
+  "dadra-nagar-haveli-daman-diu": [
+   "Dadra and Nagar Haveli",
+   "Daman",
+   "Diu"
+  ],
+  "delhi": [
+   "Central Delhi",
+   "East Delhi",
+   "New Delhi",
+   "North Delhi",
+   "Old Delhi",
+   "South Delhi",
+   "South East Delhi",
+   "South West Delhi",
+   "West Delhi"
+  ],
+  "jammu-kashmir": [
+   "Anantnag",
+   "Bandipore",
+   "Baramulla",
+   "Budgam",
+   "Doda",
+   "Ganderbal",
+   "Jammu",
+   "Kathua",
+   "Kishtwar",
+   "Kulgam",
+   "Poonch",
+   "Pulwama",
+   "Rajouri",
+   "Ramban",
+   "Reasi",
+   "Samba",
+   "Shopian",
+   "Srinagar",
+   "Udhampur"
+  ],
+  "ladakh": [
+   "Kargil",
+   "Leh"
+  ],
+  "puducherry": [
+   "Karaikal",
+   "Mahe",
+   "Puducherry"
   ]
  },
  "district_empty": {
@@ -848,6 +912,26 @@
   ],
   "uttarakhand": [
    "Udham Singh Nagar"
+  ],
+  "andaman-nicobar": [
+   "Port Blair"
+  ],
+  "delhi": [
+   "Delhi",
+   "North East Delhi",
+   "North West Delhi",
+   "Shahdara"
+  ],
+  "jammu-kashmir": [
+   "Kupwara"
+  ],
+  "ladakh": [
+   "Changthang",
+   "Drass",
+   "Nubra",
+   "Sankoo",
+   "Sham",
+   "Zanskar"
   ]
  },
  "district_partial": {},
@@ -1599,7 +1683,69 @@
   "west-bengal:Jalpaiguri": "2026-12-15T19:59:08",
   "west-bengal:Jhargram": "2026-12-15T19:59:09",
   "west-bengal:Kalimpong": "2026-12-15T20:00:01",
-  "west-bengal:Kolkata": "2026-12-15T20:02:05"
+  "west-bengal:Kolkata": "2026-12-15T20:02:05",
+  "west-bengal:Malda": "2026-12-15T20:02:08",
+  "west-bengal:Murshidabad": "2026-12-15T20:02:10",
+  "west-bengal:Nadia": "2026-12-15T20:02:10",
+  "west-bengal:North 24 Parganas": "2026-12-15T20:02:11",
+  "west-bengal:Paschim Bardhaman": "2026-12-15T20:02:11",
+  "west-bengal:Paschim Medinipur": "2026-12-15T20:02:12",
+  "west-bengal:Purba Bardhaman": "2026-12-15T20:02:12",
+  "west-bengal:Purba Medinipur": "2026-12-15T20:02:13",
+  "west-bengal:Purulia": "2026-12-15T20:03:00",
+  "west-bengal:Uttar Dinajpur": "2026-12-15T20:03:01",
+  "andaman-nicobar:Nicobar": "2026-12-15T20:03:02",
+  "andaman-nicobar:North and Middle Andaman": "2026-12-15T20:03:03",
+  "andaman-nicobar:Port Blair": "2026-12-15T20:03:03",
+  "andaman-nicobar:South Andaman": "2026-12-15T20:03:04",
+  "chandigarh:Chandigarh": "2026-12-15T20:03:04",
+  "dadra-nagar-haveli-daman-diu:Dadra and Nagar Haveli": "2026-12-15T20:03:05",
+  "dadra-nagar-haveli-daman-diu:Daman": "2026-12-15T20:03:06",
+  "dadra-nagar-haveli-daman-diu:Diu": "2026-12-15T20:03:06",
+  "delhi:Central Delhi": "2026-12-15T20:04:01",
+  "delhi:Delhi": "2026-12-15T20:05:04",
+  "delhi:East Delhi": "2026-12-15T20:05:04",
+  "delhi:New Delhi": "2026-12-15T20:05:05",
+  "delhi:North Delhi": "2026-12-15T20:05:05",
+  "delhi:North East Delhi": "2026-12-15T20:05:06",
+  "delhi:North West Delhi": "2026-12-15T20:05:07",
+  "delhi:Old Delhi": "2026-12-15T20:05:07",
+  "delhi:Shahdara": "2026-12-15T20:06:00",
+  "delhi:South Delhi": "2026-12-15T20:06:01",
+  "delhi:South East Delhi": "2026-12-15T20:06:01",
+  "delhi:South West Delhi": "2026-12-15T20:06:02",
+  "delhi:West Delhi": "2026-12-15T20:06:02",
+  "jammu-kashmir:Anantnag": "2026-12-15T20:06:03",
+  "jammu-kashmir:Bandipore": "2026-12-15T20:06:03",
+  "jammu-kashmir:Baramulla": "2026-12-15T20:06:04",
+  "jammu-kashmir:Budgam": "2026-12-15T20:06:05",
+  "jammu-kashmir:Doda": "2026-12-15T20:06:05",
+  "jammu-kashmir:Ganderbal": "2026-12-15T20:07:00",
+  "jammu-kashmir:Jammu": "2026-12-15T20:07:02",
+  "jammu-kashmir:Kathua": "2026-12-15T20:07:02",
+  "jammu-kashmir:Kishtwar": "2026-12-15T20:07:03",
+  "jammu-kashmir:Kulgam": "2026-12-15T20:07:03",
+  "jammu-kashmir:Kupwara": "2026-12-15T20:07:04",
+  "jammu-kashmir:Poonch": "2026-12-15T20:07:05",
+  "jammu-kashmir:Pulwama": "2026-12-15T20:07:05",
+  "jammu-kashmir:Rajouri": "2026-12-15T20:07:06",
+  "jammu-kashmir:Ramban": "2026-12-15T20:07:06",
+  "jammu-kashmir:Reasi": "2026-12-15T20:08:00",
+  "jammu-kashmir:Samba": "2026-12-15T20:08:01",
+  "jammu-kashmir:Shopian": "2026-12-15T20:08:01",
+  "jammu-kashmir:Srinagar": "2026-12-15T20:08:03",
+  "jammu-kashmir:Udhampur": "2026-12-15T20:08:03",
+  "ladakh:Changthang": "2026-12-15T20:08:04",
+  "ladakh:Drass": "2026-12-15T20:08:04",
+  "ladakh:Kargil": "2026-12-15T20:08:05",
+  "ladakh:Leh": "2026-12-15T20:08:05",
+  "ladakh:Nubra": "2026-12-15T20:08:06",
+  "ladakh:Sankoo": "2026-12-15T20:09:01",
+  "ladakh:Sham": "2026-12-15T20:09:01",
+  "ladakh:Zanskar": "2026-12-15T20:09:02",
+  "puducherry:Karaikal": "2026-12-15T20:09:02",
+  "puducherry:Mahe": "2026-12-15T20:09:03",
+  "puducherry:Puducherry": "2026-12-15T20:24:06"
  },
  "full_cycles": 10,
  "full_cycle_completed_at": "2026-12-15T18:25:30"
