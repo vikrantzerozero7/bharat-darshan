@@ -1,0 +1,259 @@
+{
+ "generatedAt": "2026-12-15T08:22:20",
+ "source": "nemtron corrector",
+ "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
+ "states": 35,
+ "places": 5611,
+ "scanned": 500,
+ "batches": 281,
+ "deadlineHit": false,
+ "dryRun": false,
+ "corrected": [
+  {
+   "name": "Poola Subbaiah Veligonda Project",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Markapuram",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Prakasam",
+   "confidence": "high",
+   "reason": "The Veligonda Project is located in the Nallamala forest area of Prakasam district; Markapuram is a town/assembly constituency, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kamakhya Temple",
+   "fromState": "assam",
+   "fromDistrict": "Guwahati",
+   "toState": "assam",
+   "toDistrict": "Kamrup Metropolitan",
+   "confidence": "high",
+   "reason": "Kamakhya Temple is located in Guwahati city, which falls under Kamrup Metropolitan district (not 'Guwahati' as a district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Majuli",
+   "fromState": "assam",
+   "fromDistrict": "Jorhat",
+   "toState": "assam",
+   "toDistrict": "Majuli",
+   "confidence": "high",
+   "reason": "Majuli is a river island and a separate district (Majuli district) since 2016, not Jorhat.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Umananda Temple",
+   "fromState": "assam",
+   "fromDistrict": "Guwahati",
+   "toState": "assam",
+   "toDistrict": "Kamrup Metropolitan",
+   "confidence": "high",
+   "reason": "Umananda Temple is on Peacock Island in the Brahmaputra at Guwahati, which is in Kamrup Metropolitan district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Joysagar Tank",
+   "fromState": "assam",
+   "fromDistrict": "Jorhat",
+   "toState": "assam",
+   "toDistrict": "Sivasagar",
+   "confidence": "high",
+   "reason": "Joysagar Tank is located in Sivasagar district (near Sivasagar town), not Jorhat district. The current assignment is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kareng Ghar",
+   "fromState": "assam",
+   "fromDistrict": "Charaideo",
+   "toState": "assam",
+   "toDistrict": "Sivasagar",
+   "confidence": "high",
+   "reason": "Kareng Ghar (Garhgaon Palace) is located in Garhgaon, Sivasagar district, Assam. Charaideo district was carved out later but the monument remains in Sivasagar district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lankeshwar Temple",
+   "fromState": "assam",
+   "fromDistrict": "Kamrup",
+   "toState": "assam",
+   "toDistrict": "Kamrup Metropolitan",
+   "confidence": "high",
+   "reason": "Lankeshwar Temple is located in Guwahati city, which falls under Kamrup Metropolitan district, Assam.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "seed",
+    "seed",
+    "seed",
+    "seed",
+    "seed",
+    "district-seed",
+    "district-seed",
+    "district-seed",
+    "district-seed",
+    "district-seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Netravali Wildlife Sanctuary",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Netravali Wildlife Sanctuary is located in Sanguem taluka, South Goa district, Goa. 'Kushavati' is a river/area, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Fort of São Tiago of Banastarim",
+   "fromState": "goa",
+   "fromDistrict": "South Goa",
+   "toState": "goa",
+   "toDistrict": "North Goa",
+   "confidence": "high",
+   "reason": "Banastarim is in Tiswadi taluka, North Goa district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shanta Durga Temple",
+   "fromState": "goa",
+   "fromDistrict": "North Goa",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Shri Shantadurga Temple at Kavlem is in Ponda taluka, South Goa district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "seed",
+    "seed",
+    "district-seed",
+    "district-seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahadev Temple, Tambdi Surla",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Tambdi Surla is in Sanguem taluka, South Goa district; Kushavati is not a district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shri Damodar Sansthaan, Goa",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Shri Damodar Temple is located in Zambaulim, Quepem taluka, South Goa district. Kushavati is a historical name/river, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Usgalimal rock engravings",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Usgalimal rock engravings are located in Usgalimal village, Sanguem taluka, South Goa district. Kushavati is the river name, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Cabo de Rama Fort",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Cabo de Rama Fort is located in Cabo de Rama, Canacona taluka, South Goa district. Kushavati is not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Cotigao Wildlife Sanctuary",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Cotigao Wildlife Sanctuary is located in Cotigao, Canacona taluka, South Goa district. Kushavati is not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  }
+ ],
+ "review": [],
+ "unresolved": 0,
+ "statesTouched": [
+  "andhra-pradesh",
+  "assam",
+  "goa"
+ ]
+}
