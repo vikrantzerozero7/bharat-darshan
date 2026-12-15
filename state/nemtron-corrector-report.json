@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T10:33:49",
+ "generatedAt": "2026-12-15T10:37:09",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 5500,
+ "scanned": 5611,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -3594,6 +3594,230 @@
    "toDistrict": "Basti",
    "confidence": "high",
    "reason": "Ramrekha Temple is located in Makhauda, Basti district, not Ayodhya district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Roshanara Bagh",
+   "fromState": "delhi",
+   "fromDistrict": "Central Delhi",
+   "toState": "delhi",
+   "toDistrict": "North Delhi",
+   "confidence": "high",
+   "reason": "Roshanara Bagh is in Shakti Nagar, North Delhi district (not Central Delhi).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Talkatora Gardens",
+   "fromState": "delhi",
+   "fromDistrict": "Central Delhi",
+   "toState": "delhi",
+   "toDistrict": "New Delhi",
+   "confidence": "high",
+   "reason": "Talkatora Gardens is near President's Estate, New Delhi district (not Central Delhi).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Aastha Kunj",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Aastha Kunj is in Nehru Place area, South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jahaz Mahal",
+   "fromState": "delhi",
+   "fromDistrict": "South East Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Jahaz Mahal is in Mehrauli, South Delhi district (not South East Delhi).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Aurangzeb's Sheesh Mahal",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "North Delhi",
+   "confidence": "high",
+   "reason": "Aurangzeb's Sheesh Mahal (Shalimar Bagh) is located in Shalimar Bagh area, which falls under North Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Garden of Five Senses",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Garden of Five Senses is located at Said-ul-Ajaib village near Saket, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Wall of Truth",
+   "fromState": "delhi",
+   "fromDistrict": "North West Delhi",
+   "toState": "delhi",
+   "toDistrict": "New Delhi",
+   "confidence": "high",
+   "reason": "Wall of Truth (Sikh Memorial) is located at Rakab Ganj Sahib, near Parliament Street, which falls under New Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Coronation Park, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "North Delhi",
+   "confidence": "high",
+   "reason": "Coronation Park is located near Kingsway Camp, GT Karnal Road, which falls under North Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bharat Darshan Park",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "West Delhi",
+   "confidence": "high",
+   "reason": "Bharat Darshan Park is located in Punjabi Bagh, which falls under West Delhi district (not Old Delhi).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Krishansar Lake",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Bandipore",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Ganderbal",
+   "confidence": "high",
+   "reason": "Krishansar Lake is located near Sonamarg in Ganderbal district (not Bandipore).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Vishansar Lake",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Bandipore",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Ganderbal",
+   "confidence": "high",
+   "reason": "Vishansar Lake is located near Sonamarg in Ganderbal district (not Bandipore).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Baglihar Dam",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Doda",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Ramban",
+   "confidence": "high",
+   "reason": "Baglihar Dam is located on the Chenab River at Baglihar village in Ramban district (created from Doda in 2007).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sanasar",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Anantnag",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Ramban",
+   "confidence": "high",
+   "reason": "Sanasar is a hill station in Ramban district (formerly part of Doda), not Anantnag.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chiranbal",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Kishtwar",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Kulgam",
+   "confidence": "high",
+   "reason": "Chiranbal meadows are near Kulgam town in Kulgam district, not Kishtwar.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Zangla Monastery",
+   "fromState": "ladakh",
+   "fromDistrict": "Zanskar",
+   "toState": "ladakh",
+   "toDistrict": "Kargil",
+   "confidence": "high",
+   "reason": "Zangla Monastery is located in the Zanskar tehsil of Kargil district in Ladakh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nubra",
+   "fromState": "ladakh",
+   "fromDistrict": "Nubra",
+   "toState": "ladakh",
+   "toDistrict": "Leh",
+   "confidence": "high",
+   "reason": "Nubra is a subdivision/tehsil within Leh district of Ladakh; Nubra is not a revenue district.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
