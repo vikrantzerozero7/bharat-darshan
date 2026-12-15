@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:30:21",
+ "generatedAt": "2026-12-15T09:44:10",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 3500,
+ "scanned": 4000,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -1718,19 +1718,794 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Belur Math",
+   "fromState": "west-bengal",
+   "fromDistrict": "North 24 Parganas",
+   "toState": "west-bengal",
+   "toDistrict": "Howrah",
+   "confidence": "high",
+   "reason": "Belur Math headquarters of Ramakrishna Mission is in Howrah city, Howrah district (not North 24 Parganas)",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Fort William, West Bengal",
+   "fromState": "west-bengal",
+   "fromDistrict": "North 24 Parganas",
+   "toState": "west-bengal",
+   "toDistrict": "Kolkata",
+   "confidence": "high",
+   "reason": "Fort William is situated in the Maidan area of Kolkata, which is in Kolkata district, not North 24 Parganas.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mahananda Wildlife Sanctuary",
+   "fromState": "west-bengal",
+   "fromDistrict": "Uttar Dinajpur",
+   "toState": "west-bengal",
+   "toDistrict": "Darjeeling",
+   "confidence": "high",
+   "reason": "Mahananda Wildlife Sanctuary is located in the Darjeeling district (near Siliguri), not Uttar Dinajpur.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Cellular Jail",
+   "fromState": "andaman-nicobar",
+   "fromDistrict": "Port Blair",
+   "toState": "andaman-nicobar",
+   "toDistrict": "South Andaman",
+   "confidence": "high",
+   "reason": "Cellular Jail is located in Port Blair, which is the headquarters of South Andaman district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ross Island",
+   "fromState": "andaman-nicobar",
+   "fromDistrict": "Port Blair",
+   "toState": "andaman-nicobar",
+   "toDistrict": "South Andaman",
+   "confidence": "high",
+   "reason": "Ross Island (Netaji Subhas Chandra Bose Island) lies near Port Blair in South Andaman district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Havelock Island",
+   "fromState": "andaman-nicobar",
+   "fromDistrict": "Port Blair",
+   "toState": "andaman-nicobar",
+   "toDistrict": "South Andaman",
+   "confidence": "high",
+   "reason": "Havelock Island (Swaraj Dweep) is part of Ritchie's Archipelago and administratively falls under South Andaman district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Neil Island",
+   "fromState": "andaman-nicobar",
+   "fromDistrict": "Port Blair",
+   "toState": "andaman-nicobar",
+   "toDistrict": "South Andaman",
+   "confidence": "high",
+   "reason": "Neil Island (Shaheed Dweep) is part of Ritchie's Archipelago and administratively falls under South Andaman district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mount Harriet National Park",
+   "fromState": "andaman-nicobar",
+   "fromDistrict": "Port Blair",
+   "toState": "andaman-nicobar",
+   "toDistrict": "South Andaman",
+   "confidence": "high",
+   "reason": "Mount Harriet National Park is located on the South Andaman Island, near Port Blair, in South Andaman district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Qutub Minar",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Qutub Minar is located in Mehrauli area, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Red Fort",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Red Fort is located in Old Delhi area, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Humayun's Tomb",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Humayun's Tomb is located in Nizamuddin East area, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lotus Temple",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Lotus Temple is located in Kalkaji area, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Akshardham Temple",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "East Delhi",
+   "confidence": "high",
+   "reason": "Akshardham Temple is located on the banks of Yamuna in Pandav Nagar area, which falls under East Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jama Masjid",
+   "fromState": "delhi",
+   "fromDistrict": "Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Jama Masjid is located in Old Delhi area, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Asola Bhatti Wildlife Sanctuary",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Asola Bhatti Wildlife Sanctuary is located on the Southern Ridge near Tughlakabad, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chhatarpur Temple",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Chhatarpur Temple (Shri Adhya Katyayani Shakti Peetham) is located in Chhatarpur area, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ghalib Museum",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Ghalib Museum is located in Ghalib Academy building near Mata Sundari Railway Colony in Old Delhi area, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ghalib ki Haveli",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located in Ballimaran, Chandni Chowk area which falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jagannath Temple, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located in Hauz Khas area which falls under South Delhi district, but the famous Jagannath Temple is in Thyagraj Nagar near INA, which is in South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Laxminarayan Temple",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Also known as Birla Mandir, located on Mandir Marg near Connaught Place, falls under New Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shankar's International Dolls Museum",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located on Bahadur Shah Zafar Marg near ITO, falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Siri Fort",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Located near Hauz Khas and Asian Games Village, falls under South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tughlaqabad Fort",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South East Delhi",
+   "confidence": "high",
+   "reason": "Located on Mehrauli-Badarpur Road in Tughlaqabad area, falls under South East Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Chittaranjan Park Kali Mandir",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Located in Chittaranjan Park (CR Park), falls under South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dr. Ambedkar National Memorial",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "New Delhi",
+   "confidence": "high",
+   "reason": "Located at 26 Alipur Road in Civil Lines area, falls under North Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Hijron Ka Khanqah",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Located in Mehrauli Archaeological Park area, falls under South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Khair-ul-Manzil",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located opposite Purana Qila on Mathura Road, falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Khirki Masjid",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Located in Khirki Village near Malviya Nagar, falls under South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Partition Museum, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located in Dara Shikoh Library Building at Kashmere Gate, falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Raj Ghat and associated memorials",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Located on Mahatma Gandhi Marg near Ring Road, falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sanjay Lake",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "East Delhi",
+   "confidence": "high",
+   "reason": "Located in Trilokpuri area near Mayur Vihar, falls under East Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shakti sthal",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Memorial of Indira Gandhi located near Raj Ghat on Mahatma Gandhi Marg, falls under Central Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shani Dham Temple",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South West Delhi",
+   "confidence": "high",
+   "reason": "Shani Dham Temple is located in Chhatarpur, which falls under South West Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shri Atma Vallabh Jain Smarak",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "North Delhi",
+   "confidence": "high",
+   "reason": "Shri Atma Vallabh Jain Smarak is located in GT Karnal Road area, which falls under North Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tomb of Bahlul Lodi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Tomb of Bahlul Lodi is located in Chirag Delhi, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tomb of Sikandar Lodi",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Tomb of Sikandar Lodi is located in Lodhi Gardens, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Uttara Guruvayurappan Temple",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South West Delhi",
+   "confidence": "high",
+   "reason": "Uttara Guruvayurappan Temple is located in Sector 7, R.K. Puram, which falls under South West Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Bara Gumbad",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Bara Gumbad is located in Lodhi Gardens, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Begumpur Mosque",
+   "fromState": "delhi",
+   "fromDistrict": "New Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Begumpur Mosque is located in Begumpur village near Malviya Nagar, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ludlow Castle, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Ludlow Castle is located in Civil Lines area, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Moth Ki Masjid",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Moth Ki Masjid is located in Masjid Moth village near South Extension, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Mutiny Memorial",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Mutiny Memorial is located on the Ridge near Hindu Rao Hospital in Civil Lines, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Qadam Sharif",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Qadam Sharif (Dargah of Shah Turkman Bayabani) is located in Paharganj area, which falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shanti Stupa, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Shanti Stupa (Vishwa Shanti Stupa) is located in Indraprastha Park near Ring Road, which falls under South Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Hirpora Wildlife Sanctuary",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Kulgam",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Shopian",
+   "confidence": "high",
+   "reason": "Hirpora Wildlife Sanctuary is located in Shopian district of Jammu and Kashmir UT, not Kulgam",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jamia Masjid, Shopian",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Srinagar",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Shopian",
+   "confidence": "high",
+   "reason": "The name explicitly mentions Shopian; the current assignment to Srinagar is incorrect.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kargil War Memorial",
+   "fromState": "ladakh",
+   "fromDistrict": "Drass",
+   "toState": "ladakh",
+   "toDistrict": "Kargil",
+   "confidence": "high",
+   "reason": "War memorial located in Drass town, which is in Kargil district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Prasanthi Nilayam",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Anantapur",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Sathya Sai",
+   "confidence": "high",
+   "reason": "Prasanthi Nilayam is in Puttaparthi, which is now in Sri Sathya Sai district (formed 2022 from Anantapur).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shree Shyam Mandir, Guwahati",
+   "fromState": "assam",
+   "fromDistrict": "Guwahati",
+   "toState": "assam",
+   "toDistrict": "Kamrup Metropolitan",
+   "confidence": "high",
+   "reason": "Guwahati is a city, not a district. Shree Shyam Mandir is located in Guwahati city, which falls under Kamrup Metropolitan district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Srimanta Sankardev Kalakshetra",
+   "fromState": "assam",
+   "fromDistrict": "Guwahati",
+   "toState": "assam",
+   "toDistrict": "Kamrup Metropolitan",
+   "confidence": "high",
+   "reason": "Srimanta Sankardev Kalakshetra is located in Guwahati city, which falls under Kamrup Metropolitan district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rajbag Beach",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Rajbag Beach is located near Canacona in South Goa district; Kushavati is a river, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
- "review": [],
+ "review": [
+  {
+   "name": "Lal Masjid, Delhi",
+   "state": "delhi",
+   "district": "Old Delhi",
+   "suggestedState": "delhi",
+   "suggestedDistrict": "Central Delhi",
+   "confidence": "medium",
+   "reason": "Multiple Lal Masjids exist; the notable one near Red Fort falls under Central Delhi district"
+  }
+ ],
  "unresolved": 1,
  "statesTouched": [
+  "andaman-nicobar",
   "andhra-pradesh",
   "assam",
+  "delhi",
   "goa",
   "haryana",
   "himachal-pradesh",
+  "jammu-kashmir",
   "jharkhand",
   "karnataka",
   "kerala",
+  "ladakh",
   "madhya-pradesh",
   "maharashtra",
   "manipur",
@@ -1743,6 +2518,7 @@
   "telangana",
   "tripura",
   "uttar-pradesh",
-  "uttarakhand"
+  "uttarakhand",
+  "west-bengal"
  ]
 }
