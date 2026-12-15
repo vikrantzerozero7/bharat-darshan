@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T08:33:28",
+ "generatedAt": "2026-12-15T08:43:41",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5611,
- "scanned": 1000,
+ "scanned": 1500,
  "batches": 281,
  "deadlineHit": false,
  "dryRun": false,
@@ -436,6 +436,231 @@
    "toDistrict": "Vijayanagara",
    "confidence": "high",
    "reason": "The UNESCO Virupaksha Temple is in Hampi, which is in Vijayanagara district (not Bagalkote).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ghati Subramanya",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Ghati Subramanya temple is located in Doddaballapur taluk of Bengaluru Rural district, not Bengaluru North (which is a taluk/subdivision).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Makalidurga",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Makalidurga hill fort is near Doddaballapur in Bengaluru Rural district, not Bengaluru North.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Thippagondanahalli Reservoir",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "T.G. Halli Reservoir is located in Nelamangala taluk of Bengaluru Rural district, not Bengaluru North.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Janapada Loka",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru South",
+   "toState": "karnataka",
+   "toDistrict": "Ramanagara",
+   "confidence": "high",
+   "reason": "Janapada Loka folk museum is located in Ramanagara town, Ramanagara district, not Bengaluru South.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Revanasiddeshwara Betta",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru South",
+   "toState": "karnataka",
+   "toDistrict": "Ramanagara",
+   "confidence": "high",
+   "reason": "Revanasiddeshwara Betta (Ramanagara Hills) is located in Ramanagara town, Ramanagara district, not Bengaluru South.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Savandurga",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru South",
+   "toState": "karnataka",
+   "toDistrict": "Ramanagara",
+   "confidence": "high",
+   "reason": "Savandurga hill is located in Magadi taluk of Ramanagara district, not Bengaluru South.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Agumbe Rainforest Research Station",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Agumbe and its research station are located in Shivamogga district (formerly Shimoga), Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ikkeri",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Ikkeri is a historical town in Shivamogga district, Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kaitabheshvara Temple, Kubatur",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Kubatur (Kubatoor) with the Kaitabheshvara Temple is in Shivamogga district, Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Keladi",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Keladi is a historic temple town in Shivamogga district, Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kundadri",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Kundadri hill and Jain temple are located in Shivamogga district, Karnataka.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lakshmi Narasimha Temple, Bhadravati",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Bhadravati is a city in Shivamogga district, Karnataka, housing the Lakshmi Narasimha Temple.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Venugopalaswamy Temple, Devanahalli",
+   "fromState": "karnataka",
+   "fromDistrict": "Bengaluru North",
+   "toState": "karnataka",
+   "toDistrict": "Bengaluru Urban",
+   "confidence": "high",
+   "reason": "Devanahalli is in Bengaluru Rural district, not Bengaluru North (which is a subdivision, not a revenue district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ramachandrapura Mutt",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Shri Ramachandrapura Math is located in Hosanagara, Shivamogga district (formerly Shimoga).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Agumbe",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Agumbe is a village in Thirthahalli taluk, Shivamogga district.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
