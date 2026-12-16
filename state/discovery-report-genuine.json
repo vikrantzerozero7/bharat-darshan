@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T14:56:25",
+ "at": "2026-12-16T09:08:29",
  "sources": [
   "category"
  ],
@@ -547,8 +547,8 @@
   "andhra-pradesh:Nellore": {
    "state": "andhra-pradesh",
    "district": "Nellore",
-   "candidates": 12,
-   "considered": 2,
+   "candidates": 30,
+   "considered": 19,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 192,
@@ -562,9 +562,94 @@
      "category": "Buildings and structures in Nellore district"
     },
     {
+     "title": "Sri Ranganayaka Swamy Temple",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
      "title": "Meenakshi Power Plant Nellore",
      "reason": "non-tourist place",
      "category": "Buildings and structures in Nellore district"
+    },
+    {
+     "title": "Golagamudi Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Jain temple",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Jonnawada Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Kasmur Dargah",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Penchalakona Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Sri Mulasthaneswara Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Sri Venugopla Swamy Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Sullurupet Temples",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Talpagiri Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Tikkana",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Pulicat Wildlife Sanctuary",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Sri Narasimhaswamy Wildlife",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Krishnapatnam Beach",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Mypadu Beach",
+     "reason": "district mismatch (Sri Potti Sriramulu Nellore)",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Nelapattu Bird Sanctuary",
+     "reason": "district mismatch (Tirupati)",
+     "category": "List of tourist attractions in Nellore: tourism section"
+    },
+    {
+     "title": "Udayagiri, Andhra Pradesh",
+     "reason": "district mismatch (Sri Potti Sriramulu Nellore)",
+     "category": "List of tourist attractions in Nellore: tourism section"
     }
    ]
   },
@@ -976,24 +1061,73 @@
   "andhra-pradesh:Vizianagaram": {
    "state": "andhra-pradesh",
    "district": "Vizianagaram",
-   "candidates": 8,
-   "considered": 2,
+   "candidates": 15,
+   "considered": 9,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 192,
    "added": [],
-   "merged": [],
+   "merged": [
+    {
+     "parent": "andhra-pradesh-vizianagaram-fort",
+     "parentName": "Vizianagaram Fort",
+     "name": "Pydithalli Ammavari Temple",
+     "lat": 18.1089,
+     "lon": 83.4065,
+     "category": "Temple",
+     "distanceKm": 0.48,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "Tourism in Vizianagaram: tourism section",
+     "nemtron": true
+    }
+   ],
    "review": 0,
    "rejected": [
+    {
+     "title": "Ponduru",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
     {
      "title": "Vizianagaram Estate",
      "reason": "nemtron: organisation - not a tourist place",
      "category": "Buildings and structures in Vizianagaram district"
     },
     {
+     "title": "Bobbili",
+     "reason": "duplicate of Bobbili Fort (100% duplicate - already available)",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
+    {
      "title": "Dr PVG Raju ACA Sports Complex",
      "reason": "non-tourist place",
      "category": "Buildings and structures in Vizianagaram district"
+    },
+    {
+     "title": "Jami Vruksham",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
+    {
+     "title": "Kumili Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
+    {
+     "title": "Punyagiri temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
+    {
+     "title": "Pydithalli Ammavari Temple",
+     "reason": "merged into Vizianagaram Fort",
+     "category": "Tourism in Vizianagaram: tourism section"
+    },
+    {
+     "title": "Venu Gopala Swamy Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Vizianagaram: tourism section"
     }
    ]
   },
@@ -2280,7 +2414,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2309,7 +2443,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2334,15 +2468,80 @@
   "bihar:Aurangabad": {
    "state": "bihar",
    "district": "Aurangabad",
-   "candidates": 8,
-   "considered": 3,
+   "candidates": 21,
+   "considered": 16,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
    "rejected": [
+    {
+     "title": "Rohilagad Caves",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Rudreshwar Caves",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Bhokardan Caves",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Brahmani Caves",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Renuka",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Lakshmi",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Khandoba",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Ganesha temple, Rajur Ganapati",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Banda Singh Bahadur",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Gurdwara Mata Sahib",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Gurdwara Shikar Ghat Sahib",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Gurdwara Mal Tekari Sahib",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
+    {
+     "title": "Gurdwara Sangat Sahib",
+     "reason": "district unconfirmed by online api",
+     "category": "Tourism in Marathwada: tourism section"
+    },
     {
      "title": "Chandra Prabha Sanctuary",
      "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
@@ -2367,7 +2566,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2396,7 +2595,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2425,7 +2624,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2464,7 +2663,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -2512,7 +2711,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2541,7 +2740,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -2557,7 +2756,7 @@
      "source": "Tourist attractions in Darbhanga district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "bihar-darbhanga-fort",
@@ -2609,7 +2808,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2638,7 +2837,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -2763,7 +2962,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2792,7 +2991,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2821,7 +3020,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2850,7 +3049,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2879,7 +3078,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2908,7 +3107,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2937,7 +3136,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2966,7 +3165,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -2995,7 +3194,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3024,7 +3223,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -3113,7 +3312,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3142,7 +3341,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3171,7 +3370,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -3260,7 +3459,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3285,13 +3484,41 @@
   "bihar:Patna": {
    "state": "bihar",
    "district": "Patna",
-   "candidates": 51,
-   "considered": 32,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 127,
-   "added": [],
+   "candidates": 72,
+   "considered": 51,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 130,
+   "added": [
+    {
+     "name": "Maner, Bihar",
+     "district": "Patna",
+     "category": "Dargah",
+     "wikidata": "",
+     "lat": 25.65,
+     "lon": 84.88,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
    "merged": [
+    {
+     "parent": "bihar-jal-mandir",
+     "parentName": "Jal Mandir",
+     "name": "Pawapuri",
+     "lat": 25.09167,
+     "lon": 85.53889,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pawapuri",
+     "wikidata": "Q3634793",
+     "source": "List of tourist attractions in Patna: tourism section",
+     "nemtron": true
+    },
     {
      "parent": "bihar-mahavir-mandir",
      "parentName": "Mahavir Mandir",
@@ -3331,7 +3558,7 @@
      "source": "Tourist attractions in Patna",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "bihar-golghar",
@@ -3399,6 +3626,45 @@
      "nemtron": true
     },
     {
+     "parent": "bihar-odantapuri",
+     "parentName": "Odantapuri",
+     "name": "Bihar Sharif",
+     "lat": 25.197,
+     "lon": 85.518,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bihar_Sharif",
+     "wikidata": "",
+     "source": "List of tourist attractions in Patna: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-mahabodhi-temple",
+     "parentName": "Mahabodhi Temple",
+     "name": "Bodh Gaya",
+     "lat": 24.695,
+     "lon": 84.9925,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+     "wikidata": "",
+     "source": "List of tourist attractions in Patna: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-chatta-masjid",
+     "parentName": "Chatta Masjid",
+     "name": "Gaya, India",
+     "lat": 24.79642,
+     "lon": 85.00495,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gaya,_India",
+     "wikidata": "",
+     "source": "List of tourist attractions in Patna: tourism section",
+     "nemtron": true
+    },
+    {
      "parent": "bihar-patna-museum",
      "parentName": "Patna Museum",
      "name": "Bharatiya Nritya Kala Mandir",
@@ -3408,6 +3674,19 @@
      "distanceKm": 0.43,
      "wikiUrl": "https://en.wikipedia.org/wiki/Bharatiya_Nritya_Kala_Mandir",
      "wikidata": "Q16951487",
+     "source": "Tourist attractions in Patna",
+     "nemtron": true
+    },
+    {
+     "parent": "bihar-gandhi-maidan@patna",
+     "parentName": "Gandhi Maidan",
+     "name": "Dr. A. P. J. Abdul Kalam Science City",
+     "lat": 25.6097,
+     "lon": 85.172,
+     "category": "Museum",
+     "distanceKm": 0.49,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dr._A._P._J._Abdul_Kalam_Science_City",
+     "wikidata": "Q85757572",
      "source": "Tourist attractions in Patna",
      "nemtron": true
     },
@@ -3533,6 +3812,16 @@
    "review": 0,
    "rejected": [
     {
+     "title": "Nalanda mahavihara",
+     "reason": "duplicate of Nalanda (71% duplicate - already available)",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Pawapuri",
+     "reason": "merged into Jal Mandir",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
      "title": "Biscomaun Bhawan",
      "reason": "nemtron: organisation - Government office, not tourist attraction",
      "category": "Buildings and structures in Patna"
@@ -3603,6 +3892,56 @@
      "category": "Buildings and structures in Patna"
     },
     {
+     "title": "Bankipore",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Bihar Sharif",
+     "reason": "merged into Odantapuri",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Bihta",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Bodh Gaya",
+     "reason": "merged into Mahabodhi Temple",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Danapur",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Darbhanga",
+     "reason": "duplicate of Darbhanga Fort (100% duplicate - already available)",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Gaya, India",
+     "reason": "merged into Chatta Masjid",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Kankarbagh",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Masaurhi",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Vaishali",
+     "reason": "duplicate",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
      "title": "1, Aney Marg",
      "reason": "nemtron: organisation - Government residence, not a tourist site",
      "category": "Buildings and structures in Patna"
@@ -3615,6 +3954,11 @@
     {
      "title": "Bharatiya Nritya Kala Mandir",
      "reason": "merged into Patna Museum",
+     "category": "Tourist attractions in Patna"
+    },
+    {
+     "title": "Dr. A. P. J. Abdul Kalam Science City",
+     "reason": "merged into Gandhi Maidan",
      "category": "Tourist attractions in Patna"
     },
     {
@@ -3678,6 +4022,21 @@
      "category": "Tourist attractions in Patna"
     },
     {
+     "title": "Khagaul",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Birla Mandir",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Bihar",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Neminatha",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
      "title": "Chandra Prabha Sanctuary",
      "reason": "nemtron: belongs to Uttar Pradesh, not Bihar",
      "category": "Review queue retry"
@@ -3691,6 +4050,16 @@
      "title": "Raiganj Wildlife Sanctuary",
      "reason": "nemtron: belongs to West Bengal, not Bihar",
      "category": "Review queue retry"
+    },
+    {
+     "title": "Hajipur",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Sonpur, Bihar",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Patna: tourism section"
     }
    ]
   },
@@ -3701,7 +4070,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3750,7 +4119,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3784,7 +4153,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3813,7 +4182,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3842,7 +4211,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3871,7 +4240,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -3900,7 +4269,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [
     {
@@ -3916,7 +4285,7 @@
      "source": "Tourism in Bihar: Ecological tourism",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "bihar-punaura-dham",
@@ -3993,7 +4362,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4022,7 +4391,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4051,7 +4420,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4085,7 +4454,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 127,
+   "seedTotal": 128,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4114,7 +4483,7 @@
    "considered": 15,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4203,7 +4572,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4257,7 +4626,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4306,7 +4675,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -4384,7 +4753,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4433,7 +4802,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4482,7 +4851,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -4560,7 +4929,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4614,7 +4983,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4673,7 +5042,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4732,7 +5101,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -4800,7 +5169,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4849,7 +5218,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4908,7 +5277,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -4962,7 +5331,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5011,7 +5380,7 @@
    "considered": 25,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5150,7 +5519,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5199,7 +5568,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5248,7 +5617,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5297,7 +5666,7 @@
    "considered": 23,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5426,7 +5795,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -5494,7 +5863,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5543,7 +5912,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5592,7 +5961,7 @@
    "considered": 14,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5676,7 +6045,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5725,7 +6094,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -5816,7 +6185,7 @@
    "considered": 13,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [
     {
@@ -5909,7 +6278,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -5958,7 +6327,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -6007,7 +6376,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -6056,7 +6425,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -6105,7 +6474,7 @@
    "considered": 12,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 202,
+   "seedTotal": 203,
    "added": [],
    "merged": [],
    "review": 0,
@@ -6176,26 +6545,11 @@
    "state": "chhattisgarh",
    "district": "Surguja",
    "candidates": 23,
-   "considered": 12,
-   "accepted": 1,
-   "picked": 1,
-   "seedTotal": 206,
-   "added": [
-    {
-     "name": "Haathi-pol",
-     "district": "Surguja",
-     "category": "Monument",
-     "wikidata": "",
-     "lat": null,
-     "lon": null,
-     "sources": [
-      "article",
-      "wikipedia",
-      "nemtron check",
-      "genuine pass"
-     ]
-    }
-   ],
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 203,
+   "added": [],
    "merged": [
     {
      "parent": "chhattisgarh-kudargarh",
@@ -6211,7 +6565,7 @@
      "nemtron": true
     }
    ],
-   "review": 1,
+   "review": 0,
    "rejected": [
     {
      "title": "Shiv temple",
@@ -6231,11 +6585,6 @@
     {
      "title": "Jogi-mara",
      "reason": "merged into Kudargarh",
-     "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
-    },
-    {
-     "title": "Haathi-pol",
-     "reason": "no reusable photo",
      "category": "Tourism in Chhattisgarh: Caves and archaeological sites"
     },
     {
@@ -6375,7 +6724,7 @@
      "source": "Churches in North Goa district",
      "nemtron": true,
      "similarity": 0.782,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "goa-se-cathedral",
@@ -6732,11 +7081,11 @@
   "gujarat:Ahmedabad": {
    "state": "gujarat",
    "district": "Ahmedabad",
-   "candidates": 81,
-   "considered": 39,
+   "candidates": 84,
+   "considered": 37,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -7141,19 +7490,6 @@
      "wikidata": "Q9318635",
      "source": "Tourist attractions in Ahmedabad",
      "nemtron": true
-    },
-    {
-     "parent": "gujarat-jethabhai-s-stepwell",
-     "parentName": "Jethabhai's Stepwell",
-     "name": "Malik Isan's Mosque",
-     "lat": 22.97915,
-     "lon": 72.59926,
-     "category": "Monument",
-     "distanceKm": 0.67,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Malik_Isan%27s_Mosque",
-     "wikidata": "Q19893590",
-     "source": "Mosques in Ahmedabad",
-     "nemtron": true
     }
    ],
    "review": 0,
@@ -7342,16 +7678,6 @@
      "title": "Garba Chowk",
      "reason": "non-tourist place",
      "category": "Buildings and structures in Ahmedabad"
-    },
-    {
-     "title": "Malik Isan's Mosque",
-     "reason": "merged into Jethabhai's Stepwell",
-     "category": "Mosques in Ahmedabad"
-    },
-    {
-     "title": "Sabarmati Central Jail",
-     "reason": "nemtron: organisation - Active prison, not a tourist attraction",
-     "category": "Buildings and structures in Ahmedabad"
     }
    ]
   },
@@ -7362,7 +7688,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7381,7 +7707,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7394,7 +7720,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7418,7 +7744,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7437,7 +7763,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7450,7 +7776,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7463,7 +7789,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7476,7 +7802,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7489,7 +7815,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7502,7 +7828,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -7518,7 +7844,7 @@
      "source": "Dang district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -7535,7 +7861,7 @@
     },
     {
      "title": "Rupgadh Fort",
-     "reason": "nemtron: different district",
+     "reason": "district mismatch (Tapi)",
      "category": "Dang district: tourism section"
     },
     {
@@ -7552,7 +7878,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7565,7 +7891,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7599,7 +7925,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7618,7 +7944,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7631,7 +7957,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -7809,7 +8135,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7822,7 +8148,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7835,7 +8161,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -7963,7 +8289,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7976,7 +8302,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -7989,7 +8315,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8055,7 +8381,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8074,7 +8400,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8093,7 +8419,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8106,7 +8432,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8119,7 +8445,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8152,7 +8478,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8165,7 +8491,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8203,7 +8529,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8237,13 +8563,28 @@
   "gujarat:Surat": {
    "state": "gujarat",
    "district": "Surat",
-   "candidates": 14,
-   "considered": 2,
+   "candidates": 20,
+   "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Surat",
+     "lat": 21.205,
+     "lon": 72.84,
+     "category": "",
+     "distanceKm": 1.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surat",
+     "wikidata": "",
+     "source": "List of tourist attractions in Surat: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
     {
      "parent": "gujarat-surat-castle",
      "parentName": "Surat Castle",
@@ -8261,6 +8602,11 @@
    "review": 0,
    "rejected": [
     {
+     "title": "Surat",
+     "reason": "similar 71% merged into Surat Castle",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
      "title": "Heritage Square",
      "reason": "merged into Surat Castle",
      "category": "Tourist attractions in Surat"
@@ -8269,6 +8615,26 @@
      "title": "Morarji Desai Setu",
      "reason": "nemtron: place - Bridge not a leisure tourist spot",
      "category": "Buildings and structures in Surat"
+    },
+    {
+     "title": "Bedkuvadoor",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Bhadbhuja",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Bhavanivad",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Gaurav Path",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
     }
    ]
   },
@@ -8279,7 +8645,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8317,7 +8683,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8330,7 +8696,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [
     {
@@ -8442,7 +8808,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -8455,7 +8821,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 201,
+   "seedTotal": 202,
    "added": [],
    "merged": [],
    "review": 0,
@@ -9874,7 +10240,7 @@
      "source": "Tourist attractions in Shimla",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "himachal-pradesh-jakhu-temple",
@@ -10611,7 +10977,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -10677,7 +11043,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -10690,7 +11056,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -10735,10 +11101,10 @@
    "state": "karnataka",
    "district": "Bengaluru",
    "candidates": 129,
-   "considered": 46,
+   "considered": 45,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11202,11 +11568,6 @@
      "title": "Freedom Park, Bengaluru",
      "reason": "district mismatch (Bengaluru Urban)",
      "category": "Parks in Bengaluru"
-    },
-    {
-     "title": "Gandhi Bhavan, Bengaluru",
-     "reason": "district mismatch (Bengaluru Urban)",
-     "category": "Museums in Bengaluru"
     }
    ]
   },
@@ -11217,7 +11578,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11236,7 +11597,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11251,13 +11612,52 @@
   "karnataka:Bengaluru Urban": {
    "state": "karnataka",
    "district": "Bengaluru Urban",
-   "candidates": 30,
-   "considered": 21,
+   "candidates": 104,
+   "considered": 52,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Government Museum, Bengaluru",
+     "lat": 12.9747,
+     "lon": 77.5958,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Bengaluru",
+     "wikidata": "Q372869",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sri-gangamma-devi-temple",
+     "parentName": "Sri Gangamma Devi Temple",
+     "name": "Kadu Malleshwara Temple",
+     "lat": 13.00497,
+     "lon": 77.57145,
+     "category": "Temple",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kadu_Malleshwara_Temple",
+     "wikidata": "Q6345722",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-east-parade-church",
+     "parentName": "East Parade Church",
+     "name": "Kempegowda Museum",
+     "lat": 12.97409,
+     "lon": 77.61075,
+     "category": "Museum",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kempegowda_Museum",
+     "wikidata": "Q6387055",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
     {
      "parent": "karnataka-bangalore-fort",
      "parentName": "Bangalore Fort",
@@ -11272,6 +11672,58 @@
      "nemtron": true
     },
     {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Bengaluru Aquarium",
+     "lat": 12.9765,
+     "lon": 77.5986,
+     "category": "Museum",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bengaluru_Aquarium",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-dodda-ganeshana-gudi",
+     "parentName": "Dodda Ganeshana Gudi",
+     "name": "Bugle Rock",
+     "lat": 12.94303,
+     "lon": 77.56947,
+     "category": "Garden",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bugle_Rock",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Cubbon Park",
+     "lat": 12.975,
+     "lon": 77.59333,
+     "category": "Garden",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cubbon_Park",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-bangalore-fort",
+     "parentName": "Bangalore Fort",
+     "name": "Kote Jalakantheshwara temple",
+     "lat": 12.96142,
+     "lon": 77.57649,
+     "category": "Temple",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kote_Jalakantheshwara_temple",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
      "parent": "karnataka-bangalore-fort",
      "parentName": "Bangalore Fort",
      "name": "Kote Venkataramana Temple, Bengaluru",
@@ -11283,10 +11735,232 @@
      "wikidata": "",
      "source": "Bengaluru Urban district: tourism section",
      "nemtron": true
+    },
+    {
+     "parent": "karnataka-cheluvanarayana-swamy-temple",
+     "parentName": "Cheluvanarayana Swamy Temple",
+     "name": "Melukote",
+     "lat": 12.65944,
+     "lon": 76.64833,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Melukote",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Museum of Art & Photography",
+     "lat": 12.9745,
+     "lon": 77.5969,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Museum_of_Art_%26_Photography",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-national-gallery-of-modern-art-bengaluru",
+     "parentName": "National Gallery of Modern Art, Bengaluru",
+     "name": "National Military Memorial",
+     "lat": 12.98552,
+     "lon": 77.59046,
+     "category": "Monument",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Military_Memorial",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-halasuru-someshwara-temple-bangalore",
+     "parentName": "Halasuru Someshwara Temple, Bangalore",
+     "name": "Ramakrishna Math, Ulsoor",
+     "lat": 12.98031,
+     "lon": 77.62731,
+     "category": "Temple",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-rice-memorial-church",
+     "parentName": "Rice Memorial Church",
+     "name": "Ranganathaswamy Temple, Bengaluru",
+     "lat": 12.97026,
+     "lon": 77.57932,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Bengaluru",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-akkana-basadi",
+     "parentName": "Akkana Basadi",
+     "name": "Shravanabelagola",
+     "lat": 12.859,
+     "lon": 76.489,
+     "category": "Temple",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shravanabelagola",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-masjid-i-ala",
+     "parentName": "Masjid-i-Ala",
+     "name": "Srirangapatna",
+     "lat": 12.414,
+     "lon": 76.704,
+     "category": "Heritage Town",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "St. Andrew's Church, Bengaluru",
+     "lat": 12.97923,
+     "lon": 77.60419,
+     "category": "Monument",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Bengaluru",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-church-street-bengaluru",
+     "parentName": "Church Street, Bengaluru",
+     "name": "St. Mark's Cathedral, Bengaluru",
+     "lat": 12.97603,
+     "lon": 77.60015,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Cathedral,_Bengaluru",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-sree-dandu-mariamman-temple-bengaluru",
+     "parentName": "Sree Dandu Mariamman Temple, Bengaluru",
+     "name": "St. Mary's Basilica, Bengaluru",
+     "lat": 12.98419,
+     "lon": 77.60389,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Basilica,_Bengaluru",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Visvesvaraya Industrial and Technological Museum",
+     "lat": 12.9751,
+     "lon": 77.5964,
+     "category": "Museum",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Visvesvaraya_Industrial_and_Technological_Museum",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Jayaprakash Narayan Biodiversity Park",
+     "lat": 12.9716,
+     "lon": 77.5946,
+     "category": "Nature",
+     "distanceKm": 0.13,
+     "wikiUrl": "",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Madras Sappers Museum and Archives",
+     "lat": 12.9716,
+     "lon": 77.5946,
+     "category": "Museum",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madras_Sappers_Museum_and_Archives",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-ub-city",
+     "parentName": "UB City",
+     "name": "Law Museum Bangalore",
+     "lat": 12.9716,
+     "lon": 77.5946,
+     "category": "Museum",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Law_Museum_Bangalore",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-rice-memorial-church",
+     "parentName": "Rice Memorial Church",
+     "name": "Nehru Planetarium",
+     "lat": 12.9724,
+     "lon": 77.5806,
+     "category": "Museum",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nehru_Planetarium",
+     "wikidata": "",
+     "source": "List of tourist attractions in Bengaluru: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
    "rejected": [
+    {
+     "title": "Attara Kacheri",
+     "reason": "non-tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Bengaluru Palace",
+     "reason": "duplicate of Bangalore Palace (71% duplicate - already available)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Government Museum, Bengaluru",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Kadu Malleshwara Temple",
+     "reason": "merged into Sri Gangamma Devi Temple",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Kempegowda Museum",
+     "reason": "merged into East Parade Church",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
     {
      "title": "Magadi",
      "reason": "nemtron: town - Not a tourist destination",
@@ -11296,6 +11970,26 @@
      "title": "Tipu Sultan's Summer Palace",
      "reason": "merged into Bangalore Fort",
      "category": "Buildings and structures in Bengaluru Urban district"
+    },
+    {
+     "title": "Bengaluru Aquarium",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Bugle Rock",
+     "reason": "merged into Dodda Ganeshana Gudi",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Chickpet",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Cubbon Park",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
      "title": "Dodda Basavana Gudi",
@@ -11308,9 +12002,119 @@
      "category": "Bengaluru Urban district: tourism section"
     },
     {
+     "title": "Karnataka Chitrakala Parishath",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Kote Jalakantheshwara temple",
+     "reason": "merged into Bangalore Fort",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
      "title": "Kote Venkataramana Temple, Bengaluru",
      "reason": "merged into Bangalore Fort",
      "category": "Bengaluru Urban district: tourism section"
+    },
+    {
+     "title": "Mantri Square",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Masjid-e-Bilal",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Mayo Hall",
+     "reason": "list-model: Government office, not a tourist attraction",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Melukote",
+     "reason": "merged into Cheluvanarayana Swamy Temple",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Museum of Art & Photography",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Mysore",
+     "reason": "duplicate of Mysore Palace (100% duplicate - already available)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "National Military Memorial",
+     "reason": "merged into National Gallery of Modern Art, Bengaluru",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Neurobiology Research Centre",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Phoenix Marketcity",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Ramakrishna Math, Ulsoor",
+     "reason": "merged into Halasuru Someshwara Temple, Bangalore",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Ranganathaswamy Temple, Bengaluru",
+     "reason": "merged into Rice Memorial Church",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Shravanabelagola",
+     "reason": "merged into Akkana Basadi",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Srirangapatna",
+     "reason": "merged into Masjid-i-Ala",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "St. Andrew's Church, Bengaluru",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "St. Mark's Cathedral, Bengaluru",
+     "reason": "merged into Church Street, Bengaluru",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "St. Mary's Basilica, Bengaluru",
+     "reason": "merged into Sree Dandu Mariamman Temple, Bengaluru",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Talakadu",
+     "reason": "duplicate of Group of temples at Talakadu, Karnataka (nemtron: same place (same temple complex))",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Thattekere",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Ulsoor",
+     "reason": "duplicate of Ulsoor Lake (100% duplicate - already available)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
+    },
+    {
+     "title": "Visvesvaraya Industrial and Technological Museum",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
      "title": "Yelahanka Air Force Station",
@@ -11318,79 +12122,79 @@
      "category": "Buildings and structures in Bengaluru Urban district"
     },
     {
-     "title": "Agaram Cemetery",
-     "reason": "nemtron: place - Not a leisure tourist destination",
-     "category": "Review queue retry"
+     "title": "Art of Living Foundation",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Atal Bihari Vajpayee TTMC",
-     "reason": "nemtron: organisation - Transport hub, not a leisure destination",
-     "category": "Review queue retry"
+     "title": "Poornaprajna Vidyapeetha",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Banashankari TTMC",
-     "reason": "nemtron: organisation - Transport facility, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "Jayaprakash Narayan Biodiversity Park",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Dharmambudhi Lake",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
+     "title": "Madras Engineer Group",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Global Village Tech Park",
-     "reason": "nemtron: organisation - Office campus, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "15th (Imperial Service) Cavalry Brigade",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Mahalakshmi Layout",
-     "reason": "nemtron: town - Residential area, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "Madras Sappers Museum and Archives",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Masjid-e-Bilal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
+     "title": "Law Museum Bangalore",
+     "reason": "merged into UB City",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Mayo Hall",
-     "reason": "nemtron: organisation - Government office, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "Čezeta",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Palace Guttahalli",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
+     "title": "Nehru Planetarium",
+     "reason": "merged into Rice Memorial Church",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Peninsular Gneiss",
-     "reason": "nemtron: generic name (Geological term, not a single place)",
-     "category": "Review queue retry"
+     "title": "Kaivara",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Public Utility Building, Bengaluru",
-     "reason": "nemtron: organisation - Government office, not tourist attraction",
-     "category": "Review queue retry"
+     "title": "Kanva Reservoir",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Sarakki lake",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
+     "title": "Ranganathittu Bird Sanctuary",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Vikasa Soudha",
-     "reason": "nemtron: organisation - Government office, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "Bilikal Rangaswamy Betta",
+     "reason": "district mismatch (Bengaluru South)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "Visvesvaraya Centre",
-     "reason": "nemtron: organisation - Government office complex, not a tourist attraction",
-     "category": "Review queue retry"
+     "title": "Manchanabele",
+     "reason": "district mismatch (Bengaluru South)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     },
     {
-     "title": "World Trade Center Bengaluru",
-     "reason": "nemtron: organisation - Commercial office complex, not tourist site",
-     "category": "Review queue retry"
+     "title": "Mekedatu",
+     "reason": "district mismatch (Bengaluru South)",
+     "category": "List of tourist attractions in Bengaluru: tourism section"
     }
    ]
   },
@@ -11401,7 +12205,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11444,7 +12248,7 @@
    "considered": 16,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11523,7 +12327,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11542,7 +12346,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11561,7 +12365,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11599,7 +12403,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11612,7 +12416,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11625,7 +12429,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11658,7 +12462,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11671,7 +12475,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11735,7 +12539,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11778,7 +12582,7 @@
    "considered": 9,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -11916,7 +12720,7 @@
    "considered": 12,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -11990,7 +12794,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -12003,7 +12807,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12046,7 +12850,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12089,7 +12893,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -12102,7 +12906,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12171,7 +12975,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -12180,11 +12984,11 @@
   "karnataka:Mysore": {
    "state": "karnataka",
    "district": "Mysore",
-   "candidates": 45,
-   "considered": 21,
+   "candidates": 50,
+   "considered": 24,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12291,7 +13095,7 @@
      "source": "Museums in Mysore",
      "nemtron": true,
      "similarity": 0.701,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "karnataka-karanji-lake",
@@ -12439,6 +13243,11 @@
      "category": "Museums in Mysore"
     },
     {
+     "title": "JALBAGH",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
      "title": "Nugu Dam",
      "reason": "duplicate of Nugu Wildlife Sanctuary (100% duplicate - already available)",
      "category": "Tourism in Karnataka: National parks and wildlife"
@@ -12452,21 +13261,209 @@
      "title": "Payana Museum",
      "reason": "district mismatch (Mandya)",
      "category": "Museums in Mysore"
+    },
+    {
+     "title": "Ranganathittu Bird Sanctuary",
+     "reason": "district mismatch (Mandya)",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Tripura Sundari",
+     "reason": "district mismatch (Mysuru)",
+     "category": "List of tourist attractions in Mysore: tourism section"
     }
    ]
   },
   "karnataka:Mysuru": {
    "state": "karnataka",
    "district": "Mysuru",
-   "candidates": 0,
-   "considered": 0,
+   "candidates": 20,
+   "considered": 12,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": []
+   "merged": [
+    {
+     "parent": "karnataka-krishna-raja-sagara",
+     "parentName": "Krishna Raja Sagara",
+     "name": "Brindavan Gardens",
+     "lat": 12.42611,
+     "lon": 76.57611,
+     "category": "Garden",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brindavan_Gardens",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-chamundeshwari-temple",
+     "parentName": "Chamundeshwari Temple",
+     "name": "Chamundi Hills",
+     "lat": 12.273,
+     "lon": 76.67,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chamundi_Hills",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-jayalakshmi-vilas",
+     "parentName": "Jayalakshmi Vilas",
+     "name": "Folklore Museum",
+     "lat": 12.31365,
+     "lon": 76.62232,
+     "category": "Museum",
+     "distanceKm": 0.03,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Folklore_Museum_(Mysuru)",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "karnataka-mysore-palace",
+     "parentName": "Mysore Palace",
+     "name": "Jaganmohan Palace",
+     "lat": 12.30684,
+     "lon": 76.64986,
+     "category": "Palace",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaganmohan_Palace",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "karnataka-mysore-palace",
+     "parentName": "Mysore Palace",
+     "name": "Mysore Sand Sculpture Museum",
+     "lat": 12.29498,
+     "lon": 76.682,
+     "category": "Museum",
+     "distanceKm": 1.24,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mysore_Sand_Sculpture_Museum",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true,
+     "similarity": 0.701,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "karnataka-mysore-palace",
+     "parentName": "Mysore Palace",
+     "name": "Mysore Zoo",
+     "lat": 12.3008,
+     "lon": 76.6677,
+     "category": "Wildlife",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mysore_Zoo",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "karnataka-mysore-palace",
+     "parentName": "Mysore Palace",
+     "name": "Railway Museum, Mysore",
+     "lat": 12.31632,
+     "lon": 76.64334,
+     "category": "Museum",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Railway_Museum,_Mysore",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "karnataka-karanji-lake",
+     "parentName": "Karanji Lake",
+     "name": "Regional Museum of Natural History Mysore",
+     "lat": 12.30585,
+     "lon": 76.6741,
+     "category": "Museum",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History_Mysore",
+     "wikidata": "",
+     "source": "List of tourist attractions in Mysore: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Brindavan Gardens",
+     "reason": "merged into Krishna Raja Sagara",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Chamundi Hills",
+     "reason": "merged into Chamundeshwari Temple",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Folklore Museum",
+     "reason": "merged into Jayalakshmi Vilas",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Jaganmohan Palace",
+     "reason": "similar 71% merged into Mysore Palace",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Mysore Sand Sculpture Museum",
+     "reason": "similar 70% merged into Mysore Palace",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Mysore Zoo",
+     "reason": "similar 71% merged into Mysore Palace",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Nanjangud",
+     "reason": "duplicate",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Railway Museum, Mysore",
+     "reason": "similar 71% merged into Mysore Palace",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Regional Museum of Natural History Mysore",
+     "reason": "merged into Karanji Lake",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "JALBAGH",
+     "reason": "no reusable photo",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "JALBAGH",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Tripura Sundari",
+     "reason": "nemtron: different district",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    },
+    {
+     "title": "Ranganathittu Bird Sanctuary",
+     "reason": "district mismatch (Mandya)",
+     "category": "List of tourist attractions in Mysore: tourism section"
+    }
+   ]
   },
   "karnataka:Raichur": {
    "state": "karnataka",
@@ -12475,7 +13472,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12523,7 +13520,7 @@
    "considered": 13,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12642,7 +13639,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -12696,7 +13693,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12759,7 +13756,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -12778,7 +13775,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12852,7 +13849,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [
     {
@@ -12895,7 +13892,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 417,
+   "seedTotal": 419,
    "added": [],
    "merged": [],
    "review": 0,
@@ -13096,7 +14093,7 @@
      "source": "Hindu temples in Ernakulam district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-holy-magi-syro-malabar-forane-church-muvattupuzha",
@@ -13111,7 +14108,7 @@
      "source": "Churches in Ernakulam district",
      "nemtron": true,
      "similarity": 0.752,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-fort-kochi",
@@ -13547,8 +14544,8 @@
   "kerala:Kasaragod": {
    "state": "kerala",
    "district": "Kasaragod",
-   "candidates": 31,
-   "considered": 12,
+   "candidates": 23,
+   "considered": 8,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 740,
@@ -13596,7 +14593,7 @@
     {
      "title": "Edayilakkad",
      "reason": "list-model: not a tourist place",
-     "category": "Kasaragod district: tourism section"
+     "category": "List of tourist attractions in Kasaragod: tourism section"
     },
     {
      "title": "Bekal Gokulam Goushala",
@@ -13609,29 +14606,9 @@
      "category": "Hindu temples in Kasaragod district"
     },
     {
-     "title": "Kanwatheertha beach",
-     "reason": "district unconfirmed by online api",
-     "category": "Kasaragod district: tourism section"
-    },
-    {
-     "title": "Kappil beach",
-     "reason": "district unconfirmed by online api",
-     "category": "Kasaragod district: tourism section"
-    },
-    {
-     "title": "Kottanchery hills",
-     "reason": "district unconfirmed by online api",
-     "category": "Kasaragod district: tourism section"
-    },
-    {
-     "title": "Mayipady palace",
-     "reason": "district unconfirmed by online api",
-     "category": "Kasaragod district: tourism section"
-    },
-    {
-     "title": "Manjeshwaram beach",
-     "reason": "district unconfirmed by online api",
-     "category": "Kasaragod district: tourism section"
+     "title": "Maloth, Kasaragod",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Kasaragod: tourism section"
     },
     {
      "title": "Adi Annamalaiyar Temple, Adi Annamalai",
@@ -13707,7 +14684,7 @@
      "source": "Tourist attractions in Kollam",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-kadakkal-devi-temple",
@@ -13761,7 +14738,7 @@
      "source": "Churches in Kollam district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-chinnakada-clock-tower",
@@ -14081,7 +15058,7 @@
      "source": "Churches in Kottayam district",
      "nemtron": true,
      "similarity": 0.782,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-st-mary-s-orthodox-church-kottayam",
@@ -14581,7 +15558,7 @@
      "source": "Palakkad district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-palakkad-fort",
@@ -14623,7 +15600,7 @@
      "source": "Dams in Palakkad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "kerala-palakkad",
@@ -14638,7 +15615,7 @@
      "source": "Palakkad district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -14885,7 +15862,7 @@
      "source": "Churches in Pathanamthitta district",
      "nemtron": true,
      "similarity": 0.782,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -15894,7 +16871,7 @@
      "source": "Buildings and structures in Bhopal",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "madhya-pradesh-upper-lake-bhopal",
@@ -15909,7 +16886,7 @@
      "source": "Tourist attractions in Bhopal",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "madhya-pradesh-taj-ul-masajid",
@@ -18137,7 +19114,7 @@
    "considered": 3,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18166,7 +19143,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18190,7 +19167,7 @@
    "considered": 6,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18234,7 +19211,7 @@
    "considered": 6,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18274,11 +19251,11 @@
   "maharashtra:Aurangabad": {
    "state": "maharashtra",
    "district": "Aurangabad",
-   "candidates": 38,
-   "considered": 37,
+   "candidates": 66,
+   "considered": 55,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -18294,7 +19271,7 @@
      "source": "Tourist attractions in Aurangabad",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-ellora-caves",
@@ -18406,7 +19383,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18419,7 +19396,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18432,7 +19409,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18445,7 +19422,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18458,7 +19435,7 @@
    "considered": 27,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -18487,7 +19464,7 @@
      "source": "Chhatrapati Sambhajinagar district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-ellora-caves",
@@ -18649,7 +19626,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18662,7 +19639,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18675,7 +19652,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18688,7 +19665,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18707,7 +19684,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18746,7 +19723,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18759,7 +19736,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18808,7 +19785,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -18846,7 +19823,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -18861,11 +19838,11 @@
   "maharashtra:Mumbai": {
    "state": "maharashtra",
    "district": "Mumbai",
-   "candidates": 220,
+   "candidates": 222,
    "considered": 50,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -18933,7 +19910,7 @@
      "source": "Museums in Mumbai",
      "nemtron": true,
      "similarity": 0.782,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-saifee-masjid",
@@ -19453,15 +20430,130 @@
   "maharashtra:Mumbai City": {
    "state": "maharashtra",
    "district": "Mumbai City",
-   "candidates": 2,
-   "considered": 2,
+   "candidates": 24,
+   "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
-   "merged": [],
+   "merged": [
+    {
+     "parent": "maharashtra-kadeshwari-devi-temple",
+     "parentName": "Kadeshwari Devi Temple",
+     "name": "Castella de Aguada",
+     "lat": 19.04177,
+     "lon": 72.81858,
+     "category": "Fort",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Castella_de_Aguada",
+     "wikidata": "Q5049681",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-ballard-bunder-gatehouse",
+     "parentName": "Ballard Bunder Gatehouse",
+     "name": "Bombay Castle",
+     "lat": 18.93194,
+     "lon": 72.83778,
+     "category": "Fort",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bombay_Castle",
+     "wikidata": "",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Kitab Khana",
+     "lat": 18.93239,
+     "lon": 72.83239,
+     "category": "",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kitab_Khana",
+     "wikidata": "",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "maharashtra-banaji-limji-agiary",
+     "parentName": "Banaji Limji Agiary",
+     "name": "Knesset Eliyahoo Synagogue",
+     "lat": 18.92811,
+     "lon": 72.83257,
+     "category": "Monument",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Knesset_Eliyahoo_Synagogue",
+     "wikidata": "",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-tulshi-dam",
+     "parentName": "Tulshi Dam",
+     "name": "Tulsi Lake",
+     "lat": 19.1901,
+     "lon": 72.9179,
+     "category": "Lake",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Lake",
+     "wikidata": "",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-maheshwari-udyan-mumbai",
+     "parentName": "Maheshwari Udyan, Mumbai",
+     "name": "Gurudwara Khalsa Sabha, Matunga",
+     "lat": 19.0245,
+     "lon": 72.8523,
+     "category": "",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gurudwara_Khalsa_Sabha,_Matunga",
+     "wikidata": "",
+     "source": "Tourism in Mumbai: tourism section",
+     "nemtron": true
+    }
+   ],
    "review": 0,
    "rejected": [
+    {
+     "title": "Castella de Aguada",
+     "reason": "merged into Kadeshwari Devi Temple",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Bombay Castle",
+     "reason": "merged into Ballard Bunder Gatehouse",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Kitab Khana",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Knesset Eliyahoo Synagogue",
+     "reason": "merged into Banaji Limji Agiary",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Tulsi Lake",
+     "reason": "merged into Tulshi Dam",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Vihar Lake",
+     "reason": "duplicate",
+     "category": "Tourism in Mumbai: tourism section"
+    },
+    {
+     "title": "Gurudwara Khalsa Sabha, Matunga",
+     "reason": "merged into Maheshwari Udyan, Mumbai",
+     "category": "Tourism in Mumbai: tourism section"
+    },
     {
      "title": "Cavel",
      "reason": "nemtron: generic name (not a specific place)",
@@ -19471,6 +20563,11 @@
      "title": "SS Fort Stikine",
      "reason": "nemtron: generic - not a tourist place",
      "category": "Review queue retry"
+    },
+    {
+     "title": "Imagicaa",
+     "reason": "district mismatch (Raigad)",
+     "category": "Tourism in Mumbai: tourism section"
     }
    ]
   },
@@ -19481,7 +20578,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -19505,7 +20602,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -19599,7 +20696,7 @@
    "considered": 8,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -19653,7 +20750,7 @@
    "considered": 1,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -19672,7 +20769,7 @@
    "considered": 13,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -19765,7 +20862,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -19829,7 +20926,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -19867,7 +20964,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -19887,11 +20984,11 @@
   "maharashtra:Pune": {
    "state": "maharashtra",
    "district": "Pune",
-   "candidates": 159,
+   "candidates": 154,
    "considered": 16,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -19976,6 +21073,11 @@
    "review": 0,
    "rejected": [
     {
+     "title": "Phoenix Marketcity, Pune",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Pune: tourism section"
+    },
+    {
      "title": "Cafe Good Luck",
      "reason": "nemtron: place - not a tourist place",
      "category": "Buildings and structures in Pune"
@@ -20049,11 +21151,6 @@
      "title": "Raviwar Peth, Pune",
      "reason": "nemtron: place - not a tourist place",
      "category": "Retail markets in Pune"
-    },
-    {
-     "title": "Shree Shiv Chhatrapati Sports Complex velodrome",
-     "reason": "non-tourist place",
-     "category": "Buildings and structures in Pune"
     }
    ]
   },
@@ -20064,7 +21161,7 @@
    "considered": 10,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -20080,7 +21177,7 @@
      "source": "Forts in Raigad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-raigad-fort",
@@ -20095,7 +21192,7 @@
      "source": "Forts in Raigad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-raigad-fort",
@@ -20110,7 +21207,7 @@
      "source": "Forts in Raigad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-raigad-fort",
@@ -20125,7 +21222,7 @@
      "source": "Forts in Raigad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "maharashtra-raigad-fort",
@@ -20140,7 +21237,7 @@
      "source": "Forts in Raigad district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -20204,7 +21301,7 @@
    "considered": 2,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -20220,7 +21317,7 @@
      "source": "Forts in Ratnagiri district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -20244,7 +21341,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20257,7 +21354,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20296,7 +21393,7 @@
    "considered": 4,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -20344,7 +21441,7 @@
    "considered": 7,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20393,7 +21490,7 @@
    "considered": 5,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [
     {
@@ -20446,7 +21543,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20459,7 +21556,7 @@
    "considered": 0,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20472,7 +21569,7 @@
    "considered": 11,
    "accepted": 0,
    "picked": 0,
-   "seedTotal": 641,
+   "seedTotal": 642,
    "added": [],
    "merged": [],
    "review": 0,
@@ -20736,7 +21833,7 @@
      "source": "Tourism in Manipur: Reserved forest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -20816,7 +21913,7 @@
      "source": "Tourism in Manipur: Reserved forest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -24443,15 +25540,52 @@
   "odisha:Kendujhar": {
    "state": "odisha",
    "district": "Kendujhar",
-   "candidates": 3,
-   "considered": 0,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 166,
-   "added": [],
+   "candidates": 8,
+   "considered": 5,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 154,
+   "added": [
+    {
+     "name": "Nagholkothi",
+     "district": "Kendujhar",
+     "category": "Monument",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "photo",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
    "merged": [],
    "review": 0,
-   "rejected": []
+   "rejected": [
+    {
+     "title": "Birla Mandir",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Odisha",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Neminatha",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Khuda Bakhsh Oriental Library",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    },
+    {
+     "title": "Patna Golf Club",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Patna: tourism section"
+    }
+   ]
   },
   "odisha:Khordha": {
    "state": "odisha",
@@ -25068,13 +26202,42 @@
   "punjab:Amritsar": {
    "state": "punjab",
    "district": "Amritsar",
-   "candidates": 17,
-   "considered": 10,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 71,
-   "added": [],
+   "candidates": 22,
+   "considered": 14,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 74,
+   "added": [
+    {
+     "name": "Sadda Pind",
+     "district": "Amritsar",
+     "category": "Heritage Town",
+     "wikidata": "",
+     "lat": 31.64373,
+     "lon": 74.81282,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
    "merged": [
+    {
+     "parent": "punjab-gandhi-sports-complex-ground@amritsar",
+     "parentName": "Gandhi Sports Complex Ground",
+     "name": "Ram Bagh, Amritsar",
+     "lat": 31.63806,
+     "lon": 74.87861,
+     "category": "Garden",
+     "distanceKm": 0.53,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Bagh,_Amritsar",
+     "wikidata": "Q109649317",
+     "source": "List of tourist attractions in Amritsar: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-16"
+    },
     {
      "parent": "punjab-golden-temple",
      "parentName": "Golden Temple",
@@ -25139,10 +26302,29 @@
      "wikidata": "Q7289508",
      "source": "Tourist attractions in Amritsar",
      "nemtron": true
+    },
+    {
+     "parent": "punjab-wagah-border",
+     "parentName": "Wagah Border",
+     "name": "Wagah",
+     "lat": 31.60472,
+     "lon": 74.57306,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wagah",
+     "wikidata": "",
+     "source": "List of tourist attractions in Amritsar: tourism section",
+     "nemtron": true,
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
    "rejected": [
+    {
+     "title": "Ram Bagh, Amritsar",
+     "reason": "merged into Gandhi Sports Complex Ground",
+     "category": "List of tourist attractions in Amritsar: tourism section"
+    },
     {
      "title": "Akal Takht",
      "reason": "merged into Golden Temple",
@@ -25172,6 +26354,16 @@
      "title": "Ramgarhia Bunga",
      "reason": "merged into Golden Temple",
      "category": "Tourist attractions in Amritsar"
+    },
+    {
+     "title": "Wagah",
+     "reason": "merged into Wagah Border",
+     "category": "List of tourist attractions in Amritsar: tourism section"
+    },
+    {
+     "title": "Punjab State War Heroes' Memorial & Museum",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Amritsar: tourism section"
     },
     {
      "title": "Agroha Dham",
@@ -25758,7 +26950,7 @@
      "source": "Lahore Zoo",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "punjab-badshahi-mosque",
@@ -25890,7 +27082,7 @@
      "source": "Walled City of Lahore",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "punjab-badshahi-mosque",
@@ -25970,7 +27162,7 @@
      "source": "Walled City of Lahore",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "punjab-lahore-museum",
@@ -26445,7 +27637,7 @@
      "source": "Tourist attractions in Ajmer",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-ajmer-sharif-dargah",
@@ -26858,7 +28050,7 @@
      "source": "Chittorgarh Fort",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -27118,8 +28310,8 @@
   "rajasthan:Jaipur": {
    "state": "rajasthan",
    "district": "Jaipur",
-   "candidates": 49,
-   "considered": 20,
+   "candidates": 55,
+   "considered": 24,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 267,
@@ -27177,7 +28369,7 @@
      "source": "Tourist attractions in Jaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-birla-mandir-jaipur",
@@ -27205,7 +28397,7 @@
      "source": "Palaces in Jaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-amber-fort",
@@ -27246,7 +28438,7 @@
      "source": "Tourist attractions in Jaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-city-park-jaipur",
@@ -27261,7 +28453,7 @@
      "source": "Tourist attractions in Jaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-ramgarh-lake",
@@ -27276,7 +28468,7 @@
      "source": "Parks in Jaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -27377,6 +28569,26 @@
      "category": "Palaces in Jaipur"
     },
     {
+     "title": "Shri Radha Gopinath Ji Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Elephant Festival",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Gangaur",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Teej",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
      "title": "Agroha Dham",
      "reason": "nemtron: belongs to Haryana, not Rajasthan",
      "category": "Review queue retry"
@@ -27386,15 +28598,185 @@
   "rajasthan:Jaipur Gramin": {
    "state": "rajasthan",
    "district": "Jaipur Gramin",
-   "candidates": 1,
-   "considered": 1,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 267,
-   "added": [],
-   "merged": [],
-   "review": 0,
+   "candidates": 34,
+   "considered": 12,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 257,
+   "added": [
+    {
+     "name": "Shri Radha Gopinath Ji Temple",
+     "district": "Jaipur Gramin",
+     "category": "Temple",
+     "wikidata": "",
+     "lat": null,
+     "lon": null,
+     "sources": [
+      "article",
+      "wikipedia",
+      "nemtron check",
+      "genuine pass"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Shila Devi",
+     "lat": 26.98688,
+     "lon": 75.85047,
+     "category": "Temple",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shila_Devi",
+     "wikidata": "Q7496623",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Diggi Palace",
+     "lat": 26.91,
+     "lon": 75.81254,
+     "category": "Palace",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diggi_Palace",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Govind Dev Ji Temple",
+     "lat": 26.92883,
+     "lon": 75.82395,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-city-park-jaipur",
+     "parentName": "City Park, Jaipur",
+     "name": "Jaipur Zoo",
+     "lat": 26.91224,
+     "lon": 75.82144,
+     "category": "Wildlife",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jaipur_Zoo",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "rajasthan-ramgarh-lake",
+     "parentName": "Ramgarh Lake",
+     "name": "Ram Niwas Garden",
+     "lat": 26.91528,
+     "lon": 75.81869,
+     "category": "Garden",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ram_Niwas_Garden",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Rambagh Palace, Jaipur",
+     "lat": 26.8981,
+     "lon": 75.8081,
+     "category": "Palace",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "rajasthan-jantar-mantar-jaipur",
+     "parentName": "Jantar Mantar, Jaipur",
+     "name": "Tarkeshwar Nath Temple",
+     "lat": 26.92296,
+     "lon": 75.82259,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tarkeshwar_Nath_Temple",
+     "wikidata": "",
+     "source": "List of tourist attractions in Jaipur: tourism section",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
    "rejected": [
+    {
+     "title": "Shila Devi",
+     "reason": "merged into Amber Fort",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Diggi Palace",
+     "reason": "similar 71% merged into City Palace, Jaipur",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Govind Dev Ji Temple",
+     "reason": "merged into City Palace, Jaipur",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Jaipur Zoo",
+     "reason": "similar 71% merged into City Park, Jaipur",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Ram Niwas Garden",
+     "reason": "similar 71% merged into Ramgarh Lake",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Rambagh Palace, Jaipur",
+     "reason": "similar 71% merged into City Palace, Jaipur",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Tarkeshwar Nath Temple",
+     "reason": "merged into Jantar Mantar, Jaipur",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Shri Radha Gopinath Ji Temple",
+     "reason": "no reusable photo",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Elephant Festival",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Gangaur",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
+    {
+     "title": "Teej",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Jaipur: tourism section"
+    },
     {
      "title": "Agroha Dham",
      "reason": "nemtron: belongs to Haryana, not Rajasthan",
@@ -28187,7 +29569,7 @@
      "source": "Hindu temples in Udaipur",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "rajasthan-city-palace-udaipur",
@@ -28876,7 +30258,7 @@
   "tamil-nadu:Chennai": {
    "state": "tamil-nadu",
    "district": "Chennai",
-   "candidates": 282,
+   "candidates": 287,
    "considered": 44,
    "accepted": 0,
    "picked": 0,
@@ -29090,25 +30472,15 @@
      "wikidata": "Q6715769",
      "source": "Tourist attractions in Chennai",
      "nemtron": true
-    },
-    {
-     "parent": "tamil-nadu-adikesava-perumal-temple-mylapore",
-     "parentName": "Adikesava Perumal temple, Mylapore",
-     "name": "Madhava Perumal temple, Mylapore",
-     "lat": 13.03778,
-     "lon": 80.27139,
-     "category": "Temple",
-     "distanceKm": 0.19,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Madhava_Perumal_temple,_Mylapore",
-     "wikidata": "Q24927947",
-     "source": "Perumal temples in Chennai district",
-     "nemtron": true,
-     "similarity": 0.791,
-     "addedAt": "2026-12-15"
     }
    ],
    "review": 0,
    "rejected": [
+    {
+     "title": "DakshinaChitra",
+     "reason": "district unconfirmed by online api",
+     "category": "List of tourist attractions in Chennai: tourism section"
+    },
     {
      "title": "Ambattur Lake",
      "reason": "nemtron: place - not a tourist place",
@@ -29318,11 +30690,6 @@
      "title": "M.G.R. and Amma Memorial",
      "reason": "merged into Anna Memorial",
      "category": "Tourist attractions in Chennai"
-    },
-    {
-     "title": "Madhava Perumal temple, Mylapore",
-     "reason": "similar 79% merged into Adikesava Perumal temple, Mylapore",
-     "category": "Perumal temples in Chennai district"
     },
     {
      "title": "Chembarambakkam Lake",
@@ -29889,7 +31256,7 @@
      "source": "Tourist attractions around Erode",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -30429,7 +31796,7 @@
      "source": "Hindu temples in Kanyakumari district",
      "nemtron": true,
      "similarity": 0.776,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "tamil-nadu-our-lady-of-ransom-church-kanyakumari",
@@ -32060,7 +33427,7 @@
      "source": "Sivaganga district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "tamil-nadu-sivaganga-palace",
@@ -32075,7 +33442,7 @@
      "source": "Sivaganga district: tourism section",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -32982,7 +34349,7 @@
      "source": "Tourist attractions in Tiruchirappalli",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "tamil-nadu-chokkanatha-nayak-palace",
@@ -34053,7 +35420,7 @@
      "source": "Hindu temples in Hanamkonda district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "telangana-warangal-fort",
@@ -34838,7 +36205,7 @@
      "source": "Tourism in Telangana: Major tourist destinations",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -35287,7 +36654,7 @@
      "source": "Tourist attractions in Warangal",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "telangana-warangal-fort",
@@ -37235,7 +38602,7 @@
      "source": "Tourism in Uttar Pradesh: Places of interest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -37995,7 +39362,7 @@
      "source": "Tourism in Uttar Pradesh: Places of interest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-kans-quila",
@@ -38092,7 +39459,7 @@
      "source": "Tourism in Uttar Pradesh: Places of interest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -38388,7 +39755,7 @@
      "source": "Tourism in Uttar Pradesh: Places of interest",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-nagvasuki-temple",
@@ -38924,7 +40291,7 @@
      "source": "Ghats in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-varanasi",
@@ -38939,7 +40306,7 @@
      "source": "Tourist attractions in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-lahartara-pond",
@@ -38980,7 +40347,7 @@
      "source": "Ghats in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-sant-ravidas-ghat",
@@ -38995,7 +40362,7 @@
      "source": "Tourist attractions in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-sant-ravidas-ghat",
@@ -39010,7 +40377,7 @@
      "source": "Ghats in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-kashi-vishwanath-temple",
@@ -39090,7 +40457,7 @@
      "source": "Ghats in Varanasi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttar-pradesh-dalmia-bhawan",
@@ -39476,7 +40843,7 @@
      "source": "Buildings and structures in Haridwar",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttarakhand-haridwar",
@@ -39491,7 +40858,7 @@
      "source": "Buildings and structures in Haridwar",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "uttarakhand-haridwar",
@@ -40413,7 +41780,7 @@
      "source": "Tea estates in Darjeeling district",
      "nemtron": true,
      "similarity": 0.791,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-chowrasta",
@@ -40454,7 +41821,7 @@
      "source": "Tourist attractions in Darjeeling",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-darjeeling-ropeway",
@@ -40482,7 +41849,7 @@
      "source": "Tourist attractions in Darjeeling",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-darjeeling-old-cemetery",
@@ -40510,7 +41877,7 @@
      "source": "Tourist attractions in Darjeeling",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-chowrasta",
@@ -40551,7 +41918,7 @@
      "source": "Tea estates in Darjeeling district",
      "nemtron": true,
      "similarity": 0.791,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-arya-tea-estate",
@@ -40566,7 +41933,7 @@
      "source": "Tea estates in Darjeeling district",
      "nemtron": true,
      "similarity": 0.791,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -41073,7 +42440,7 @@
      "source": "Tourist attractions in Kalimpong district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -41118,13 +42485,27 @@
   "west-bengal:Kolkata": {
    "state": "west-bengal",
    "district": "Kolkata",
-   "candidates": 144,
+   "candidates": 176,
    "considered": 59,
    "accepted": 0,
    "picked": 0,
    "seedTotal": 254,
    "added": [],
    "merged": [
+    {
+     "parent": "west-bengal-babu-ghat",
+     "parentName": "Babu Ghat",
+     "name": "Eden Gardens",
+     "lat": 22.56444,
+     "lon": 88.34333,
+     "category": "Garden",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eden_Gardens",
+     "wikidata": "Q2035004",
+     "source": "List of tourist attractions in Kolkata: tourism section",
+     "nemtron": false,
+     "addedAt": "2026-12-16"
+    },
     {
      "parent": "west-bengal-b-b-d-bagh",
      "parentName": "B. B. D. Bagh",
@@ -41229,7 +42610,7 @@
      "source": "Monuments and memorials in Kolkata",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-lascar-war-memorial",
@@ -41465,7 +42846,7 @@
      "source": "Buildings and structures in Kolkata",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "west-bengal-b-b-d-bagh",
@@ -41505,23 +42886,20 @@
      "wikidata": "Q7112897",
      "source": "Ghats in Kolkata",
      "nemtron": true
-    },
-    {
-     "parent": "west-bengal-tipu-sultan-mosque",
-     "parentName": "Tipu Sultan Mosque",
-     "name": "Panioty Fountain",
-     "lat": 22.5659,
-     "lon": 88.3486,
-     "category": "Monument",
-     "distanceKm": 0.34,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Panioty_Fountain",
-     "wikidata": "Q140606249",
-     "source": "Buildings and structures in Kolkata",
-     "nemtron": true
     }
    ],
    "review": 0,
    "rejected": [
+    {
+     "title": "Eden Gardens",
+     "reason": "merged into Babu Ghat",
+     "category": "List of tourist attractions in Kolkata: tourism section"
+    },
+    {
+     "title": "La Martinière Calcutta",
+     "reason": "nemtron: organisation - Educational institution, not tourist site",
+     "category": "List of tourist attractions in Kolkata: tourism section"
+    },
     {
      "title": "Academy of Fine Arts, Kolkata",
      "reason": "non-tourist place",
@@ -41806,16 +43184,6 @@
      "title": "Outram Ghat",
      "reason": "merged into Babu Ghat",
      "category": "Ghats in Kolkata"
-    },
-    {
-     "title": "Panioty Fountain",
-     "reason": "merged into Tipu Sultan Mosque",
-     "category": "Buildings and structures in Kolkata"
-    },
-    {
-     "title": "Port of Kolkata",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Kolkata"
     }
    ]
   },
@@ -42665,7 +44033,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-south-andaman-island",
@@ -42680,7 +44048,7 @@
      "source": "Islands of the Andaman and Nicobar Islands",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-south-andaman-island",
@@ -42695,7 +44063,7 @@
      "source": "Islands of the Andaman and Nicobar Islands",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-mount-harriet-national-park",
@@ -42723,7 +44091,7 @@
      "source": "North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -42738,7 +44106,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -42753,7 +44121,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-nicobar-islands",
@@ -42768,7 +44136,7 @@
      "source": "Nicobar district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -42783,7 +44151,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -42798,7 +44166,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -42813,7 +44181,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-nicobar-islands",
@@ -42828,7 +44196,7 @@
      "source": "Nicobar district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -43118,7 +44486,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43133,7 +44501,7 @@
      "source": "North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43148,7 +44516,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43163,7 +44531,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43178,7 +44546,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43193,7 +44561,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43208,7 +44576,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-north-andaman-island",
@@ -43223,7 +44591,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43238,7 +44606,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43253,7 +44621,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "andaman-nicobar-middle-andaman-island",
@@ -43268,7 +44636,7 @@
      "source": "Islands of North and Middle Andaman district",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -43606,7 +44974,7 @@
      "source": "Parks in Chandigarh",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "chandigarh-sukhna-lake",
@@ -44060,7 +45428,7 @@
      "source": "Tourism in Delhi: Memorials",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     }
    ],
    "review": 0,
@@ -44080,7 +45448,7 @@
   "delhi:Delhi": {
    "state": "delhi",
    "district": "Delhi",
-   "candidates": 212,
+   "candidates": 220,
    "considered": 53,
    "accepted": 0,
    "picked": 0,
@@ -44676,7 +46044,7 @@
     },
     {
      "title": "Atlantic Water World",
-     "reason": "nemtron: different district",
+     "reason": "district mismatch (Old Delhi)",
      "category": "Buildings and structures in Delhi"
     },
     {
@@ -44864,7 +46232,7 @@
      "source": "Buildings and structures in New Delhi",
      "nemtron": true,
      "similarity": 0.708,
-     "addedAt": "2026-12-15"
+     "addedAt": "2026-12-16"
     },
     {
      "parent": "delhi-wall-of-truth",
@@ -45458,7 +46826,7 @@
     },
     {
      "title": "Satsar Lake",
-     "reason": "nemtron: different district",
+     "reason": "district mismatch (Bandipore)",
      "category": "Ganderbal district: tourism section"
     },
     {
@@ -45467,2073 +46835,11 @@
      "category": "Ganderbal district: tourism section"
     }
    ]
-  },
-  "jammu-kashmir:Jammu": {
-   "state": "jammu-kashmir",
-   "district": "Jammu",
-   "candidates": 177,
-   "considered": 30,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Akhund Mullah Shah Mosque",
-     "lat": 34.10359,
-     "lon": 74.81736,
-     "category": "Monument",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
-     "wikidata": "Q104862860",
-     "source": "Monuments of National Importance in Jammu and Kashmir",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-niwas-palace",
-     "parentName": "Hari Niwas Palace",
-     "name": "Amar Mahal Palace",
-     "lat": 32.748,
-     "lon": 74.872,
-     "category": "Palace",
-     "distanceKm": 0.19,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Mahal_Palace",
-     "wikidata": "Q4740023",
-     "source": "Palaces in Jammu and Kashmir",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-gulmarg",
-     "parentName": "Gulmarg",
-     "name": "Gulmarg Gondola",
-     "lat": 34.04528,
-     "lon": 74.38444,
-     "category": "Nature",
-     "distanceKm": 0.67,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
-     "wikidata": "Q1554360",
-     "source": "Tourist attractions in Baramulla district",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
-     "parentName": "Indira Gandhi Memorial Tulip Garden",
-     "name": "Jawaharlal Nehru Memorial Botanical Garden",
-     "lat": 34.093,
-     "lon": 74.882,
-     "category": "Garden",
-     "distanceKm": 0.39,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
-     "wikidata": "Q17495732",
-     "source": "Gardens in Jammu and Kashmir",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Kathi Darwaza",
-     "lat": 34.10375,
-     "lon": 74.82151,
-     "category": "Monument",
-     "distanceKm": 0.55,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
-     "wikidata": "Q59657912",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Makhdoom Sahib Shrine",
-     "lat": 34.10355,
-     "lon": 74.8152,
-     "category": "Dargah",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
-     "wikidata": "Q141893442",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "1986 Kashmir riots",
-     "reason": "nemtron: generic - not a tourist place",
-     "category": "Attacks on Hindu temples in Jammu and Kashmir"
-    },
-    {
-     "title": "Akhund Mullah Shah Mosque",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Monuments of National Importance in Jammu and Kashmir"
-    },
-    {
-     "title": "Amar Mahal Palace",
-     "reason": "merged into Hari Niwas Palace",
-     "category": "Palaces in Jammu and Kashmir"
-    },
-    {
-     "title": "Aru, Jammu and Kashmir",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Hill stations in Jammu and Kashmir"
-    },
-    {
-     "title": "Banihal–Qazigund Railway Tunnel",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Jammu and Kashmir"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Lakes of Jammu and Kashmir"
-    },
-    {
-     "title": "Dr. Syama Prasad Mookerjee Tunnel",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Road tunnels in Jammu and Kashmir"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Lakes of Jammu and Kashmir"
-    },
-    {
-     "title": "Gulmarg Golf Club",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Baramulla district"
-    },
-    {
-     "title": "Gulmarg Gondola",
-     "reason": "merged into Gulmarg",
-     "category": "Tourist attractions in Baramulla district"
-    },
-    {
-     "title": "Gulmarg Wildlife Sanctuary",
-     "reason": "duplicate",
-     "category": "National parks in Jammu and Kashmir"
-    },
-    {
-     "title": "Habba Kadal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Bridges in Jammu and Kashmir"
-    },
-    {
-     "title": "Hari Parbat",
-     "reason": "duplicate",
-     "category": "Hindu temples in Jammu and Kashmir"
-    },
-    {
-     "title": "Jamia Masjid Trehgam",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Mosques in Jammu and Kashmir"
-    },
-    {
-     "title": "Jawahar Tunnel",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Road tunnels in Jammu and Kashmir"
-    },
-    {
-     "title": "Jawaharlal Nehru Memorial Botanical Garden",
-     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
-     "category": "Gardens in Jammu and Kashmir"
-    },
-    {
-     "title": "Kala Kendra Jammu",
-     "reason": "nemtron: organisation - not a tourist place",
-     "category": "Buildings and structures in Jammu and Kashmir"
-    },
-    {
-     "title": "Kathi Darwaza",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Lal Chowk",
-     "reason": "non-tourist place",
-     "category": "Buildings and structures in Jammu and Kashmir"
-    },
-    {
-     "title": "Makhdoom Sahib Shrine",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Aasar-i-Shareef Pethmakhama",
-     "reason": "nemtron: different district",
-     "category": "Religious buildings and structures in Jammu and Kashmir"
-    },
-    {
-     "title": "Aharbal",
-     "reason": "nemtron: different district",
-     "category": "Hill stations in Jammu and Kashmir"
-    },
-    {
-     "title": "Ardhkuwari",
-     "reason": "nemtron: different district",
-     "category": "Caves of Jammu and Kashmir"
-    },
-    {
-     "title": "Charar-e-Sharief shrine",
-     "reason": "nemtron: different district",
-     "category": "Mosques in Jammu and Kashmir"
-    },
-    {
-     "title": "Devigol",
-     "reason": "nemtron: different district",
-     "category": "Hill stations in Jammu and Kashmir"
-    },
-    {
-     "title": "Doodhpathri",
-     "reason": "nemtron: different district",
-     "category": "Hill stations in Jammu and Kashmir"
-    },
-    {
-     "title": "Hokersar",
-     "reason": "nemtron: different district",
-     "category": "Lakes of Jammu and Kashmir"
-    },
-    {
-     "title": "Baba Dhansar",
-     "reason": "district mismatch (Reasi)",
-     "category": "Hindu temples in Jammu and Kashmir"
-    },
-    {
-     "title": "Jamia Masjid, Bhaderwah",
-     "reason": "district mismatch (Doda)",
-     "category": "Mosques in Jammu and Kashmir"
-    },
-    {
-     "title": "Machail Mata",
-     "reason": "district mismatch (Kishtwar)",
-     "category": "Hindu temples in Jammu and Kashmir"
-    }
-   ]
-  },
-  "jammu-kashmir:Kathua": {
-   "state": "jammu-kashmir",
-   "district": "Kathua",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Kishtwar": {
-   "state": "jammu-kashmir",
-   "district": "Kishtwar",
-   "candidates": 5,
-   "considered": 5,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Kishtwar",
-     "reason": "duplicate of Kishtwar National Park (100% duplicate - already available)",
-     "category": "Tourism in Jammu and Kashmir: Adventure tourism"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Kulgam": {
-   "state": "jammu-kashmir",
-   "district": "Kulgam",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Kupwara": {
-   "state": "jammu-kashmir",
-   "district": "Kupwara",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Poonch": {
-   "state": "jammu-kashmir",
-   "district": "Poonch",
-   "candidates": 7,
-   "considered": 6,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Surankote",
-     "reason": "nemtron: town - not a tourist place",
-     "category": "Tourist attractions in Poonch District, India"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pir Panjal Pass",
-     "reason": "district mismatch (Kulgam)",
-     "category": "Tourist attractions in Poonch District, India"
-    }
-   ]
-  },
-  "jammu-kashmir:Pulwama": {
-   "state": "jammu-kashmir",
-   "district": "Pulwama",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Rajouri": {
-   "state": "jammu-kashmir",
-   "district": "Rajouri",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Ramban": {
-   "state": "jammu-kashmir",
-   "district": "Ramban",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Reasi": {
-   "state": "jammu-kashmir",
-   "district": "Reasi",
-   "candidates": 13,
-   "considered": 11,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Reasi",
-     "reason": "list-model: not a tourist place",
-     "category": "Tourism in Jammu and Kashmir: Adventure tourism"
-    },
-    {
-     "title": "Dewel Marg",
-     "reason": "district unconfirmed by online api",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Kote Gali",
-     "reason": "district unconfirmed by online api",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Pangantop",
-     "reason": "district unconfirmed by online api",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Gulab Garh",
-     "reason": "list-model: not a tourist place",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Dhagantop",
-     "reason": "district unconfirmed by online api",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Thanpal",
-     "reason": "list-model: not a tourist place",
-     "category": "Reasi district: tourism section"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Samba": {
-   "state": "jammu-kashmir",
-   "district": "Samba",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Shopian": {
-   "state": "jammu-kashmir",
-   "district": "Shopian",
-   "candidates": 4,
-   "considered": 4,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "jammu-kashmir:Srinagar": {
-   "state": "jammu-kashmir",
-   "district": "Srinagar",
-   "candidates": 51,
-   "considered": 26,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Akhund Mullah Shah Mosque",
-     "lat": 34.10359,
-     "lon": 74.81736,
-     "category": "Monument",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
-     "wikidata": "Q104862860",
-     "source": "Mosques in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
-     "parentName": "Indira Gandhi Memorial Tulip Garden",
-     "name": "Jawaharlal Nehru Memorial Botanical Garden",
-     "lat": 34.093,
-     "lon": 74.882,
-     "category": "Garden",
-     "distanceKm": 0.39,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
-     "wikidata": "Q17495732",
-     "source": "Tourist attractions in Srinagar district",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Kathi Darwaza",
-     "lat": 34.10375,
-     "lon": 74.82151,
-     "category": "Monument",
-     "distanceKm": 0.55,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
-     "wikidata": "Q59657912",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Makhdoom Sahib Shrine",
-     "lat": 34.10355,
-     "lon": 74.8152,
-     "category": "Dargah",
-     "distanceKm": 0.27,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
-     "wikidata": "Q141893442",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-khanqah-e-mu-alla",
-     "parentName": "Khanqah-e-Mu'alla",
-     "name": "Mazar-i-Salatin",
-     "lat": 34.09498,
-     "lon": 74.80613,
-     "category": "Monument",
-     "distanceKm": 0.44,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
-     "wikidata": "Q141949978",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-khanqah-e-mu-alla",
-     "parentName": "Khanqah-e-Mu'alla",
-     "name": "Pathar Mosque",
-     "lat": 34.09194,
-     "lon": 74.80583,
-     "category": "Monument",
-     "distanceKm": 0.19,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
-     "wikidata": "Q24911545",
-     "source": "Mosques in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-salim-ali-national-park",
-     "parentName": "Salim Ali National Park",
-     "name": "Raghunath Temple, Srinagar",
-     "lat": 34.08568,
-     "lon": 74.80545,
-     "category": "Temple",
-     "distanceKm": 0.54,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
-     "wikidata": "Q110912713",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-dastgeer-sahib",
-     "parentName": "Dastgeer Sahib",
-     "name": "Roza Bal",
-     "lat": 34.09417,
-     "lon": 74.81639,
-     "category": "Monument",
-     "distanceKm": 0.17,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Roza_Bal",
-     "wikidata": "Q1572188",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-jamia-masjid-shopian",
-     "parentName": "Jamia Masjid, Shopian",
-     "name": "Ziyarat Naqshband Sahab",
-     "lat": 34.09666,
-     "lon": 74.81276,
-     "category": "Dargah",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Ziyarat_Naqshband_Sahab",
-     "wikidata": "Q8072899",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-aali-mosque",
-     "parentName": "Aali Mosque",
-     "name": "Eidgah Shah-i-Hamdan",
-     "lat": 34.10048,
-     "lon": 74.79254,
-     "category": "Monument",
-     "distanceKm": 0.52,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Eidgah_Shah-i-Hamdan",
-     "wikidata": "Q127790792",
-     "source": "Mosques in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-khushal-sar",
-     "parentName": "Khushal Sar",
-     "name": "Imambara Zadibal",
-     "lat": 34.11078,
-     "lon": 74.80287,
-     "category": "Monument",
-     "distanceKm": 0.33,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Imambara_Zadibal",
-     "wikidata": "Q121296047",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-hari-parbat-fort",
-     "parentName": "Hari Parbat Fort",
-     "name": "Sangeen Darwaza",
-     "lat": 34.10934,
-     "lon": 74.81195,
-     "category": "Monument",
-     "distanceKm": 0.55,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sangeen_Darwaza",
-     "wikidata": "Q127691721",
-     "source": "Buildings and structures in Srinagar",
-     "nemtron": true
-    },
-    {
-     "parent": "jammu-kashmir-all-saints-church-srinagar",
-     "parentName": "All Saints Church, Srinagar",
-     "name": "St. Luke's Church, Srinagar",
-     "lat": 34.07786,
-     "lon": 74.83057,
-     "category": "Monument",
-     "distanceKm": 0.64,
-     "wikiUrl": "https://en.wikipedia.org/wiki/St._Luke%27s_Church,_Srinagar",
-     "wikidata": "Q110281303",
-     "source": "Churches in Srinagar",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Akhund Mullah Shah Mosque",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Mosques in Srinagar"
-    },
-    {
-     "title": "Amira Kadal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Bridges in Srinagar"
-    },
-    {
-     "title": "Habba Kadal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Hari Parbat",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Srinagar"
-    },
-    {
-     "title": "Jawaharlal Nehru Memorial Botanical Garden",
-     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
-     "category": "Tourist attractions in Srinagar district"
-    },
-    {
-     "title": "Kathi Darwaza",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Lal Chowk",
-     "reason": "non-tourist place",
-     "category": "Tourist attractions in Srinagar"
-    },
-    {
-     "title": "Makhdoom Sahib Shrine",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Mazar-i-Salatin",
-     "reason": "merged into Khanqah-e-Mu'alla",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "New Habba Kadal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Pathar Mosque",
-     "reason": "merged into Khanqah-e-Mu'alla",
-     "category": "Mosques in Srinagar"
-    },
-    {
-     "title": "Raghunath Temple, Srinagar",
-     "reason": "merged into Salim Ali National Park",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Roza Bal",
-     "reason": "merged into Dastgeer Sahib",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Ziyarat Naqshband Sahab",
-     "reason": "merged into Jamia Masjid, Shopian",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Amar Singh Club Ground",
-     "reason": "non-tourist place",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Eidgah Shah-i-Hamdan",
-     "reason": "merged into Aali Mosque",
-     "category": "Mosques in Srinagar"
-    },
-    {
-     "title": "Imambara Zadibal",
-     "reason": "merged into Khushal Sar",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Lok Bhavan, Srinagar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "Marsar Lake",
-     "reason": "duplicate",
-     "category": "Tourist attractions in Srinagar district"
-    },
-    {
-     "title": "Sangeen Darwaza",
-     "reason": "merged into Hari Parbat Fort",
-     "category": "Buildings and structures in Srinagar"
-    },
-    {
-     "title": "St. Luke's Church, Srinagar",
-     "reason": "merged into All Saints Church, Srinagar",
-     "category": "Churches in Srinagar"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "St Mary's Church, Gulmarg",
-     "reason": "district mismatch (Baramulla)",
-     "category": "Churches in Srinagar"
-    }
-   ]
-  },
-  "jammu-kashmir:Udhampur": {
-   "state": "jammu-kashmir",
-   "district": "Udhampur",
-   "candidates": 8,
-   "considered": 5,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 120,
-   "added": [],
-   "merged": [
-    {
-     "parent": "jammu-kashmir-mansar-lake",
-     "parentName": "Mansar Lake",
-     "name": "Surinsar Lake",
-     "lat": 32.69608,
-     "lon": 75.14681,
-     "category": "Lake",
-     "distanceKm": 0.0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Surinsar_Lake",
-     "wikidata": "Q97356201",
-     "source": "Tourist attractions in Udhampur district",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Surinsar Lake",
-     "reason": "merged into Mansar Lake",
-     "category": "Tourist attractions in Udhampur district"
-    },
-    {
-     "title": "Brari Nambal",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gil Sar",
-     "reason": "nemtron: place - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Changthang": {
-   "state": "ladakh",
-   "district": "Changthang",
-   "candidates": 13,
-   "considered": 13,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Central Karakoram National Park",
-     "reason": "online api: outside state (Xinjiang, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Mansar-Surinsar Wildlife sanctuary",
-     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Mukteshwar Temple, Punjab",
-     "reason": "online api: outside state (Punjab, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Shiva Bhagwati Temple Akingam",
-     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thakurdwara Bhagwan Narainji",
-     "reason": "online api: outside state (Punjab, osm-reverse)",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Drass": {
-   "state": "ladakh",
-   "district": "Drass",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Kargil": {
-   "state": "ladakh",
-   "district": "Kargil",
-   "candidates": 13,
-   "considered": 11,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Kargil",
-     "reason": "list-model: not a tourist place",
-     "category": "Tourism in Ladakh: Museums"
-    },
-    {
-     "title": "Hunderman",
-     "reason": "list-model: not a tourist place",
-     "category": "Tourism in Ladakh: Museums"
-    },
-    {
-     "title": "Kargil Vijay Diwas",
-     "reason": "list-model: not a tourist place",
-     "category": "Tourism in Ladakh: War memorials"
-    },
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Leh": {
-   "state": "ladakh",
-   "district": "Leh",
-   "candidates": 16,
-   "considered": 13,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Leh",
-     "reason": "duplicate of Leh Palace (100% duplicate - already available)",
-     "category": "Tourism in Ladakh: Museums"
-    },
-    {
-     "title": "Ladakh Arts and Media Organisation",
-     "reason": "list-model: not a tourist place",
-     "category": "Tourism in Ladakh: Museums"
-    },
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Nyak Tso",
-     "reason": "online api: outside state (Xizang, )",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surigh Yilganing Kol",
-     "reason": "online api: outside state (Xinjiang, )",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tso Tang",
-     "reason": "online api: outside state (Xinjiang, )",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Nubra": {
-   "state": "ladakh",
-   "district": "Nubra",
-   "candidates": 9,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Sankoo": {
-   "state": "ladakh",
-   "district": "Sankoo",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Sham": {
-   "state": "ladakh",
-   "district": "Sham",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "ladakh:Zanskar": {
-   "state": "ladakh",
-   "district": "Zanskar",
-   "candidates": 8,
-   "considered": 8,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Chandratal Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Himani Chamunda",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Jama Masjid Dharamshala",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kareri Lake",
-     "reason": "nemtron: belongs to Punjab, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Kibber Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Pong Dam Lake Wildlife Sanctuary",
-     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Surinsar Lake",
-     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thoksikhar",
-     "reason": "nemtron: village - not a tourist place",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Karaikal": {
-   "state": "puducherry",
-   "district": "Karaikal",
-   "candidates": 17,
-   "considered": 16,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Agatheeswarar Temple, Karur",
-     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Ampal Brahmapureeswarar Temple",
-     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amritaghateswarar-Abirami Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Andankoil Swarnapureewarar Temple",
-     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Bhagavadh Vinayaga Temple",
-     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Mahe": {
-   "state": "puducherry",
-   "district": "Mahe",
-   "candidates": 19,
-   "considered": 19,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Gundert Museum",
-     "reason": "online api: outside state (Kerala, osm-reverse)",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Nadapuram Iringannur Siva Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Odathil Mosque",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sree Sundareswara Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Sri Lakshmi Narasimha Temple, Thalassery",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Tellicherry Fort",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thalassery Jagannatha Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Thiruvangad Sree Ramaswami Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    }
-   ]
-  },
-  "puducherry:Puducherry": {
-   "state": "puducherry",
-   "district": "Puducherry",
-   "candidates": 41,
-   "considered": 25,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [
-    {
-     "parent": "puducherry-promenade-beach",
-     "parentName": "Promenade Beach",
-     "name": "Fort Louis",
-     "lat": 11.9318,
-     "lon": 79.8331,
-     "category": "Fort",
-     "distanceKm": 0.31,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Louis_(Pondicherry)",
-     "wikidata": "Q17006679",
-     "source": "Forts in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-pondicherry-museum",
-     "parentName": "Pondicherry Museum",
-     "name": "Romain Rolland Library",
-     "lat": 11.93421,
-     "lon": 79.8351,
-     "category": "Museum",
-     "distanceKm": 0.13,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Romain_Rolland_Library",
-     "wikidata": "Q24886362",
-     "source": "Buildings and structures in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-sri-aurobindo-ashram",
-     "parentName": "Sri Aurobindo Ashram",
-     "name": "Varadharaja Perumal Temple, Puducherry",
-     "lat": 11.94083,
-     "lon": 79.83,
-     "category": "Temple",
-     "distanceKm": 0.63,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry",
-     "wikidata": "Q24938746",
-     "source": "Hindu temples in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-sri-aurobindo-ashram",
-     "parentName": "Sri Aurobindo Ashram",
-     "name": "Vedapureeswarar Temple, Pondicherry",
-     "lat": 11.93986,
-     "lon": 79.82978,
-     "category": "Temple",
-     "distanceKm": 0.58,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Vedapureeswarar_Temple,_Pondicherry",
-     "wikidata": "Q24938843",
-     "source": "Shiva temples in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Aayiram Kaliamman Temple",
-     "lat": 10.92373,
-     "lon": 79.8299,
-     "category": "Temple",
-     "distanceKm": 0.25,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Aayiram_Kaliamman_Temple",
-     "wikidata": "Q48731807",
-     "source": "Hindu temples in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Kailasanathar Temple, Karaikal",
-     "lat": 10.9237,
-     "lon": 79.8328,
-     "category": "Temple",
-     "distanceKm": 0.07,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Karaikal",
-     "wikidata": "Q30692836",
-     "source": "Shiva temples in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Karaikal Beach",
-     "lat": 10.918,
-     "lon": 79.853,
-     "category": "Nature",
-     "distanceKm": 2.36,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Karaikal_Beach",
-     "wikidata": "Q28172722",
-     "source": "Beaches of Puducherry",
-     "nemtron": true,
-     "similarity": 0.708,
-     "addedAt": "2026-12-15"
-    },
-    {
-     "parent": "puducherry-basilica-of-the-sacred-heart-of-jesus-pondicherry",
-     "parentName": "Basilica of the Sacred Heart of Jesus, Pondicherry",
-     "name": "Meerapalli",
-     "lat": 11.928,
-     "lon": 79.83,
-     "category": "Dargah",
-     "distanceKm": 0.38,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Meerapalli",
-     "wikidata": "Q24578028",
-     "source": "Mosques in Puducherry",
-     "nemtron": true
-    },
-    {
-     "parent": "puducherry-karaikal-ammaiyar-temple",
-     "parentName": "Karaikal Ammaiyar Temple",
-     "name": "Nithyakalyana Perumal Temple, Karaikal",
-     "lat": 10.9231,
-     "lon": 79.8324,
-     "category": "Temple",
-     "distanceKm": 0.08,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_Temple,_Karaikal",
-     "wikidata": "Q26258394",
-     "source": "Hindu temples in Puducherry",
-     "nemtron": true
-    }
-   ],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Fort Louis",
-     "reason": "merged into Promenade Beach",
-     "category": "Forts in Puducherry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Hindu temples in Puducherry"
-    },
-    {
-     "title": "Romain Rolland Library",
-     "reason": "merged into Pondicherry Museum",
-     "category": "Buildings and structures in Puducherry"
-    },
-    {
-     "title": "Tirunallar Dharbaranyeswarar Temple",
-     "reason": "duplicate of Tirunallar Saniswaran Temple (69% duplicate - already available)",
-     "category": "Shiva temples in Puducherry"
-    },
-    {
-     "title": "Varadharaja Perumal Temple, Puducherry",
-     "reason": "merged into Sri Aurobindo Ashram",
-     "category": "Hindu temples in Puducherry"
-    },
-    {
-     "title": "Vedapureeswarar Temple, Pondicherry",
-     "reason": "merged into Sri Aurobindo Ashram",
-     "category": "Shiva temples in Puducherry"
-    },
-    {
-     "title": "Aayiram Kaliamman Temple",
-     "reason": "merged into Karaikal Ammaiyar Temple",
-     "category": "Hindu temples in Puducherry"
-    },
-    {
-     "title": "Kailasanathar Temple, Karaikal",
-     "reason": "merged into Karaikal Ammaiyar Temple",
-     "category": "Shiva temples in Puducherry"
-    },
-    {
-     "title": "Karaikal Beach",
-     "reason": "similar 71% merged into Karaikal Ammaiyar Temple",
-     "category": "Beaches of Puducherry"
-    },
-    {
-     "title": "Khuthbapalli",
-     "reason": "online api: outside state (Tamil Nadu, wikidata-p131)",
-     "category": "Mosques in Puducherry"
-    },
-    {
-     "title": "Meerapalli",
-     "reason": "merged into Basilica of the Sacred Heart of Jesus, Pondicherry",
-     "category": "Mosques in Puducherry"
-    },
-    {
-     "title": "Nithyakalyana Perumal Temple, Karaikal",
-     "reason": "merged into Karaikal Ammaiyar Temple",
-     "category": "Hindu temples in Puducherry"
-    },
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arasaleeswarar temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Mahe Lighthouse",
-     "reason": "nemtron: different district",
-     "category": "Buildings and structures in Puducherry"
-    },
-    {
-     "title": "Thanthondreeswarar Temple, Nedungadu",
-     "reason": "district mismatch (Karaikal)",
-     "category": "Shiva temples in Puducherry"
-    }
-   ]
-  },
-  "puducherry:Yanam": {
-   "state": "puducherry",
-   "district": "Yanam",
-   "candidates": 11,
-   "considered": 11,
-   "accepted": 0,
-   "picked": 0,
-   "seedTotal": 23,
-   "added": [],
-   "merged": [],
-   "review": 0,
-   "rejected": [
-    {
-     "title": "Ambal Brahmapureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Amirthakadeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anjumoorthy Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Abathsahayeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Anniyur Agnipureeswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Araneri Achaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Aridwaramangalam Padaleswarar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Arulmigu Munthi Vinayagar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chathuranga Vallabhanathar Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Chittoorkavu Devi Temple",
-     "reason": "nemtron: belongs to Kerala, not Puducherry",
-     "category": "Review queue retry"
-    },
-    {
-     "title": "Panchavatee Hanuman Temple",
-     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
-     "category": "Review queue retry"
-    }
-   ]
   }
  },
- "written": 1,
- "merged": 901,
- "review": 694,
+ "written": 4,
+ "merged": 922,
+ "review": 695,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
