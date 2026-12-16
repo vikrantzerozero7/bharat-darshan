@@ -46554,10 +46554,2334 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "delhi:South West Delhi": {
+   "state": "delhi",
+   "district": "South West Delhi",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najafgarh drain bird sanctuary",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:West Delhi": {
+   "state": "delhi",
+   "district": "West Delhi",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najafgarh drain bird sanctuary",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Anantnag": {
+   "state": "jammu-kashmir",
+   "district": "Anantnag",
+   "candidates": 14,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Anantnag district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Bandipore": {
+   "state": "jammu-kashmir",
+   "district": "Bandipore",
+   "candidates": 6,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Baramulla": {
+   "state": "jammu-kashmir",
+   "district": "Baramulla",
+   "candidates": 8,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gulmarg Golf Club",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Gondola",
+     "reason": "merged into Gulmarg",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Budgam": {
+   "state": "jammu-kashmir",
+   "district": "Budgam",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Doda": {
+   "state": "jammu-kashmir",
+   "district": "Doda",
+   "candidates": 11,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Ganderbal": {
+   "state": "jammu-kashmir",
+   "district": "Ganderbal",
+   "candidates": 22,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Durinar Lake III or Barafsar",
+     "reason": "district unconfirmed by online api",
+     "category": "Ganderbal district: tourism section"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "1998 Wandhama massacre",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Satsar Lake",
+     "reason": "district mismatch (Bandipore)",
+     "category": "Ganderbal district: tourism section"
+    },
+    {
+     "title": "Shallabugh Wetland",
+     "reason": "district mismatch (Srinagar)",
+     "category": "Ganderbal district: tourism section"
+    }
+   ]
+  },
+  "jammu-kashmir:Jammu": {
+   "state": "jammu-kashmir",
+   "district": "Jammu",
+   "candidates": 177,
+   "considered": 30,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Monuments of National Importance in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-niwas-palace",
+     "parentName": "Hari Niwas Palace",
+     "name": "Amar Mahal Palace",
+     "lat": 32.748,
+     "lon": 74.872,
+     "category": "Palace",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Mahal_Palace",
+     "wikidata": "Q4740023",
+     "source": "Palaces in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-gulmarg",
+     "parentName": "Gulmarg",
+     "name": "Gulmarg Gondola",
+     "lat": 34.04528,
+     "lon": 74.38444,
+     "category": "Nature",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gulmarg_Gondola",
+     "wikidata": "Q1554360",
+     "source": "Tourist attractions in Baramulla district",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
+     "parentName": "Indira Gandhi Memorial Tulip Garden",
+     "name": "Jawaharlal Nehru Memorial Botanical Garden",
+     "lat": 34.093,
+     "lon": 74.882,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
+     "wikidata": "Q17495732",
+     "source": "Gardens in Jammu and Kashmir",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Kathi Darwaza",
+     "lat": 34.10375,
+     "lon": 74.82151,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
+     "wikidata": "Q59657912",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "1986 Kashmir riots",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Attacks on Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Monuments of National Importance in Jammu and Kashmir"
+    },
+    {
+     "title": "Amar Mahal Palace",
+     "reason": "merged into Hari Niwas Palace",
+     "category": "Palaces in Jammu and Kashmir"
+    },
+    {
+     "title": "Aru, Jammu and Kashmir",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Banihal–Qazigund Railway Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Dr. Syama Prasad Mookerjee Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Road tunnels in Jammu and Kashmir"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Gulmarg Golf Club",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Gondola",
+     "reason": "merged into Gulmarg",
+     "category": "Tourist attractions in Baramulla district"
+    },
+    {
+     "title": "Gulmarg Wildlife Sanctuary",
+     "reason": "duplicate",
+     "category": "National parks in Jammu and Kashmir"
+    },
+    {
+     "title": "Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Jammu and Kashmir"
+    },
+    {
+     "title": "Hari Parbat",
+     "reason": "duplicate",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid Trehgam",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Jawahar Tunnel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Road tunnels in Jammu and Kashmir"
+    },
+    {
+     "title": "Jawaharlal Nehru Memorial Botanical Garden",
+     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
+     "category": "Gardens in Jammu and Kashmir"
+    },
+    {
+     "title": "Kala Kendra Jammu",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Kathi Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Lal Chowk",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Makhdoom Sahib Shrine",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Aasar-i-Shareef Pethmakhama",
+     "reason": "nemtron: different district",
+     "category": "Religious buildings and structures in Jammu and Kashmir"
+    },
+    {
+     "title": "Aharbal",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Ardhkuwari",
+     "reason": "nemtron: different district",
+     "category": "Caves of Jammu and Kashmir"
+    },
+    {
+     "title": "Charar-e-Sharief shrine",
+     "reason": "nemtron: different district",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Devigol",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Doodhpathri",
+     "reason": "nemtron: different district",
+     "category": "Hill stations in Jammu and Kashmir"
+    },
+    {
+     "title": "Hokersar",
+     "reason": "nemtron: different district",
+     "category": "Lakes of Jammu and Kashmir"
+    },
+    {
+     "title": "Baba Dhansar",
+     "reason": "district mismatch (Reasi)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    },
+    {
+     "title": "Jamia Masjid, Bhaderwah",
+     "reason": "district mismatch (Doda)",
+     "category": "Mosques in Jammu and Kashmir"
+    },
+    {
+     "title": "Machail Mata",
+     "reason": "district mismatch (Kishtwar)",
+     "category": "Hindu temples in Jammu and Kashmir"
+    }
+   ]
+  },
+  "jammu-kashmir:Kathua": {
+   "state": "jammu-kashmir",
+   "district": "Kathua",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Kishtwar": {
+   "state": "jammu-kashmir",
+   "district": "Kishtwar",
+   "candidates": 5,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kishtwar",
+     "reason": "duplicate of Kishtwar National Park (100% duplicate - already available)",
+     "category": "Tourism in Jammu and Kashmir: Adventure tourism"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Kulgam": {
+   "state": "jammu-kashmir",
+   "district": "Kulgam",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Kupwara": {
+   "state": "jammu-kashmir",
+   "district": "Kupwara",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Poonch": {
+   "state": "jammu-kashmir",
+   "district": "Poonch",
+   "candidates": 7,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surankote",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Poonch District, India"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pir Panjal Pass",
+     "reason": "district mismatch (Kulgam)",
+     "category": "Tourist attractions in Poonch District, India"
+    }
+   ]
+  },
+  "jammu-kashmir:Pulwama": {
+   "state": "jammu-kashmir",
+   "district": "Pulwama",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Rajouri": {
+   "state": "jammu-kashmir",
+   "district": "Rajouri",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Ramban": {
+   "state": "jammu-kashmir",
+   "district": "Ramban",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Reasi": {
+   "state": "jammu-kashmir",
+   "district": "Reasi",
+   "candidates": 13,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Reasi",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Jammu and Kashmir: Adventure tourism"
+    },
+    {
+     "title": "Dewel Marg",
+     "reason": "district unconfirmed by online api",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Kote Gali",
+     "reason": "district unconfirmed by online api",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Pangantop",
+     "reason": "district unconfirmed by online api",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Gulab Garh",
+     "reason": "list-model: not a tourist place",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Dhagantop",
+     "reason": "district unconfirmed by online api",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Thanpal",
+     "reason": "list-model: not a tourist place",
+     "category": "Reasi district: tourism section"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Samba": {
+   "state": "jammu-kashmir",
+   "district": "Samba",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Shopian": {
+   "state": "jammu-kashmir",
+   "district": "Shopian",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "jammu-kashmir:Srinagar": {
+   "state": "jammu-kashmir",
+   "district": "Srinagar",
+   "candidates": 51,
+   "considered": 26,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Akhund Mullah Shah Mosque",
+     "lat": 34.10359,
+     "lon": 74.81736,
+     "category": "Monument",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akhund_Mullah_Shah_Mosque",
+     "wikidata": "Q104862860",
+     "source": "Mosques in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-indira-gandhi-memorial-tulip-garden",
+     "parentName": "Indira Gandhi Memorial Tulip Garden",
+     "name": "Jawaharlal Nehru Memorial Botanical Garden",
+     "lat": 34.093,
+     "lon": 74.882,
+     "category": "Garden",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Memorial_Botanical_Garden",
+     "wikidata": "Q17495732",
+     "source": "Tourist attractions in Srinagar district",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Kathi Darwaza",
+     "lat": 34.10375,
+     "lon": 74.82151,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kathi_Darwaza",
+     "wikidata": "Q59657912",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Makhdoom Sahib Shrine",
+     "lat": 34.10355,
+     "lon": 74.8152,
+     "category": "Dargah",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Makhdoom_Sahib_Shrine",
+     "wikidata": "Q141893442",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Mazar-i-Salatin",
+     "lat": 34.09498,
+     "lon": 74.80613,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mazar-i-Salatin",
+     "wikidata": "Q141949978",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Pathar Mosque",
+     "lat": 34.09194,
+     "lon": 74.80583,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
+     "wikidata": "Q24911545",
+     "source": "Mosques in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-salim-ali-national-park",
+     "parentName": "Salim Ali National Park",
+     "name": "Raghunath Temple, Srinagar",
+     "lat": 34.08568,
+     "lon": 74.80545,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Srinagar",
+     "wikidata": "Q110912713",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-dastgeer-sahib",
+     "parentName": "Dastgeer Sahib",
+     "name": "Roza Bal",
+     "lat": 34.09417,
+     "lon": 74.81639,
+     "category": "Monument",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Roza_Bal",
+     "wikidata": "Q1572188",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-jamia-masjid-shopian",
+     "parentName": "Jamia Masjid, Shopian",
+     "name": "Ziyarat Naqshband Sahab",
+     "lat": 34.09666,
+     "lon": 74.81276,
+     "category": "Dargah",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ziyarat_Naqshband_Sahab",
+     "wikidata": "Q8072899",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-aali-mosque",
+     "parentName": "Aali Mosque",
+     "name": "Eidgah Shah-i-Hamdan",
+     "lat": 34.10048,
+     "lon": 74.79254,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eidgah_Shah-i-Hamdan",
+     "wikidata": "Q127790792",
+     "source": "Mosques in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-khushal-sar",
+     "parentName": "Khushal Sar",
+     "name": "Imambara Zadibal",
+     "lat": 34.11078,
+     "lon": 74.80287,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imambara_Zadibal",
+     "wikidata": "Q121296047",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-hari-parbat-fort",
+     "parentName": "Hari Parbat Fort",
+     "name": "Sangeen Darwaza",
+     "lat": 34.10934,
+     "lon": 74.81195,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sangeen_Darwaza",
+     "wikidata": "Q127691721",
+     "source": "Buildings and structures in Srinagar",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-all-saints-church-srinagar",
+     "parentName": "All Saints Church, Srinagar",
+     "name": "St. Luke's Church, Srinagar",
+     "lat": 34.07786,
+     "lon": 74.83057,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Luke%27s_Church,_Srinagar",
+     "wikidata": "Q110281303",
+     "source": "Churches in Srinagar",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Akhund Mullah Shah Mosque",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Mosques in Srinagar"
+    },
+    {
+     "title": "Amira Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Bridges in Srinagar"
+    },
+    {
+     "title": "Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Hari Parbat",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Srinagar"
+    },
+    {
+     "title": "Jawaharlal Nehru Memorial Botanical Garden",
+     "reason": "merged into Indira Gandhi Memorial Tulip Garden",
+     "category": "Tourist attractions in Srinagar district"
+    },
+    {
+     "title": "Kathi Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Lal Chowk",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Srinagar"
+    },
+    {
+     "title": "Makhdoom Sahib Shrine",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Mazar-i-Salatin",
+     "reason": "merged into Khanqah-e-Mu'alla",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "New Habba Kadal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Pathar Mosque",
+     "reason": "merged into Khanqah-e-Mu'alla",
+     "category": "Mosques in Srinagar"
+    },
+    {
+     "title": "Raghunath Temple, Srinagar",
+     "reason": "merged into Salim Ali National Park",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Roza Bal",
+     "reason": "merged into Dastgeer Sahib",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Ziyarat Naqshband Sahab",
+     "reason": "merged into Jamia Masjid, Shopian",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Amar Singh Club Ground",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Eidgah Shah-i-Hamdan",
+     "reason": "merged into Aali Mosque",
+     "category": "Mosques in Srinagar"
+    },
+    {
+     "title": "Imambara Zadibal",
+     "reason": "merged into Khushal Sar",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Lok Bhavan, Srinagar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "Marsar Lake",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Srinagar district"
+    },
+    {
+     "title": "Sangeen Darwaza",
+     "reason": "merged into Hari Parbat Fort",
+     "category": "Buildings and structures in Srinagar"
+    },
+    {
+     "title": "St. Luke's Church, Srinagar",
+     "reason": "merged into All Saints Church, Srinagar",
+     "category": "Churches in Srinagar"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "St Mary's Church, Gulmarg",
+     "reason": "district mismatch (Baramulla)",
+     "category": "Churches in Srinagar"
+    }
+   ]
+  },
+  "jammu-kashmir:Udhampur": {
+   "state": "jammu-kashmir",
+   "district": "Udhampur",
+   "candidates": 8,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 120,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-mansar-lake",
+     "parentName": "Mansar Lake",
+     "name": "Surinsar Lake",
+     "lat": 32.69608,
+     "lon": 75.14681,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surinsar_Lake",
+     "wikidata": "Q97356201",
+     "source": "Tourist attractions in Udhampur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surinsar Lake",
+     "reason": "merged into Mansar Lake",
+     "category": "Tourist attractions in Udhampur district"
+    },
+    {
+     "title": "Brari Nambal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Changthang": {
+   "state": "ladakh",
+   "district": "Changthang",
+   "candidates": 13,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Central Karakoram National Park",
+     "reason": "online api: outside state (Xinjiang, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mansar-Surinsar Wildlife sanctuary",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mukteshwar Temple, Punjab",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shiva Bhagwati Temple Akingam",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thakurdwara Bhagwan Narainji",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Drass": {
+   "state": "ladakh",
+   "district": "Drass",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Kargil": {
+   "state": "ladakh",
+   "district": "Kargil",
+   "candidates": 13,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kargil",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Ladakh: Museums"
+    },
+    {
+     "title": "Hunderman",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Ladakh: Museums"
+    },
+    {
+     "title": "Kargil Vijay Diwas",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Ladakh: War memorials"
+    },
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Leh": {
+   "state": "ladakh",
+   "district": "Leh",
+   "candidates": 16,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Leh",
+     "reason": "duplicate of Leh Palace (100% duplicate - already available)",
+     "category": "Tourism in Ladakh: Museums"
+    },
+    {
+     "title": "Ladakh Arts and Media Organisation",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Ladakh: Museums"
+    },
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nyak Tso",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surigh Yilganing Kol",
+     "reason": "online api: outside state (Xinjiang, )",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tso Tang",
+     "reason": "online api: outside state (Xinjiang, )",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Nubra": {
+   "state": "ladakh",
+   "district": "Nubra",
+   "candidates": 9,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Sankoo": {
+   "state": "ladakh",
+   "district": "Sankoo",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Sham": {
+   "state": "ladakh",
+   "district": "Sham",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "ladakh:Zanskar": {
+   "state": "ladakh",
+   "district": "Zanskar",
+   "candidates": 8,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "puducherry:Karaikal": {
+   "state": "puducherry",
+   "district": "Karaikal",
+   "candidates": 17,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amirthakadeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Agnipureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Araneri Achaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aridwaramangalam Padaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arulmigu Munthi Vinayagar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chathuranga Vallabhanathar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panchavatee Hanuman Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Agatheeswarar Temple, Karur",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Ampal Brahmapureeswarar Temple",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amritaghateswarar-Abirami Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Andankoil Swarnapureewarar Temple",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bhagavadh Vinayaga Temple",
+     "reason": "online api: outside state (Tamil Nadu, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "puducherry:Mahe": {
+   "state": "puducherry",
+   "district": "Mahe",
+   "candidates": 19,
+   "considered": 19,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amirthakadeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Agnipureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Araneri Achaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aridwaramangalam Padaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arulmigu Munthi Vinayagar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chathuranga Vallabhanathar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Panchavatee Hanuman Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gundert Museum",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nadapuram Iringannur Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Odathil Mosque",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sree Sundareswara Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sri Lakshmi Narasimha Temple, Thalassery",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tellicherry Fort",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thalassery Jagannatha Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Thiruvangad Sree Ramaswami Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "puducherry:Puducherry": {
+   "state": "puducherry",
+   "district": "Puducherry",
+   "candidates": 46,
+   "considered": 30,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [
+    {
+     "parent": "puducherry-promenade-beach",
+     "parentName": "Promenade Beach",
+     "name": "Fort Louis",
+     "lat": 11.9318,
+     "lon": 79.8331,
+     "category": "Fort",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_Louis_(Pondicherry)",
+     "wikidata": "Q17006679",
+     "source": "Forts in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-pondicherry-museum",
+     "parentName": "Pondicherry Museum",
+     "name": "Romain Rolland Library",
+     "lat": 11.93421,
+     "lon": 79.8351,
+     "category": "Museum",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Romain_Rolland_Library",
+     "wikidata": "Q24886362",
+     "source": "Buildings and structures in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-sri-aurobindo-ashram",
+     "parentName": "Sri Aurobindo Ashram",
+     "name": "Varadharaja Perumal Temple, Puducherry",
+     "lat": 11.94083,
+     "lon": 79.83,
+     "category": "Temple",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Puducherry",
+     "wikidata": "Q24938746",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-sri-aurobindo-ashram",
+     "parentName": "Sri Aurobindo Ashram",
+     "name": "Vedapureeswarar Temple, Pondicherry",
+     "lat": 11.93986,
+     "lon": 79.82978,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vedapureeswarar_Temple,_Pondicherry",
+     "wikidata": "Q24938843",
+     "source": "Shiva temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Aayiram Kaliamman Temple",
+     "lat": 10.92373,
+     "lon": 79.8299,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aayiram_Kaliamman_Temple",
+     "wikidata": "Q48731807",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Kailasanathar Temple, Karaikal",
+     "lat": 10.9237,
+     "lon": 79.8328,
+     "category": "Temple",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Karaikal",
+     "wikidata": "Q30692836",
+     "source": "Shiva temples in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Karaikal Beach",
+     "lat": 10.918,
+     "lon": 79.853,
+     "category": "Nature",
+     "distanceKm": 2.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karaikal_Beach",
+     "wikidata": "Q28172722",
+     "source": "Beaches of Puducherry",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "puducherry-basilica-of-the-sacred-heart-of-jesus-pondicherry",
+     "parentName": "Basilica of the Sacred Heart of Jesus, Pondicherry",
+     "name": "Meerapalli",
+     "lat": 11.928,
+     "lon": 79.83,
+     "category": "Dargah",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Meerapalli",
+     "wikidata": "Q24578028",
+     "source": "Mosques in Puducherry",
+     "nemtron": true
+    },
+    {
+     "parent": "puducherry-karaikal-ammaiyar-temple",
+     "parentName": "Karaikal Ammaiyar Temple",
+     "name": "Nithyakalyana Perumal Temple, Karaikal",
+     "lat": 10.9231,
+     "lon": 79.8324,
+     "category": "Temple",
+     "distanceKm": 0.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_Temple,_Karaikal",
+     "wikidata": "Q26258394",
+     "source": "Hindu temples in Puducherry",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Fort Louis",
+     "reason": "merged into Promenade Beach",
+     "category": "Forts in Puducherry"
+    },
+    {
+     "title": "Panchavatee Hanuman Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Romain Rolland Library",
+     "reason": "merged into Pondicherry Museum",
+     "category": "Buildings and structures in Puducherry"
+    },
+    {
+     "title": "Tirunallar Dharbaranyeswarar Temple",
+     "reason": "duplicate of Tirunallar Saniswaran Temple (69% duplicate - already available)",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Varadharaja Perumal Temple, Puducherry",
+     "reason": "merged into Sri Aurobindo Ashram",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Vedapureeswarar Temple, Pondicherry",
+     "reason": "merged into Sri Aurobindo Ashram",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Aayiram Kaliamman Temple",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Kailasanathar Temple, Karaikal",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Shiva temples in Puducherry"
+    },
+    {
+     "title": "Karaikal Beach",
+     "reason": "similar 71% merged into Karaikal Ammaiyar Temple",
+     "category": "Beaches of Puducherry"
+    },
+    {
+     "title": "Khuthbapalli",
+     "reason": "online api: outside state (Tamil Nadu, wikidata-p131)",
+     "category": "Mosques in Puducherry"
+    },
+    {
+     "title": "Meerapalli",
+     "reason": "merged into Basilica of the Sacred Heart of Jesus, Pondicherry",
+     "category": "Mosques in Puducherry"
+    },
+    {
+     "title": "Nithyakalyana Perumal Temple, Karaikal",
+     "reason": "merged into Karaikal Ammaiyar Temple",
+     "category": "Hindu temples in Puducherry"
+    },
+    {
+     "title": "Incredible India",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Puducherry: tourism section"
+    },
+    {
+     "title": "Medical tourism in India",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Puducherry: tourism section"
+    },
+    {
+     "title": "Buddhist pilgrimage sites in India",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Puducherry: tourism section"
+    },
+    {
+     "title": "Hindu pilgrimage sites in India",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Puducherry: tourism section"
+    },
+    {
+     "title": "Coral reefs in India",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Puducherry: tourism section"
+    },
+    {
+     "title": "Ambal Brahmapureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Amirthakadeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anjumoorthy Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Abathsahayeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Anniyur Agnipureeswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Araneri Achaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aridwaramangalam Padaleswarar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arulmigu Munthi Vinayagar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chathuranga Vallabhanathar Temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arasaleeswarar temple",
+     "reason": "nemtron: belongs to Tamil Nadu, not Puducherry",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mahe Lighthouse",
+     "reason": "nemtron: different district",
+     "category": "Buildings and structures in Puducherry"
+    },
+    {
+     "title": "Thanthondreeswarar Temple, Nedungadu",
+     "reason": "district mismatch (Karaikal)",
+     "category": "Shiva temples in Puducherry"
+    }
+   ]
   }
  },
  "written": 7,
- "merged": 920,
+ "merged": 950,
  "review": 695,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
