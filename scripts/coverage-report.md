@@ -1,45 +1,45 @@
 # Coverage report
 
-Generated: 2026-12-15T11:12:30
+Generated: 2026-12-16T11:38:36
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 186 | 170 | 26/28 | 13 | 23 | 52/238 |
+| Andhra Pradesh | 186 | 169 | 26/28 | 13 | 24 | 52/238 |
 | Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
 | Assam | 79 | 75 | 22/35 | 10 | 7 | 24/153 |
-| Bihar | 122 | 100 | 27/37 | 12 | 8 | 31/84 |
-| Chhattisgarh | 102 | 69 | 28/33 | 13 | 21 | 36/126 |
-| Goa | 107 | 99 | 3/3 | 10 | 8 | 5/6 |
-| Gujarat | 197 | 168 | 33/34 | 15 | 13 | 62/130 |
+| Bihar | 126 | 102 | 28/37 | 14 | 8 | 33/84 |
+| Chhattisgarh | 203 | 80 | 29/33 | 13 | 18 | 40/126 |
+| Goa | 111 | 99 | 3/3 | 10 | 8 | 5/6 |
+| Gujarat | 197 | 167 | 33/34 | 15 | 13 | 62/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
 | Himachal Pradesh | 115 | 107 | 10/12 | 10 | 9 | 19/48 |
 | Jharkhand | 59 | 55 | 17/24 | 9 | 7 | 22/54 |
-| Karnataka | 409 | 353 | 34/30 | 13 | 40 | 63/150 |
-| Kerala | 737 | 655 | 14/14 | 13 | 32 | 24/60 |
+| Karnataka | 418 | 357 | 34/30 | 13 | 40 | 64/150 |
+| Kerala | 736 | 654 | 14/14 | 13 | 32 | 24/60 |
 | Madhya Pradesh | 259 | 228 | 50/57 | 13 | 21 | 76/247 |
-| Maharashtra | 634 | 463 | 39/36 | 15 | 57 | 106/221 |
+| Maharashtra | 635 | 464 | 39/36 | 15 | 57 | 106/221 |
 | Manipur | 28 | 24 | 9/17 | 8 | 25 | 8/35 |
 | Meghalaya | 34 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
-| Nagaland | 21 | 19 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 164 | 142 | 29/30 | 12 | 7 | 47/130 |
-| Punjab | 68 | 66 | 14/14 | 9 | 11 | 14/49 |
-| Rajasthan | 264 | 242 | 39/50 | 15 | 8 | 73/285 |
+| Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
+| Odisha | 166 | 143 | 29/30 | 12 | 7 | 48/130 |
+| Punjab | 68 | 66 | 14/14 | 10 | 11 | 14/49 |
+| Rajasthan | 265 | 241 | 40/50 | 15 | 8 | 73/285 |
 | Sikkim | 39 | 34 | 6/6 | 10 | 10 | 8/6 |
 | Tamil Nadu | 771 | 705 | 38/38 | 14 | 20 | 58/99 |
 | Telangana | 154 | 140 | 25/32 | 12 | 10 | 34/81 |
-| Tripura | 24 | 23 | 8/8 | 9 | 22 | 6/12 |
-| Uttar Pradesh | 204 | 183 | 45/75 | 12 | 14 | 58/224 |
-| Uttarakhand | 80 | 78 | 12/13 | 8 | 9 | 19/56 |
+| Tripura | 25 | 23 | 8/8 | 9 | 22 | 6/12 |
+| Uttar Pradesh | 203 | 182 | 45/75 | 12 | 15 | 58/224 |
+| Uttarakhand | 79 | 77 | 12/13 | 8 | 9 | 19/56 |
 | West Bengal | 250 | 229 | 22/22 | 12 | 13 | 38/108 |
-| Andaman and Nicobar Islands | 44 | 38 | 4/4 | 8 | 2 | 10/102 |
+| Andaman and Nicobar Islands | 43 | 37 | 4/4 | 8 | 2 | 10/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/3 | 4 | 12 | 3/10 |
 | Delhi | 74 | 70 | 10/11 | 11 | 3 | 3/4 |
 | Jammu and Kashmir | 119 | 102 | 17/20 | 13 | 8 | 17/126 |
-| Ladakh | 19 | 18 | 5/8 | 9 | 16 | 10/88 |
+| Ladakh | 23 | 22 | 5/8 | 10 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
 ## Andhra Pradesh
@@ -53,6 +53,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Place | District | Type | Signals |
 |---|---|---|---|
 | Buckingham Canal | Kakinada | Monument | category, wikipedia |
+| Chalukya Kumararama Bhimeswara Temple | East Godavari | Temple | category, wikipedia |
 | Dr PVG Raju ACA Sports Complex | Vizianagaram | Monument | category, wikipedia |
 | Gautami Combined Cycle Power Plant | Kakinada | Monument | category, wikipedia |
 | ISKCON Temple, Bengaluru | Krishna | Temple | category, wikipedia |
@@ -63,7 +64,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Krishnapatnam Port | Nellore | Monument | category, wikipedia |
 | Kurnool Ultra Mega Solar Park | Kurnool | Monument | category, wikipedia |
 | Meenakshi Power Plant Nellore | Nellore | Monument | category, wikipedia |
-| Millennium IT Towers | Visakhapatnam | Monument | category, wikipedia |
 
 ## Arunachal Pradesh
 
@@ -108,9 +108,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Bihar
 
-**Districts with zero published places:** Arwal, Banka, East Champaran, Gopalganj, Katihar, Khagaria, Kishanganj, Saran, Sheikhpura, Vaishali
+**Districts with zero published places:** Arwal, Banka, East Champaran, Gopalganj, Katihar, Khagaria, Kishanganj, Saran, Sheikhpura
 
-**Categories missing entirely:** Stepwell, Hill Station, Dargah, Desert
+**Categories missing entirely:** Stepwell, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -127,7 +127,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Chhattisgarh
 
-**Districts with zero published places:** Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Sukma
+**Districts with zero published places:** Bemetara, Gaurela-Pendra-Marwahi, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh
 
 **Categories missing entirely:** Stepwell, Dargah, Desert, Heritage Town
 
@@ -146,7 +146,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Unchdih, Chhattisgarh | Jashpur | Fort | geosearch, wikipedia |
 | Hemchand Yadav Vishwavidyalaya | Durg | Monument | category, wikipedia |
 | Inter-State Bus Terminal, Raipur | Raipur | Monument | category, wikipedia |
-| Khuntaghat Reservoir | Jashpur | Lake | article, nemtron check, wikipedia |
+| Debrigarh Wildlife Sanctuary | Bargarh | Wildlife | review-retry |
 
 ## Goa
 
@@ -457,7 +457,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Desert, Heritage Town
+**Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Hill Station, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -477,7 +477,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Rajasthan
 
-**Districts with zero published places:** Beawar, Dudu, GangapurCity, Jaipur Gramin, Jodhpur Gramin, Kekri, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura
+**Districts with zero published places:** Beawar, Dudu, GangapurCity, Jodhpur Gramin, Kekri, Kotputli-Behror, Neem Ka Thana, Phalodi, Sanchore, Shahpura
 
 **Categories missing entirely:** Cave
 
@@ -733,7 +733,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** Changthang, Sankoo, Sham
 
-**Categories missing entirely:** Fort, Waterfall, Museum, Cave, Stepwell, Garden, Dargah, Desert
+**Categories missing entirely:** Fort, Waterfall, Cave, Stepwell, Garden, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
