@@ -38550,10 +38550,2456 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Ghazipur": {
+   "state": "uttar-pradesh",
+   "district": "Ghazipur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Gonda": {
+   "state": "uttar-pradesh",
+   "district": "Gonda",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gonda, Uttar Pradesh",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Gorakhpur": {
+   "state": "uttar-pradesh",
+   "district": "Gorakhpur",
+   "candidates": 9,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-gorakhnath-math",
+     "parentName": "Gorakhnath Math",
+     "name": "Gorakhpur",
+     "lat": 26.76372,
+     "lon": 83.40391,
+     "category": "Temple",
+     "distanceKm": 3.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gorakhpur",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gorakhpur",
+     "reason": "similar 71% merged into Gorakhnath Math",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Hamirpur": {
+   "state": "uttar-pradesh",
+   "district": "Hamirpur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Hapur": {
+   "state": "uttar-pradesh",
+   "district": "Hapur",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Babugarh",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Hardoi": {
+   "state": "uttar-pradesh",
+   "district": "Hardoi",
+   "candidates": 6,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Prahlad Ghat",
+     "reason": "district unconfirmed by online api",
+     "category": "Hardoi district: tourism section"
+    },
+    {
+     "title": "Tomb of Nawab Diler Khan",
+     "reason": "district unconfirmed by online api",
+     "category": "Hardoi district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Hathras": {
+   "state": "uttar-pradesh",
+   "district": "Hathras",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Jalaun": {
+   "state": "uttar-pradesh",
+   "district": "Jalaun",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Jaunpur": {
+   "state": "uttar-pradesh",
+   "district": "Jaunpur",
+   "candidates": 10,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-shahi-qila-jaunpur",
+     "parentName": "Shahi Qila, Jaunpur",
+     "name": "Atala Mosque, Jaunpur",
+     "lat": 25.75265,
+     "lon": 82.69062,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Atala_Mosque,_Jaunpur",
+     "wikidata": "Q4812686",
+     "source": "Mosques in Jaunpur, Uttar Pradesh",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-shahi-qila-jaunpur",
+     "parentName": "Shahi Qila, Jaunpur",
+     "name": "Lal Darwaza Mosque",
+     "lat": 25.7525,
+     "lon": 82.69028,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lal_Darwaza_Mosque",
+     "wikidata": "Q6480041",
+     "source": "Mosques in Jaunpur, Uttar Pradesh",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Atala Mosque, Jaunpur",
+     "reason": "merged into Shahi Qila, Jaunpur",
+     "category": "Mosques in Jaunpur, Uttar Pradesh"
+    },
+    {
+     "title": "Lal Darwaza Mosque",
+     "reason": "merged into Shahi Qila, Jaunpur",
+     "category": "Mosques in Jaunpur, Uttar Pradesh"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Jhansi": {
+   "state": "uttar-pradesh",
+   "district": "Jhansi",
+   "candidates": 11,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-jhansi-fort",
+     "parentName": "Jhansi Fort",
+     "name": "Rani Mahal",
+     "lat": 25.45825,
+     "lon": 78.58002,
+     "category": "Palace",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Mahal",
+     "wikidata": "Q7292982",
+     "source": "Buildings and structures in Jhansi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jhansi Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Rani Mahal",
+     "reason": "merged into Jhansi Fort",
+     "category": "Buildings and structures in Jhansi"
+    },
+    {
+     "title": "Jhansi",
+     "reason": "duplicate of Jhansi Fort (100% duplicate - already available)",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kannauj": {
+   "state": "uttar-pradesh",
+   "district": "Kannauj",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kanpur Dehat": {
+   "state": "uttar-pradesh",
+   "district": "Kanpur Dehat",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kanpur Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Kanpur Nagar",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kasganj": {
+   "state": "uttar-pradesh",
+   "district": "Kasganj",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kaushambi": {
+   "state": "uttar-pradesh",
+   "district": "Kaushambi",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Kushinagar": {
+   "state": "uttar-pradesh",
+   "district": "Kushinagar",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-parinirvana-stupa",
+     "parentName": "Parinirvana Stupa",
+     "name": "Kushinagar",
+     "lat": 26.741,
+     "lon": 83.888,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kushinagar",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Buddhist religious sites",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kushinagar",
+     "reason": "merged into Parinirvana Stupa",
+     "category": "Tourism in Uttar Pradesh: Buddhist religious sites"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Lakhimpur Kheri": {
+   "state": "uttar-pradesh",
+   "district": "Lakhimpur Kheri",
+   "candidates": 7,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Lalitpur": {
+   "state": "uttar-pradesh",
+   "district": "Lalitpur",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-dashavatara-temple-deogarh",
+     "parentName": "Dashavatara Temple, Deogarh",
+     "name": "Jain temples of Deogarh",
+     "lat": 24.52344,
+     "lon": 78.23742,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_temples_of_Deogarh",
+     "wikidata": "Q42103094",
+     "source": "Tourist attractions in Lalitpur district, India",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jain temples of Deogarh",
+     "reason": "merged into Dashavatara Temple, Deogarh",
+     "category": "Tourist attractions in Lalitpur district, India"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Lucknow": {
+   "state": "uttar-pradesh",
+   "district": "Lucknow",
+   "candidates": 34,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-chattar-manzil",
+     "parentName": "Chattar Manzil",
+     "name": "General Wali Kothi",
+     "lat": 26.85973,
+     "lon": 80.93115,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/General_Wali_Kothi",
+     "wikidata": "Q97705542",
+     "source": "Buildings and structures in Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-chota-imambara",
+     "parentName": "Chota Imambara",
+     "name": "Husainabad Clock Tower",
+     "lat": 26.87458,
+     "lon": 80.90679,
+     "category": "Monument",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Husainabad_Clock_Tower",
+     "wikidata": "Q18125796",
+     "source": "Tourist attractions in Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sikandar-bagh",
+     "parentName": "Sikandar Bagh",
+     "name": "Imambara Shah Najaf",
+     "lat": 26.8585,
+     "lon": 80.9462,
+     "category": "Monument",
+     "distanceKm": 0.7,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imambara_Shah_Najaf",
+     "wikidata": "Q16978007",
+     "source": "Imambaras of Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-chota-imambara",
+     "parentName": "Chota Imambara",
+     "name": "Jama Mosque, Lucknow",
+     "lat": 26.87259,
+     "lon": 80.90101,
+     "category": "Monument",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Lucknow",
+     "wikidata": "Q30676427",
+     "source": "Buildings and structures in Lucknow",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-christ-church-lucknow",
+     "parentName": "Christ Church, Lucknow",
+     "name": "Lucknow",
+     "lat": 26.85,
+     "lon": 80.95,
+     "category": "Heritage Town",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lucknow",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Fun Republic Mall",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "General Wali Kothi",
+     "reason": "merged into Chattar Manzil",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Haj House, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Husainabad Clock Tower",
+     "reason": "merged into Chota Imambara",
+     "category": "Tourist attractions in Lucknow"
+    },
+    {
+     "title": "Imambara Shah Najaf",
+     "reason": "merged into Sikandar Bagh",
+     "category": "Imambaras of Lucknow"
+    },
+    {
+     "title": "Jama Mosque, Lucknow",
+     "reason": "merged into Chota Imambara",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Vidhan Bhavan, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Lucknow",
+     "reason": "similar 71% merged into Christ Church, Lucknow",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "5, Kalidas Marg",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Amir-ud-daula Public Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Jan Bhavan, Lucknow",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Lucknow"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Maharajganj": {
+   "state": "uttar-pradesh",
+   "district": "Maharajganj",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Mahoba": {
+   "state": "uttar-pradesh",
+   "district": "Mahoba",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Rawatpura, Kulpahar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Mahoba district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Mainpuri": {
+   "state": "uttar-pradesh",
+   "district": "Mainpuri",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Mathura": {
+   "state": "uttar-pradesh",
+   "district": "Mathura",
+   "candidates": 19,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-barsana",
+     "parentName": "Barsana",
+     "name": "Radha Rani Temple",
+     "lat": 27.65028,
+     "lon": 77.37361,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Rani_Temple",
+     "wikidata": "Q106946645",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-vishram-ghat",
+     "parentName": "Vishram Ghat",
+     "name": "Mathura",
+     "lat": 27.4925,
+     "lon": 77.67361,
+     "category": "Temple",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mathura",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-kans-quila",
+     "parentName": "Kans Quila",
+     "name": "Dwarkadhish Temple, Mathura",
+     "lat": 27.50512,
+     "lon": 77.68502,
+     "category": "Temple",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple,_Mathura",
+     "wikidata": "Q24932536",
+     "source": "Radha Krishna temples in Mathura district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Krishna Janmasthan Temple Complex",
+     "reason": "duplicate of Krishna Janmabhoomi (42% duplicate - already available)",
+     "category": "Tourist attractions in Mathura"
+    },
+    {
+     "title": "Radha Rani Temple",
+     "reason": "merged into Barsana",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Mathura",
+     "reason": "similar 71% merged into Vishram Ghat",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Dwarkadhish Temple, Mathura",
+     "reason": "merged into Kans Quila",
+     "category": "Radha Krishna temples in Mathura district"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Mau": {
+   "state": "uttar-pradesh",
+   "district": "Mau",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Meerut": {
+   "state": "uttar-pradesh",
+   "district": "Meerut",
+   "candidates": 13,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-clock-tower-meerut",
+     "parentName": "Clock Tower, Meerut",
+     "name": "Meerut",
+     "lat": 28.98,
+     "lon": 77.71,
+     "category": "Heritage Town",
+     "distanceKm": 1.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Meerut",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Meerut",
+     "reason": "similar 71% merged into Clock Tower, Meerut",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Dr. Bhimrao Ambedkar Airstrip",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Meerut"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Mirzapur": {
+   "state": "uttar-pradesh",
+   "district": "Mirzapur",
+   "candidates": 4,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mirzapur",
+     "reason": "non-tourist place",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sirsi Baghel",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Moradabad": {
+   "state": "uttar-pradesh",
+   "district": "Moradabad",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Muzaffarnagar": {
+   "state": "uttar-pradesh",
+   "district": "Muzaffarnagar",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Pilibhit": {
+   "state": "uttar-pradesh",
+   "district": "Pilibhit",
+   "candidates": 10,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bifurcation Point",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Bhiramchari Ghaat",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Gauri Shankar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Yashvantri Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Dargah Shahji Mohammad Sher Miya",
+     "reason": "district unconfirmed by online api",
+     "category": "Pilibhit district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Pratapgarh": {
+   "state": "uttar-pradesh",
+   "district": "Pratapgarh",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Prayagraj": {
+   "state": "uttar-pradesh",
+   "district": "Prayagraj",
+   "candidates": 24,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-allahabad-fort",
+     "parentName": "Allahabad Fort",
+     "name": "Allahabad Pillar",
+     "lat": 25.43111,
+     "lon": 81.875,
+     "category": "Monument",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Pillar",
+     "wikidata": "Q4730345",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Allahabad Public Library",
+     "lat": 25.45576,
+     "lon": 81.84942,
+     "category": "Museum",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Allahabad_Public_Library",
+     "wikidata": "Q17147202",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-swaraj-bhavan",
+     "parentName": "Swaraj Bhavan",
+     "name": "Anand Bhavan",
+     "lat": 25.45938,
+     "lon": 81.85998,
+     "category": "Museum",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anand_Bhavan",
+     "wikidata": "Q4751243",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Chandra Shekhar Azad Park",
+     "lat": 25.45389,
+     "lon": 81.84806,
+     "category": "Garden",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chandra_Shekhar_Azad_Park",
+     "wikidata": "Q5071456",
+     "source": "Tourist attractions in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-swaraj-bhavan",
+     "parentName": "Swaraj Bhavan",
+     "name": "Jawahar Planetarium",
+     "lat": 25.4589,
+     "lon": 81.86024,
+     "category": "Museum",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jawahar_Planetarium",
+     "wikidata": "Q6165950",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "Mayo Memorial Hall",
+     "lat": 25.46016,
+     "lon": 81.84348,
+     "category": "Monument",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mayo_Memorial_Hall",
+     "wikidata": "Q17045752",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-allahabad-museum",
+     "parentName": "Allahabad Museum",
+     "name": "St. Joseph's Cathedral, Prayagraj",
+     "lat": 25.4575,
+     "lon": 81.8444,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Prayagraj",
+     "wikidata": "Q16900561",
+     "source": "Churches in Prayagraj",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-all-saints-cathedral-prayagraj",
+     "parentName": "All Saints Cathedral, Prayagraj",
+     "name": "Prayagraj",
+     "lat": 25.43583,
+     "lon": 81.84639,
+     "category": "Heritage Town",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prayagraj",
+     "wikidata": "",
+     "source": "Tourism in Uttar Pradesh: Places of interest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-nagvasuki-temple",
+     "parentName": "Nagvasuki Temple",
+     "name": "Moti Mahal",
+     "lat": 25.4513,
+     "lon": 81.8845,
+     "category": "Palace",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Mahal_(Daraganj)",
+     "wikidata": "Q141475564",
+     "source": "Buildings and structures in Prayagraj",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Allahabad Pillar",
+     "reason": "merged into Allahabad Fort",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Allahabad Public Library",
+     "reason": "merged into Allahabad Museum",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Anand Bhavan",
+     "reason": "merged into Swaraj Bhavan",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Chandra Shekhar Azad Park",
+     "reason": "merged into Allahabad Museum",
+     "category": "Tourist attractions in Prayagraj"
+    },
+    {
+     "title": "Jawahar Planetarium",
+     "reason": "merged into Swaraj Bhavan",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Mayo Memorial Hall",
+     "reason": "merged into Allahabad Museum",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "St. Joseph's Cathedral, Prayagraj",
+     "reason": "merged into Allahabad Museum",
+     "category": "Churches in Prayagraj"
+    },
+    {
+     "title": "Prayagraj",
+     "reason": "similar 71% merged into All Saints Cathedral, Prayagraj",
+     "category": "Tourism in Uttar Pradesh: Places of interest"
+    },
+    {
+     "title": "Allahabad Observatory",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Bharati Bhavan Library",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Moti Mahal",
+     "reason": "merged into Nagvasuki Temple",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Naini Central Jail",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Prayagraj"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Alopibagh",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bai-Ka-Bagh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Raebareli": {
+   "state": "uttar-pradesh",
+   "district": "Raebareli",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Rampur": {
+   "state": "uttar-pradesh",
+   "district": "Rampur",
+   "candidates": 3,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Taalpokhara",
+     "reason": "online api: outside state (Lumbini Province, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Saharanpur": {
+   "state": "uttar-pradesh",
+   "district": "Saharanpur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sambhal": {
+   "state": "uttar-pradesh",
+   "district": "Sambhal",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sant Kabir Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Sant Kabir Nagar",
+   "candidates": 3,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sant Ravidas Nagar": {
+   "state": "uttar-pradesh",
+   "district": "Sant Ravidas Nagar",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Shahjahanpur": {
+   "state": "uttar-pradesh",
+   "district": "Shahjahanpur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Shamli": {
+   "state": "uttar-pradesh",
+   "district": "Shamli",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Shravasti": {
+   "state": "uttar-pradesh",
+   "district": "Shravasti",
+   "candidates": 4,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Siddharthnagar": {
+   "state": "uttar-pradesh",
+   "district": "Siddharthnagar",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sitapur": {
+   "state": "uttar-pradesh",
+   "district": "Sitapur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sonbhadra": {
+   "state": "uttar-pradesh",
+   "district": "Sonbhadra",
+   "candidates": 17,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agori Fort",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Renusagar Power Plant",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Sonbhadra district"
+    },
+    {
+     "title": "Sodhrigarh Durg",
+     "reason": "district unconfirmed by online api",
+     "category": "Sonbhadra district: tourism section"
+    },
+    {
+     "title": "Dalla",
+     "reason": "list-model: not a tourist place",
+     "category": "Sonbhadra district: tourism section"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Sultanpur": {
+   "state": "uttar-pradesh",
+   "district": "Sultanpur",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Unnao": {
+   "state": "uttar-pradesh",
+   "district": "Unnao",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttar-pradesh:Varanasi": {
+   "state": "uttar-pradesh",
+   "district": "Varanasi",
+   "candidates": 48,
+   "considered": 27,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 213,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Alamgir Mosque",
+     "lat": 25.31534,
+     "lon": 83.01781,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Alamgir_Mosque",
+     "wikidata": "Q24912874",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Annapurna Devi Mandir",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Annapurna_Devi_Mandir",
+     "wikidata": "Q24907458",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Dashashwamedh Ghat",
+     "lat": 25.30717,
+     "lon": 83.01034,
+     "category": "Monument",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dashashwamedh_Ghat",
+     "wikidata": "Q3630402",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Gyanvapi Mosque",
+     "lat": 25.31123,
+     "lon": 83.01046,
+     "category": "Monument",
+     "distanceKm": 0.05,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gyanvapi_Mosque",
+     "wikidata": "Q3154",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Jain Ghat",
+     "lat": 25.29309,
+     "lon": 83.00693,
+     "category": "Monument",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jain_Ghat",
+     "wikidata": "Q141309188",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-varanasi",
+     "parentName": "Varanasi",
+     "name": "Jantar Mantar, Varanasi",
+     "lat": 25.30772,
+     "lon": 83.0107,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Varanasi",
+     "wikidata": "Q21069423",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Kaal Bhairav Mandir, Varanasi",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaal_Bhairav_Mandir,_Varanasi",
+     "wikidata": "Q24906782",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Lalita Gauri Mandir",
+     "lat": 25.31001,
+     "lon": 83.01328,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Gauri_Mandir",
+     "wikidata": "Q24931982",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Lalita Ghat",
+     "lat": 25.31001,
+     "lon": 83.01328,
+     "category": "Monument",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Ghat",
+     "wikidata": "Q24913614",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Manikarnika Ghat",
+     "lat": 25.31087,
+     "lon": 83.01409,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manikarnika_Ghat",
+     "wikidata": "Q3630417",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Munshi Ghat",
+     "lat": 25.30569,
+     "lon": 83.00991,
+     "category": "Monument",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Munshi_Ghat",
+     "wikidata": "Q15983446",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Nepali Mandir",
+     "lat": 25.30982,
+     "lon": 83.01286,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nepali_Mandir",
+     "wikidata": "Q24912881",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-baba-keenaram-sthal",
+     "parentName": "Baba Keenaram Sthal",
+     "name": "Parshvanath Jain temples, Varanasi",
+     "lat": 25.29953,
+     "lon": 82.99994,
+     "category": "Temple",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parshvanath_Jain_temples,_Varanasi",
+     "wikidata": "Q24912653",
+     "source": "Buildings and structures in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Ratneshwar Mahadev temple",
+     "lat": 25.3119,
+     "lon": 83.01603,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ratneshwar_Mahadev_temple",
+     "wikidata": "Q30621788",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Sankata Devi Mandir",
+     "lat": 25.31269,
+     "lon": 83.01528,
+     "category": "Temple",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sankata_Devi_Mandir",
+     "wikidata": "Q24906512",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-dhamek-stupa",
+     "parentName": "Dhamek Stupa",
+     "name": "Sarnath Museum",
+     "lat": 25.3796,
+     "lon": 83.02308,
+     "category": "Museum",
+     "distanceKm": 0.2,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sarnath_Museum",
+     "wikidata": "Q1567294",
+     "source": "Tourist attractions in Varanasi district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Scindia Ghat",
+     "lat": 25.31215,
+     "lon": 83.01342,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Scindia_Ghat",
+     "wikidata": "Q7433927",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttar-pradesh-dalmia-bhawan",
+     "parentName": "Dalmia Bhawan",
+     "name": "Shri Tilbhandeshwar Mahadev Mandir",
+     "lat": 25.30293,
+     "lon": 83.00306,
+     "category": "Temple",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shri_Tilbhandeshwar_Mahadev_Mandir",
+     "wikidata": "Q19898351",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-sant-ravidas-ghat",
+     "parentName": "Sant Ravidas Ghat",
+     "name": "Tulsi Ghat",
+     "lat": 25.28983,
+     "lon": 83.00651,
+     "category": "Monument",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Ghat",
+     "wikidata": "Q7852392",
+     "source": "Ghats in Varanasi",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttar-pradesh-durga-mandir-varanasi",
+     "parentName": "Durga Mandir, Varanasi",
+     "name": "Tulsi Manas Mandir",
+     "lat": 25.28721,
+     "lon": 83.00042,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Manas_Mandir",
+     "wikidata": "Q19899048",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Vishalakshi Temple",
+     "lat": 25.30889,
+     "lon": 83.01083,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Vishalakshi_Temple",
+     "wikidata": "Q7935940",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Mrityunjay Mahadev Mandir",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrityunjay_Mahadev_Mandir",
+     "wikidata": "Q19894180",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Alamgir Mosque",
+     "reason": "merged into Varanasi",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Annapurna Devi Mandir",
+     "reason": "merged into Lahartara Pond",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Dalmandi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Varanasi district"
+    },
+    {
+     "title": "Dashashwamedh Ghat",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Gyanvapi Mosque",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Jagadamba Nepali Dharmashala",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Jain Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Jantar Mantar, Varanasi",
+     "reason": "similar 71% merged into Varanasi",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Kaal Bhairav Mandir, Varanasi",
+     "reason": "merged into Lahartara Pond",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Lalita Gauri Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Lalita Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Manikarnika Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Munshi Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Nepali Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Parshvanath Jain temples, Varanasi",
+     "reason": "merged into Baba Keenaram Sthal",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Ratneshwar Mahadev temple",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Sankata Devi Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Sarnath Museum",
+     "reason": "merged into Dhamek Stupa",
+     "category": "Tourist attractions in Varanasi district"
+    },
+    {
+     "title": "Scindia Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Shri Tilbhandeshwar Mahadev Mandir",
+     "reason": "merged into Dalmia Bhawan",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Tulsi Ghat",
+     "reason": "similar 71% merged into Sant Ravidas Ghat",
+     "category": "Ghats in Varanasi"
+    },
+    {
+     "title": "Tulsi Manas Mandir",
+     "reason": "merged into Durga Mandir, Varanasi",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Vishalakshi Temple",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Banaras Locomotive Works",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Varanasi"
+    },
+    {
+     "title": "Mrityunjay Mahadev Mandir",
+     "reason": "merged into Lahartara Pond",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Almora": {
+   "state": "uttarakhand",
+   "district": "Almora",
+   "candidates": 15,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hindus",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Hindu temple",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "circuit house",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Vaikuntha Chaturdashi",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Lal Bazaar is a shopping centre for local crafts",
+     "reason": "district unconfirmed by online api",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Chand dynasty",
+     "reason": "list-model: not a tourist place",
+     "category": "Almora district: tourism section"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Bageshwar": {
+   "state": "uttarakhand",
+   "district": "Bageshwar",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Chamoli": {
+   "state": "uttarakhand",
+   "district": "Chamoli",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Champawat": {
+   "state": "uttarakhand",
+   "district": "Champawat",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Dehradun": {
+   "state": "uttarakhand",
+   "district": "Dehradun",
+   "candidates": 14,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Haridwar": {
+   "state": "uttarakhand",
+   "district": "Haridwar",
+   "candidates": 14,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Clock Tower of Haridwar",
+     "lat": 29.95653,
+     "lon": 78.17133,
+     "category": "Monument",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Clock_Tower_of_Haridwar",
+     "wikidata": "Q116777381",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Har Ki Pauri",
+     "lat": 29.95667,
+     "lon": 78.17083,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Har_Ki_Pauri",
+     "wikidata": "Q2721704",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Clock Tower of Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Daksheswar Mahadev Temple",
+     "reason": "duplicate of Daksheswara Mahadev Temple (99% duplicate - already available)",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Har Ki Pauri",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Dev Sanskriti Vishwavidyalaya",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 8,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Birla Vidya Mandir",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Nainital Forest Division",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "uttarakhand:Pauri Garhwal": {
+   "state": "uttarakhand",
+   "district": "Pauri Garhwal",
+   "candidates": 6,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 7,
- "merged": 728,
+ "merged": 777,
  "review": 695,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
