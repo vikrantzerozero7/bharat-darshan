@@ -7697,10 +7697,967 @@
      "category": "Buildings and structures in Ahmedabad"
     }
    ]
+  },
+  "gujarat:Amreli": {
+   "state": "gujarat",
+   "district": "Amreli",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "gujarat:Anand": {
+   "state": "gujarat",
+   "district": "Anand",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Aravalli": {
+   "state": "gujarat",
+   "district": "Aravalli",
+   "candidates": 4,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Modasa",
+     "reason": "list-model: not a tourist place",
+     "category": "Aravalli district: tourism section"
+    },
+    {
+     "title": "Sakariya Hanuman Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Aravalli district: tourism section"
+    }
+   ]
+  },
+  "gujarat:Banaskantha": {
+   "state": "gujarat",
+   "district": "Banaskantha",
+   "candidates": 8,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ambaji ropeway",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Banaskantha district"
+    }
+   ]
+  },
+  "gujarat:Bharuch": {
+   "state": "gujarat",
+   "district": "Bharuch",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Bhavnagar": {
+   "state": "gujarat",
+   "district": "Bhavnagar",
+   "candidates": 7,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Botad": {
+   "state": "gujarat",
+   "district": "Botad",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Chhota Udaipur": {
+   "state": "gujarat",
+   "district": "Chhota Udaipur",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Dahod": {
+   "state": "gujarat",
+   "district": "Dahod",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Dang": {
+   "state": "gujarat",
+   "district": "Dang",
+   "candidates": 5,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Surat",
+     "lat": 21.205,
+     "lon": 72.84,
+     "category": "",
+     "distanceKm": 1.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surat",
+     "wikidata": "",
+     "source": "Dang district: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surat",
+     "reason": "similar 71% merged into Surat Castle",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Botanical garden",
+     "reason": "list-model: not a tourist place",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Rupgadh Fort",
+     "reason": "district mismatch (Tapi)",
+     "category": "Dang district: tourism section"
+    },
+    {
+     "title": "Waghai",
+     "reason": "district mismatch (Navsari)",
+     "category": "Dang district: tourism section"
+    }
+   ]
+  },
+  "gujarat:Devbhumi Dwarka": {
+   "state": "gujarat",
+   "district": "Devbhumi Dwarka",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Gandhinagar": {
+   "state": "gujarat",
+   "district": "Gandhinagar",
+   "candidates": 8,
+   "considered": 4,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kadi Sarva Vishwavidyalaya",
+     "reason": "nemtron: organisation - University campus, not a tourist attraction",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Lok Bhavan, Gandhinagar",
+     "reason": "nemtron: organisation - Government residence, not a tourist site.",
+     "category": "Buildings and structures in Gandhinagar"
+    },
+    {
+     "title": "Capital Complex",
+     "reason": "non-tourist place",
+     "category": "Gandhinagar district: tourism section"
+    },
+    {
+     "title": "Children's Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Gandhinagar district: tourism section"
+    }
+   ]
+  },
+  "gujarat:Gir Somnath": {
+   "state": "gujarat",
+   "district": "Gir Somnath",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "gujarat:Jamnagar": {
+   "state": "gujarat",
+   "district": "Jamnagar",
+   "candidates": 5,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Junagadh": {
+   "state": "gujarat",
+   "district": "Junagadh",
+   "candidates": 20,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-ambika-jain-temple-girnar",
+     "parentName": "Ambika Jain Temple, Girnar",
+     "name": "Girnar Jain temples",
+     "lat": 21.52663,
+     "lon": 70.52222,
+     "category": "Temple",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Girnar_Jain_temples",
+     "wikidata": "Q23808567",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Jumma Masjid, Uparkot",
+     "lat": 21.5247,
+     "lon": 70.47,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jumma_Masjid,_Uparkot",
+     "wikidata": "Q98871237",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-damodar-kund",
+     "parentName": "Damodar Kund",
+     "name": "Junagadh rock inscription of Rudradaman",
+     "lat": 21.525,
+     "lon": 70.47944,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman",
+     "wikidata": "Q41381828",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Khapra Kodiya Caves",
+     "lat": 21.52993,
+     "lon": 70.46809,
+     "category": "Cave",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khapra_Kodiya_Caves",
+     "wikidata": "Q60746853",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Navghan Kuvo",
+     "lat": 21.5238,
+     "lon": 70.4692,
+     "category": "Stepwell",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Navghan_Kuvo",
+     "wikidata": "Q57808423",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-ambika-jain-temple-girnar",
+     "parentName": "Ambika Jain Temple, Girnar",
+     "name": "Neminath Jain Temple, Girnar",
+     "lat": 21.52672,
+     "lon": 70.52319,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Neminath_Jain_Temple,_Girnar",
+     "wikidata": "Q117231222",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true,
+     "similarity": 0.791
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Uparkot Caves",
+     "lat": 21.52574,
+     "lon": 70.4693,
+     "category": "Cave",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Uparkot_Caves",
+     "wikidata": "Q26944017",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Uparkot Fort",
+     "lat": 21.52368,
+     "lon": 70.46952,
+     "category": "Fort",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Uparkot_Fort",
+     "wikidata": "Q39046354",
+     "source": "Tourist attractions in Junagadh district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Girnar Jain temples",
+     "reason": "merged into Ambika Jain Temple, Girnar",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Jumma Masjid, Uparkot",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Junagadh rock inscription of Rudradaman",
+     "reason": "merged into Damodar Kund",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Khapra Kodiya Caves",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Navghan Kuvo",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Neminath Jain Temple, Girnar",
+     "reason": "similar 79% merged into Ambika Jain Temple, Girnar",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Uparkot Caves",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    },
+    {
+     "title": "Uparkot Fort",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Tourist attractions in Junagadh district"
+    }
+   ]
+  },
+  "gujarat:Kachchh": {
+   "state": "gujarat",
+   "district": "Kachchh",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Kheda": {
+   "state": "gujarat",
+   "district": "Kheda",
+   "candidates": 5,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Kutch": {
+   "state": "gujarat",
+   "district": "Kutch",
+   "candidates": 29,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Bhujia Hill",
+     "lat": 23.24655,
+     "lon": 69.69074,
+     "category": "Nature",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhujia_Hill",
+     "wikidata": "Q24950052",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "New Swaminarayan temple, Bhuj",
+     "lat": 23.24611,
+     "lon": 69.66444,
+     "category": "Temple",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/New_Swaminarayan_temple,_Bhuj",
+     "wikidata": "Q7503874",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-aina-mahal",
+     "parentName": "Aina Mahal",
+     "name": "Prag Mahal",
+     "lat": 23.25479,
+     "lon": 69.66833,
+     "category": "Palace",
+     "distanceKm": 0.07,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prag_Mahal",
+     "wikidata": "Q2764994",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Swaminarayan Mandir, Bhuj",
+     "lat": 23.24635,
+     "lon": 69.66432,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Swaminarayan_Mandir,_Bhuj",
+     "wikidata": "Q7503875",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-kutch-museum",
+     "parentName": "Kutch Museum",
+     "name": "Hamirsar Lake",
+     "lat": 23.25139,
+     "lon": 69.66417,
+     "category": "Lake",
+     "distanceKm": 0.38,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hamirsar_Lake",
+     "wikidata": "Q5645334",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhujia-fort",
+     "parentName": "Bhujia Fort",
+     "name": "Smritivan Earthquake Memorial and Museum",
+     "lat": 23.24206,
+     "lon": 69.69134,
+     "category": "Museum",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Smritivan_Earthquake_Memorial_and_Museum",
+     "wikidata": "Q113649401",
+     "source": "Tourist attractions in Kutch district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhujia Hill",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "New Swaminarayan temple, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Prag Mahal",
+     "reason": "merged into Aina Mahal",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Swaminarayan Mandir, Bhuj",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Hamirsar Lake",
+     "reason": "merged into Kutch Museum",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Smritivan Earthquake Memorial and Museum",
+     "reason": "merged into Bhujia Fort",
+     "category": "Tourist attractions in Kutch district"
+    },
+    {
+     "title": "Tuna Port",
+     "reason": "nemtron: place - Commercial port, not a tourist attraction",
+     "category": "Tourist attractions in Kutch district"
+    }
+   ]
+  },
+  "gujarat:Mahesana": {
+   "state": "gujarat",
+   "district": "Mahesana",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Mahisagar": {
+   "state": "gujarat",
+   "district": "Mahisagar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Mehsana": {
+   "state": "gujarat",
+   "district": "Mehsana",
+   "candidates": 16,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-modhera-sun-temple",
+     "parentName": "Modhera Sun Temple",
+     "name": "Modhera Vav",
+     "lat": 23.58262,
+     "lon": 72.137,
+     "category": "Stepwell",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Modhera_Vav",
+     "wikidata": "Q98872738",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-boter-kothani-vav",
+     "parentName": "Boter Kothani Vav",
+     "name": "Para Lake",
+     "lat": 23.6046,
+     "lon": 72.3972,
+     "category": "Lake",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Para_Lake",
+     "wikidata": "Q73346112",
+     "source": "Tourist attractions in Mehsana district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhsagar Dairy plant",
+     "reason": "nemtron: organisation - Industrial plant, not a tourist attraction",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Modhera Vav",
+     "reason": "merged into Modhera Sun Temple",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Rajmahal, Mehsana",
+     "reason": "nemtron: village - No notable tourist attraction found",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Sun Temple, Modhera",
+     "reason": "duplicate of Modhera Sun Temple (100% duplicate - already available)",
+     "category": "Tourist attractions in Mehsana district"
+    },
+    {
+     "title": "Para Lake",
+     "reason": "merged into Boter Kothani Vav",
+     "category": "Tourist attractions in Mehsana district"
+    }
+   ]
+  },
+  "gujarat:Morbi": {
+   "state": "gujarat",
+   "district": "Morbi",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "1979 Machchhu dam failure",
+     "reason": "nemtron: place - Historical disaster site, not a leisure destination.",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "gujarat:Narmada": {
+   "state": "gujarat",
+   "district": "Narmada",
+   "candidates": 4,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhadbhut barrage",
+     "reason": "nemtron: place - Barrage is infrastructure, not a leisure destination.",
+     "category": "Dams on the Narmada River"
+    }
+   ]
+  },
+  "gujarat:Navsari": {
+   "state": "gujarat",
+   "district": "Navsari",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Panchmahal": {
+   "state": "gujarat",
+   "district": "Panchmahal",
+   "candidates": 3,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Patan": {
+   "state": "gujarat",
+   "district": "Patan",
+   "candidates": 5,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-rani-ki-vav",
+     "parentName": "Rani ki Vav",
+     "name": "Sahasralinga Tank",
+     "lat": 23.8625,
+     "lon": 72.09722,
+     "category": "Lake",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sahasralinga_Tank",
+     "wikidata": "Q7399544",
+     "source": "Tourist attractions in Patan district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Sahasralinga Tank",
+     "reason": "merged into Rani ki Vav",
+     "category": "Tourist attractions in Patan district"
+    }
+   ]
+  },
+  "gujarat:Porbandar": {
+   "state": "gujarat",
+   "district": "Porbandar",
+   "candidates": 0,
+   "considered": 0,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": []
+  },
+  "gujarat:Rajkot": {
+   "state": "gujarat",
+   "district": "Rajkot",
+   "candidates": 9,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-mahatma-gandhi-museum-rajkot",
+     "parentName": "Mahatma Gandhi Museum, Rajkot",
+     "name": "Kaba Gandhi No Delo",
+     "lat": 22.29707,
+     "lon": 70.805,
+     "category": "Museum",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
+     "wikidata": "Q6343704",
+     "source": "Tourist attractions in Rajkot district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Crystal Mall Rajkot",
+     "reason": "nemtron: place - Shopping mall not a tourist attraction",
+     "category": "Buildings and structures in Rajkot"
+    },
+    {
+     "title": "Kaba Gandhi No Delo",
+     "reason": "merged into Mahatma Gandhi Museum, Rajkot",
+     "category": "Tourist attractions in Rajkot district"
+    }
+   ]
+  },
+  "gujarat:Sabarkantha": {
+   "state": "gujarat",
+   "district": "Sabarkantha",
+   "candidates": 8,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-brahma-temple-khedbrahma",
+     "parentName": "Brahma Temple, Khedbrahma",
+     "name": "Brahma Vav",
+     "lat": 24.0386,
+     "lon": 73.0481,
+     "category": "Stepwell",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Brahma_Vav",
+     "wikidata": "Q108695335",
+     "source": "Tourist attractions in Sabarkantha district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Brahma Vav",
+     "reason": "merged into Brahma Temple, Khedbrahma",
+     "category": "Tourist attractions in Sabarkantha district"
+    },
+    {
+     "title": "Khedbrahma",
+     "reason": "duplicate",
+     "category": "Tourist attractions in Sabarkantha district"
+    }
+   ]
+  },
+  "gujarat:Surat": {
+   "state": "gujarat",
+   "district": "Surat",
+   "candidates": 20,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Surat",
+     "lat": 21.205,
+     "lon": 72.84,
+     "category": "",
+     "distanceKm": 1.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surat",
+     "wikidata": "",
+     "source": "List of tourist attractions in Surat: tourism section",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "gujarat-surat-castle",
+     "parentName": "Surat Castle",
+     "name": "Heritage Square",
+     "lat": 21.19627,
+     "lon": 72.81778,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Heritage_Square_(Surat,_Gujarat)",
+     "wikidata": "Q28178720",
+     "source": "Tourist attractions in Surat",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Surat",
+     "reason": "similar 71% merged into Surat Castle",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Heritage Square",
+     "reason": "merged into Surat Castle",
+     "category": "Tourist attractions in Surat"
+    },
+    {
+     "title": "Morarji Desai Setu",
+     "reason": "nemtron: place - Bridge not a leisure tourist spot",
+     "category": "Buildings and structures in Surat"
+    },
+    {
+     "title": "Bedkuvadoor",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Bhadbhuja",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Bhavanivad",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    },
+    {
+     "title": "Gaurav Path",
+     "reason": "list-model: not a tourist place",
+     "category": "List of tourist attractions in Surat: tourism section"
+    }
+   ]
   }
  },
  "written": 2,
- "merged": 115,
+ "merged": 138,
  "review": 694,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
