@@ -43211,10 +43211,3353 @@
      "category": "Ghats in Kolkata"
     }
    ]
+  },
+  "west-bengal:Malda": {
+   "state": "west-bengal",
+   "district": "Malda",
+   "candidates": 26,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chanchal",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Tourist attractions in Malda district"
+    },
+    {
+     "title": "Ramakrishna Mission",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Adina Relics",
+     "reason": "district unconfirmed by online api",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Congregational mosque",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Aquatic Bengal",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Lighthouse",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Dargah",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Monastery",
+     "reason": "list-model: not a tourist place",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Debipur Haribasar Radhagobinda Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Amrity Shiv Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Gobarjanna Kali Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Malda district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Murshidabad": {
+   "state": "west-bengal",
+   "district": "Murshidabad",
+   "candidates": 35,
+   "considered": 16,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Clock Tower of Murshidabad",
+     "lat": 24.18738,
+     "lon": 88.26932,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Clock_Tower_of_Murshidabad",
+     "wikidata": "Q5134793",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Madina Mosque",
+     "lat": 24.18744,
+     "lon": 88.26827,
+     "category": "Temple",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madina_Mosque_(Bengal)",
+     "wikidata": "Q6727776",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jafarganj-cemetery",
+     "parentName": "Jafarganj Cemetery",
+     "name": "Namak Haram Deorhi",
+     "lat": 24.2025,
+     "lon": 88.2639,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Namak_Haram_Deorhi",
+     "wikidata": "Q6961224",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Nizamat Imambara",
+     "lat": 24.18837,
+     "lon": 88.26862,
+     "category": "Monument",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nizamat_Imambara",
+     "wikidata": "Q15262413",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Wasif Manzil",
+     "lat": 24.18266,
+     "lon": 88.26949,
+     "category": "Palace",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Wasif_Manzil",
+     "wikidata": "Q7972650",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-hazarduari-palace",
+     "parentName": "Hazarduari Palace",
+     "name": "Yellow Mosque",
+     "lat": 24.1873,
+     "lon": 88.2679,
+     "category": "Monument",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Yellow_Mosque",
+     "wikidata": "Q56380183",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kathgola",
+     "parentName": "Kathgola",
+     "name": "Nashipur Rajbari",
+     "lat": 24.20705,
+     "lon": 88.26298,
+     "category": "Palace",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nashipur_Rajbari",
+     "wikidata": "Q6966858",
+     "source": "Buildings and structures in Murshidabad district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jafarganj-cemetery",
+     "parentName": "Jafarganj Cemetery",
+     "name": "Tomb of Azimunissa Begum",
+     "lat": 24.1987,
+     "lon": 88.2647,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tomb_of_Azimunissa_Begum",
+     "wikidata": "Q56374510",
+     "source": "Tourist attractions in Murshidabad",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Clock Tower of Murshidabad",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Madina Mosque",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Namak Haram Deorhi",
+     "reason": "merged into Jafarganj Cemetery",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Nizamat Imambara",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Ramakrishna Mission Sevashrama, Sargachi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in Murshidabad district"
+    },
+    {
+     "title": "Wasif Manzil",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Yellow Mosque",
+     "reason": "merged into Hazarduari Palace",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Barrack Square",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Farakka Setu",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Murshidabad district"
+    },
+    {
+     "title": "Nashipur Rajbari",
+     "reason": "merged into Kathgola",
+     "category": "Buildings and structures in Murshidabad district"
+    },
+    {
+     "title": "Tomb of Azimunissa Begum",
+     "reason": "merged into Jafarganj Cemetery",
+     "category": "Tourist attractions in Murshidabad"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Nadia": {
+   "state": "west-bengal",
+   "district": "Nadia",
+   "candidates": 16,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:North 24 Parganas": {
+   "state": "west-bengal",
+   "district": "North 24 Parganas",
+   "candidates": 20,
+   "considered": 10,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Dakshineswar Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple",
+     "wikidata": "Q1157765",
+     "source": "Tourist attractions in North 24 Parganas district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dakshineswar Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Lake Terrace, Basirhat",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "New Town Plaza, Rajarhat",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Panihati",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in North 24 Parganas district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Talbandha",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Paschim Bardhaman": {
+   "state": "west-bengal",
+   "district": "Paschim Bardhaman",
+   "candidates": 14,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Asansol Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Chittaranjan Locomotive Works",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Pandaveswar Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Paschim Bardhaman district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Paschim Medinipur": {
+   "state": "west-bengal",
+   "district": "Paschim Medinipur",
+   "candidates": 34,
+   "considered": 23,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chandrakona-jorbangla-temple",
+     "parentName": "Chandrakona Jorbangla Temple",
+     "name": "Malleswara Shiva Temple",
+     "lat": 22.7225,
+     "lon": 87.5126,
+     "category": "Temple",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswara_Shiva_Temple",
+     "wikidata": "Q98546200",
+     "source": "Tourist attractions in Paschim Medinipur district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Arabari",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "merged into Chandrakona Jorbangla Temple",
+     "category": "Tourist attractions in Paschim Medinipur district"
+    },
+    {
+     "title": "Patachitra Village",
+     "reason": "list-model: not a tourist place",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gopegarh Heritage Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Hatibari Forest banglow and Jhilli Pakhiralay",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gurguripal Heritage Park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Parimalkanan park",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gangani Garhbeta",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Kriya Yoga Ashram",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Raj Rajeswar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Rameshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Gourya Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Bisnu Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Rashikananda Memorial",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Birthplace of Iswar Chandra Vidyasagar",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Mogolmari Boudhabihar",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Prayag Film City",
+     "reason": "district unconfirmed by online api",
+     "category": "Paschim Medinipur district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vidyasagar Vidyapith",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Purba Bardhaman": {
+   "state": "west-bengal",
+   "district": "Purba Bardhaman",
+   "candidates": 18,
+   "considered": 7,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Guskhara Airfield",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Purba Bardhaman district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Arra, Purba Bardhaman",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Purba Medinipur": {
+   "state": "west-bengal",
+   "district": "Purba Medinipur",
+   "candidates": 13,
+   "considered": 5,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Purulia": {
+   "state": "west-bengal",
+   "district": "Purulia",
+   "candidates": 17,
+   "considered": 9,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baranti",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Telkupi",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Pakbirra",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Suisa",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Tourist attractions in Purulia district"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Uttar Dinajpur": {
+   "state": "west-bengal",
+   "district": "Uttar Dinajpur",
+   "candidates": 13,
+   "considered": 11,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bindole",
+     "reason": "list-model: not a tourist place",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Itahar, Uttar Dinajpur",
+     "reason": "list-model: not a tourist place",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Maharaja Hat",
+     "reason": "list-model: not a tourist place",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Rajbari at Rajbari Gate",
+     "reason": "district unconfirmed by online api",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Danhasori Pithasthal at Chandigram",
+     "reason": "district unconfirmed by online api",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Shree Shree Ma Bhabani Devi Than at Bouaha",
+     "reason": "district unconfirmed by online api",
+     "category": "Uttar Dinajpur district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "andaman-nicobar:Nicobar": {
+   "state": "andaman-nicobar",
+   "district": "Nicobar",
+   "candidates": 149,
+   "considered": 52,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 44,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Barren Island",
+     "lat": 12.28,
+     "lon": 93.86,
+     "category": "Nature",
+     "distanceKm": 84.94,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+     "wikidata": "Q248212",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-south-andaman-island",
+     "parentName": "South Andaman Island",
+     "name": "Cinque Islands",
+     "lat": 11.26667,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 5.48,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cinque_Islands",
+     "wikidata": "Q5121081",
+     "source": "Islands of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-south-andaman-island",
+     "parentName": "South Andaman Island",
+     "name": "Little Andaman",
+     "lat": 10.65,
+     "lon": 92.49,
+     "category": "Nature",
+     "distanceKm": 77.78,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Little_Andaman",
+     "wikidata": "Q1579619",
+     "source": "Islands of the Andaman and Nicobar Islands",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-mount-harriet-national-park",
+     "parentName": "Mount Harriet National Park",
+     "name": "Mount Manipur",
+     "lat": 11.72222,
+     "lon": 92.73278,
+     "category": "Nature",
+     "distanceKm": 0.66,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Manipur",
+     "wikidata": "Q108917796",
+     "source": "Mountains of the Andaman and Nicobar Islands",
+     "nemtron": true
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Aerial Bay Islands",
+     "lat": 13.3,
+     "lon": 93.03,
+     "category": "Nature",
+     "distanceKm": 12.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aerial_Bay_Islands",
+     "wikidata": "Q28170086",
+     "source": "North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Anderson Island",
+     "lat": 12.79,
+     "lon": 92.71,
+     "category": "Nature",
+     "distanceKm": 28.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anderson_Island_(Andaman_Islands)",
+     "wikidata": "Q27954638",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Aves Island",
+     "lat": 12.915,
+     "lon": 92.935,
+     "category": "Nature",
+     "distanceKm": 23.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aves_Island_(Andaman_Islands)",
+     "wikidata": "Q28035308",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Battimalv Island",
+     "lat": 8.83,
+     "lon": 92.86,
+     "category": "Nature",
+     "distanceKm": 38.81,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Battimalv_Island",
+     "wikidata": "Q2891738",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Belle Island",
+     "lat": 12.2,
+     "lon": 92.74,
+     "category": "Nature",
+     "distanceKm": 6.89,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Belle_Island_(Andaman_Islands)",
+     "wikidata": "Q28178897",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Bennett Island",
+     "lat": 12.88,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 34.75,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bennett_Island_(Andaman_Islands)",
+     "wikidata": "Q28178894",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Boning Island",
+     "lat": 12.28,
+     "lon": 92.76,
+     "category": "Nature",
+     "distanceKm": 7.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Boning_Island",
+     "wikidata": "Q28170130",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-nicobar-islands",
+     "parentName": "Nicobar Islands",
+     "name": "Chowra Island",
+     "lat": 8.455,
+     "lon": 93.045,
+     "category": "Nature",
+     "distanceKm": 84.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chowra_Island",
+     "wikidata": "Q1076829",
+     "source": "Nicobar district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Andaman Islands",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Barren Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Bompuka Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Button Islands",
+     "reason": "district unconfirmed by online api",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Car Nicobar Air Force Station",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Airports in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Cinque Islands",
+     "reason": "similar 71% merged into South Andaman Island",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Diocese of Port Blair",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Christianity in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Duncan Passage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Evacuation of Ny Sjælland",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Henry Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "INS Baaz",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Inglis Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "John Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Kaplong Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Little Andaman",
+     "reason": "similar 71% merged into South Andaman Island",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Little Nicobar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Mount Manipur",
+     "reason": "merged into Mount Harriet National Park",
+     "category": "Mountains of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Nancowry Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Narcondam Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Nicholson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Plunder of Nancowry",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Port Cornwallis",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Rutland Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Saddle Peak",
+     "reason": "duplicate",
+     "category": "Mountains of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Sir William Peel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Ten Degree Channel",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Wilson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "1881 Nicobar Islands earthquake",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "1941 Andaman Islands earthquake",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "History of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "2014 Andaman boat disaster",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "2010s in the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "Aerial Bay Islands",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Anderson Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Aves Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Bakultala",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Andaman and Nicobar Islands articles missing geocoordinate data"
+    },
+    {
+     "title": "Battimalv Island",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Belle Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Bennett Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Bombooflat",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Boning Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Car Nicobar Subdivision",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Chowra Island",
+     "reason": "similar 71% merged into Nicobar Islands",
+     "category": "Nicobar district"
+    },
+    {
+     "title": "Cleugh Passage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Curlew Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Defence Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "East Baratang Group",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "East Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "East Sister Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of the Andaman and Nicobar Islands"
+    },
+    {
+     "title": "East Volcano Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Ferrargunj",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Radhanagar Beach",
+     "reason": "district mismatch (South Andaman)",
+     "category": "Landforms of the Andaman and Nicobar Islands"
+    }
+   ]
+  },
+  "andaman-nicobar:North and Middle Andaman": {
+   "state": "andaman-nicobar",
+   "district": "North and Middle Andaman",
+   "candidates": 40,
+   "considered": 32,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 44,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Barren Island",
+     "lat": 12.28,
+     "lon": 93.86,
+     "category": "Nature",
+     "distanceKm": 84.94,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+     "wikidata": "Q248212",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Aerial Bay Islands",
+     "lat": 13.3,
+     "lon": 93.03,
+     "category": "Nature",
+     "distanceKm": 12.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aerial_Bay_Islands",
+     "wikidata": "Q28170086",
+     "source": "North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Anderson Island",
+     "lat": 12.79,
+     "lon": 92.71,
+     "category": "Nature",
+     "distanceKm": 28.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Anderson_Island_(Andaman_Islands)",
+     "wikidata": "Q27954638",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Aves Island",
+     "lat": 12.915,
+     "lon": 92.935,
+     "category": "Nature",
+     "distanceKm": 23.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Aves_Island_(Andaman_Islands)",
+     "wikidata": "Q28035308",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Belle Island",
+     "lat": 12.2,
+     "lon": 92.74,
+     "category": "Nature",
+     "distanceKm": 6.89,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Belle_Island_(Andaman_Islands)",
+     "wikidata": "Q28178897",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Bennett Island",
+     "lat": 12.88,
+     "lon": 92.7,
+     "category": "Nature",
+     "distanceKm": 34.75,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bennett_Island_(Andaman_Islands)",
+     "wikidata": "Q28178894",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Boning Island",
+     "lat": 12.28,
+     "lon": 92.76,
+     "category": "Nature",
+     "distanceKm": 7.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Boning_Island",
+     "wikidata": "Q28170130",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-north-andaman-island",
+     "parentName": "North Andaman Island",
+     "name": "Interview Island",
+     "lat": 12.88,
+     "lon": 92.7,
+     "category": "Wildlife",
+     "distanceKm": 34.75,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Interview_Island",
+     "wikidata": "Q767265",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Landfall Island",
+     "lat": 13.65,
+     "lon": 93,
+     "category": "Nature",
+     "distanceKm": 26.88,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Landfall_Island",
+     "wikidata": "Q6484494",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Long Island",
+     "lat": 12.38,
+     "lon": 92.93,
+     "category": "Nature",
+     "distanceKm": 11.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Long_Island_(Andaman_Islands)",
+     "wikidata": "Q14222960",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Smith Island",
+     "lat": 13.34,
+     "lon": 93.05,
+     "category": "Nature",
+     "distanceKm": 8.08,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Smith_Island_(Andaman_Islands)",
+     "wikidata": "Q28178848",
+     "source": "Islands of North and Middle Andaman district",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Barren Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Kaplong Hydroelectric Project",
+     "reason": "non-tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Narcondam Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Aerial Bay Islands",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Anderson Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Aves Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Belle Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Bennett Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Boning Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Cleugh Passage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Curlew Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "East Baratang Group",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "East Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "East Volcano Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Interview Group",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "Interview Island",
+     "reason": "similar 71% merged into North Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Karlo Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Landfall Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Long Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Murga Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "North Reef Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Paget Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Porlob Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Smith Island",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Sound Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "South Reef Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Spike Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Stewart Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Swamp Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "Talakaicha Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    },
+    {
+     "title": "West Baratang Group",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "North and Middle Andaman district"
+    },
+    {
+     "title": "West Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of North and Middle Andaman district"
+    }
+   ]
+  },
+  "andaman-nicobar:Port Blair": {
+   "state": "andaman-nicobar",
+   "district": "Port Blair",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 44,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "andaman-nicobar:South Andaman": {
+   "state": "andaman-nicobar",
+   "district": "South Andaman",
+   "candidates": 34,
+   "considered": 23,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 44,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Button Islands",
+     "reason": "district unconfirmed by online api",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Henry Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Inglis Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "John Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Nicholson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Sir William Peel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Wilson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Bombooflat",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Defence Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Ferrargunj",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Hutbay",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "James Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Kyd Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Manglutan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Napier Bay Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "North Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "The Brothers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Tushnabad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Twin Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    }
+   ]
+  },
+  "chandigarh:Chandigarh": {
+   "state": "chandigarh",
+   "district": "Chandigarh",
+   "candidates": 23,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 21,
+   "added": [],
+   "merged": [
+    {
+     "parent": "chandigarh-chandigarh",
+     "parentName": "Chandigarh",
+     "name": "Leisure Valley, Chandigarh",
+     "lat": 30.75306,
+     "lon": 76.79194,
+     "category": "Garden",
+     "distanceKm": 0.63,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Leisure_Valley,_Chandigarh",
+     "wikidata": "Q130223599",
+     "source": "Parks in Chandigarh",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "chandigarh-sukhna-lake",
+     "parentName": "Sukhna Lake",
+     "name": "Sukhna Interpretation Centre",
+     "lat": 30.7387,
+     "lon": 76.81336,
+     "category": "Nature",
+     "distanceKm": 0.68,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sukhna_Interpretation_Centre",
+     "wikidata": "Q96406676",
+     "source": "Museums in Chandigarh",
+     "nemtron": true
+    },
+    {
+     "parent": "chandigarh-politics-of-chandigarh",
+     "parentName": "Politics of Chandigarh",
+     "name": "Zakir Husain Rose Garden",
+     "lat": 30.74611,
+     "lon": 76.78194,
+     "category": "Garden",
+     "distanceKm": 0.47,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Zakir_Husain_Rose_Garden",
+     "wikidata": "Q8065112",
+     "source": "Tourist attractions in Chandigarh",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Chandigarh",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Chandigarh Capitol Complex",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Government Museum and Art Gallery, Chandigarh",
+     "reason": "duplicate of Government Museum and Art Gallery (100% duplicate - already available)",
+     "category": "Museums in Chandigarh"
+    },
+    {
+     "title": "Leisure Valley, Chandigarh",
+     "reason": "similar 71% merged into Chandigarh",
+     "category": "Parks in Chandigarh"
+    },
+    {
+     "title": "Lok Bhavan, Punjab",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Punjab and Haryana High Court",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Rock Garden of Chandigarh",
+     "reason": "duplicate of Rock Garden (71% duplicate - already available)",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Secretariat Building, Chandigarh",
+     "reason": "non-tourist place",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Sukhna Interpretation Centre",
+     "reason": "merged into Sukhna Lake",
+     "category": "Museums in Chandigarh"
+    },
+    {
+     "title": "Zakir Husain Rose Garden",
+     "reason": "merged into Politics of Chandigarh",
+     "category": "Tourist attractions in Chandigarh"
+    },
+    {
+     "title": "Lok Bhavan, Haryana",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    },
+    {
+     "title": "Model Jail, Chandigarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Chandigarh"
+    }
+   ]
+  },
+  "dadra-nagar-haveli-daman-diu:Dadra and Nagar Haveli": {
+   "state": "dadra-nagar-haveli-daman-diu",
+   "district": "Dadra and Nagar Haveli",
+   "candidates": 24,
+   "considered": 18,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Island",
+     "lat": 20.71497,
+     "lon": 70.99058,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Island",
+     "wikidata": "Q5283744",
+     "source": "Islands of Dadra and Nagar Haveli and Daman and Diu",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "St. Paul's Church, Diu",
+     "lat": 20.7149,
+     "lon": 70.9906,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+     "wikidata": "Q7591040",
+     "source": "Tourist attractions in Diu district",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Battle of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Diu Fortress",
+     "reason": "duplicate of Diu Fort (71% duplicate - already available)",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Diu Island",
+     "reason": "merged into Diu Fort",
+     "category": "Islands of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Indian annexation of Dadra and Nagar Haveli",
+     "reason": "non-tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Siege of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "St. Paul's Church, Diu",
+     "reason": "merged into Diu Fort",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Diu Head",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Diu district"
+    },
+    {
+     "title": "Nagoá Beach",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Beaches of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Naroli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Temple Two Inscriptions",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gupta Prayag",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Lady Wilson Museum",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Makbaro of Hajarat Shah Tomb of Malik Ayaz",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Minaravali Masjid",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Radhakrishna Temple",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Shah Kotho",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Vejal Kotho",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "dadra-nagar-haveli-daman-diu:Daman": {
+   "state": "dadra-nagar-haveli-daman-diu",
+   "district": "Daman",
+   "candidates": 20,
+   "considered": 13,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Island",
+     "lat": 20.71497,
+     "lon": 70.99058,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Island",
+     "wikidata": "Q5283744",
+     "source": "Islands of Dadra and Nagar Haveli and Daman and Diu",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "St. Paul's Church, Diu",
+     "lat": 20.7149,
+     "lon": 70.9906,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+     "wikidata": "Q7591040",
+     "source": "Churches in Daman and Diu",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Battle of Daman",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Daman, India"
+    },
+    {
+     "title": "Battle of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Daman and Diu",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Daman and Diu"
+    },
+    {
+     "title": "Diu Fortress",
+     "reason": "duplicate of Diu Fort (71% duplicate - already available)",
+     "category": "Forts in Daman and Diu"
+    },
+    {
+     "title": "Diu Island",
+     "reason": "merged into Diu Fort",
+     "category": "Islands of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Indian annexation of Dadra and Nagar Haveli",
+     "reason": "non-tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Siege of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "St. Paul's Church, Diu",
+     "reason": "merged into Diu Fort",
+     "category": "Churches in Daman and Diu"
+    },
+    {
+     "title": "Diu Head",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Diu district"
+    },
+    {
+     "title": "Nagoá Beach",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Beaches of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Naroli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Temple Two Inscriptions",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Varkund",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "dadra-nagar-haveli-daman-diu:Diu": {
+   "state": "dadra-nagar-haveli-daman-diu",
+   "district": "Diu",
+   "candidates": 18,
+   "considered": 12,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Island",
+     "lat": 20.71497,
+     "lon": 70.99058,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Island",
+     "wikidata": "Q5283744",
+     "source": "Tourist attractions in Diu district",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "St. Paul's Church, Diu",
+     "lat": 20.7149,
+     "lon": 70.9906,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+     "wikidata": "Q7591040",
+     "source": "Churches in Daman and Diu",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Battle of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Daman and Diu",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Daman and Diu"
+    },
+    {
+     "title": "Diu Fortress",
+     "reason": "duplicate of Diu Fort (71% duplicate - already available)",
+     "category": "Forts in Daman and Diu"
+    },
+    {
+     "title": "Diu Island",
+     "reason": "merged into Diu Fort",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Indian annexation of Dadra and Nagar Haveli",
+     "reason": "non-tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Siege of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "St. Paul's Church, Diu",
+     "reason": "merged into Diu Fort",
+     "category": "Churches in Daman and Diu"
+    },
+    {
+     "title": "Diu Head",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Diu district"
+    },
+    {
+     "title": "Nagoá Beach",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Naroli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Temple Two Inscriptions",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Caves on Barad Hill",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:Central Delhi": {
+   "state": "delhi",
+   "district": "Central Delhi",
+   "candidates": 2,
+   "considered": 2,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-dr-ambedkar-national-memorial",
+     "parentName": "Dr. Ambedkar National Memorial",
+     "name": "National Police Memorial",
+     "lat": 28.60447,
+     "lon": 77.19363,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Police_Memorial_(India)",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Memorials",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "National Police Memorial",
+     "reason": "similar 71% merged into Dr. Ambedkar National Memorial",
+     "category": "Tourism in Delhi: Memorials"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:Delhi": {
+   "state": "delhi",
+   "district": "Delhi",
+   "candidates": 220,
+   "considered": 53,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-humayun-s-tomb",
+     "parentName": "Humayun's Tomb",
+     "name": "Afsarwala tomb",
+     "lat": 28.59328,
+     "lon": 77.25069,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Afsarwala_tomb",
+     "wikidata": "Q41650707",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Ahinsa Sthal",
+     "lat": 28.52028,
+     "lon": 77.19,
+     "category": "Monument",
+     "distanceKm": 0.65,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahinsa_Sthal",
+     "wikidata": "Q25543168",
+     "source": "Jain temples in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Alai Darwaza",
+     "lat": 28.52425,
+     "lon": 77.18572,
+     "category": "Monument",
+     "distanceKm": 0.05,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Alai_Darwaza",
+     "wikidata": "Q61638119",
+     "source": "Buildings and structures in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-india-gate",
+     "parentName": "India Gate",
+     "name": "Amar Jawan Jyoti",
+     "lat": 28.612,
+     "lon": 77.233,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Jawan_Jyoti",
+     "wikidata": "Q28172084",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-humayun-s-tomb",
+     "parentName": "Humayun's Tomb",
+     "name": "Arab Serai",
+     "lat": 28.59139,
+     "lon": 77.24833,
+     "category": "Monument",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Arab_Serai",
+     "wikidata": "Q12414125",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-india-gate",
+     "parentName": "India Gate",
+     "name": "Ashokan Edicts in Delhi",
+     "lat": 28.61,
+     "lon": 77.23,
+     "category": "Monument",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ashokan_Edicts_in_Delhi",
+     "wikidata": "Q4805809",
+     "source": "Monuments and memorials in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Azim Khan's Tomb",
+     "lat": 28.5218,
+     "lon": 77.19044,
+     "category": "Monument",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Azim_Khan%27s_Tomb",
+     "wikidata": "Q33110105",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Barakhamba",
+     "lat": 28.59131,
+     "lon": 77.24181,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Barakhamba",
+     "wikidata": "Q4858263",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-wall-of-truth",
+     "parentName": "Wall of Truth",
+     "name": "Cathedral Church of the Redemption",
+     "lat": 28.61804,
+     "lon": 77.20198,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_Church_of_the_Redemption",
+     "wikidata": "Q5052220",
+     "source": "Tourist attractions in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Chausath Khamba",
+     "lat": 28.59131,
+     "lon": 77.24181,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Chausath_Khamba",
+     "wikidata": "Q5088366",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-jagannath-temple-delhi",
+     "parentName": "Jagannath Temple, Delhi",
+     "name": "Deer Park, Delhi",
+     "lat": 28.5566,
+     "lon": 77.1959,
+     "category": "Nature",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Deer_Park,_Delhi",
+     "wikidata": "Q5250803",
+     "source": "Parks in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-raj-ghat-and-associated-memorials",
+     "parentName": "Raj Ghat and associated memorials",
+     "name": "Delhi-Topra pillar",
+     "lat": 28.63583,
+     "lon": 77.24564,
+     "category": "Monument",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Delhi-Topra_pillar",
+     "wikidata": "Q22806981",
+     "source": "Monuments and memorials in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-gandhi-smriti",
+     "parentName": "Gandhi Smriti",
+     "name": "Eternal Gandhi Multimedia Museum",
+     "lat": 28.60186,
+     "lon": 77.21433,
+     "category": "Museum",
+     "distanceKm": 0.01,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Eternal_Gandhi_Multimedia_Museum",
+     "wikidata": "Q5402651",
+     "source": "Museums in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-shankar-s-international-dolls-museum",
+     "parentName": "Shankar's International Dolls Museum",
+     "name": "Feroz Shah Kotla",
+     "lat": 28.63551,
+     "lon": 77.24505,
+     "category": "Fort",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla",
+     "wikidata": "Q1187568",
+     "source": "Forts in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-dr-ambedkar-national-memorial",
+     "parentName": "Dr. Ambedkar National Memorial",
+     "name": "Flagstaff Tower",
+     "lat": 28.6881,
+     "lon": 77.2181,
+     "category": "Monument",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Flagstaff_Tower",
+     "wikidata": "Q5457032",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-ki-haveli",
+     "parentName": "Ghalib ki Haveli",
+     "name": "Gali Paranthe Wali",
+     "lat": 28.65583,
+     "lon": 77.22972,
+     "category": "Monument",
+     "distanceKm": 0.44,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gali_Paranthe_Wali",
+     "wikidata": "Q5518544",
+     "source": "Tourist attractions in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-ki-haveli",
+     "parentName": "Ghalib ki Haveli",
+     "name": "Ghantaghar",
+     "lat": 28.6564,
+     "lon": 77.2275,
+     "category": "Monument",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ghantaghar",
+     "wikidata": "Q19820525",
+     "source": "Monuments and memorials in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-jama-masjid",
+     "parentName": "Jama Masjid",
+     "name": "Golden Mosque",
+     "lat": 28.65045,
+     "lon": 77.23954,
+     "category": "Monument",
+     "distanceKm": 0.6,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Golden_Mosque_(Red_Fort)",
+     "wikidata": "Q16900896",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-jahaz-mahal",
+     "parentName": "Jahaz Mahal",
+     "name": "Hauz-i-Shamsi",
+     "lat": 28.51417,
+     "lon": 77.17833,
+     "category": "Lake",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hauz-i-Shamsi",
+     "wikidata": "Q5683007",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-museum",
+     "parentName": "Ghalib Museum",
+     "name": "Hazrat Nizamuddin Dargah",
+     "lat": 28.5914,
+     "lon": 77.24197,
+     "category": "Dargah",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hazrat_Nizamuddin_Dargah",
+     "wikidata": "Q2983384",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-bara-gumbad",
+     "parentName": "Bara Gumbad",
+     "name": "India Habitat Centre",
+     "lat": 28.5897,
+     "lon": 77.2249,
+     "category": "Monument",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/India_Habitat_Centre",
+     "wikidata": "Q6019319",
+     "source": "Buildings and structures in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-red-fort",
+     "parentName": "Red Fort",
+     "name": "Indian War Memorial Museum",
+     "lat": 28.65577,
+     "lon": 77.24099,
+     "category": "Museum",
+     "distanceKm": 0.02,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indian_War_Memorial_Museum",
+     "wikidata": "Q16847350",
+     "source": "Museums in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-shanti-stupa-delhi",
+     "parentName": "Shanti Stupa, Delhi",
+     "name": "Indraprastha Park",
+     "lat": 28.60106,
+     "lon": 77.25351,
+     "category": "Garden",
+     "distanceKm": 0.15,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Indraprastha_Park",
+     "wikidata": "Q6026969",
+     "source": "Parks in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-moth-ki-masjid",
+     "parentName": "Moth Ki Masjid",
+     "name": "Jamali Kamali Mosque and Tomb",
+     "lat": 28.5625,
+     "lon": 77.21778,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jamali_Kamali_Mosque_and_Tomb",
+     "wikidata": "Q4292384",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-hanuman-temple-connaught-place",
+     "parentName": "Hanuman Temple, Connaught Place",
+     "name": "Jantar Mantar, New Delhi",
+     "lat": 28.6271,
+     "lon": 77.2164,
+     "category": "Monument",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_New_Delhi",
+     "wikidata": "Q2045115",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-lotus-temple",
+     "parentName": "Lotus Temple",
+     "name": "Kalkaji Mandir",
+     "lat": 28.5498,
+     "lon": 77.2607,
+     "category": "Temple",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalkaji_Mandir",
+     "wikidata": "Q6353337",
+     "source": "Hindu temples in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-lal-masjid-delhi",
+     "parentName": "Lal Masjid, Delhi",
+     "name": "Kashmiri Gate, Delhi",
+     "lat": 28.66663,
+     "lon": 77.22879,
+     "category": "Monument",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi",
+     "wikidata": "Q1196073",
+     "source": "Monuments of National Importance in Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-ghalib-ki-haveli",
+     "parentName": "Ghalib ki Haveli",
+     "name": "Khari Baoli",
+     "lat": 28.65884,
+     "lon": 77.22112,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khari_Baoli",
+     "wikidata": "Q6400651",
+     "source": "Tourist attractions in Delhi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Afsarwala tomb",
+     "reason": "merged into Humayun's Tomb",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Agra Canal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Ahinsa Sthal",
+     "reason": "merged into Qutub Minar",
+     "category": "Jain temples in Delhi"
+    },
+    {
+     "title": "Alai Darwaza",
+     "reason": "merged into Qutub Minar",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Amar Jawan Jyoti",
+     "reason": "merged into India Gate",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Arab Serai",
+     "reason": "merged into Humayun's Tomb",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Ashokan Edicts in Delhi",
+     "reason": "merged into India Gate",
+     "category": "Monuments and memorials in Delhi"
+    },
+    {
+     "title": "Azim Khan's Tomb",
+     "reason": "merged into Qutub Minar",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Baolis of Mehrauli",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Stepwells in Delhi"
+    },
+    {
+     "title": "Barakhamba",
+     "reason": "merged into Ghalib Museum",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Cathedral Church of the Redemption",
+     "reason": "merged into Wall of Truth",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "Chausath Khamba",
+     "reason": "merged into Ghalib Museum",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Deer Park, Delhi",
+     "reason": "merged into Jagannath Temple, Delhi",
+     "category": "Parks in Delhi"
+    },
+    {
+     "title": "Delhi-Topra pillar",
+     "reason": "merged into Raj Ghat and associated memorials",
+     "category": "Monuments and memorials in Delhi"
+    },
+    {
+     "title": "Electric Loco Shed, Tughlakabad",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Embassy of Afghanistan, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in New Delhi"
+    },
+    {
+     "title": "Embassy of Belgium, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in New Delhi"
+    },
+    {
+     "title": "Embassy of Thailand, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in New Delhi"
+    },
+    {
+     "title": "Embassy of Ukraine, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Eternal Gandhi Multimedia Museum",
+     "reason": "merged into Gandhi Smriti",
+     "category": "Museums in Delhi"
+    },
+    {
+     "title": "Feroz Shah Kotla",
+     "reason": "merged into Shankar's International Dolls Museum",
+     "category": "Forts in Delhi"
+    },
+    {
+     "title": "Flagstaff Tower",
+     "reason": "merged into Dr. Ambedkar National Memorial",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Gali Paranthe Wali",
+     "reason": "merged into Ghalib ki Haveli",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "Ghantaghar",
+     "reason": "merged into Ghalib ki Haveli",
+     "category": "Monuments and memorials in Delhi"
+    },
+    {
+     "title": "Golden Mosque",
+     "reason": "merged into Jama Masjid",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Hall of Nations",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Hauz Khas Complex",
+     "reason": "non-tourist place",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Hauz-i-Shamsi",
+     "reason": "merged into Jahaz Mahal",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Hazrat Nizamuddin Dargah",
+     "reason": "merged into Ghalib Museum",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "High Commission of Pakistan, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Diplomatic missions in New Delhi"
+    },
+    {
+     "title": "ITO barrage",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "India Habitat Centre",
+     "reason": "merged into Bara Gumbad",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Indian War Memorial Museum",
+     "reason": "merged into Red Fort",
+     "category": "Museums in Delhi"
+    },
+    {
+     "title": "Indraprastha Park",
+     "reason": "merged into Shanti Stupa, Delhi",
+     "category": "Parks in Delhi"
+    },
+    {
+     "title": "Iron pillar of Delhi",
+     "reason": "non-tourist place",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Jama Masjid, Delhi",
+     "reason": "duplicate of Jama Masjid (100% duplicate - already available)",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Jamali Kamali Mosque and Tomb",
+     "reason": "merged into Moth Ki Masjid",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Jantar Mantar, New Delhi",
+     "reason": "merged into Hanuman Temple, Connaught Place",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Kalkaji Mandir",
+     "reason": "merged into Lotus Temple",
+     "category": "Hindu temples in Delhi"
+    },
+    {
+     "title": "Kartavya Bhavan",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Kashmiri Gate, Delhi",
+     "reason": "merged into Lal Masjid, Delhi",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Khairul Manazil",
+     "reason": "duplicate",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Khari Baoli",
+     "reason": "merged into Ghalib ki Haveli",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "Khirki Mosque",
+     "reason": "duplicate of Khirki Masjid (100% duplicate - already available)",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Atlantic Water World",
+     "reason": "district mismatch (Old Delhi)",
+     "category": "Buildings and structures in Delhi"
+    },
+    {
+     "title": "Chor Minar",
+     "reason": "district mismatch (South Delhi)",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Delhi Gate, Delhi",
+     "reason": "district mismatch (Central Delhi)",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Delhi Ridge",
+     "reason": "district mismatch (Old Delhi)",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "Delhi War Cemetery",
+     "reason": "district mismatch (New Delhi)",
+     "category": "Monuments and memorials in Delhi"
+    },
+    {
+     "title": "Dilli Haat",
+     "reason": "district mismatch (South Delhi)",
+     "category": "Tourist attractions in Delhi"
+    },
+    {
+     "title": "Jahanpanah",
+     "reason": "district mismatch (South Delhi)",
+     "category": "Monuments of National Importance in Delhi"
+    },
+    {
+     "title": "Jahanpanah City Forest",
+     "reason": "district mismatch (New Delhi)",
+     "category": "Parks in Delhi"
+    },
+    {
+     "title": "Kalindi Kunj",
+     "reason": "district mismatch (Old Delhi)",
+     "category": "Parks in Delhi"
+    }
+   ]
+  },
+  "delhi:East Delhi": {
+   "state": "delhi",
+   "district": "East Delhi",
+   "candidates": 9,
+   "considered": 8,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-wall-of-truth",
+     "parentName": "Wall of Truth",
+     "name": "Cathedral Church of the Redemption",
+     "lat": 28.61804,
+     "lon": 77.20198,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_Church_of_the_Redemption",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Places of worship",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Yamuna Sports Complex",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Cathedral Church of the Redemption",
+     "reason": "merged into Wall of Truth",
+     "category": "Tourism in Delhi: Places of worship"
+    },
+    {
+     "title": "Gandhi Nagar, Delhi",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Swaminarayan Akshardham",
+     "reason": "nemtron: belongs to Gujarat, not Delhi",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Lal Quarter Market",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "V3S Mall",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Chota Bazaar",
+     "reason": "list-model: not a tourist place",
+     "category": "East Delhi district: tourism section"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:New Delhi": {
+   "state": "delhi",
+   "district": "New Delhi",
+   "candidates": 30,
+   "considered": 19,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-national-handicrafts-and-handlooms-museum",
+     "parentName": "National Handicrafts and Handlooms Museum",
+     "name": "National Science Centre, Delhi",
+     "lat": 28.61415,
+     "lon": 77.24477,
+     "category": "Museum",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Science_Centre,_Delhi",
+     "wikidata": "Q6978272",
+     "source": "Tourism in Delhi: Museums",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-india-gate",
+     "parentName": "India Gate",
+     "name": "Amar Jawan Jyoti",
+     "lat": 28.612,
+     "lon": 77.233,
+     "category": "Monument",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Amar_Jawan_Jyoti",
+     "wikidata": "Q28172084",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-wall-of-truth",
+     "parentName": "Wall of Truth",
+     "name": "Cathedral Church of the Redemption",
+     "lat": 28.61804,
+     "lon": 77.20198,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Cathedral_Church_of_the_Redemption",
+     "wikidata": "Q5052220",
+     "source": "Churches in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-agrasen-ki-baoli",
+     "parentName": "Agrasen ki Baoli",
+     "name": "National Museum of Natural History, New Delhi",
+     "lat": 28.6268,
+     "lon": 77.23156,
+     "category": "Museum",
+     "distanceKm": 0.64,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History,_New_Delhi",
+     "wikidata": "Q6974487",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-dr-ambedkar-national-memorial",
+     "parentName": "Dr. Ambedkar National Memorial",
+     "name": "National Police Memorial",
+     "lat": 28.60447,
+     "lon": 77.19363,
+     "category": "Monument",
+     "distanceKm": 0.54,
+     "wikiUrl": "https://en.wikipedia.org/wiki/National_Police_Memorial_(India)",
+     "wikidata": "Q60749722",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-16"
+    },
+    {
+     "parent": "delhi-wall-of-truth",
+     "parentName": "Wall of Truth",
+     "name": "Parliament House, New Delhi",
+     "lat": 28.61722,
+     "lon": 77.21,
+     "category": "Monument",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Parliament_House,_New_Delhi",
+     "wikidata": "Q106103956",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-teen-murti-bhavan",
+     "parentName": "Teen Murti Bhavan",
+     "name": "Prime Ministers' Museum and Library",
+     "lat": 28.60261,
+     "lon": 77.19877,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Prime_Ministers%27_Museum_and_Library",
+     "wikidata": "Q619713",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    },
+    {
+     "parent": "delhi-national-philatelic-museum-new-delhi",
+     "parentName": "National Philatelic Museum, New Delhi",
+     "name": "The Imperial, New Delhi",
+     "lat": 28.6255,
+     "lon": 77.2158,
+     "category": "Palace",
+     "distanceKm": 0.4,
+     "wikiUrl": "https://en.wikipedia.org/wiki/The_Imperial,_New_Delhi",
+     "wikidata": "Q15707404",
+     "source": "Buildings and structures in New Delhi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "National Science Centre, Delhi",
+     "reason": "merged into National Handicrafts and Handlooms Museum",
+     "category": "Tourism in Delhi: Museums"
+    },
+    {
+     "title": "Amar Jawan Jyoti",
+     "reason": "merged into India Gate",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Cathedral Church of the Redemption",
+     "reason": "merged into Wall of Truth",
+     "category": "Churches in New Delhi"
+    },
+    {
+     "title": "Embassy of Ukraine, New Delhi",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Kartavya Bhavan",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "National Media Centre, New Delhi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "National Museum of India",
+     "reason": "duplicate of National Museum (42% duplicate - already available)",
+     "category": "National Museum, New Delhi"
+    },
+    {
+     "title": "National Museum of Natural History, New Delhi",
+     "reason": "merged into Agrasen ki Baoli",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "National Police Memorial",
+     "reason": "similar 71% merged into Dr. Ambedkar National Memorial",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Parliament House, New Delhi",
+     "reason": "merged into Wall of Truth",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Prime Ministers' Museum and Library",
+     "reason": "merged into Teen Murti Bhavan",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Rashtrapati Bhavan",
+     "reason": "duplicate",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Regal Theatre, New Delhi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Siri Fort Sports Complex",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "State Trading Corporation building",
+     "reason": "non-tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "The Imperial, New Delhi",
+     "reason": "merged into National Philatelic Museum, New Delhi",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "2010 Commonwealth Games Village",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "General Post Office, New Delhi",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in New Delhi"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:North Delhi": {
+   "state": "delhi",
+   "district": "North Delhi",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:North East Delhi": {
+   "state": "delhi",
+   "district": "North East Delhi",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:North West Delhi": {
+   "state": "delhi",
+   "district": "North West Delhi",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:Old Delhi": {
+   "state": "delhi",
+   "district": "Old Delhi",
+   "candidates": 2,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:Shahdara": {
+   "state": "delhi",
+   "district": "Shahdara",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:South Delhi": {
+   "state": "delhi",
+   "district": "South Delhi",
+   "candidates": 7,
+   "considered": 3,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [
+    {
+     "parent": "delhi-qutub-minar",
+     "parentName": "Qutub Minar",
+     "name": "Qutb Minar",
+     "lat": 28.52435,
+     "lon": 77.18525,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
+     "wikidata": "",
+     "source": "Tourism in Delhi: Historic sites",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Qutb Minar",
+     "reason": "merged into Qutub Minar",
+     "category": "Tourism in Delhi: Historic sites"
+    },
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Najafgarh drain bird sanctuary",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "delhi:South East Delhi": {
+   "state": "delhi",
+   "district": "South East Delhi",
+   "candidates": 1,
+   "considered": 1,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 76,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Baoli Ghaus Ali Shah",
+     "reason": "nemtron: belongs to Haryana, not Delhi",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 7,
- "merged": 839,
+ "merged": 920,
  "review": 695,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
