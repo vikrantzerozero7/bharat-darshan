@@ -4,10 +4,10 @@
    Header ke "Map" button se ek dropdown panel khulta hai:
      World -> India -> State -> District -> places
    Go button har level par sahi page kholta hai:
-     world    -> index.html (India tourism page)
-     country  -> index.html
-     state    -> states/<slug>.html
-     district -> index.html#s=<slug>&d=<district>
+     world    -> index (India tourism page)
+     country  -> index
+     state    -> #s=<slug> (state-wise filtered places)
+     district -> #s=<slug>&d=<district>
    Abhi sirf India ka full drill-down enabled hai; baaki desh
    click karne par "coming soon" message dikhta hai.
    ============================================================ */
@@ -453,15 +453,11 @@
     if (slug) params.set('s', slug);
     if (district) params.set('d', district);
     if (id) params.set('id', id);
-    return new URL('index.html#' + params.toString(), SITE_ROOT).href;
+    return new URL('#' + params.toString(), SITE_ROOT).href;
   }
 
   function indexHomeLink() {
-    return new URL('index.html', SITE_ROOT).href;
-  }
-
-  function statePageLink(slug) {
-    return new URL(`states/${slug}.html`, SITE_ROOT).href;
+    return new URL('./', SITE_ROOT).href;
   }
 
   async function stateMetaFor(adminName) {
@@ -897,8 +893,8 @@
     setCrumb(`India › ${label}` + (districts.length ? ` · ${districts.length} districts` : ''));
 
     if (stateMeta) {
-      setGo(statePageLink(stateMeta.slug), `Go · ${stateMeta.state}`,
-        `${stateMeta.state} state page kholein`);
+      setGo(indexLink(stateMeta.slug), `Go · ${stateMeta.state}`,
+        `${stateMeta.state} ke places kholein`);
     } else {
       setGo('', 'Go →', 'Is state ka tourism page abhi available nahi hai');
     }
@@ -1045,7 +1041,7 @@
       setSide(`<div class="wm-side-head">${backBtnHtml}<h3>${esc(label)}</h3>
         <p>${esc(stateLabel)} · is map area ke liye tourism district match nahi mila.</p></div>
         ${matchChips}
-        <div class="wm-empty">Side list se district chunein ya <b>Go</b> se state page kholein.</div>`);
+        <div class="wm-empty">Side list se district chunein ya <b>Go</b> se state ke places kholein.</div>`);
       return;
     }
 
@@ -1114,8 +1110,8 @@
     hideTip();
     const stateMeta = ctx.stateMeta;
     if (stateMeta) {
-      setGo(statePageLink(stateMeta.slug), `Go · ${stateMeta.state}`,
-        `${stateMeta.state} state page kholein`);
+      setGo(indexLink(stateMeta.slug), `Go · ${stateMeta.state}`,
+        `${stateMeta.state} ke places kholein`);
       setCrumb(`India › ${stateMeta.state}` +
         (ctx.currentDistricts && ctx.currentDistricts.length ? ` · ${ctx.currentDistricts.length} districts` : ''));
     } else if (ctx.stateName) {
