@@ -501,6 +501,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 26px 20px 60px; }
 .details-link { font-weight: 700; color: var(--brand); display: inline-flex; align-items: center; gap: 4px; padding: 0; }
 .details-link:hover { gap: 8px; }
 .distance-pill { color: var(--accent); font-weight: 700; }
+.distance-pill.distance-unknown { color: var(--muted); font-weight: 600; font-style: italic; }
 
 /* skeleton */
 .skeleton {

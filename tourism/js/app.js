@@ -791,7 +791,9 @@ function cardHtml(place, index) {
         <div class="card-foot">
           <span class="best">🗓 ${esc(place.best || '—')}</span>
           <span class="foot-right">
-            ${dist != null ? `<span class="distance-pill" title="Straight-line (crow-fly) distance">${fmtKm(dist)}</span>` : ''}
+            ${app.userPos ? (dist != null
+              ? `<span class="distance-pill" title="Straight-line (crow-fly) distance">${fmtKm(dist)}</span>`
+              : `<span class="distance-pill distance-unknown" title="Is place ke coordinates nahi hain — map me search karke location dekhein">Distance undefined · map me search karein</span>`) : ''}
             <button class="details-link" type="button" data-open="${esc(place.id)}">${t('details')}</button>
           </span>
         </div>
