@@ -338,6 +338,13 @@ async function fetchJson(path) {
 }
 
 async function loadState(slug) {
+  if (slug === 'all') {
+    renderSkeletons();
+    await loadSearchIndex();
+    const places = app.searchPlaces || [];
+    app.places = places;
+    return { state: 'All India', slug: 'all', places };
+  }
   if (app.datasets[slug]) {
     app.places = app.datasets[slug].places;
     return app.datasets[slug];
@@ -464,17 +471,16 @@ async function boot() {
   $('#statStates').textContent = app.index.states.length;
 
   const wanted = hash.get('s');
-  const validWanted = app.index.states.some((s) => s.slug === wanted);
-  app.slug = validWanted ? wanted : app.index.states[0].slug;
+  const validWanted = wanted === 'all' || app.index.states.some((s) => s.slug === wanted);
+  // Default page = All India (state tabs me All India sabse pehle, A&N uske baad).
+  app.slug = validWanted ? wanted : 'all';
 
   app.query = hash.get('q') || '';
   app.category = hash.get('c') || 'All';
   app.tag = hash.get('t') || 'All';
   app.district = hash.get('d') || 'All';
   app.view = hash.get('v') === 'map' ? 'map' : 'grid';
-  // Search default: poora India (All states). State page/deep-link par us state
-  // ka context, aur complete-search hash (bina s=) par All states.
-  app.stateFilter = validWanted ? wanted : 'All';
+  app.stateFilter = app.slug === 'all' ? 'All' : app.slug;
 
   const input = $('#searchInput');
   if (input) input.value = app.query;
@@ -527,11 +533,13 @@ function showFatal() {
 
 function renderStateTabs() {
   const wrap = $('#stateTabs');
-  wrap.innerHTML = app.index.states.map((s) => `
-    <button type="button" data-slug="${esc(s.slug)}" aria-pressed="${s.slug === app.slug}">
-      ${esc(shortState(s.state))}
-    </button>`).join('');
-
+  wrap.innerHTML = [
+    `<button type="button" data-slug="all" aria-pressed="${app.slug === 'all'}">All India</button>`,
+    ...app.index.states.map((s) => `
+      <button type="button" data-slug="${esc(s.slug)}" aria-pressed="${s.slug === app.slug}">
+        ${esc(shortState(s.state))}
+      </button>`),
+  ].join('');
 }
 
 function buildStateFilterOptions() {
@@ -566,9 +574,9 @@ function shortState(name) {
 
 async function switchState(slug, scroll = true) {
   if (!slug || slug === app.slug) return;
-  if (!app.index.states.some((s) => s.slug === slug)) return;
+  if (slug !== 'all' && !app.index.states.some((s) => s.slug === slug)) return;
   app.slug = slug;
-  app.stateFilter = slug;
+  app.stateFilter = slug === 'all' ? 'All' : slug;
   app.district = 'All';
   renderStateTabs();
   buildStateFilterOptions();
@@ -686,11 +694,15 @@ function getFiltered() {
     list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
   } else if (app.sort === 'district') {
     list = list.slice().sort((a, b) => a.district.localeCompare(b.district) || a.name.localeCompare(b.name));
-  } else if (app.sort === 'nearest' && app.userPos) {
+  } else if ((app.sort === 'nearest' || app.sort === 'farthest') && app.userPos) {
+    const dir = app.sort === 'farthest' ? -1 : 1;
     list = list.slice().sort((a, b) => {
       const da = kmBetween(app.userPos, a);
       const db = kmBetween(app.userPos, b);
-      return (da == null ? 1e9 : da) - (db == null ? 1e9 : db);
+      if (da == null && db == null) return 0;
+      if (da == null) return 1;
+      if (db == null) return -1;
+      return dir * (da - db);
     });
   }
   return list;
@@ -713,7 +725,7 @@ function render() {
   const stateMeta = app.index.states.find((s) => s.slug === app.slug) || { state: '' };
   const hasQuery = !!app.query.trim();
 
-  $('#resultsTitle').textContent = hasQuery ? 'Search results' : tState(stateMeta.state);
+  $('#resultsTitle').textContent = hasQuery ? 'Search results' : (app.slug === 'all' ? 'All India' : tState(stateMeta.state));
   $('#resultsCount').innerHTML = `<b>${list.length}</b> ${list.length === 1 ? t('place') : t('places')} `
     + `${hasQuery ? `${t('forQuery')} “${esc(app.query.trim())}”` : ''}`;
 
@@ -1070,9 +1082,8 @@ function setView(view, rerender = true) {
 
 function syncUrl(openId) {
   const params = new URLSearchParams();
-  // Complete/global search (All states) me s= omit — reload par bhi search
-  // poore India par hi rahe.
-  if (!(app.query.trim() && app.stateFilter === 'All')) params.set('s', app.slug);
+  // All India default/complete search me s= omit; state page/deep link par s=.
+  if (app.slug !== 'all') params.set('s', app.slug);
   if (app.query) params.set('q', app.query);
   if (app.category !== 'All') params.set('c', app.category);
   if (app.tag !== 'All') params.set('t', app.tag);
@@ -1095,10 +1106,11 @@ function bindEvents() {
   });
   $('#stateSelect')?.addEventListener('change', async (e) => {
     const value = e.target.value;
+    const slug = value === 'All' ? 'all' : value;
     app.stateFilter = value;
     app.district = 'All';
-    if (value !== 'All' && value !== app.slug) {
-      await switchState(value, false);
+    if (slug !== app.slug) {
+      await switchState(slug, false);
     } else {
       buildStateFilterOptions();
       buildDistricts();
@@ -1150,7 +1162,7 @@ function bindEvents() {
 
   $('#sortSelect').addEventListener('change', (e) => {
     const value = e.target.value;
-    if (value === 'nearest') return enableNearMe();
+    if (value === 'nearest' || value === 'farthest') return enableNearMe(value);
     app.sort = value;
     render();
   });
@@ -1347,7 +1359,8 @@ function bindEvents() {
     // Map / shared link se aaya hash poora sync karo — sirf tag aur state
     // nahi, balki search, category, district aur view bhi.
     const slug = params.get('s');
-    const targetSlug = (slug && app.index?.states.some((s) => s.slug === slug)) ? slug : app.slug;
+    const validSlug = slug === 'all' || (slug && app.index?.states.some((s) => s.slug === slug));
+    const targetSlug = validSlug ? slug : app.slug;
     const stateChanged = targetSlug !== app.slug;
     if (stateChanged) await switchState(targetSlug, false);
 
@@ -1392,7 +1405,7 @@ function bindEvents() {
 }
 
 
-function enableNearMe() {
+function enableNearMe(mode) {
   if (!navigator.geolocation) {
     toast(t('geoUnavailable'));
     $('#sortSelect').value = app.sort;
@@ -1401,7 +1414,7 @@ function enableNearMe() {
   toast(t('geoLoading'));
   navigator.geolocation.getCurrentPosition((pos) => {
     app.userPos = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-    app.sort = 'nearest';
+    app.sort = mode === 'farthest' ? 'farthest' : 'nearest';
     render();
     toast(t('geoSorted'));
   }, () => {
