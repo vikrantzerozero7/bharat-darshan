@@ -1026,9 +1026,9 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 .wm-level-2 .wm-graticule { display: none; }
 .wm-drilled .wm-country.is-india { display: none; }
-/* India/state level par zoom layer ke andar ka sphere chhupa do —
-   warna scaled globe outline canvas ke beech se guzarti dikhti hai. */
-.wm-drilled .wm-ocean { display: none; }
+/* Ocean sphere zoom layer ke andar rehta hai: fit zoom par outline canvas
+   ke bahar hota hai (sirf ocean fill dikhta hai) aur zoom out karne par
+   globe outline wapas canvas me aa jata hai. */
 .wm-country {
   fill: var(--wm-land); stroke: var(--wm-stroke); stroke-width: .55;
   vector-effect: non-scaling-stroke; cursor: pointer;
