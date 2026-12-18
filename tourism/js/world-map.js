@@ -27,6 +27,7 @@
   const H = 520;
   const K_MIN = 0.6;
   const K_MAX = 140;
+  const PINCH_POWER = 1.6;   // pinch zoom sensitivity (1.0 = linear, >1 = stronger feel)
 
   const D3_SRC = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js';
   const TOPO_SRC = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
@@ -1448,7 +1449,8 @@
         const dist = Math.max(1, Math.hypot(p1.x - p2.x, p1.y - p2.y));
         const midX = (p1.x + p2.x) / 2;
         const midY = (p1.y + p2.y) / 2;
-        const scale = dist / pinch.dist;
+        const rawScale = dist / pinch.dist;
+        const scale = Math.pow(rawScale, PINCH_POWER);
         const k = Math.min(K_MAX, Math.max(K_MIN, pinch.k * scale));
         const lx = (pinch.midX - pinch.x) / pinch.k;
         const ly = (pinch.midY - pinch.y) / pinch.k;
