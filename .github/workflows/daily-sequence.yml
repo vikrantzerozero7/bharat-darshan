@@ -1,0 +1,439 @@
+name: Daily sequence (discovery -> genuine -> genuine full -> state -> corrector)
+
+# Har roz ek hi baar, isi order me (parallel nahi):
+#   1. District discovery 2 (full, manual)
+#   2. Genuine check (Nemtron)
+#   3. Genuine check full (Nemtron)2
+#   4. State refresh (full cycle)
+#   5. Nemtron corrector (state/district)   <- sabse last
+#
+# Har stage pichhle stage ke successful complete hone ke baad hi dispatch
+# hota hai. Koi stage fail/cancel hua to aage ke stages nahi chalte.
+#
+# Manual trigger (workflow_dispatch) hamesha chalta hai; scheduled run
+# ek hi UTC din me ek baar.
+
+on:
+  schedule:
+    # Har roz 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: bd-daily-sequence
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Aaj ka run already hua to skip (manual always runs)
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            echo "Manual run - always chalega."
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          today=$(date -u +%Y-%m-%d)
+          count=$(gh api "repos/$REPO/actions/workflows/daily-sequence.yml/runs?per_page=30" \
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .created_at[0:10] == \"$today\")] | length")
+          echo "aaj ($today) ke daily-sequence runs: $count"
+          if [ "$count" -gt 0 ]; then
+            echo "Aaj ka daily sequence already trigger ho chuka hai - skip."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  district_discovery_2:
+    needs: guard
+    if: ${{ needs.guard.outputs.should_run == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: Dispatch District discovery 2 and wait
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_WF: district-discovery2.yml
+          TARGET_NAME: District discovery 2 (full, manual)
+          WAIT_SEC: "21300"
+        run: |
+          set -euo pipefail
+          wf_url="repos/$REPO/actions/workflows/$TARGET_WF"
+          deadline=$(( $(date +%s) + WAIT_SEC ))
+          echo "=== $TARGET_NAME ($TARGET_WF) ==="
+
+          state=$(gh api "$wf_url" --jq '.state')
+          if [ "$state" != "active" ]; then
+            echo "::error::$TARGET_WF state=$state (active hona chahiye)"
+            exit 1
+          fi
+
+          # Same workflow ka purana run active ho to pehle usko khatam hone do.
+          while :; do
+            active=$(gh api "$wf_url/runs?per_page=50" --jq \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+            [ "$active" -eq 0 ] && break
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME purana run active hai (wait timeout)"
+              exit 1
+            fi
+            echo "pehle se $active active run - wait..."
+            sleep 30
+          done
+
+          before=$(gh api "$wf_url/runs?per_page=1" --jq '.workflow_runs[0].id // 0')
+          gh workflow run "$TARGET_WF" --repo "$REPO" --ref main
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            sleep 5
+            run_id=$(gh api "$wf_url/runs?event=workflow_dispatch&per_page=20" --jq \
+              "[.workflow_runs[] | select(.id > ${before:-0})] | sort_by(.id) | last | .id // empty" || true)
+            [ -n "$run_id" ] && break
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::$TARGET_NAME ka naya run nahi mila"
+            exit 1
+          fi
+          run_url="$GITHUB_SERVER_URL/$REPO/actions/runs/$run_id"
+          echo "$TARGET_NAME run start: $run_url"
+
+          status=""
+          while :; do
+            info=$(gh api "repos/$REPO/actions/runs/$run_id" --jq '.status + " " + (.conclusion // "")' || true)
+            if [ -n "$info" ]; then
+              status=${info%% *}
+              conclusion=${info#* }
+              if [ "$status" = "completed" ]; then
+                echo "$TARGET_NAME complete: conclusion=${conclusion:-unknown}"
+                if [ "$conclusion" != "success" ]; then
+                  echo "::error::$TARGET_NAME fail hua ($conclusion) - $run_url"
+                  exit 1
+                fi
+                exit 0
+              fi
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME wait timeout (status=${status:-unknown}) - $run_url"
+              exit 1
+            fi
+            sleep 30
+          done
+
+  genuine_check:
+    needs: district_discovery_2
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: Dispatch Genuine check (Nemtron) and wait
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_WF: genuine-check.yml
+          TARGET_NAME: Genuine check (Nemtron)
+          WAIT_SEC: "21300"
+        run: |
+          set -euo pipefail
+          wf_url="repos/$REPO/actions/workflows/$TARGET_WF"
+          deadline=$(( $(date +%s) + WAIT_SEC ))
+          echo "=== $TARGET_NAME ($TARGET_WF) ==="
+
+          state=$(gh api "$wf_url" --jq '.state')
+          if [ "$state" != "active" ]; then
+            echo "::error::$TARGET_WF state=$state (active hona chahiye)"
+            exit 1
+          fi
+
+          # Same workflow ka purana run active ho to pehle usko khatam hone do.
+          while :; do
+            active=$(gh api "$wf_url/runs?per_page=50" --jq \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+            [ "$active" -eq 0 ] && break
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME purana run active hai (wait timeout)"
+              exit 1
+            fi
+            echo "pehle se $active active run - wait..."
+            sleep 30
+          done
+
+          before=$(gh api "$wf_url/runs?per_page=1" --jq '.workflow_runs[0].id // 0')
+          gh workflow run "$TARGET_WF" --repo "$REPO" --ref main
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            sleep 5
+            run_id=$(gh api "$wf_url/runs?event=workflow_dispatch&per_page=20" --jq \
+              "[.workflow_runs[] | select(.id > ${before:-0})] | sort_by(.id) | last | .id // empty" || true)
+            [ -n "$run_id" ] && break
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::$TARGET_NAME ka naya run nahi mila"
+            exit 1
+          fi
+          run_url="$GITHUB_SERVER_URL/$REPO/actions/runs/$run_id"
+          echo "$TARGET_NAME run start: $run_url"
+
+          status=""
+          while :; do
+            info=$(gh api "repos/$REPO/actions/runs/$run_id" --jq '.status + " " + (.conclusion // "")' || true)
+            if [ -n "$info" ]; then
+              status=${info%% *}
+              conclusion=${info#* }
+              if [ "$status" = "completed" ]; then
+                echo "$TARGET_NAME complete: conclusion=${conclusion:-unknown}"
+                if [ "$conclusion" != "success" ]; then
+                  echo "::error::$TARGET_NAME fail hua ($conclusion) - $run_url"
+                  exit 1
+                fi
+                exit 0
+              fi
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME wait timeout (status=${status:-unknown}) - $run_url"
+              exit 1
+            fi
+            sleep 30
+          done
+
+  genuine_check_full:
+    needs: genuine_check
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: Dispatch Genuine check full (Nemtron)2 and wait
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_WF: genuine-check-full.yml
+          TARGET_NAME: Genuine check full (Nemtron)2
+          WAIT_SEC: "21300"
+        run: |
+          set -euo pipefail
+          wf_url="repos/$REPO/actions/workflows/$TARGET_WF"
+          deadline=$(( $(date +%s) + WAIT_SEC ))
+          echo "=== $TARGET_NAME ($TARGET_WF) ==="
+
+          state=$(gh api "$wf_url" --jq '.state')
+          if [ "$state" != "active" ]; then
+            echo "::error::$TARGET_WF state=$state (active hona chahiye)"
+            exit 1
+          fi
+
+          # Same workflow ka purana run active ho to pehle usko khatam hone do.
+          while :; do
+            active=$(gh api "$wf_url/runs?per_page=50" --jq \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+            [ "$active" -eq 0 ] && break
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME purana run active hai (wait timeout)"
+              exit 1
+            fi
+            echo "pehle se $active active run - wait..."
+            sleep 30
+          done
+
+          before=$(gh api "$wf_url/runs?per_page=1" --jq '.workflow_runs[0].id // 0')
+          gh workflow run "$TARGET_WF" --repo "$REPO" --ref main
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            sleep 5
+            run_id=$(gh api "$wf_url/runs?event=workflow_dispatch&per_page=20" --jq \
+              "[.workflow_runs[] | select(.id > ${before:-0})] | sort_by(.id) | last | .id // empty" || true)
+            [ -n "$run_id" ] && break
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::$TARGET_NAME ka naya run nahi mila"
+            exit 1
+          fi
+          run_url="$GITHUB_SERVER_URL/$REPO/actions/runs/$run_id"
+          echo "$TARGET_NAME run start: $run_url"
+
+          status=""
+          while :; do
+            info=$(gh api "repos/$REPO/actions/runs/$run_id" --jq '.status + " " + (.conclusion // "")' || true)
+            if [ -n "$info" ]; then
+              status=${info%% *}
+              conclusion=${info#* }
+              if [ "$status" = "completed" ]; then
+                echo "$TARGET_NAME complete: conclusion=${conclusion:-unknown}"
+                if [ "$conclusion" != "success" ]; then
+                  echo "::error::$TARGET_NAME fail hua ($conclusion) - $run_url"
+                  exit 1
+                fi
+                exit 0
+              fi
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME wait timeout (status=${status:-unknown}) - $run_url"
+              exit 1
+            fi
+            sleep 30
+          done
+
+  state_refresh:
+    needs: genuine_check_full
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: Dispatch State refresh (full cycle) and wait
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_WF: state-refresh.yml
+          TARGET_NAME: State refresh (full cycle)
+          WAIT_SEC: "21300"
+        run: |
+          set -euo pipefail
+          wf_url="repos/$REPO/actions/workflows/$TARGET_WF"
+          deadline=$(( $(date +%s) + WAIT_SEC ))
+          echo "=== $TARGET_NAME ($TARGET_WF) ==="
+
+          state=$(gh api "$wf_url" --jq '.state')
+          if [ "$state" != "active" ]; then
+            echo "::error::$TARGET_WF state=$state (active hona chahiye)"
+            exit 1
+          fi
+
+          # Same workflow ka purana run active ho to pehle usko khatam hone do.
+          while :; do
+            active=$(gh api "$wf_url/runs?per_page=50" --jq \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+            [ "$active" -eq 0 ] && break
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME purana run active hai (wait timeout)"
+              exit 1
+            fi
+            echo "pehle se $active active run - wait..."
+            sleep 30
+          done
+
+          before=$(gh api "$wf_url/runs?per_page=1" --jq '.workflow_runs[0].id // 0')
+          gh workflow run "$TARGET_WF" --repo "$REPO" --ref main
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            sleep 5
+            run_id=$(gh api "$wf_url/runs?event=workflow_dispatch&per_page=20" --jq \
+              "[.workflow_runs[] | select(.id > ${before:-0})] | sort_by(.id) | last | .id // empty" || true)
+            [ -n "$run_id" ] && break
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::$TARGET_NAME ka naya run nahi mila"
+            exit 1
+          fi
+          run_url="$GITHUB_SERVER_URL/$REPO/actions/runs/$run_id"
+          echo "$TARGET_NAME run start: $run_url"
+
+          status=""
+          while :; do
+            info=$(gh api "repos/$REPO/actions/runs/$run_id" --jq '.status + " " + (.conclusion // "")' || true)
+            if [ -n "$info" ]; then
+              status=${info%% *}
+              conclusion=${info#* }
+              if [ "$status" = "completed" ]; then
+                echo "$TARGET_NAME complete: conclusion=${conclusion:-unknown}"
+                if [ "$conclusion" != "success" ]; then
+                  echo "::error::$TARGET_NAME fail hua ($conclusion) - $run_url"
+                  exit 1
+                fi
+                exit 0
+              fi
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME wait timeout (status=${status:-unknown}) - $run_url"
+              exit 1
+            fi
+            sleep 30
+          done
+
+  nemtron_corrector:
+    needs: state_refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: Dispatch Nemtron corrector (state/district) and wait
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET_WF: nemtron_corrector.yml
+          TARGET_NAME: Nemtron corrector (state/district)
+          WAIT_SEC: "21300"
+        run: |
+          set -euo pipefail
+          wf_url="repos/$REPO/actions/workflows/$TARGET_WF"
+          deadline=$(( $(date +%s) + WAIT_SEC ))
+          echo "=== $TARGET_NAME ($TARGET_WF) ==="
+
+          state=$(gh api "$wf_url" --jq '.state')
+          if [ "$state" != "active" ]; then
+            echo "::error::$TARGET_WF state=$state (active hona chahiye)"
+            exit 1
+          fi
+
+          # Same workflow ka purana run active ho to pehle usko khatam hone do.
+          while :; do
+            active=$(gh api "$wf_url/runs?per_page=50" --jq \
+              '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+            [ "$active" -eq 0 ] && break
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME purana run active hai (wait timeout)"
+              exit 1
+            fi
+            echo "pehle se $active active run - wait..."
+            sleep 30
+          done
+
+          before=$(gh api "$wf_url/runs?per_page=1" --jq '.workflow_runs[0].id // 0')
+          gh workflow run "$TARGET_WF" --repo "$REPO" --ref main
+
+          run_id=""
+          for _ in $(seq 1 30); do
+            sleep 5
+            run_id=$(gh api "$wf_url/runs?event=workflow_dispatch&per_page=20" --jq \
+              "[.workflow_runs[] | select(.id > ${before:-0})] | sort_by(.id) | last | .id // empty" || true)
+            [ -n "$run_id" ] && break
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::$TARGET_NAME ka naya run nahi mila"
+            exit 1
+          fi
+          run_url="$GITHUB_SERVER_URL/$REPO/actions/runs/$run_id"
+          echo "$TARGET_NAME run start: $run_url"
+
+          status=""
+          while :; do
+            info=$(gh api "repos/$REPO/actions/runs/$run_id" --jq '.status + " " + (.conclusion // "")' || true)
+            if [ -n "$info" ]; then
+              status=${info%% *}
+              conclusion=${info#* }
+              if [ "$status" = "completed" ]; then
+                echo "$TARGET_NAME complete: conclusion=${conclusion:-unknown}"
+                if [ "$conclusion" != "success" ]; then
+                  echo "::error::$TARGET_NAME fail hua ($conclusion) - $run_url"
+                  exit 1
+                fi
+                exit 0
+              fi
+            fi
+            if [ "$(date +%s)" -ge "$deadline" ]; then
+              echo "::error::$TARGET_NAME wait timeout (status=${status:-unknown}) - $run_url"
+              exit 1
+            fi
+            sleep 30
+          done
