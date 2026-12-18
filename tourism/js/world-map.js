@@ -3,6 +3,9 @@
    ------------------------------------------------------------
    Header ke "Map" button se ek dropdown panel khulta hai:
      World -> India -> State -> District -> places
+   State / district khulne ke baad bhi boundary ke doosre states par
+   hover par naam dikhta hai aur double-click se map un states par
+   focus ho jata hai (drag + wheel se free pan/zoom).
    Go button har level par sahi page kholta hai:
      world    -> index (India tourism page)
      country  -> index
@@ -652,11 +655,13 @@
       .attr('class', 'wm-state')
       .attr('d', ctx.pathGen)
       .on('pointerenter', function (event, d) {
-        if (ctx.level !== 1) return;
+        if (ctx.level < 1) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
         d3.select(this).raise();
         const label = STATE_ALIASES[name] || name;
-        showTip(label, (d.properties && d.properties.type_en) || 'State / UT');
+        const type = (d.properties && d.properties.type_en) || 'State / UT';
+        const hint = ctx.level === 2 && name !== ctx.stateName ? ' · Double-click karein' : '';
+        showTip(label, type + hint);
         moveTip(event);
       })
       .on('pointermove', moveTip)
@@ -665,6 +670,17 @@
         event.stopPropagation();
         if (clickSuppressed() || ctx.level !== 1) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
+        enterState(name);
+      })
+      .on('dblclick', function (event, d) {
+        event.stopPropagation();
+        event.preventDefault();
+        if (clickSuppressed() || ctx.busy || ctx.level < 1) return;
+        const name = (d.properties && d.properties.name) || 'Unknown';
+        if (ctx.level === 2 && name === ctx.stateName) {
+          resetZoom();
+          return;
+        }
         enterState(name);
       });
   }
@@ -838,7 +854,7 @@
   }
 
   async function enterState(adminName) {
-    if (ctx.busy || ctx.level !== 1) return;
+    if (ctx.busy || (ctx.level !== 1 && ctx.level !== 2)) return;
     setBusy(true);
     hideTip();
     setCrumb(`${adminName} load ho raha hai…`);
@@ -1215,7 +1231,6 @@
 
     svgNode.addEventListener('wheel', function (event) {
       event.preventDefault();
-      hideTip();
       const unit = event.deltaMode === 1 ? 0.05 : event.deltaMode === 2 ? 1 : 0.0018;
       const factor = Math.min(2, Math.max(0.5, Math.exp(-event.deltaY * unit)));
       const p = window.d3.pointer(event, svgNode);
