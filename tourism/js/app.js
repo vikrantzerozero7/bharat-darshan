@@ -420,10 +420,27 @@ function setupScrollCover() {
   update();
 }
 
+function isPageReload() {
+  try {
+    const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (nav && nav.type) return nav.type === 'reload';
+    return performance.navigation && performance.navigation.type === 1;
+  } catch (err) {
+    return false;
+  }
+}
+
 async function boot() {
   applyTheme(readTheme());
 
-  const hash = new URLSearchParams(location.hash.slice(1));
+  // Reload par page reset: purani search/filter/state (hash) ko ignore karo.
+  // Naya deep link / map Go / state page navigation normal load hote hain,
+  // unme hash apply hota rahega.
+  const reloaded = isPageReload();
+  if (reloaded && location.hash) {
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (err) { /* ignore */ }
+  }
+  const hash = new URLSearchParams(reloaded ? '' : location.hash.slice(1));
 
   try {
     app.index = await fetchJson('data/index.json');
