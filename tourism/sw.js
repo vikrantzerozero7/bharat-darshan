@@ -1,12 +1,12 @@
 /* ============================================================
    Bharat Darshan â€” service worker
    Offline app shell + state data + third-party assets.
-   Caches: bd-static-v30 (app), bd-runtime-v1 (cross-origin).
+   Caches: bd-static-v31 (app), bd-runtime-v1 (cross-origin).
    Dependency-free.
    ============================================================ */
 'use strict';
 
-var STATIC_CACHE = 'bd-static-v30';
+var STATIC_CACHE = 'bd-static-v31';
 var RUNTIME_CACHE = 'bd-runtime-v1';
 var SCOPE = new URL('./', self.location.href);
 var INDEX_URL = new URL('./index.html', SCOPE).href;

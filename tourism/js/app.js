@@ -52,6 +52,7 @@ const app = {
   query: '',
   category: 'All',
   tag: 'All',
+  stateFilter: 'All',
   district: 'All',
   sort: 'recommended',
   view: 'grid',
@@ -446,19 +447,24 @@ async function boot() {
   $('#statStates').textContent = app.index.states.length;
 
   const wanted = hash.get('s');
-  app.slug = app.index.states.some((s) => s.slug === wanted) ? wanted : app.index.states[0].slug;
+  const validWanted = app.index.states.some((s) => s.slug === wanted);
+  app.slug = validWanted ? wanted : app.index.states[0].slug;
 
   app.query = hash.get('q') || '';
   app.category = hash.get('c') || 'All';
   app.tag = hash.get('t') || 'All';
   app.district = hash.get('d') || 'All';
   app.view = hash.get('v') === 'map' ? 'map' : 'grid';
+  // Search default: poora India (All states). State page/deep-link par us state
+  // ka context, aur complete-search hash (bina s=) par All states.
+  app.stateFilter = validWanted ? wanted : 'All';
 
   const input = $('#searchInput');
   if (input) input.value = app.query;
   $('#sortSelect').value = app.sort;
 
   renderStateTabs();
+  buildStateFilterOptions();
 
   if (app.query.trim()) await loadSearchIndex();
 
@@ -509,16 +515,20 @@ function renderStateTabs() {
       ${esc(shortState(s.state))}
     </button>`).join('');
 
+}
+
+function buildStateFilterOptions() {
   const select = $('#stateSelect');
-  if (select) {
-    select.innerHTML = [
-      `<option value="">${t('pickState')}…</option>`,
-      ...app.index.states.map((s) => `
-        <option value="${esc(s.slug)}"${s.slug === app.slug ? ' selected' : ''}>
-          ${esc(tState(s.state))}${s.kind === 'UT' ? ' (UT)' : ''} · ${s.count || 0}
-        </option>`),
-    ].join('');
-  }
+  if (!select || !app.index) return;
+  const current = app.stateFilter || 'All';
+  select.innerHTML = [
+    `<option value="All"${current === 'All' ? ' selected' : ''}>All states</option>`,
+    ...app.index.states.map((s) => `
+      <option value="${esc(s.slug)}"${s.slug === current ? ' selected' : ''}>
+        ${esc(tState(s.state))}${s.kind === 'UT' ? ' (UT)' : ''} · ${s.count || 0}
+      </option>`),
+  ].join('');
+  select.value = current;
 }
 
 function shortState(name) {
@@ -541,8 +551,10 @@ async function switchState(slug, scroll = true) {
   if (!slug || slug === app.slug) return;
   if (!app.index.states.some((s) => s.slug === slug)) return;
   app.slug = slug;
+  app.stateFilter = slug;
   app.district = 'All';
   renderStateTabs();
+  buildStateFilterOptions();
   try {
     await loadState(slug);
   } catch (err) {
@@ -590,48 +602,63 @@ function buildTagChips() {
 }
 
 function buildDistricts() {
-  const counts = {};
-  app.places.forEach((p) => { counts[p.district] = (counts[p.district] || 0) + 1; });
-  const districts = Object.keys(counts).sort((a, b) => a.localeCompare(b));
+  const select = $('#districtSelect');
+  if (!select) return;
+  const states = app.index?.states || [];
+  let districts = [];
+  if (app.stateFilter !== 'All') {
+    const meta = states.find((s) => s.slug === app.stateFilter);
+    districts = (meta?.districts || []).slice();
+  } else {
+    const set = new Set();
+    states.forEach((s) => (s.districts || []).forEach((d) => set.add(d)));
+    districts = Array.from(set);
+  }
+  districts = Array.from(new Set(districts)).sort((a, b) => a.localeCompare(b));
   if (app.district !== 'All' && !districts.includes(app.district)) app.district = 'All';
 
-  $('#districtSelect').innerHTML = [
+  select.innerHTML = [
     `<option value="All">${t('allDistricts')}</option>`,
-    ...districts.map((d) => `<option value="${esc(d)}">${esc(tDistrict(d))} (${counts[d]})</option>`)
+    ...districts.map((d) => `<option value="${esc(d)}">${esc(tDistrict(d))}</option>`)
   ].join('');
-  $('#districtSelect').value = app.district;
+  select.value = app.district;
 }
 
 /* ------------------------------------------------------------- filtering */
 
 function getFiltered() {
-  const hasQuery = !!app.query.trim();
+  const query = app.query.trim();
+  const hasQuery = !!query;
+  const passLocation = (p) => {
+    if (app.stateFilter !== 'All' && p.stateSlug !== app.stateFilter) return false;
+    if (app.district !== 'All' && p.district !== app.district) return false;
+    return true;
+  };
   const passFacets = (p) => {
     if (app.category !== 'All' && p.category !== app.category) return false;
     if (app.tag !== 'All' && !(p.tags || []).includes(app.tag)) return false;
-    if (app.district !== 'All' && p.district !== app.district) return false;
     return true;
   };
 
   let scored = [];
-  for (const p of app.places) {
-    if (!passFacets(p)) continue;
-    const score = hasQuery ? smartScore(p, app.query) : 0;
-    if (hasQuery && !score) continue;
-    scored.push({ place: p, score });
-  }
-  app.globalFallback = false;
-
-  // Current state me kuch na mile to poore India ke index se dobara try karo.
-  if (hasQuery && !scored.length && app.searchPlaces?.length) {
-    for (const p of app.searchPlaces) {
-      if (!passFacets(p)) continue;
-      const score = smartScore(p, app.query);
+  if (hasQuery) {
+    // Normal search = complete all-India search (search index), filter panel
+    // ke state/district se narrow hota hai. Index load hone tak current
+    // state ke places par temporary search.
+    const source = app.searchPlaces || app.places;
+    for (const p of source) {
+      if (!passLocation(p) || !passFacets(p)) continue;
+      const score = smartScore(p, query);
       if (!score) continue;
       scored.push({ place: p, score });
     }
-    if (scored.length) app.globalFallback = true;
+  } else {
+    for (const p of app.places) {
+      if (!passLocation(p) || !passFacets(p)) continue;
+      scored.push({ place: p, score: 0 });
+    }
   }
+  app.globalFallback = false;
 
   let list = scored.map((item) => item.place);
   if (hasQuery && app.sort === 'recommended') {
@@ -667,11 +694,14 @@ function renderSkeletons() {
 function render() {
   const list = getFiltered();
   const stateMeta = app.index.states.find((s) => s.slug === app.slug) || { state: '' };
+  const hasQuery = !!app.query.trim();
 
-  $('#resultsTitle').textContent = esc(tState(stateMeta.state));
+  $('#resultsTitle').textContent = hasQuery ? 'Search results' : tState(stateMeta.state);
   $('#resultsCount').innerHTML = `<b>${list.length}</b> ${list.length === 1 ? t('place') : t('places')} `
-    + `${app.query ? `${t('forQuery')} “${esc(app.query)}”` : ''}`
-    + `${app.globalFallback ? ' <span class="global-note">· poor India se</span>' : ''}`;
+    + `${hasQuery ? `${t('forQuery')} “${esc(app.query.trim())}”` : ''}`;
+
+  const dot = $('#filterActiveDot');
+  if (dot) dot.hidden = !(app.stateFilter !== 'All' || app.district !== 'All');
 
   if (app.view === 'map') {
     $('#grid').style.display = 'none';
@@ -715,7 +745,7 @@ function cardHtml(place, index) {
         <div class="media-fallback" aria-hidden="true">${meta.emoji}</div>
         ${img}
         <span class="badge-cat">${esc(tCat(place.category))}</span>
-        <span class="dist-tag">📍 ${esc(tDistrict(place.district))}${app.globalFallback && place.state ? `, ${esc(tState(place.state))}` : ''}</span>
+        <span class="dist-tag">📍 ${esc(tDistrict(place.district))}${(app.stateFilter === 'All' && app.query.trim()) && place.state ? `, ${esc(tState(place.state))}` : ''}</span>
       </div>
       <div class="card-body">
         <h3>${esc(tName(place))}${placeIsNew(place) ? ` <span class="new-pill" aria-hidden="true">${t('naya')}</span>` : ''}</h3>
@@ -756,7 +786,6 @@ function resetFilters() {
   app.tag = 'All';
   app.district = 'All';
   $('#searchInput').value = '';
-  $('#districtSelect').value = 'All';
   buildChips();
   buildTagChips();
   buildDistricts();
@@ -1024,7 +1053,9 @@ function setView(view, rerender = true) {
 
 function syncUrl(openId) {
   const params = new URLSearchParams();
-  params.set('s', app.slug);
+  // Complete/global search (All states) me s= omit — reload par bhi search
+  // poore India par hi rahe.
+  if (!(app.query.trim() && app.stateFilter === 'All')) params.set('s', app.slug);
   if (app.query) params.set('q', app.query);
   if (app.category !== 'All') params.set('c', app.category);
   if (app.tag !== 'All') params.set('t', app.tag);
@@ -1045,7 +1076,36 @@ function bindEvents() {
     const btn = e.target.closest('button[data-slug]');
     if (btn) switchState(btn.dataset.slug);
   });
-  $('#stateSelect')?.addEventListener('change', (e) => switchState(e.target.value));
+  $('#stateSelect')?.addEventListener('change', async (e) => {
+    const value = e.target.value;
+    app.stateFilter = value;
+    app.district = 'All';
+    if (value !== 'All' && value !== app.slug) {
+      await switchState(value, false);
+    } else {
+      buildStateFilterOptions();
+      buildDistricts();
+      render();
+    }
+  });
+
+  // Search ke side wala single filter button -> State + District panel
+  const filterToggle = $('#filterToggle');
+  const filterPanel = $('#searchFilterPanel');
+  const setFilterPanel = (open) => {
+    if (!filterToggle || !filterPanel) return;
+    filterPanel.hidden = !open;
+    filterToggle.setAttribute('aria-expanded', String(open));
+  };
+  filterToggle?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setFilterPanel(filterPanel ? filterPanel.hidden : false);
+  });
+  document.addEventListener('click', (e) => {
+    if (!filterPanel || filterPanel.hidden) return;
+    if (filterPanel.contains(e.target) || filterToggle?.contains(e.target)) return;
+    setFilterPanel(false);
+  });
 
   // categories
   $('#categoryChips').addEventListener('click', (e) => {
@@ -1066,7 +1126,7 @@ function bindEvents() {
   });
 
   // district + sort
-  $('#districtSelect').addEventListener('change', (e) => {
+  $('#districtSelect')?.addEventListener('change', (e) => {
     app.district = e.target.value;
     render();
   });
@@ -1086,7 +1146,8 @@ function bindEvents() {
     searchTimer = setTimeout(async () => {
       app.query = value;
       if (value.trim() && !app.searchPlaces) {
-        render();
+        $('#resultsTitle').textContent = 'Search results';
+        renderSkeletons();
         await loadSearchIndex();
         if (app.query === value) render();
         return;
@@ -1253,7 +1314,10 @@ function bindEvents() {
 
   // keyboard
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
+    if (e.key === 'Escape') {
+      if (filterPanel && !filterPanel.hidden) { setFilterPanel(false); return; }
+      closeModal();
+    }
     if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) {
       e.preventDefault();
       $('#searchInput').focus();
@@ -1290,6 +1354,7 @@ function bindEvents() {
     if (wantedView !== app.view) { setView(wantedView, false); changed = true; }
 
     if (changed) {
+      buildStateFilterOptions();
       buildChips();
       buildTagChips();
       buildDistricts();
@@ -1333,6 +1398,7 @@ function enableNearMe() {
 window.addEventListener('bd:langchange', () => {
   if (!app.index) return;
   renderStateTabs();
+  buildStateFilterOptions();
   buildChips();
   buildTagChips();
   buildDistricts();

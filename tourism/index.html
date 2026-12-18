@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=29">
 </head>
 <body id="top">
 <a class="skip-link" href="#resultsTitle" data-i18n="skipToPlaces">Skip to places</a>
@@ -63,11 +63,37 @@
 
 <div class="search-dock">
   <div class="search-card">
-    <label class="search-field" for="searchInput">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
-      <input id="searchInput" type="search" placeholder="Search place, district ya category… (typos aur short forms bhi chalte hain)" data-i18n="searchPlaceholder" aria-label="Search tourist places" autocomplete="off" spellcheck="false">
-      <kbd>/</kbd>
-    </label>
+    <div class="search-main">
+      <div class="search-row">
+        <label class="search-field" for="searchInput">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <input id="searchInput" type="search" placeholder="Search place, district ya category… (typos aur short forms bhi chalte hain)" data-i18n="searchPlaceholder" aria-label="Search tourist places" autocomplete="off" spellcheck="false">
+          <kbd>/</kbd>
+        </label>
+        <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="searchFilterPanel" aria-label="Filter by state and district" title="State / District filter">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></svg>
+          <span class="filter-active-dot" id="filterActiveDot" hidden></span>
+        </button>
+      </div>
+      <div class="search-filter-panel" id="searchFilterPanel" hidden>
+        <div class="filter-field">
+          <label for="stateSelect">State</label>
+          <div class="select-wrap">
+            <select id="stateSelect" aria-label="State filter">
+              <option value="All">All states</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-field">
+          <label for="districtSelect">District</label>
+          <div class="select-wrap">
+            <select id="districtSelect" aria-label="District filter">
+              <option value="All" data-i18n="allDistricts">Saare districts</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="search-stats">
       <div><b id="statPlaces">—</b><span data-i18n="statPlaces">Places</span></div>
       <div><b id="statDistricts">—</b><span data-i18n="statDistricts">Districts</span></div>
@@ -80,19 +106,7 @@
 
 <div class="toolbar-wrap" id="stateBar">
   <div class="toolbar">
-    <div class="select-wrap state-select-wrap">
-      <label class="sr-only" for="stateSelect" hidden>State / UT</label>
-      <select id="stateSelect" aria-label="State ya Union Territory select">
-        <option value="" data-i18n="pickState">State / UT chuno</option>
-      </select>
-    </div>
     <div class="segmented" id="stateTabs" role="group" aria-label="State select"></div>
-    <div class="select-wrap">
-      <label class="sr-only" for="districtSelect" hidden>District</label>
-      <select id="districtSelect" aria-label="District filter">
-        <option value="All" data-i18n="allDistricts">Saare districts</option>
-      </select>
-    </div>
     <div class="select-wrap">
       <select id="sortSelect" aria-label="Sort places">
         <option value="recommended" data-i18n="sortRecommended">Recommended</option>
@@ -164,7 +178,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/i18n.js?v=20"></script>
-<script src="js/app.js?v=53"></script>
+<script src="js/app.js?v=54"></script>
 <script src="js/world-map.js?v=9"></script>
 <script src="js/pwa.js" defer></script>
 </body>
