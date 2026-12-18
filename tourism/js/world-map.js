@@ -5,7 +5,7 @@
      World -> India -> State -> District -> places
    State / district khulne ke baad bhi boundary ke doosre states par
    hover par naam dikhta hai aur double-click se map un states par
-   focus ho jata hai (drag + wheel se free pan/zoom).
+   focus ho jata hai (drag + wheel + touch pinch/two-finger pan).
    Go button har level par sahi page kholta hai:
      world    -> index (India tourism page)
      country  -> index
@@ -26,7 +26,7 @@
   const W = 1000;
   const H = 520;
   const K_MIN = 0.6;
-  const K_MAX = 140;
+  const K_MAX = 320;
 
   const D3_SRC = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js';
   const TOPO_SRC = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
@@ -596,6 +596,7 @@
       .attr('preserveAspectRatio', 'xMidYMid meet')
       .attr('role', 'img')
       .attr('aria-label', 'Interactive map: World to country to state to district');
+    svgEl.style.touchAction = 'none';
 
     const projection = d3.geoNaturalEarth1()
       .fitExtent([[8, 8], [W - 8, H - 8]], { type: 'Sphere' });
@@ -1188,32 +1189,119 @@
 
   function bindDrag() {
     const svgNode = ctx.svg.node();
+    const pointers = new Map();
+    let pinch = null;
 
-    function endDrag(event) {
-      if (!ctx.drag) return;
-      if (event && event.pointerId !== ctx.drag.id) return;
+    function suppressClickSoon() {
+      ctx.suppressUntil = performance.now() + 260;
+    }
+
+    function releasePointer(id) {
+      try { svgNode.releasePointerCapture(id); } catch (err) { /* ignore */ }
+    }
+
+    function startPinch() {
+      const pts = Array.from(pointers.values()).slice(0, 2);
+      pinch = {
+        ids: pts.map((pt) => pt.id),
+        k: ctx.view.k,
+        x: ctx.view.x,
+        y: ctx.view.y,
+        dist: Math.max(1, Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y)),
+        midX: (pts[0].x + pts[1].x) / 2,
+        midY: (pts[0].y + pts[1].y) / 2
+      };
+      ctx.drag = null;
+      svgNode.classList.remove('grabbing');
+      suppressClickSoon();
+      hideTip();
+      pts.forEach((pt) => {
+        try { svgNode.setPointerCapture(pt.id); } catch (err) { /* ignore */ }
+      });
+    }
+
+    function endPointer(event) {
+      const id = event.pointerId;
+      if (!pointers.has(id)) return;
+      pointers.delete(id);
+      releasePointer(id);
+
+      if (pinch) {
+        if (!pinch.ids.includes(id)) return;
+        if (pointers.size >= 2) {
+          startPinch();
+          return;
+        }
+        pinch = null;
+        suppressClickSoon();
+        if (pointers.size === 1) {
+          const rem = Array.from(pointers.values())[0];
+          ctx.drag = {
+            id: rem.id,
+            px: rem.x, py: rem.y,
+            x: ctx.view.x, y: ctx.view.y,
+            moved: true
+          };
+          svgNode.classList.add('grabbing');
+          try { svgNode.setPointerCapture(rem.id); } catch (err) { /* ignore */ }
+        } else {
+          ctx.drag = null;
+          svgNode.classList.remove('grabbing');
+        }
+        return;
+      }
+
+      if (!ctx.drag || id !== ctx.drag.id) return;
       if (ctx.drag.moved) {
-        ctx.suppressUntil = performance.now() + 260;
+        suppressClickSoon();
         svgNode.classList.remove('grabbing');
-        try { svgNode.releasePointerCapture(ctx.drag.id); } catch (err) { /* ignore */ }
       }
       ctx.drag = null;
     }
 
     svgNode.addEventListener('pointerdown', function (event) {
-      if (event.button !== 0) return;
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
       const p = window.d3.pointer(event, svgNode);
-      ctx.drag = {
+      pointers.set(event.pointerId, {
         id: event.pointerId,
-        px: p[0], py: p[1],
-        x: ctx.view.x, y: ctx.view.y,
-        moved: false
-      };
+        x: p[0], y: p[1]
+      });
+      if (pointers.size === 1) {
+        ctx.drag = {
+          id: event.pointerId,
+          px: p[0], py: p[1],
+          x: ctx.view.x, y: ctx.view.y,
+          moved: false
+        };
+      } else if (pointers.size === 2) {
+        startPinch();
+      }
     });
 
     svgNode.addEventListener('pointermove', function (event) {
-      if (!ctx.drag || event.pointerId !== ctx.drag.id) return;
+      const ptr = pointers.get(event.pointerId);
+      if (!ptr) return;
       const p = window.d3.pointer(event, svgNode);
+      ptr.x = p[0];
+      ptr.y = p[1];
+
+      if (pinch && pinch.ids.includes(event.pointerId)) {
+        const p1 = pointers.get(pinch.ids[0]);
+        const p2 = pointers.get(pinch.ids[1]);
+        if (!p1 || !p2) return;
+        const dist = Math.max(1, Math.hypot(p1.x - p2.x, p1.y - p2.y));
+        const midX = (p1.x + p2.x) / 2;
+        const midY = (p1.y + p2.y) / 2;
+        const scale = dist / pinch.dist;
+        const k = Math.min(K_MAX, Math.max(K_MIN, pinch.k * scale));
+        const lx = (pinch.midX - pinch.x) / pinch.k;
+        const ly = (pinch.midY - pinch.y) / pinch.k;
+        setView(k, midX - lx * k, midY - ly * k);
+        suppressClickSoon();
+        return;
+      }
+
+      if (!ctx.drag || event.pointerId !== ctx.drag.id) return;
       const dx = p[0] - ctx.drag.px;
       const dy = p[1] - ctx.drag.py;
       if (!ctx.drag.moved) {
@@ -1226,14 +1314,34 @@
       setView(ctx.view.k, ctx.drag.x + dx, ctx.drag.y + dy);
     });
 
-    svgNode.addEventListener('pointerup', endDrag);
-    svgNode.addEventListener('pointercancel', endDrag);
+    svgNode.addEventListener('pointerup', endPointer);
+    svgNode.addEventListener('pointercancel', endPointer);
 
     svgNode.addEventListener('wheel', function (event) {
       event.preventDefault();
+      const p = window.d3.pointer(event, svgNode);
+
+      // Trackpad two-finger scroll -> pan map up/down + left/right.
+      const dxAbs = Math.abs(event.deltaX || 0);
+      const dyAbs = Math.abs(event.deltaY || 0);
+      const looksLikeTrackpadScroll =
+        !event.ctrlKey && (dxAbs > 0 || (event.deltaMode === 0 && dyAbs < 48));
+      if (looksLikeTrackpadScroll) {
+        const rect = svgNode.getBoundingClientRect();
+        const sx = rect.width ? W / rect.width : 1;
+        const sy = rect.height ? H / rect.height : 1;
+        hideTip();
+        setView(
+          ctx.view.k,
+          ctx.view.x - (event.deltaX || 0) * sx,
+          ctx.view.y - (event.deltaY || 0) * sy
+        );
+        return;
+      }
+
+      // Mouse wheel / trackpad pinch (ctrl+wheel) -> zoom map in/out.
       const unit = event.deltaMode === 1 ? 0.05 : event.deltaMode === 2 ? 1 : 0.0018;
       const factor = Math.min(2, Math.max(0.5, Math.exp(-event.deltaY * unit)));
-      const p = window.d3.pointer(event, svgNode);
       zoomAbout(factor, p[0], p[1]);
     }, { passive: false });
 
