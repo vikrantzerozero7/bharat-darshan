@@ -266,6 +266,9 @@
     gestureMode: null,   // 'drag' | 'pinch' | 'wheel' | null
     lastClientX: 0,
     lastClientY: 0,
+    animating: false,
+    lastEnterAt: 0,
+    lastEnterName: '',
     levelBounds: null,
 
     svg: null,
@@ -439,6 +442,10 @@
 
   function moveTip(event) {
     if (!ctx.canvas || !ctx.tip) return;
+    if (event && typeof event.clientX === 'number' && typeof event.clientY === 'number') {
+      ctx.lastClientX = event.clientX;
+      ctx.lastClientY = event.clientY;
+    }
     const rect = ctx.canvas.getBoundingClientRect();
     let x = event.clientX - rect.left;
     let y = event.clientY - rect.top;
@@ -454,16 +461,31 @@
   }
 
   function hoverAllowed() {
-    return !ctx.busy && ctx.gestureMode !== 'drag' && ctx.gestureMode !== 'pinch';
+    return !ctx.busy && !ctx.animating &&
+      ctx.gestureMode !== 'drag' && ctx.gestureMode !== 'pinch';
   }
 
   function leaveTip() {
-    if (ctx.gestureMode) return;
+    if (ctx.gestureMode || ctx.animating) return;
     hideTip();
   }
 
   function clickSuppressed() {
     return performance.now() < ctx.suppressUntil;
+  }
+
+  /* Click/dblclick point ko viewBox + map coordinates me store karo,
+     taaki state open hote waqt wahi map point cursor ke neeche rahe. */
+  function eventAnchor(event) {
+    if (!ctx.svg || !window.d3 || !event) return null;
+    if (!event.clientX && !event.clientY) return null;
+    const p = window.d3.pointer(event, ctx.svg.node());
+    if (!isFinite(p[0]) || !isFinite(p[1])) return null;
+    return {
+      sx: p[0], sy: p[1],
+      mx: (p[0] - ctx.view.x) / ctx.view.k,
+      my: (p[1] - ctx.view.y) / ctx.view.k
+    };
   }
 
   function indexLink(slug, district, id) {
@@ -598,13 +620,28 @@
 
   function cancelZoomAnim() {
     zoomAnim++;
+    ctx.animating = false;
     if (zoomAnimRaf) {
       cancelAnimationFrame(zoomAnimRaf);
       zoomAnimRaf = 0;
     }
   }
 
-  function zoomTo(features, duration) {
+  /* Animation khatam hone par cursor ke neeche jo path hai uska tooltip
+     dikhao — warna stationary cursor par tooltip hidden reh jata hai. */
+  function refreshHoverAfterAnim() {
+    if (ctx.gestureMode || ctx.busy) return;
+    if (!ctx.lastClientX && !ctx.lastClientY) return;
+    const el = document.elementFromPoint(ctx.lastClientX, ctx.lastClientY);
+    const path = el && el.closest ? el.closest('.wm-country, .wm-state, .wm-district') : null;
+    if (!path) { hideTip(); return; }
+    path.dispatchEvent(new PointerEvent('pointerenter', {
+      clientX: ctx.lastClientX,
+      clientY: ctx.lastClientY
+    }));
+  }
+
+  function zoomTo(features, duration, anchor) {
     cancelZoomAnim();
     const animId = zoomAnim;
     if (!ctx.svg || !ctx.pathGen) return;
@@ -616,9 +653,17 @@
     const dx = Math.max(x1 - x0, 1);
     const dy = Math.max(y1 - y0, 1);
     const k = Math.min(120, Math.max(1, Math.min((W * 0.86) / dx, (H * 0.86) / dy)));
-    const tx = W / 2 - (k * (x0 + x1)) / 2;
-    const ty = H / 2 - (k * (y0 + y1)) / 2;
+    let tx = W / 2 - (k * (x0 + x1)) / 2;
+    let ty = H / 2 - (k * (y0 + y1)) / 2;
+    if (anchor && isFinite(anchor.sx) && isFinite(anchor.sy) &&
+        isFinite(anchor.mx) && isFinite(anchor.my)) {
+      // Clicked map point ko cursor ke neeche hi rakho (zoom toward click).
+      tx = anchor.sx - k * anchor.mx;
+      ty = anchor.sy - k * anchor.my;
+    }
     if (!duration) { setView(k, tx, ty); return; }
+    ctx.animating = true;
+    hideTip();
     const from = { k: ctx.view.k, x: ctx.view.x, y: ctx.view.y };
     const start = performance.now();
     const dur = duration;
@@ -627,7 +672,9 @@
       const p = Math.min(1, (now - start) / dur);
       if (p >= 1) {
         zoomAnimRaf = 0;
+        ctx.animating = false;
         setView(k, tx, ty);
+        refreshHoverAfterAnim();
         return;
       }
       const e = 1 - Math.pow(1 - p, 3);
@@ -710,9 +757,9 @@
       .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
-        if (clickSuppressed() || ctx.level !== 0) return;
+        if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 0) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        if (name === 'India') enterCountry();
+        if (name === 'India') enterCountry(eventAnchor(event));
         else showUnsupportedCountry(name);
       });
   }
@@ -739,20 +786,26 @@
       .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
-        if (clickSuppressed() || ctx.level !== 1) return;
+        if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 1) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        enterState(name);
+        enterState(name, eventAnchor(event));
       })
       .on('dblclick', function (event, d) {
         event.stopPropagation();
         event.preventDefault();
-        if (clickSuppressed() || ctx.busy || ctx.level < 1) return;
+        if (clickSuppressed() || ctx.busy || ctx.animating || ctx.level < 1) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
         if (ctx.level === 2 && name === ctx.stateName) {
+          // Pehla click isi state ko khol chuka hai — usi opening animation
+          // ko reset karke cursor anchor mat bigado.
+          if (ctx.animating ||
+              (performance.now() - ctx.lastEnterAt < 700 && ctx.lastEnterName === name)) {
+            return;
+          }
           resetZoom();
           return;
         }
-        enterState(name);
+        enterState(name, eventAnchor(event));
       });
   }
 
@@ -783,7 +836,7 @@
       .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
-        if (clickSuppressed() || ctx.level !== 2) return;
+        if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 2) return;
         selectDistrictByFeat(d);
       });
   }
@@ -878,7 +931,7 @@
     } catch (err) { /* stats optional */ }
   }
 
-  async function enterCountry() {
+  async function enterCountry(anchor) {
     if (ctx.busy || ctx.level !== 0) return;
     setBusy(true);
     hideTip();
@@ -905,7 +958,7 @@
     setCanvasLevel(1);
     ctx.levelBounds = featureBounds(states) || sphereBounds();
     drawStates(states);
-    zoomTo(states, 400);
+    zoomTo(states, 400, anchor);
     setBack(true, '← World');
     setCrumb(`India · ${states.length} states & UTs`);
     setGo(indexHomeLink(), 'Go · India', 'India tourism page kholein');
@@ -946,8 +999,10 @@
     ctx.districtLayer.selectAll('path.wm-district').classed('is-selected', false);
   }
 
-  async function enterState(adminName) {
+  async function enterState(adminName, anchor) {
     if (ctx.busy || (ctx.level !== 1 && ctx.level !== 2)) return;
+    ctx.lastEnterAt = performance.now();
+    ctx.lastEnterName = adminName;
     setBusy(true);
     hideTip();
     setCrumb(`${adminName} load ho raha hai…`);
@@ -989,7 +1044,7 @@
     if (districts.length) {
       ctx.levelBounds = featureBounds(districts) || ctx.levelBounds;
       drawDistricts(districts);
-      zoomTo(districts, 450);
+      zoomTo(districts, 450, anchor);
     } else {
       ctx.districtLayer.selectAll('*').remove();
       const stateFeat = (ctx.statesFeatures || []).filter(
@@ -997,7 +1052,7 @@
       );
       const fallbackFeat = stateFeat.length ? stateFeat : (ctx.statesFeatures || []);
       ctx.levelBounds = featureBounds(fallbackFeat) || ctx.levelBounds;
-      zoomTo(fallbackFeat, 450);
+      zoomTo(fallbackFeat, 450, anchor);
     }
 
     const label = stateMeta ? stateMeta.state : (STATE_ALIASES[adminName] || adminName);
@@ -1400,7 +1455,8 @@
 
     svgNode.addEventListener('pointerdown', function (event) {
       if (event.pointerType === 'mouse' && event.button !== 0) return;
-      cancelZoomAnim();
+      ctx.lastClientX = event.clientX;
+      ctx.lastClientY = event.clientY;
       /* Stale same-type pointer cleanup — e.g. mouse release browser window
          ke bahar chala gaya ho to uska pointerup page tak nahi pahunchta. */
       if (event.pointerType !== 'touch') {
@@ -1437,6 +1493,8 @@
     });
 
     svgNode.addEventListener('pointermove', function (event) {
+      ctx.lastClientX = event.clientX;
+      ctx.lastClientY = event.clientY;
       const ptr = pointers.get(event.pointerId);
       if (!ptr) return;
       const p = window.d3.pointer(event, svgNode);
@@ -1466,6 +1524,7 @@
       if (!ctx.drag.moved) {
         if (Math.hypot(dx, dy) < 4) return;
         ctx.drag.moved = true;
+        cancelZoomAnim();
         hideTip();
         svgNode.classList.add('grabbing');
         try { svgNode.setPointerCapture(ctx.drag.id); } catch (err) { /* ignore */ }
@@ -1509,7 +1568,7 @@
     }, { passive: false });
 
     svgNode.addEventListener('click', function (event) {
-      if (clickSuppressed()) return;
+      if (clickSuppressed() || ctx.animating) return;
       if (ctx.level > 0) goUp();
       else hideTip();
     });
