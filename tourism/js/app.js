@@ -269,11 +269,20 @@ function smartScore(place, query) {
 
 function kmBetween(a, b) {
   if (!a || !b) return null;
+  // Coordinates missing/invalid (null/undefined/'' -> Number() 0 ban jata hai,
+  // jisse place (0,0) par maan liya jata tha) -> distance unknown = null.
+  const raw = [a.lat, a.lon, b.lat, b.lon];
+  if (raw.some((v) => v === null || v === undefined || v === '')) return null;
+  const lat1 = Number(a.lat);
+  const lon1 = Number(a.lon);
+  const lat2 = Number(b.lat);
+  const lon2 = Number(b.lon);
+  if (![lat1, lon1, lat2, lon2].every(Number.isFinite)) return null;
   const R = 6371;
-  const dLat = (b.lat - a.lat) * Math.PI / 180;
-  const dLon = (b.lon - a.lon) * Math.PI / 180;
-  const la1 = a.lat * Math.PI / 180;
-  const la2 = b.lat * Math.PI / 180;
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLon = (lon2 - lon1) * Math.PI / 180;
+  const la1 = lat1 * Math.PI / 180;
+  const la2 = lat2 * Math.PI / 180;
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(la1) * Math.cos(la2) * Math.sin(dLon / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 }
@@ -782,7 +791,7 @@ function cardHtml(place, index) {
         <div class="card-foot">
           <span class="best">🗓 ${esc(place.best || '—')}</span>
           <span class="foot-right">
-            ${dist != null ? `<span class="distance-pill">${fmtKm(dist)}</span>` : ''}
+            ${dist != null ? `<span class="distance-pill" title="Straight-line (crow-fly) distance">${fmtKm(dist)}</span>` : ''}
             <button class="details-link" type="button" data-open="${esc(place.id)}">${t('details')}</button>
           </span>
         </div>
