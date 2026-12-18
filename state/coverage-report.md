@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-16T15:48:03
+Generated: 2026-12-18T18:47:20
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -16,10 +16,10 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
 | Himachal Pradesh | 115 | 107 | 10/12 | 10 | 9 | 19/48 |
 | Jharkhand | 59 | 55 | 17/24 | 9 | 7 | 22/54 |
-| Karnataka | 418 | 357 | 34/30 | 13 | 40 | 64/150 |
-| Kerala | 742 | 654 | 14/14 | 13 | 26 | 24/60 |
+| Karnataka | 419 | 358 | 34/30 | 13 | 40 | 64/150 |
+| Kerala | 749 | 654 | 14/14 | 13 | 19 | 24/60 |
 | Madhya Pradesh | 259 | 228 | 50/57 | 13 | 21 | 76/247 |
-| Maharashtra | 641 | 468 | 39/36 | 15 | 51 | 106/221 |
+| Maharashtra | 645 | 469 | 39/36 | 15 | 47 | 106/221 |
 | Manipur | 28 | 24 | 9/17 | 8 | 25 | 8/35 |
 | Meghalaya | 34 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
@@ -28,8 +28,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Punjab | 68 | 66 | 14/14 | 10 | 11 | 14/49 |
 | Rajasthan | 265 | 241 | 40/50 | 15 | 8 | 73/285 |
 | Sikkim | 39 | 34 | 6/6 | 10 | 10 | 8/6 |
-| Tamil Nadu | 777 | 706 | 38/38 | 14 | 19 | 58/99 |
-| Telangana | 158 | 141 | 25/32 | 12 | 4 | 34/81 |
+| Tamil Nadu | 783 | 708 | 38/38 | 14 | 17 | 58/99 |
+| Telangana | 159 | 141 | 25/32 | 12 | 3 | 34/81 |
 | Tripura | 25 | 23 | 8/8 | 9 | 22 | 6/12 |
 | Uttar Pradesh | 203 | 182 | 45/75 | 12 | 15 | 58/224 |
 | Uttarakhand | 79 | 77 | 12/13 | 8 | 9 | 19/56 |
@@ -534,9 +534,9 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chittoorkavu Devi Temple | — | Temple | wikidata, wikipedia |
 | Gandhari Amman Kovil | — | Temple | wikidata, wikipedia |
 | Govindhampalayam | Karur | Temple | geosearch, wikipedia |
-| Little Mount Shrine | Chennai | Temple | geosearch, wikipedia |
-| Mahalingapuram Ayyappan Temple | Chennai | Temple | geosearch, wikipedia |
-| Masjid e Mahmood, Choolaimedu | Chennai | Monument | geosearch, wikipedia |
+| Sivaji Ganesan Memorial | Chennai | Monument | geosearch, wikipedia |
+| Somanatha Swamy Temple | Chennai | Temple | geosearch, wikipedia |
+| Villivakkam Lake | Chennai | Lake | geosearch, wikipedia |
 
 ## Telangana
 
@@ -551,7 +551,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kolleru Lake | — | Lake | hiwiki, wikidata, wikipedia |
 | Thimmapur (Haveli), Warangal | Hanamkonda | Palace | geosearch, wikipedia |
 | Peddamunigal | Nalgonda | Monument | category, wikipedia |
-| Sai Baba Temple, Dilsukhnagar | Ranga Reddy | Temple | review-retry |
 
 ## Tripura
 

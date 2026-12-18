@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:48:03",
+ "generatedAt": "2026-12-18T18:47:20",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -3813,8 +3813,8 @@
   "karnataka": {
    "state": "Karnataka",
    "slug": "karnataka",
-   "places": 418,
-   "photos": 357,
+   "places": 419,
+   "photos": 358,
    "districtsCovered": 34,
    "districtsReference": 30,
    "districts": {
@@ -3829,8 +3829,8 @@
     "Belagavi": 16,
     "Chikmagalur": 16,
     "Mandya": 16,
+    "Dakshina Kannada": 13,
     "Bidar": 12,
-    "Dakshina Kannada": 12,
     "Chamarajanagar": 11,
     "Kalaburagi": 11,
     "Gadag": 10,
@@ -3871,8 +3871,8 @@
     "Lake": 26,
     "Fort": 25,
     "Wildlife": 20,
+    "Nature": 16,
     "Waterfall": 16,
-    "Nature": 15,
     "Palace": 10,
     "Hill Station": 9,
     "Museum": 7,
@@ -3989,6 +3989,19 @@
      "Udupi": 1,
      "Yadgir": 1
     },
+    "Nature": {
+     "Uttara Kannada": 4,
+     "Bengaluru Urban": 2,
+     "Kodagu": 2,
+     "Ballari": 1,
+     "Belagavi": 1,
+     "Chikmagalur": 1,
+     "Dakshina Kannada": 1,
+     "Hassan": 1,
+     "Koppal": 1,
+     "Shimoga": 1,
+     "Tumakuru": 1
+    },
     "Waterfall": {
      "Uttara Kannada": 4,
      "Chikmagalur": 3,
@@ -3999,18 +4012,6 @@
      "Mandya": 1,
      "Mysuru": 1,
      "Shivamogga": 1
-    },
-    "Nature": {
-     "Uttara Kannada": 4,
-     "Bengaluru Urban": 2,
-     "Kodagu": 2,
-     "Ballari": 1,
-     "Belagavi": 1,
-     "Chikmagalur": 1,
-     "Hassan": 1,
-     "Koppal": 1,
-     "Shimoga": 1,
-     "Tumakuru": 1
     },
     "Palace": {
      "Mysore": 3,
@@ -4549,12 +4550,12 @@
   "kerala": {
    "state": "Kerala",
    "slug": "kerala",
-   "places": 742,
+   "places": 749,
    "photos": 654,
    "districtsCovered": 14,
    "districtsReference": 14,
    "districts": {
-    "Thrissur": 95,
+    "Thrissur": 100,
     "Ernakulam": 74,
     "Kollam": 67,
     "Kottayam": 66,
@@ -4562,7 +4563,7 @@
     "Alappuzha": 61,
     "Pathanamthitta": 59,
     "Idukki": 53,
-    "Palakkad": 45,
+    "Palakkad": 47,
     "Kozhikode": 39,
     "Kannur": 37,
     "Malappuram": 34,
@@ -4572,15 +4573,15 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 399,
+    "Temple": 405,
     "Monument": 140,
     "Nature": 66,
     "Lake": 31,
     "Wildlife": 24,
     "Waterfall": 23,
     "Museum": 14,
+    "Palace": 13,
     "Hill Station": 13,
-    "Palace": 12,
     "Fort": 7,
     "Dargah": 6,
     "Heritage Town": 5,
@@ -4593,14 +4594,14 @@
    ],
    "matrix": {
     "Temple": {
-     "Thrissur": 62,
+     "Thrissur": 66,
      "Kottayam": 49,
      "Ernakulam": 47,
      "Pathanamthitta": 42,
      "Alappuzha": 41,
      "Kollam": 33,
      "Thiruvananthapuram": 30,
-     "Palakkad": 23,
+     "Palakkad": 25,
      "Kannur": 22,
      "Malappuram": 15,
      "Kozhikode": 13,
@@ -4686,6 +4687,14 @@
      "Kollam": 1,
      "Wayanad": 1
     },
+    "Palace": {
+     "Thiruvananthapuram": 7,
+     "Thrissur": 2,
+     "Alappuzha": 1,
+     "Ernakulam": 1,
+     "Kottayam": 1,
+     "Pathanamthitta": 1
+    },
     "Hill Station": {
      "Idukki": 3,
      "Kollam": 2,
@@ -4696,14 +4705,6 @@
      "Kozhikode": 1,
      "Palakkad": 1,
      "Wayanad": 1
-    },
-    "Palace": {
-     "Thiruvananthapuram": 7,
-     "Alappuzha": 1,
-     "Ernakulam": 1,
-     "Kottayam": 1,
-     "Pathanamthitta": 1,
-     "Thrissur": 1
     },
     "Fort": {
      "Kasaragod": 2,
@@ -4738,7 +4739,7 @@
     "cellsWithPlaces": 24,
     "cellsWithCandidates": 26
    },
-   "reviewQueue": 26,
+   "reviewQueue": 19,
    "famousGaps": [
     {
      "name": "Adi Annamalaiyar Temple, Adi Annamalai",
@@ -4981,22 +4982,6 @@
      "lon": 76.6973
     },
     {
-     "name": "Panamukkumpally Sastha Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "category",
-      "wikipedia"
-     ],
-     "score": 4,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Panamukkumpally_Sastha_Temple",
-     "lat": 10.53028,
-     "lon": 76.23167
-    },
-    {
      "name": "Rajiv Gandhi Combined Cycle Power Plant",
      "district": "Alappuzha",
      "category": "Monument",
@@ -5041,96 +5026,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Bhoothalingaswamy_Temple",
      "lat": 8.2631,
      "lon": 77.44902
-    },
-    {
-     "name": "Karuvathoor Sreeramaswami Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Karuvathoor_Sreeramaswami_Temple",
-     "lat": 10.62863,
-     "lon": 76.15184
-    },
-    {
-     "name": "Kodungallur Kovilakam",
-     "district": "Thrissur",
-     "category": "Palace",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kodungallur_Kovilakam",
-     "lat": 10.21625,
-     "lon": 76.20115
-    },
-    {
-     "name": "Kottekkad Temple",
-     "district": "Palakkad",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Kottekkad_Temple",
-     "lat": 10.78985,
-     "lon": 76.69592
-    },
-    {
-     "name": "Laloor Bhagavathy Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Laloor_Bhagavathy_Temple",
-     "lat": 10.50885,
-     "lon": 76.18992
-    },
-    {
-     "name": "Manikandeswaram Uma Maheswara Temple",
-     "district": "Thrissur",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Manikandeswaram_Uma_Maheswara_Temple",
-     "lat": 10.6538,
-     "lon": 76.0062
-    },
-    {
-     "name": "Mayannur Kavu Sri Kurumba Bagavathy Temple",
-     "district": "Palakkad",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mayannur_Kavu_Sri_Kurumba_Bagavathy_Temple",
-     "lat": 10.75421,
-     "lon": 76.34945
     },
     {
      "name": "Nilgiri Biosphere Reserve",
@@ -5761,12 +5656,12 @@
   "maharashtra": {
    "state": "Maharashtra",
    "slug": "maharashtra",
-   "places": 641,
-   "photos": 468,
+   "places": 645,
+   "photos": 469,
    "districtsCovered": 39,
    "districtsReference": 36,
    "districts": {
-    "Pune": 93,
+    "Pune": 97,
     "Nashik": 69,
     "Raigad": 44,
     "Mumbai": 37,
@@ -5816,11 +5711,11 @@
     "Mumbai"
    ],
    "categories": {
-    "Lake": 176,
+    "Lake": 178,
     "Fort": 174,
-    "Temple": 91,
+    "Temple": 92,
     "Monument": 78,
-    "Nature": 40,
+    "Nature": 41,
     "Wildlife": 22,
     "Museum": 15,
     "Cave": 13,
@@ -5839,9 +5734,9 @@
     "Lake": {
      "Nashik": 17,
      "Ahmednagar": 14,
+     "Pune": 12,
      "Nagpur": 11,
      "Dhule": 10,
-     "Pune": 10,
      "Chandrapur": 9,
      "Gondia": 9,
      "Jalgaon": 8,
@@ -5899,7 +5794,7 @@
      "Solapur": 1
     },
     "Temple": {
-     "Pune": 16,
+     "Pune": 17,
      "Nashik": 7,
      "Mumbai Suburban": 6,
      "Ratnagiri": 6,
@@ -5955,7 +5850,7 @@
      "Yavatmal": 1
     },
     "Nature": {
-     "Pune": 14,
+     "Pune": 15,
      "Mumbai": 9,
      "Amravati": 5,
      "Nashik": 2,
@@ -6049,7 +5944,7 @@
     "cellsWithPlaces": 106,
     "cellsWithCandidates": 112
    },
-   "reviewQueue": 51,
+   "reviewQueue": 47,
    "famousGaps": [
     {
      "name": "Ashti Dam, Mohol",
@@ -9439,13 +9334,13 @@
   "tamil-nadu": {
    "state": "Tamil Nadu",
    "slug": "tamil-nadu",
-   "places": 777,
-   "photos": 706,
+   "places": 783,
+   "photos": 708,
    "districtsCovered": 38,
    "districtsReference": 38,
    "districts": {
     "Thanjavur": 87,
-    "Chennai": 64,
+    "Chennai": 70,
     "Mayiladuthurai": 60,
     "Tiruvarur": 52,
     "Tiruchirappalli": 39,
@@ -9486,18 +9381,18 @@
    "missingDistricts": [],
    "extraDistricts": [],
    "categories": {
-    "Temple": 591,
-    "Monument": 79,
+    "Temple": 593,
+    "Monument": 80,
     "Lake": 18,
     "Nature": 17,
     "Wildlife": 12,
     "Museum": 12,
     "Fort": 10,
-    "Garden": 9,
+    "Garden": 10,
     "Waterfall": 7,
     "Hill Station": 7,
+    "Dargah": 6,
     "Palace": 5,
-    "Dargah": 4,
     "Cave": 4,
     "Heritage Town": 2
    },
@@ -9512,7 +9407,7 @@
      "Tiruvarur": 52,
      "Kanchipuram": 34,
      "Tiruchirappalli": 31,
-     "Chennai": 28,
+     "Chennai": 30,
      "Cuddalore": 23,
      "Pudukkottai": 21,
      "Tiruvallur": 21,
@@ -9547,7 +9442,7 @@
      "Tirupathur": 1
     },
     "Monument": {
-     "Chennai": 18,
+     "Chennai": 19,
      "Nilgiris": 8,
      "Kanyakumari": 7,
      "Salem": 6,
@@ -9626,7 +9521,7 @@
      "Tiruchirappalli": 1
     },
     "Garden": {
-     "Chennai": 6,
+     "Chennai": 7,
      "Nilgiris": 2,
      "Coimbatore": 1
     },
@@ -9644,17 +9539,18 @@
      "Erode": 1,
      "Salem": 1
     },
+    "Dargah": {
+     "Chennai": 2,
+     "Kanyakumari": 2,
+     "Madurai": 1,
+     "Nagapattinam": 1
+    },
     "Palace": {
      "Kanyakumari": 1,
      "Madurai": 1,
      "Nilgiris": 1,
      "Sivaganga": 1,
      "Thanjavur": 1
-    },
-    "Dargah": {
-     "Kanyakumari": 2,
-     "Madurai": 1,
-     "Nagapattinam": 1
     },
     "Cave": {
      "Kanyakumari": 1,
@@ -9673,7 +9569,7 @@
     "cellsWithPlaces": 58,
     "cellsWithCandidates": 63
    },
-   "reviewQueue": 19,
+   "reviewQueue": 17,
    "famousGaps": [
     {
      "name": "Sarada Mutt",
@@ -9822,39 +9718,7 @@
      "lon": 78.0833
     },
     {
-     "name": "Little Mount Shrine",
-     "district": "Chennai",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Little_Mount_Shrine",
-     "lat": 13.01664,
-     "lon": 80.22691
-    },
-    {
-     "name": "Mahalingapuram Ayyappan Temple",
-     "district": "Chennai",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Mahalingapuram_Ayyappan_Temple",
-     "lat": 13.05639,
-     "lon": 80.23181
-    },
-    {
-     "name": "Masjid e Mahmood, Choolaimedu",
+     "name": "Sivaji Ganesan Memorial",
      "district": "Chennai",
      "category": "Monument",
      "reasons": [
@@ -9865,28 +9729,12 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Masjid_e_Mahmood,_Choolaimedu",
-     "lat": 13.06475,
-     "lon": 80.22992
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sivaji_Ganesan_Memorial",
+     "lat": 13.0163,
+     "lon": 80.2593
     },
     {
-     "name": "Masjid-o-Anwari",
-     "district": "Chennai",
-     "category": "Monument",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "geosearch",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Masjid-o-Anwari",
-     "lat": 13.06286,
-     "lon": 80.27342
-    },
-    {
-     "name": "Prasanna Venkatesa Perumal Temple, Saidapet",
+     "name": "Somanatha Swamy Temple",
      "district": "Chennai",
      "category": "Temple",
      "reasons": [
@@ -9897,9 +9745,25 @@
       "wikipedia"
      ],
      "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Prasanna_Venkatesa_Perumal_Temple,_Saidapet",
-     "lat": 13.03094,
-     "lon": 80.2189
+     "wikiUrl": "https://en.wikipedia.org/wiki/Somanatha_Swamy_Temple",
+     "lat": 13.12486,
+     "lon": 80.21497
+    },
+    {
+     "name": "Villivakkam Lake",
+     "district": "Chennai",
+     "category": "Lake",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "geosearch",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Villivakkam_Lake",
+     "lat": 13.106,
+     "lon": 80.197
     },
     {
      "name": "Chennai Aero Park",
@@ -9986,7 +9850,7 @@
   "telangana": {
    "state": "Telangana",
    "slug": "telangana",
-   "places": 158,
+   "places": 159,
    "photos": 141,
    "districtsCovered": 25,
    "districtsReference": 32,
@@ -9995,8 +9859,8 @@
     "Hanamkonda": 9,
     "Karimnagar": 9,
     "Khammam": 7,
+    "Ranga Reddy": 6,
     "Adilabad": 5,
-    "Ranga Reddy": 5,
     "Mulugu": 5,
     "Nagarkurnool": 5,
     "Nizamabad": 5,
@@ -10031,7 +9895,7 @@
     "Yadadri Bhuvanagiri"
    ],
    "categories": {
-    "Temple": 47,
+    "Temple": 48,
     "Monument": 39,
     "Lake": 21,
     "Wildlife": 11,
@@ -10056,8 +9920,8 @@
      "Karimnagar": 6,
      "Hanamkonda": 4,
      "Nizamabad": 4,
+     "Ranga Reddy": 3,
      "Siddipet": 3,
-     "Ranga Reddy": 2,
      "Jogulamba Gadwal": 2,
      "Nagarkurnool": 2,
      "Suryapet": 2,
@@ -10151,7 +10015,7 @@
     "cellsWithPlaces": 34,
     "cellsWithCandidates": 35
    },
-   "reviewQueue": 4,
+   "reviewQueue": 3,
    "famousGaps": [
     {
      "name": "Kolleru Lake",
@@ -10201,21 +10065,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Peddamunigal",
      "lat": 16.57859,
      "lon": 79.07056
-    },
-    {
-     "name": "Sai Baba Temple, Dilsukhnagar",
-     "district": "Ranga Reddy",
-     "category": "Temple",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "review-retry"
-     ],
-     "score": 0,
-     "wikiUrl": "https://en.wikipedia.org/wiki/Sai_Baba_Temple,_Dilsukhnagar",
-     "lat": 17.36786,
-     "lon": 78.52728
     }
    ]
   },
@@ -13457,9 +13306,9 @@
   }
  },
  "totals": {
-  "places": 5694,
-  "photos": 4868,
-  "reviewQueue": 564,
+  "places": 5713,
+  "photos": 4872,
+  "reviewQueue": 550,
   "districtsCovered": 651,
   "districtsReference": 790
  }
