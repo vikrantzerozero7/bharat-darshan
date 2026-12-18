@@ -27,7 +27,8 @@
   const H = 520;
   const K_MIN = 0.6;
   const K_MAX = 140;
-  const PINCH_POWER = 1.6;   // pinch zoom sensitivity (1.0 = linear, >1 = stronger feel)
+  const PINCH_POWER = 2.0;   // pinch zoom sensitivity (1.0 = linear, >1 = stronger feel)
+  const WHEEL_PINCH_BOOST = 3.0;  // trackpad pinch (ctrl+wheel) delta chhote hote hain
 
   const D3_SRC = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js';
   const TOPO_SRC = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
@@ -1501,8 +1502,9 @@
 
       // Mouse wheel / trackpad pinch (ctrl+wheel) -> zoom.
       const p = window.d3.pointer(event, svgNode);
-      const unit = event.deltaMode === 1 ? 0.05 : event.deltaMode === 2 ? 1 : 0.0018;
-      const factor = Math.min(2, Math.max(0.5, Math.exp(-event.deltaY * unit)));
+      const baseUnit = event.deltaMode === 1 ? 0.05 : event.deltaMode === 2 ? 1 : 0.0018;
+      const unit = event.ctrlKey ? baseUnit * WHEEL_PINCH_BOOST : baseUnit;
+      const factor = Math.min(3, Math.max(1 / 3, Math.exp(-event.deltaY * unit)));
       zoomAbout(factor, p[0], p[1]);
     }, { passive: false });
 
