@@ -5,7 +5,7 @@
      World -> India -> State -> District -> places
    State / district khulne ke baad bhi boundary ke doosre states par
    hover par naam dikhta hai aur double-click se map un states par
-   focus ho jata hai (drag + wheel + touch pinch/two-finger pan).
+   focus ho jata hai (bounded drag + wheel + touch pinch/two-finger pan).
    Go button har level par sahi page kholta hai:
      world    -> index (India tourism page)
      country  -> index
@@ -26,7 +26,7 @@
   const W = 1000;
   const H = 520;
   const K_MIN = 0.6;
-  const K_MAX = 320;
+  const K_MAX = 140;
 
   const D3_SRC = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js';
   const TOPO_SRC = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
@@ -261,6 +261,10 @@
     goHref: '',
     drag: null,
     suppressUntil: 0,
+    gestureMode: null,   // 'drag' | 'pinch' | 'wheel' | null
+    lastClientX: 0,
+    lastClientY: 0,
+    levelBounds: null,
 
     svg: null,
     pathGen: null,
@@ -447,6 +451,15 @@
     if (ctx.tip) ctx.tip.classList.remove('show');
   }
 
+  function hoverAllowed() {
+    return !ctx.busy && ctx.gestureMode !== 'drag' && ctx.gestureMode !== 'pinch';
+  }
+
+  function leaveTip() {
+    if (ctx.gestureMode) return;
+    hideTip();
+  }
+
   function clickSuppressed() {
     return performance.now() < ctx.suppressUntil;
   }
@@ -533,14 +546,65 @@
     );
   }
 
-  function setView(k, x, y) {
+  function applyView(k, x, y) {
     ctx.view.k = Math.min(K_MAX, Math.max(K_MIN, k));
     ctx.view.x = x;
     ctx.view.y = y;
     applyTransform();
   }
 
+  function clampAxis(value, lo, hi, size, viewSize, k) {
+    let min;
+    let max;
+    if (size <= viewSize) {
+      // Content chhota hai: use poora viewport ke andar rakho.
+      min = -lo * k;
+      max = viewSize - hi * k;
+    } else {
+      // Content bada hai: viewport ko content ke andar rakho.
+      min = viewSize - hi * k;
+      max = -lo * k;
+    }
+    return Math.min(max, Math.max(min, value));
+  }
+
+  function clampToBounds(k, x, y) {
+    const b = ctx.levelBounds;
+    if (!b) return { k, x, y };
+    const [[x0, y0], [x1, y1]] = b;
+    const bw = Math.max(1, x1 - x0) * k;
+    const bh = Math.max(1, y1 - y0) * k;
+    return {
+      k,
+      x: clampAxis(x, x0, x1, bw, W, k),
+      y: clampAxis(y, y0, y1, bh, H, k)
+    };
+  }
+
+  function setView(k, x, y) {
+    const ck = Math.min(K_MAX, Math.max(K_MIN, k));
+    const c = clampToBounds(ck, x, y);
+    applyView(c.k, c.x, c.y);
+  }
+
+  function setViewRaw(k, x, y) {
+    applyView(k, x, y);
+  }
+
+  let zoomAnim = 0;
+  let zoomAnimRaf = 0;
+
+  function cancelZoomAnim() {
+    zoomAnim++;
+    if (zoomAnimRaf) {
+      cancelAnimationFrame(zoomAnimRaf);
+      zoomAnimRaf = 0;
+    }
+  }
+
   function zoomTo(features, duration) {
+    cancelZoomAnim();
+    const animId = zoomAnim;
     if (!ctx.svg || !ctx.pathGen) return;
     if (!features || !features.length) {
       setView(1, 0, 0);
@@ -557,19 +621,26 @@
     const start = performance.now();
     const dur = duration;
     const step = (now) => {
+      if (animId !== zoomAnim) return;
       const p = Math.min(1, (now - start) / dur);
+      if (p >= 1) {
+        zoomAnimRaf = 0;
+        setView(k, tx, ty);
+        return;
+      }
       const e = 1 - Math.pow(1 - p, 3);
-      setView(
+      setViewRaw(
         from.k + (k - from.k) * e,
         from.x + (tx - from.x) * e,
         from.y + (ty - from.y) * e
       );
-      if (p < 1) requestAnimationFrame(step);
+      zoomAnimRaf = requestAnimationFrame(step);
     };
-    requestAnimationFrame(step);
+    zoomAnimRaf = requestAnimationFrame(step);
   }
 
   function zoomAbout(factor, cx, cy) {
+    cancelZoomAnim();
     const k = Math.min(K_MAX, Math.max(K_MIN, ctx.view.k * factor));
     const lx = (cx - ctx.view.x) / ctx.view.k;
     const ly = (cy - ctx.view.y) / ctx.view.k;
@@ -602,10 +673,9 @@
       .fitExtent([[8, 8], [W - 8, H - 8]], { type: 'Sphere' });
     ctx.pathGen = d3.geoPath(projection);
 
-    ctx.svg.append('path').datum({ type: 'Sphere' })
-      .attr('class', 'wm-ocean').attr('d', ctx.pathGen);
-
     ctx.zoomLayer = ctx.svg.append('g').attr('class', 'wm-zoom-layer');
+    ctx.zoomLayer.append('path').datum({ type: 'Sphere' })
+      .attr('class', 'wm-ocean').attr('d', ctx.pathGen);
     ctx.zoomLayer.append('path').datum(d3.geoGraticule10())
       .attr('class', 'wm-graticule').attr('d', ctx.pathGen);
 
@@ -629,14 +699,13 @@
       })
       .attr('d', ctx.pathGen)
       .on('pointerenter', function (event, d) {
-        if (ctx.level !== 0) return;
+        if (ctx.level !== 0 || !hoverAllowed()) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        d3.select(this).raise();
         showTip(name, name === 'India' ? 'Click karein — full map available' : 'Abhi sirf India available hai');
         moveTip(event);
       })
       .on('pointermove', moveTip)
-      .on('pointerleave', hideTip)
+      .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
         if (clickSuppressed() || ctx.level !== 0) return;
@@ -656,9 +725,8 @@
       .attr('class', 'wm-state')
       .attr('d', ctx.pathGen)
       .on('pointerenter', function (event, d) {
-        if (ctx.level < 1) return;
+        if (ctx.level < 1 || !hoverAllowed()) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        d3.select(this).raise();
         const label = STATE_ALIASES[name] || name;
         const type = (d.properties && d.properties.type_en) || 'State / UT';
         const hint = ctx.level === 2 && name !== ctx.stateName ? ' · Double-click karein' : '';
@@ -666,7 +734,7 @@
         moveTip(event);
       })
       .on('pointermove', moveTip)
-      .on('pointerleave', hideTip)
+      .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
         if (clickSuppressed() || ctx.level !== 1) return;
@@ -696,10 +764,9 @@
       .attr('class', 'wm-district')
       .attr('d', ctx.pathGen)
       .on('pointerenter', function (event, d) {
-        if (ctx.level !== 2) return;
+        if (ctx.level !== 2 || !hoverAllowed()) return;
         const geoName = (d.properties && d.properties.district) || 'Unknown';
         const names = resolveDistrictNames(ctx.stateMeta, geoName);
-        d3.select(this).raise();
         if (ctx.selectedFeat === d) d3.select(this).classed('is-selected', true);
         showTip(
           names[0] || geoName,
@@ -711,12 +778,33 @@
         moveTip(event);
       })
       .on('pointermove', moveTip)
-      .on('pointerleave', hideTip)
+      .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
         if (clickSuppressed() || ctx.level !== 2) return;
         selectDistrictByFeat(d);
       });
+  }
+
+  function featureBounds(features) {
+    if (!ctx.pathGen || !features || !features.length) return null;
+    try {
+      const b = ctx.pathGen.bounds({ type: 'FeatureCollection', features });
+      if (b && isFinite(b[0][0]) && isFinite(b[0][1]) &&
+          isFinite(b[1][0]) && isFinite(b[1][1])) return b;
+    } catch (err) { /* ignore */ }
+    return null;
+  }
+
+  function sphereBounds() {
+    if (ctx.pathGen) {
+      try {
+        const b = ctx.pathGen.bounds({ type: 'Sphere' });
+        if (b && isFinite(b[0][0]) && isFinite(b[0][1]) &&
+            isFinite(b[1][0]) && isFinite(b[1][1])) return b;
+      } catch (err) { /* ignore */ }
+    }
+    return featureBounds(ctx.worldFeatures);
   }
 
   /* ---------------------------------------------------------- levels */
@@ -729,6 +817,7 @@
         const features = await loadWorldCountries();
         ctx.worldFeatures = features;
         initSvg();
+        ctx.levelBounds = sphereBounds();
         drawWorld(features);
         zoomTo(features, 0);
         showLoading('');
@@ -812,6 +901,7 @@
     resetSelectionState();
     ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(1);
+    ctx.levelBounds = featureBounds(states) || sphereBounds();
     drawStates(states);
     zoomTo(states, 400);
     setBack(true, '← World');
@@ -895,6 +985,7 @@
     setBack(true, '← India');
 
     if (districts.length) {
+      ctx.levelBounds = featureBounds(districts) || ctx.levelBounds;
       drawDistricts(districts);
       zoomTo(districts, 450);
     } else {
@@ -902,8 +993,9 @@
       const stateFeat = (ctx.statesFeatures || []).filter(
         (f) => f.properties && f.properties.name === adminName
       );
-      if (stateFeat.length) zoomTo(stateFeat, 450);
-      else if (ctx.statesFeatures) zoomTo(ctx.statesFeatures, 450);
+      const fallbackFeat = stateFeat.length ? stateFeat : (ctx.statesFeatures || []);
+      ctx.levelBounds = featureBounds(fallbackFeat) || ctx.levelBounds;
+      zoomTo(fallbackFeat, 450);
     }
 
     const label = stateMeta ? stateMeta.state : (STATE_ALIASES[adminName] || adminName);
@@ -1149,6 +1241,7 @@
     resetSelectionState();
     setCanvasLevel(1);
     if (ctx.statesFeatures) {
+      ctx.levelBounds = featureBounds(ctx.statesFeatures) || sphereBounds();
       drawStates(ctx.statesFeatures);
       zoomTo(ctx.statesFeatures, 400);
       setCrumb(`India · ${ctx.statesFeatures.length} states & UTs`);
@@ -1172,6 +1265,7 @@
     if (ctx.stateLayer) ctx.stateLayer.selectAll('*').remove();
     if (ctx.districtLayer) ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(0);
+    ctx.levelBounds = sphereBounds();
     zoomTo(ctx.worldFeatures, 400);
     setBack(false);
     setCrumb('World');
@@ -1191,6 +1285,8 @@
     const svgNode = ctx.svg.node();
     const pointers = new Map();
     let pinch = null;
+    let wheelGesture = { kind: '', last: 0 };
+    let wheelIdleTimer = 0;
 
     function suppressClickSoon() {
       ctx.suppressUntil = performance.now() + 260;
@@ -1198,6 +1294,42 @@
 
     function releasePointer(id) {
       try { svgNode.releasePointerCapture(id); } catch (err) { /* ignore */ }
+    }
+
+    function endWheelGesture() {
+      if (ctx.gestureMode !== 'wheel') return;
+      ctx.gestureMode = null;
+      const el = document.elementFromPoint(ctx.lastClientX, ctx.lastClientY);
+      if (!el || !el.closest || !el.closest('.wm-country, .wm-state, .wm-district')) {
+        hideTip();
+      }
+    }
+
+    function noteWheel(event) {
+      ctx.lastClientX = event.clientX;
+      ctx.lastClientY = event.clientY;
+      ctx.gestureMode = 'wheel';
+      clearTimeout(wheelIdleTimer);
+      wheelIdleTimer = setTimeout(endWheelGesture, 150);
+    }
+
+    /* Ek wheel gesture (lagataar events) ke liye sirf ek baar decide hota hai
+       ki ye pan hai ya zoom — har event par alternate hone se map
+       jitter/flicker karta tha. */
+    function classifyWheel(event) {
+      const now = performance.now();
+      const newGesture = !wheelGesture.kind || (now - wheelGesture.last > 220);
+      if (event.ctrlKey) {
+        wheelGesture.kind = 'zoom';
+      } else if (newGesture) {
+        const dx = Math.abs(event.deltaX || 0);
+        const dy = Math.abs(event.deltaY || 0);
+        const looksLikeTrackpad =
+          event.deltaMode === 0 && (dx > 0.5 || dy < 40);
+        wheelGesture.kind = looksLikeTrackpad ? 'pan' : 'zoom';
+      }
+      wheelGesture.last = now;
+      return wheelGesture.kind;
     }
 
     function startPinch() {
@@ -1212,6 +1344,8 @@
         midY: (pts[0].y + pts[1].y) / 2
       };
       ctx.drag = null;
+      ctx.gestureMode = 'pinch';
+      cancelZoomAnim();
       svgNode.classList.remove('grabbing');
       suppressClickSoon();
       hideTip();
@@ -1242,10 +1376,12 @@
             x: ctx.view.x, y: ctx.view.y,
             moved: true
           };
+          ctx.gestureMode = 'drag';
           svgNode.classList.add('grabbing');
           try { svgNode.setPointerCapture(rem.id); } catch (err) { /* ignore */ }
         } else {
           ctx.drag = null;
+          ctx.gestureMode = null;
           svgNode.classList.remove('grabbing');
         }
         return;
@@ -1257,13 +1393,32 @@
         svgNode.classList.remove('grabbing');
       }
       ctx.drag = null;
+      if (ctx.gestureMode === 'drag') ctx.gestureMode = null;
     }
 
     svgNode.addEventListener('pointerdown', function (event) {
       if (event.pointerType === 'mouse' && event.button !== 0) return;
+      cancelZoomAnim();
+      /* Stale same-type pointer cleanup — e.g. mouse release browser window
+         ke bahar chala gaya ho to uska pointerup page tak nahi pahunchta. */
+      if (event.pointerType !== 'touch') {
+        let staleRemoved = false;
+        Array.from(pointers.entries()).forEach(([id, pt]) => {
+          if (pt.type === event.pointerType) { pointers.delete(id); staleRemoved = true; }
+        });
+        if (staleRemoved) {
+          if (pinch && !pinch.ids.some((pid) => pointers.has(pid))) pinch = null;
+          if (ctx.drag && !pointers.has(ctx.drag.id)) ctx.drag = null;
+          if (!pinch && !ctx.drag) {
+            ctx.gestureMode = null;
+            svgNode.classList.remove('grabbing');
+          }
+        }
+      }
       const p = window.d3.pointer(event, svgNode);
       pointers.set(event.pointerId, {
         id: event.pointerId,
+        type: event.pointerType,
         x: p[0], y: p[1]
       });
       if (pointers.size === 1) {
@@ -1273,6 +1428,7 @@
           x: ctx.view.x, y: ctx.view.y,
           moved: false
         };
+        ctx.gestureMode = 'drag';
       } else if (pointers.size === 2) {
         startPinch();
       }
@@ -1314,23 +1470,25 @@
       setView(ctx.view.k, ctx.drag.x + dx, ctx.drag.y + dy);
     });
 
+    /* pointerup/cancel svg par bhi aur window par bhi — cleanup idempotent
+       hai (pointers.has check), isliye double-call safe. Window listener
+       svg se bahar jaakar chhodne par bhi state saaf karta hai. */
     svgNode.addEventListener('pointerup', endPointer);
     svgNode.addEventListener('pointercancel', endPointer);
+    window.addEventListener('pointerup', endPointer);
+    window.addEventListener('pointercancel', endPointer);
 
     svgNode.addEventListener('wheel', function (event) {
       event.preventDefault();
-      const p = window.d3.pointer(event, svgNode);
+      cancelZoomAnim();
+      const kind = classifyWheel(event);
+      noteWheel(event);
 
-      // Trackpad two-finger scroll -> pan map up/down + left/right.
-      const dxAbs = Math.abs(event.deltaX || 0);
-      const dyAbs = Math.abs(event.deltaY || 0);
-      const looksLikeTrackpadScroll =
-        !event.ctrlKey && (dxAbs > 0 || (event.deltaMode === 0 && dyAbs < 48));
-      if (looksLikeTrackpadScroll) {
+      if (kind === 'pan') {
+        // Trackpad two-finger scroll -> bounded pan (tooltip visible rehta hai).
         const rect = svgNode.getBoundingClientRect();
         const sx = rect.width ? W / rect.width : 1;
         const sy = rect.height ? H / rect.height : 1;
-        hideTip();
         setView(
           ctx.view.k,
           ctx.view.x - (event.deltaX || 0) * sx,
@@ -1339,7 +1497,8 @@
         return;
       }
 
-      // Mouse wheel / trackpad pinch (ctrl+wheel) -> zoom map in/out.
+      // Mouse wheel / trackpad pinch (ctrl+wheel) -> zoom.
+      const p = window.d3.pointer(event, svgNode);
       const unit = event.deltaMode === 1 ? 0.05 : event.deltaMode === 2 ? 1 : 0.0018;
       const factor = Math.min(2, Math.max(0.5, Math.exp(-event.deltaY * unit)));
       zoomAbout(factor, p[0], p[1]);
