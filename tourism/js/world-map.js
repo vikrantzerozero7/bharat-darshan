@@ -269,6 +269,9 @@
     animating: false,
     lastEnterAt: 0,
     lastEnterName: '',
+    tipHoldUntil: 0,
+    tapName: '',
+    tapAt: 0,
     levelBounds: null,
 
     svg: null,
@@ -277,6 +280,9 @@
     countryLayer: null,
     stateLayer: null,
     districtLayer: null,
+    labelLayer: null,
+    districtLabels: [],
+    lastLabelK: 0,
     view: { k: 1, x: 0, y: 0 },
     worldFeatures: null,
     statesFeatures: null
@@ -457,6 +463,7 @@
   }
 
   function hideTip() {
+    ctx.tipHoldUntil = 0;
     if (ctx.tip) ctx.tip.classList.remove('show');
   }
 
@@ -467,6 +474,7 @@
 
   function leaveTip() {
     if (ctx.gestureMode || ctx.animating) return;
+    if (performance.now() < ctx.tipHoldUntil) return;
     hideTip();
   }
 
@@ -575,6 +583,7 @@
     ctx.view.x = x;
     ctx.view.y = y;
     applyTransform();
+    updateDistrictLabels();
   }
 
   function clampAxis(value, lo, hi, size, viewSize, k) {
@@ -731,6 +740,7 @@
     ctx.countryLayer = ctx.zoomLayer.append('g').attr('class', 'wm-countries');
     ctx.stateLayer = ctx.zoomLayer.append('g').attr('class', 'wm-states');
     ctx.districtLayer = ctx.zoomLayer.append('g').attr('class', 'wm-districts');
+    ctx.labelLayer = ctx.zoomLayer.append('g').attr('class', 'wm-labels');
 
     bindDrag();
   }
@@ -786,9 +796,31 @@
       .on('pointerleave', leaveTip)
       .on('click', function (event, d) {
         event.stopPropagation();
-        if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 1) return;
+        if (clickSuppressed() || ctx.animating || ctx.busy) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        enterState(name, eventAnchor(event));
+        if (ctx.level === 1) {
+          enterState(name, eventAnchor(event));
+          return;
+        }
+        if (ctx.level !== 2 || name === ctx.stateName) return;
+        // Mobile/touch: koi hover nahi hota, isliye single tap par state ka
+        // naam + double-click hint dikhao. Doosra tap (within 500ms) state
+        // switch kar dega (native dblclick bhi isi ko trigger karta hai).
+        const label = STATE_ALIASES[name] || name;
+        const type = (d.properties && d.properties.type_en) || 'State / UT';
+        showTip(label, type + ' · Double-click karein');
+        if (event && typeof event.clientX === 'number') moveTip(event);
+        ctx.tipHoldUntil = performance.now() + 1800;
+        const now = performance.now();
+        if (ctx.tapName === name && now - ctx.tapAt < 500) {
+          ctx.tapName = '';
+          ctx.tapAt = 0;
+          ctx.tipHoldUntil = 0;
+          enterState(name, eventAnchor(event));
+        } else {
+          ctx.tapName = name;
+          ctx.tapAt = now;
+        }
       })
       .on('dblclick', function (event, d) {
         event.stopPropagation();
@@ -811,8 +843,9 @@
 
   function drawDistricts(features) {
     const d3 = window.d3;
+    clearDistrictLabels();
     ctx.districtLayer.selectAll('*').remove();
-    ctx.districtLayer
+    const paths = ctx.districtLayer
       .selectAll('path')
       .data(features)
       .join('path')
@@ -839,6 +872,185 @@
         if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 2) return;
         selectDistrictByFeat(d);
       });
+    buildDistrictLabels(features, paths.nodes());
+  }
+
+  /* ---------------------------------------------------------- district labels */
+  /* High zoom par district ke naam boundary ke andar hi dikhein — pehle
+     centroid nikalte hain (multi-polygon me sabse bade polygon ka), phir
+     har zoom level par text ka bounding box check karte hain ki wo district
+     ke fill ke andar fit hota hai ya nahi. Fit na ho to label hidden; isliye
+     labels kabhi boundary se bahar ya ek doosre par overlap nahi karte. */
+  const LABEL_MIN_K = 78;
+  const LABEL_FONT_VB = 13.2;   // viewBox units me screen par text height
+  let measureCtx = null;
+
+  function measureCtx2d() {
+    if (!measureCtx) {
+      const cv = document.createElement('canvas');
+      measureCtx = cv.getContext('2d');
+    }
+    return measureCtx;
+  }
+
+  function textWidthInFontUnits(line) {
+    const m = measureCtx2d();
+    if (!m) return line.length * 0.60;
+    m.font = '700 100px "Segoe UI", system-ui, -apple-system, sans-serif';
+    try { return (m.measureText(line).width || line.length * 60) / 100; }
+    catch (err) { return line.length * 0.60; }
+  }
+
+  function pointInDistrict(pathEl, pt) {
+    if (!pathEl) return false;
+    try {
+      if (pathEl.isPointInFill) {
+        return pathEl.isPointInFill(new DOMPoint(pt[0], pt[1]));
+      }
+    } catch (err) { /* fallback below */ }
+    try {
+      const b = pathEl.getBBox();
+      return pt[0] >= b.x && pt[0] <= b.x + b.width &&
+             pt[1] >= b.y && pt[1] <= b.y + b.height;
+    } catch (err) { return false; }
+  }
+
+  function districtLabelLines(label) {
+    const words = String(label || '').trim().split(/\s+/);
+    if (words.length <= 1 || label.length <= 12) return [label];
+    let bestSplit = 1;
+    let bestDiff = Infinity;
+    for (let s = 1; s < words.length; s++) {
+      const a = words.slice(0, s).join(' ');
+      const b = words.slice(s).join(' ');
+      const diff = Math.abs(a.length - b.length);
+      if (diff < bestDiff) { bestDiff = diff; bestSplit = s; }
+    }
+    return [words.slice(0, bestSplit).join(' '), words.slice(bestSplit).join(' ')];
+  }
+
+  function labelPointForDistrict(feature, pathEl) {
+    let c = ctx.pathGen.centroid(feature);
+    const inside = (pt) => pt && isFinite(pt[0]) && isFinite(pt[1]) && pointInDistrict(pathEl, pt);
+    if (inside(c)) return c;
+    // Multi-polygon (islands) me centroid sea me ho sakta hai — largest
+    // polygon ka centroid lo jo fill ke andar ho.
+    const g = feature && feature.geometry;
+    const polys = g && g.type === 'Polygon' ? [g.coordinates]
+      : g && g.type === 'MultiPolygon' ? g.coordinates : [];
+    let best = null;
+    let bestArea = -1;
+    for (const coords of polys) {
+      try {
+        const pf = { type: 'Feature', geometry: { type: 'Polygon', coordinates: coords } };
+        const b = ctx.pathGen.bounds(pf);
+        const area = Math.abs((b[1][0] - b[0][0]) * (b[1][1] - b[0][1]));
+        if (area <= bestArea) continue;
+        const c2 = ctx.pathGen.centroid(pf);
+        if (inside(c2)) { bestArea = area; best = c2; }
+      } catch (err) { /* ignore */ }
+    }
+    return best;
+  }
+
+  function clearDistrictLabels() {
+    ctx.districtLabels = [];
+    ctx.lastLabelK = 0;
+    if (ctx.labelLayer) ctx.labelLayer.selectAll('*').remove();
+  }
+
+  function buildDistrictLabels(features, pathNodes) {
+    clearDistrictLabels();
+    if (!ctx.labelLayer || !ctx.pathGen || !features || !features.length || !pathNodes) return;
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const layerNode = ctx.labelLayer.node();
+    ctx.districtLabels = [];
+    features.forEach((feature, i) => {
+      const pathEl = pathNodes[i];
+      if (!pathEl) return;
+      const geoName = (feature.properties && feature.properties.district) || '';
+      const names = resolveDistrictNames(ctx.stateMeta, geoName);
+      let label = names.length === 1 ? names[0] : (geoName || names[0] || '');
+      label = String(label).replace(/\s+District$/i, '').trim();
+      if (!label) return;
+      const c = labelPointForDistrict(feature, pathEl);
+      if (!c || !isFinite(c[0]) || !isFinite(c[1])) return;
+      const lines = districtLabelLines(label);
+      const textEl = document.createElementNS(svgNS, 'text');
+      textEl.setAttribute('class', 'wm-district-label');
+      textEl.setAttribute('aria-hidden', 'true');
+      textEl.style.display = 'none';
+      const tspans = lines.map((line) => {
+        const ts = document.createElementNS(svgNS, 'tspan');
+        ts.setAttribute('x', String(c[0]));
+        ts.textContent = line;
+        textEl.appendChild(ts);
+        return ts;
+      });
+      layerNode.appendChild(textEl);
+      const widths = lines.map(textWidthInFontUnits);
+      ctx.districtLabels.push({
+        el: textEl,
+        pathEl,
+        tspans,
+        cx: c[0],
+        cy: c[1],
+        lineCount: lines.length,
+        widthFactor: Math.max.apply(null, widths),
+        label
+      });
+    });
+    ctx.lastLabelK = 0;
+    updateDistrictLabels();
+  }
+
+  function updateDistrictLabels() {
+    if (!ctx.labelLayer || !ctx.districtLabels.length || ctx.level !== 2) return;
+    if (ctx.animating) return;
+    const k = ctx.view.k;
+    const top = ctx.labelLayer.node();
+    if (k < LABEL_MIN_K) {
+      if (ctx.lastLabelK !== -1) {
+        top.style.display = 'none';
+        ctx.lastLabelK = -1;
+      }
+      return;
+    }
+    if (top.style.display === 'none') top.style.display = '';
+    // Har zoom change par labels ka size screen-constant rakhna hai;
+    // 1% se chhota k change ho to fit recheck skip (drag me k same hota hai).
+    if (ctx.lastLabelK > 0 && Math.abs(k - ctx.lastLabelK) / ctx.lastLabelK < 0.01) return;
+    ctx.lastLabelK = k;
+    const fontSize = LABEL_FONT_VB / k;
+    const lineGap = fontSize * 1.12;
+    const pad = fontSize * 0.22;
+    for (const item of ctx.districtLabels) {
+      const width = item.widthFactor * fontSize + pad * 2;
+      const height = item.lineCount * lineGap + pad * 2;
+      const hw = width / 2;
+      const hh = height / 2;
+      const pts = [
+        [item.cx, item.cy],
+        [item.cx - hw, item.cy], [item.cx + hw, item.cy],
+        [item.cx, item.cy - hh], [item.cx, item.cy + hh],
+        [item.cx - hw, item.cy - hh], [item.cx + hw, item.cy - hh],
+        [item.cx - hw, item.cy + hh], [item.cx + hw, item.cy + hh],
+        [item.cx - hw, item.cy - hh / 2], [item.cx + hw, item.cy - hh / 2],
+        [item.cx - hw, item.cy + hh / 2], [item.cx + hw, item.cy + hh / 2]
+      ];
+      let fits = true;
+      for (const pt of pts) {
+        if (!pointInDistrict(item.pathEl, pt)) { fits = false; break; }
+      }
+      item.el.style.display = fits ? '' : 'none';
+      if (!fits) continue;
+      item.el.setAttribute('font-size', fontSize.toFixed(4));
+      item.el.setAttribute('stroke-width', (fontSize * 0.20).toFixed(4));
+      const n = item.lineCount;
+      item.tspans.forEach((ts, idx) => {
+        ts.setAttribute('y', (item.cy + (idx - (n - 1) / 2) * lineGap).toFixed(3));
+      });
+    }
   }
 
   function featureBounds(features) {
@@ -954,6 +1166,7 @@
     ctx.stateName = null;
     ctx.stateMeta = null;
     resetSelectionState();
+    clearDistrictLabels();
     ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(1);
     ctx.levelBounds = featureBounds(states) || sphereBounds();
@@ -1046,6 +1259,7 @@
       drawDistricts(districts);
       zoomTo(districts, 450, anchor);
     } else {
+      clearDistrictLabels();
       ctx.districtLayer.selectAll('*').remove();
       const stateFeat = (ctx.statesFeatures || []).filter(
         (f) => f.properties && f.properties.name === adminName
@@ -1290,6 +1504,7 @@
 
   function leaveState() {
     if (ctx.level !== 2) return;
+    clearDistrictLabels();
     if (ctx.districtLayer) ctx.districtLayer.selectAll('*').remove();
     ctx.level = 1;
     ctx.stateName = null;
@@ -1320,6 +1535,7 @@
     ctx.currentDistricts = null;
     resetSelectionState();
     if (ctx.stateLayer) ctx.stateLayer.selectAll('*').remove();
+    clearDistrictLabels();
     if (ctx.districtLayer) ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(0);
     ctx.levelBounds = sphereBounds();

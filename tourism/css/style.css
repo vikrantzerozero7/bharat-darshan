@@ -923,6 +923,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
   --wm-state-stroke: #9da99f;
   --wm-selected: #f3b598;
   --wm-selected-stroke: #b54a23;
+  --wm-label: #24333d;
+  --wm-label-halo: #fbf7ee;
 
   position: absolute; top: 100%; left: 0; right: 0; z-index: 70;
   padding: 0 20px 18px;
@@ -944,6 +946,8 @@ html, body { max-width: 100%; overflow-x: hidden; }
   --wm-state-stroke: #4f676d;
   --wm-selected: #b95c3a;
   --wm-selected-stroke: #ffc9b1;
+  --wm-label: #e9f2f7;
+  --wm-label-halo: #0c171c;
   background: color-mix(in srgb, var(--bg) 94%, transparent);
 }
 .world-map-panel[hidden] { display: none !important; }
@@ -1044,6 +1048,20 @@ html, body { max-width: 100%; overflow-x: hidden; }
   fill: var(--wm-selected);
   stroke: var(--wm-selected-stroke);
   stroke-width: 1.4;
+}
+.wm-labels { pointer-events: none; }
+.wm-district-label {
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--wm-label);
+  stroke: var(--wm-label-halo);
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+  letter-spacing: .01em;
+  pointer-events: none;
+  user-select: none;
 }
 
 .wm-loading {
