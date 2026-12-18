@@ -259,11 +259,11 @@ a { color: inherit; text-decoration: none; }
 }
 .filter-active-dot[hidden] { display: none !important; }
 .search-filter-panel {
-  position: absolute; left: 0; right: 0; top: calc(100% + 10px); z-index: 80;
+  position: relative;
+  margin-top: 10px; max-width: 620px;
   display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
-  padding: 14px; border-radius: 16px;
-  background: var(--surface); border: 1px solid var(--line);
-  box-shadow: var(--shadow-lg);
+  padding: 12px 14px; border-radius: 14px;
+  background: var(--surface-2); border: 1px solid var(--line);
 }
 .search-filter-panel[hidden] { display: none !important; }
 .filter-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -860,7 +860,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .hero h1 { max-width: 100%; }
   .search-dock { padding: 0 14px; }
   .search-card { padding: 12px; border-radius: 18px; }
-  .search-filter-panel { grid-template-columns: 1fr; }
+  .search-filter-panel { grid-template-columns: 1fr; max-width: none; }
   .toolbar { gap: 8px; }
   .segmented button { padding: 7px 11px; font-size: 12px; }
   .chips-scroll { padding: 0 14px 10px; }
