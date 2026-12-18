@@ -6,7 +6,7 @@
    ============================================================ */
 'use strict';
 
-var STATIC_CACHE = 'bd-static-v20';
+var STATIC_CACHE = 'bd-static-v21';
 var RUNTIME_CACHE = 'bd-runtime-v1';
 var SCOPE = new URL('./', self.location.href);
 var INDEX_URL = new URL('./index.html', SCOPE).href;
@@ -15,7 +15,8 @@ var TIMEOUT_MS = 6000;
 var APP_SHELL = [
   './index.html', './explore.html', './coverage.html', './plan.html',
   './credits.html', './css/style.css', './js/app.js',
-  './js/i18n.js', './js/pwa.js', './favicon.svg', './icon.svg', './manifest.webmanifest',
+  './js/i18n.js', './js/world-map.js', './js/pwa.js', './favicon.svg', './icon.svg', './manifest.webmanifest',
+  './data/map/india-states.js', './data/map/india-districts.js',
   './data/index.json', './data/manifest.json', './data/coverage.json',
   './data/changelog.json', './data/desc-i18n.json', './data/desc-i18n.json?v=20',
   './data/search-index.json', './data/search-index.json?v=20'
@@ -37,7 +38,8 @@ var CROSS_ORIGINS = [
   'unpkg.com',
   'fonts.googleapis.com',
   'fonts.gstatic.com',
-  'basemaps.cartocdn.com'
+  'basemaps.cartocdn.com',
+  'cdn.jsdelivr.net'
 ];
 
 /* ---------------------------------------------------------- helpers */

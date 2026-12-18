@@ -1262,22 +1262,37 @@ function bindEvents() {
 
   window.addEventListener('hashchange', async () => {
     const params = new URLSearchParams(location.hash.slice(1));
-    const wantedTag = params.get('t') || 'All';
-    if (wantedTag !== app.tag) {
-      app.tag = wantedTag;
-      buildTagChips();
-    }
 
-    // Copy-paste kiya hua link dusre state ka ho toh state bhi switch karo
+    // Map / shared link se aaya hash poora sync karo — sirf tag aur state
+    // nahi, balki search, category, district aur view bhi.
     const slug = params.get('s');
-    if (slug && slug !== app.slug && app.index?.states.some((s) => s.slug === slug)) {
-      await switchState(slug, false);
-      app.category = params.get('c') || app.category;
-      app.tag = wantedTag;
+    const targetSlug = (slug && app.index?.states.some((s) => s.slug === slug)) ? slug : app.slug;
+    const stateChanged = targetSlug !== app.slug;
+    if (stateChanged) await switchState(targetSlug, false);
+
+    const wantedTag = params.get('t') || 'All';
+    const wantedCat = params.get('c') || 'All';
+    const wantedDistrict = params.get('d') || 'All';
+    const wantedQuery = params.get('q') || '';
+    let changed = stateChanged;
+
+    if (app.tag !== wantedTag) { app.tag = wantedTag; changed = true; }
+    if (app.category !== wantedCat) { app.category = wantedCat; changed = true; }
+    if (app.district !== wantedDistrict) { app.district = wantedDistrict; changed = true; }
+    if (app.query !== wantedQuery) {
+      app.query = wantedQuery;
+      const input = $('#searchInput');
+      if (input) input.value = wantedQuery;
+      if (wantedQuery.trim() && !app.searchPlaces) await loadSearchIndex();
+      changed = true;
+    }
+    const wantedView = params.get('v') === 'map' ? 'map' : 'grid';
+    if (wantedView !== app.view) { setView(wantedView, false); changed = true; }
+
+    if (changed) {
       buildChips();
       buildTagChips();
       buildDistricts();
-      setView(params.get('v') === 'map' ? 'map' : 'grid', false);
       render();
     }
 
@@ -1288,6 +1303,8 @@ function bindEvents() {
         openModal(place, false);
         syncUrl(place.id);
       }
+    } else if ($('#modal').classList.contains('open')) {
+      closeModal();
     }
   });
 }
