@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:29:53",
+ "generatedAt": "2026-12-19T09:39:41",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 5000,
+ "scanned": 5500,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -675,6 +675,20 @@
    "toDistrict": "Mangan",
    "confidence": "high",
    "reason": "Khangchung Lake (also known as Khangchung Tso) is located in North Sikkim district (headquarters Mangan), near the Indo-China border.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Appakkudathaan Perumal Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Thanjavur",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tiruchirappalli",
+   "confidence": "high",
+   "reason": "Appakkudathaan Perumal Temple (Appala Ranganathar) is in Koviladi, near Tiruchirappalli, in Tiruchirappalli district, not Thanjavur.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
