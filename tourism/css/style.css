@@ -1099,7 +1099,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
   stroke-width: 1.4;
 }
 .wm-labels { pointer-events: none; }
-.wm-district-label {
+.wm-district-label, .wm-state-label {
   font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   font-weight: 700;
   text-anchor: middle;

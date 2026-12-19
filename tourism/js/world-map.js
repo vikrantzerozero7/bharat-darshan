@@ -286,6 +286,7 @@
     districtLayer: null,
     labelLayer: null,
     districtLabels: [],
+    stateLabels: [],
     lastLabelK: 0,
     view: { k: 1, x: 0, y: 0 },
     worldBaseK: 0,
@@ -590,7 +591,7 @@
     ctx.view.x = x;
     ctx.view.y = y;
     applyTransform();
-    updateDistrictLabels();
+    updateMapLabels();
   }
 
   function clampAxis(value, lo, hi, size, viewSize, k) {
@@ -847,7 +848,7 @@
   function drawStates(features) {
     const d3 = window.d3;
     ctx.stateLayer.selectAll('*').remove();
-    ctx.stateLayer
+    const paths = ctx.stateLayer
       .selectAll('path')
       .data(features)
       .join('path')
@@ -909,11 +910,12 @@
         }
         enterState(name, eventAnchor(event));
       });
+    buildStateLabels(features, paths.nodes());
   }
 
   function drawDistricts(features) {
     const d3 = window.d3;
-    clearDistrictLabels();
+    clearMapLabels();
     ctx.districtLayer.selectAll('*').remove();
     const paths = ctx.districtLayer
       .selectAll('path')
@@ -945,13 +947,14 @@
     buildDistrictLabels(features, paths.nodes());
   }
 
-  /* ---------------------------------------------------------- district labels */
-  /* High zoom par district ke naam boundary ke andar hi dikhein — pehle
-     centroid nikalte hain (multi-polygon me sabse bade polygon ka), phir
-     har zoom level par text ka bounding box check karte hain ki wo district
+  /* ---------------------------------------------------- state/district labels */
+  /* High zoom par state aur district dono ke naam boundary ke andar hi dikhein
+     ? pehle centroid nikalte hain (multi-polygon me sabse bade polygon ka),
+     phir har zoom level par text ka bounding box check karte hain ki wo region
      ke fill ke andar fit hota hai ya nahi. Fit na ho to label hidden; isliye
      labels kabhi boundary se bahar ya ek doosre par overlap nahi karte. */
-  const LABEL_MIN_K = 78;
+  const STATE_LABEL_MIN_K = 8;
+  const DISTRICT_LABEL_MIN_K = 78;
   const LABEL_FONT_VB = 13.2;   // viewBox units me screen par text height
   let measureCtx = null;
 
@@ -971,7 +974,7 @@
     catch (err) { return line.length * 0.60; }
   }
 
-  function pointInDistrict(pathEl, pt) {
+  function pointInPath(pathEl, pt) {
     if (!pathEl) return false;
     try {
       if (pathEl.isPointInFill) {
@@ -985,7 +988,7 @@
     } catch (err) { return false; }
   }
 
-  function districtLabelLines(label) {
+  function labelLines(label) {
     const words = String(label || '').trim().split(/\s+/);
     if (words.length <= 1 || label.length <= 12) return [label];
     let bestSplit = 1;
@@ -999,11 +1002,11 @@
     return [words.slice(0, bestSplit).join(' '), words.slice(bestSplit).join(' ')];
   }
 
-  function labelPointForDistrict(feature, pathEl) {
+  function labelPointForFeature(feature, pathEl) {
     let c = ctx.pathGen.centroid(feature);
-    const inside = (pt) => pt && isFinite(pt[0]) && isFinite(pt[1]) && pointInDistrict(pathEl, pt);
+    const inside = (pt) => pt && isFinite(pt[0]) && isFinite(pt[1]) && pointInPath(pathEl, pt);
     if (inside(c)) return c;
-    // Multi-polygon (islands) me centroid sea me ho sakta hai — largest
+    // Multi-polygon (islands) me centroid sea me ho sakta hai ? largest
     // polygon ka centroid lo jo fill ke andar ho.
     const g = feature && feature.geometry;
     const polys = g && g.type === 'Polygon' ? [g.coordinates]
@@ -1023,31 +1026,40 @@
     return best;
   }
 
-  function clearDistrictLabels() {
+  function clearMapLabels() {
     ctx.districtLabels = [];
+    ctx.stateLabels = [];
     ctx.lastLabelK = 0;
     if (ctx.labelLayer) ctx.labelLayer.selectAll('*').remove();
   }
 
-  function buildDistrictLabels(features, pathNodes) {
-    clearDistrictLabels();
+  function buildMapLabels(features, pathNodes, kind) {
+    clearMapLabels();
     if (!ctx.labelLayer || !ctx.pathGen || !features || !features.length || !pathNodes) return;
+    const isState = kind === 'state';
     const svgNS = 'http://www.w3.org/2000/svg';
     const layerNode = ctx.labelLayer.node();
-    ctx.districtLabels = [];
+    const items = [];
     features.forEach((feature, i) => {
       const pathEl = pathNodes[i];
       if (!pathEl) return;
-      const geoName = (feature.properties && feature.properties.district) || '';
-      const names = resolveDistrictNames(ctx.stateMeta, geoName);
-      let label = names.length === 1 ? names[0] : (geoName || names[0] || '');
+      const props = (feature && feature.properties) || {};
+      let label;
+      if (isState) {
+        const geoName = props.name || '';
+        label = STATE_ALIASES[geoName] || geoName;
+      } else {
+        const geoName = props.district || '';
+        const names = resolveDistrictNames(ctx.stateMeta, geoName);
+        label = names.length === 1 ? names[0] : (geoName || names[0] || '');
+      }
       label = String(label).replace(/\s+District$/i, '').trim();
       if (!label) return;
-      const c = labelPointForDistrict(feature, pathEl);
+      const c = labelPointForFeature(feature, pathEl);
       if (!c || !isFinite(c[0]) || !isFinite(c[1])) return;
-      const lines = districtLabelLines(label);
+      const lines = labelLines(label);
       const textEl = document.createElementNS(svgNS, 'text');
-      textEl.setAttribute('class', 'wm-district-label');
+      textEl.setAttribute('class', isState ? 'wm-state-label' : 'wm-district-label');
       textEl.setAttribute('aria-hidden', 'true');
       textEl.style.display = 'none';
       const tspans = lines.map((line) => {
@@ -1059,7 +1071,7 @@
       });
       layerNode.appendChild(textEl);
       const widths = lines.map(textWidthInFontUnits);
-      ctx.districtLabels.push({
+      items.push({
         el: textEl,
         pathEl,
         tspans,
@@ -1070,16 +1082,29 @@
         label
       });
     });
+    if (isState) ctx.stateLabels = items;
+    else ctx.districtLabels = items;
     ctx.lastLabelK = 0;
-    updateDistrictLabels();
+    updateMapLabels();
   }
 
-  function updateDistrictLabels() {
-    if (!ctx.labelLayer || !ctx.districtLabels.length || ctx.level !== 2) return;
+  function buildDistrictLabels(features, pathNodes) {
+    buildMapLabels(features, pathNodes, 'district');
+  }
+
+  function buildStateLabels(features, pathNodes) {
+    buildMapLabels(features, pathNodes, 'state');
+  }
+
+  function updateMapLabels() {
+    if (!ctx.labelLayer) return;
     if (ctx.animating) return;
-    const k = ctx.view.k;
     const top = ctx.labelLayer.node();
-    if (k < LABEL_MIN_K) {
+    const labels = ctx.level === 1 ? ctx.stateLabels
+      : ctx.level === 2 ? ctx.districtLabels : [];
+    const minK = ctx.level === 1 ? STATE_LABEL_MIN_K : DISTRICT_LABEL_MIN_K;
+    const k = ctx.view.k;
+    if (!labels.length || k < minK) {
       if (ctx.lastLabelK !== -1) {
         top.style.display = 'none';
         ctx.lastLabelK = -1;
@@ -1094,7 +1119,7 @@
     const fontSize = LABEL_FONT_VB / k;
     const lineGap = fontSize * 1.12;
     const pad = fontSize * 0.22;
-    for (const item of ctx.districtLabels) {
+    for (const item of labels) {
       const width = item.widthFactor * fontSize + pad * 2;
       const height = item.lineCount * lineGap + pad * 2;
       const hw = width / 2;
@@ -1110,7 +1135,7 @@
       ];
       let fits = true;
       for (const pt of pts) {
-        if (!pointInDistrict(item.pathEl, pt)) { fits = false; break; }
+        if (!pointInPath(item.pathEl, pt)) { fits = false; break; }
       }
       item.el.style.display = fits ? '' : 'none';
       if (!fits) continue;
@@ -1238,7 +1263,7 @@
     ctx.stateName = null;
     ctx.stateMeta = null;
     resetSelectionState();
-    clearDistrictLabels();
+    clearMapLabels();
     ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(1);
     ctx.levelBounds = featureBounds(states) || sphereBounds();
@@ -1331,7 +1356,7 @@
       drawDistricts(districts);
       zoomTo(districts, 450, anchor);
     } else {
-      clearDistrictLabels();
+      clearMapLabels();
       ctx.districtLayer.selectAll('*').remove();
       const stateFeat = (ctx.statesFeatures || []).filter(
         (f) => f.properties && f.properties.name === adminName
@@ -1576,7 +1601,7 @@
 
   function leaveState() {
     if (ctx.level !== 2) return;
-    clearDistrictLabels();
+    clearMapLabels();
     if (ctx.districtLayer) ctx.districtLayer.selectAll('*').remove();
     ctx.level = 1;
     ctx.stateName = null;
@@ -1607,7 +1632,7 @@
     ctx.currentDistricts = null;
     resetSelectionState();
     if (ctx.stateLayer) ctx.stateLayer.selectAll('*').remove();
-    clearDistrictLabels();
+    clearMapLabels();
     if (ctx.districtLayer) ctx.districtLayer.selectAll('*').remove();
     setCanvasLevel(0);
     ctx.levelBounds = sphereBounds();
