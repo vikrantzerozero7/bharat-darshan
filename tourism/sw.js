@@ -1,12 +1,12 @@
 /* ============================================================
    Bharat Darshan â€” service worker
    Offline app shell + state data + third-party assets.
-   Caches: bd-static-v39 (app), bd-runtime-v1 (cross-origin).
+   Caches: bd-static-v40 (app), bd-runtime-v1 (cross-origin).
    Dependency-free.
    ============================================================ */
 'use strict';
 
-var STATIC_CACHE = 'bd-static-v39';
+var STATIC_CACHE = 'bd-static-v40';
 var RUNTIME_CACHE = 'bd-runtime-v1';
 var SCOPE = new URL('./', self.location.href);
 var INDEX_URL = new URL('./index.html', SCOPE).href;
@@ -19,7 +19,7 @@ var APP_SHELL = [
   './data/map/india-states.js', './data/map/india-districts.js',
   './data/index.json', './data/manifest.json', './data/coverage.json',
   './data/changelog.json', './data/desc-i18n.json', './data/desc-i18n.json?v=20',
-  './data/search-index.json', './data/search-index.json?v=21'
+  './data/search-index.json', './data/search-index.json?v=22'
 ];
 
 /* Lookup set for shell URLs (normalised against the SW scope). */
@@ -204,7 +204,7 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  var match = /^data\/([a-z0-9-]+)\.json$/.exec(rel);
+  var match = /^data\/(?:cards\/)?([a-z0-9-]+)\.json$/.exec(rel);
   if (match) {
     event.respondWith(staleWhileRevalidate(req, event));
     return;

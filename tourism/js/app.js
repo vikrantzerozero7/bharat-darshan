@@ -67,7 +67,7 @@ const app = {
 };
 
 // All India me 5,700+ cards ek saath render karne se page lag karta tha.
-// Pehle sirf itne cards, baaki scroll/click par chunks me append hote hain.
+// Pehle sirf itne cards, baaki scroll par chupchap chunks me append hote hain.
 const GRID_PAGE_SIZE = 60;
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -365,8 +365,21 @@ async function loadState(slug) {
     return app.datasets[slug];
   }
   renderSkeletons();
-  const data = await fetchJson(`data/${slug}.json?v=20`);
-  (data.places || []).forEach((p) => { p._fullLoaded = true; });
+  let data;
+  try {
+    // State tab bhi All-India jaisa compact cards file load kare. Full
+    // gallery/nearby/links record modal khulne par hydratePlace layega.
+    data = await fetchJson(`data/cards/${slug}.json?v=1`);
+  } catch (err) {
+    // Purane deploy / missing compact file par full state file fallback.
+    data = await fetchJson(`data/${slug}.json?v=20`);
+    (data.places || []).forEach((p) => { p._fullLoaded = true; });
+  }
+  if (!Array.isArray(data.places)) data.places = [];
+  data.places.forEach((p) => {
+    if (!p.stateSlug) p.stateSlug = slug;
+    if (!p.state && data.state) p.state = data.state;
+  });
   app.datasets[slug] = data;
   app.places = data.places;
   return data;
@@ -393,7 +406,7 @@ function hydratePlace(place) {
 async function loadSearchIndex() {
   if (app.searchPlaces) return;
   if (app.searchLoading) return app.searchLoading;
-  app.searchLoading = fetchJson(`data/search-index.json?v=21`)
+  app.searchLoading = fetchJson(`data/search-index.json?v=22`)
     .then((data) => { app.searchPlaces = data.places || []; })
     .catch(() => { app.searchPlaces = []; })
     .finally(() => { app.searchLoading = null; });
@@ -866,8 +879,8 @@ function render() {
 
   if (app.view === 'map') {
     $('#grid').style.display = 'none';
-    const lm = $('#loadMoreWrap');
-    if (lm) lm.hidden = true;
+    const sentinel = $('#gridSentinel');
+    if (sentinel) sentinel.hidden = true;
     renderMap(list);
   } else {
     $('#mapShell').classList.remove('is-active');
@@ -929,32 +942,25 @@ function cardHtml(place, index) {
     </article>`;
 }
 
-function ensureLoadMore() {
-  let wrap = $('#loadMoreWrap');
-  if (wrap) return wrap;
+function ensureGridSentinel() {
+  let sentinel = $('#gridSentinel');
+  if (sentinel) return sentinel;
   const grid = $('#grid');
   if (!grid || !grid.parentNode) return null;
-  wrap = document.createElement('div');
-  wrap.id = 'loadMoreWrap';
-  wrap.className = 'load-more-wrap';
-  wrap.hidden = true;
-  wrap.innerHTML = '<button class="btn btn-outline load-more-btn" id="loadMoreBtn" type="button"></button>';
-  grid.insertAdjacentElement('afterend', wrap);
-  return wrap;
+  sentinel = document.createElement('div');
+  sentinel.id = 'gridSentinel';
+  sentinel.className = 'grid-sentinel';
+  sentinel.setAttribute('aria-hidden', 'true');
+  sentinel.hidden = true;
+  grid.insertAdjacentElement('afterend', sentinel);
+  return sentinel;
 }
 
-function updateLoadMore() {
-  const wrap = ensureLoadMore();
-  if (!wrap) return;
+function updateGridSentinel() {
+  const sentinel = ensureGridSentinel();
+  if (!sentinel) return;
   const total = (app.renderList || []).length;
-  const remaining = total - app.rendered;
-  if (remaining <= 0) {
-    wrap.hidden = true;
-    return;
-  }
-  wrap.hidden = false;
-  const btn = $('#loadMoreBtn', wrap);
-  if (btn) btn.textContent = `Aur places dikhayein (${remaining} baaki)`;
+  sentinel.hidden = app.rendered >= total;
 }
 
 function appendGridCards(count = GRID_PAGE_SIZE) {
@@ -962,19 +968,24 @@ function appendGridCards(count = GRID_PAGE_SIZE) {
   const list = app.renderList || [];
   const start = app.rendered;
   const end = Math.min(list.length, start + count);
-  if (!grid || start >= end) return;
+  if (!grid || start >= end) return 0;
   const html = list.slice(start, end).map((p, i) => cardHtml(p, start + i)).join('');
   grid.insertAdjacentHTML('beforeend', html);
   app.rendered = end;
-  updateLoadMore();
+  updateGridSentinel();
+  return end - start;
 }
 
+/* Koi "Aur places dikhayein" button nahi: sentinel paas aate hi next chunk
+   chupchap append hota hai, isliye DOM/scroll halka rehta hai. */
 function maybeLoadMore() {
   if (app.view !== 'grid') return;
-  const wrap = $('#loadMoreWrap');
-  if (!wrap || wrap.hidden) return;
-  const rect = wrap.getBoundingClientRect();
-  if (rect.top < window.innerHeight + 700) appendGridCards();
+  const sentinel = $('#gridSentinel');
+  if (!sentinel || sentinel.hidden) return;
+  const rect = sentinel.getBoundingClientRect();
+  if (rect.top < window.innerHeight + 700) {
+    if (appendGridCards()) requestAnimationFrame(maybeLoadMore);
+  }
 }
 
 function renderGrid(list) {
@@ -983,11 +994,11 @@ function renderGrid(list) {
   app.rendered = 0;
   if (!list.length) {
     grid.innerHTML = emptyHtml();
-    updateLoadMore();
+    updateGridSentinel();
     return;
   }
   grid.innerHTML = '';
-  updateLoadMore();
+  updateGridSentinel();
   appendGridCards();
   // Chhote viewport par sentinel pehle hi paas ho sakta hai; next frame check.
   requestAnimationFrame(maybeLoadMore);
@@ -1427,11 +1438,9 @@ function bindEvents() {
     });
   }
 
-  // Infinite-ish load more: scroll sentinel ke paas aane par next chunk.
+  // Invisible sentinel paas aane par next chunk auto-load (no button/baaki text).
   window.addEventListener('scroll', maybeLoadMore, { passive: true });
-  $('#resultsShell')?.addEventListener('click', (e) => {
-    if (e.target.closest('#loadMoreBtn')) appendGridCards();
-  });
+  window.addEventListener('resize', maybeLoadMore, { passive: true });
 
   // grid interactions
   $('#grid').addEventListener('click', (e) => {
