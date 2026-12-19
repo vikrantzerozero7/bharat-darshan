@@ -289,6 +289,8 @@
     lastLabelK: 0,
     view: { k: 1, x: 0, y: 0 },
     worldBaseK: 0,
+    globeDblDir: 1,     // 1 = zoom-in phase, -1 = zoom-out phase
+    globeDblCount: 0,   // 0..2 double-tap zoom levels
     worldFeatures: null,
     statesFeatures: null
   };
@@ -732,20 +734,35 @@
     globeTapAction = item;
   }
 
-  /* Globe (world) par single-finger double tap toggle karta hai:
-     base view par pehla double tap tapped point ke around ~1.7x zoom in,
-     zoomed-in view par agla double tap utna hi zoom out. Explicit zoom-out
-     (two-finger tap / Shift + double-click) hamesha bahar le jata hai. */
+  function resetGlobeDoubleTapCycle() {
+    ctx.globeDblDir = 1;
+    ctx.globeDblCount = 0;
+  }
+
+  /* Globe (world) par single-finger double tap ka 4-step cycle:
+     double tap 1-2 tapped point ke around ~1.7x zoom in (do level),
+     double tap 3-4 utna hi zoom out karke base globe par wapas. Explicit
+     zoom-out (two-finger tap / Shift + double-click) hamesha bahar le jata hai. */
   function globeDoubleTapZoom(cx, cy, forceZoomOut) {
     if (!ctx.svg || ctx.busy || ctx.animating) return;
     if (!isFinite(cx) || !isFinite(cy)) return;
     cancelZoomAnim();
     hideTip();
     const baseK = ctx.worldBaseK > 0 ? ctx.worldBaseK : 0;
-    const isZoomedIn = baseK > 0
-      ? ctx.view.k > baseK * 1.04
-      : ctx.view.k > 1.04;
-    const zoomOut = forceZoomOut === true ? true : isZoomedIn;
+    let zoomOut;
+    if (forceZoomOut === true) {
+      zoomOut = true;
+      resetGlobeDoubleTapCycle();
+    } else {
+      zoomOut = ctx.globeDblDir < 0;
+      if (zoomOut) {
+        ctx.globeDblCount = Math.max(0, ctx.globeDblCount - 1);
+        if (ctx.globeDblCount === 0) ctx.globeDblDir = 1;
+      } else {
+        ctx.globeDblCount = Math.min(2, ctx.globeDblCount + 1);
+        if (ctx.globeDblCount >= 2) ctx.globeDblDir = -1;
+      }
+    }
     let factor = zoomOut ? (1 / DOUBLE_TAP_ZOOM) : DOUBLE_TAP_ZOOM;
     if (zoomOut && baseK > 0) {
       // Zoom out kabhi base globe view se chhota na ho.
@@ -1141,6 +1158,7 @@
         drawWorld(features);
         zoomTo(features, 0);
         ctx.worldBaseK = ctx.view.k;
+        resetGlobeDoubleTapCycle();
         showLoading('');
         ctx.level = 0;
         setCanvasLevel(0);
@@ -1594,6 +1612,7 @@
     setCanvasLevel(0);
     ctx.levelBounds = sphereBounds();
     zoomTo(ctx.worldFeatures, 400);
+    resetGlobeDoubleTapCycle();
     setBack(false);
     setCrumb('World');
     setGo(indexHomeLink(), 'Go · India', 'India tourism page kholein');
@@ -1835,6 +1854,7 @@
         const lx = (pinch.midX - pinch.x) / pinch.k;
         const ly = (pinch.midY - pinch.y) / pinch.k;
         setView(k, midX - lx * k, midY - ly * k);
+        resetGlobeDoubleTapCycle();
         suppressClickSoon();
         return;
       }
@@ -1890,6 +1910,7 @@
       const unit = event.ctrlKey ? baseUnit * WHEEL_PINCH_BOOST : baseUnit;
       const factor = Math.min(3, Math.max(1 / 3, Math.exp(-event.deltaY * unit)));
       zoomAbout(factor, p[0], p[1]);
+      resetGlobeDoubleTapCycle();
     }, { passive: false });
 
     svgNode.addEventListener('click', function (event) {
@@ -1925,7 +1946,11 @@
   }
 
   function resetZoom() {
-    if (ctx.level === 0) { zoomTo(ctx.worldFeatures, 300); return; }
+    if (ctx.level === 0) {
+      resetGlobeDoubleTapCycle();
+      zoomTo(ctx.worldFeatures, 300);
+      return;
+    }
     if (ctx.level === 2) {
       if (ctx.selectedFeat) { zoomTo([ctx.selectedFeat], 300); return; }
       if (ctx.currentDistricts && ctx.currentDistricts.length) {
@@ -1966,8 +1991,14 @@
     const zoomIn = document.getElementById('wmZoomIn');
     const zoomOut = document.getElementById('wmZoomOut');
     const zoomReset = document.getElementById('wmZoomReset');
-    if (zoomIn) zoomIn.addEventListener('click', () => zoomAboutCenter(1.45));
-    if (zoomOut) zoomOut.addEventListener('click', () => zoomAboutCenter(1 / 1.45));
+    if (zoomIn) zoomIn.addEventListener('click', () => {
+      zoomAboutCenter(1.45);
+      resetGlobeDoubleTapCycle();
+    });
+    if (zoomOut) zoomOut.addEventListener('click', () => {
+      zoomAboutCenter(1 / 1.45);
+      resetGlobeDoubleTapCycle();
+    });
     if (zoomReset) zoomReset.addEventListener('click', resetZoom);
 
     const side = document.getElementById('wmSide');
@@ -2011,8 +2042,10 @@
       } else if (ctx.open && !/input|textarea|select/i.test(document.activeElement.tagName || '')) {
         if (event.key === '+' || event.key === '=') {
           event.preventDefault(); zoomAboutCenter(1.45);
+          resetGlobeDoubleTapCycle();
         } else if (event.key === '-' || event.key === '_') {
           event.preventDefault(); zoomAboutCenter(1 / 1.45);
+          resetGlobeDoubleTapCycle();
         } else if (event.key === '0') {
           event.preventDefault(); resetZoom();
         }
