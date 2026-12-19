@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T08:22:03",
+ "generatedAt": "2026-12-19T08:39:00",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 500,
+ "scanned": 1500,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -97,12 +97,74 @@
     "district-seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Santhoor Subramanya Temple",
+   "fromState": "karnataka",
+   "fromDistrict": "Dakshina Kannada",
+   "toState": "karnataka",
+   "toDistrict": "Udupi",
+   "confidence": "high",
+   "reason": "Santhoor is a village in Karkala taluk of Udupi district; the Subramanya temple is located there.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jayalakshmi Vilas",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Jayalakshmi Vilas Mansion is a well-known heritage building located in Mysuru city, Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nagarhole National Park",
+   "fromState": "karnataka",
+   "fromDistrict": "Kodagu",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Nagarhole (Rajiv Gandhi National Park) spans Mysuru and Kodagu districts; headquarters and major tourism zone are in Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kottankulangara Devi Temple",
+   "fromState": "kerala",
+   "fromDistrict": "Kollam",
+   "toState": "kerala",
+   "toDistrict": "Alappuzha",
+   "confidence": "high",
+   "reason": "Located in Chavara, which is in Alappuzha district (formerly part of Kollam but now Alappuzha).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
- "unresolved": 0,
+ "unresolved": 4,
  "statesTouched": [
   "arunachal-pradesh",
+  "karnataka",
+  "kerala",
   "manipur"
  ]
 }
