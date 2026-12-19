@@ -798,7 +798,10 @@ function imgRetry(el) {
 
 function cardHtml(place, index) {
   const meta = catMeta(place.category);
-  const dist = app.userPos ? kmBetween(app.userPos, place) : null;
+  // Distance sirf Nearest/Farthest sort active hone par dikhe. Doosre sort
+  // (Recommended / A-Z / District wise) par distance mention nahi aana chahiye.
+  const showDistance = !!app.userPos && (app.sort === 'nearest' || app.sort === 'farthest');
+  const dist = showDistance ? kmBetween(app.userPos, place) : null;
   const img = place.image
     ? `<img src="${esc(place.image)}" alt="${esc(tName(place))}" loading="${index < 4 ? 'eager' : 'lazy'}" decoding="async"
          onerror="imgRetry(this)">`
@@ -817,7 +820,7 @@ function cardHtml(place, index) {
         <div class="card-foot">
           <span class="best">🗓 ${esc(place.best || '—')}</span>
           <span class="foot-right">
-            ${app.userPos ? (dist != null
+            ${showDistance ? (dist != null
               ? `<span class="distance-pill" title="Straight-line (crow-fly) distance">${fmtKm(dist)}</span>`
               : `<span class="distance-pill distance-unknown" title="Is place ke coordinates nahi hain — map me search karke location dekhein">Distance undefined · map me search karein</span>`) : ''}
             <button class="details-link" type="button" data-open="${esc(place.id)}">${t('details')}</button>
@@ -1263,7 +1266,10 @@ function bindEvents() {
   $('#sortSelect').addEventListener('change', (e) => {
     const value = e.target.value;
     if (value === 'nearest' || value === 'farthest') return enableNearMe(value);
+    // Nearest/Farthest se wapas aane par location-based state bhi clear karo
+    // taaki distance pills/order turant revert ho jayein.
     app.sort = value;
+    app.userPos = null;
     render();
   });
 
