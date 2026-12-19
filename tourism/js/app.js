@@ -447,6 +447,17 @@ function categorySearchQuery(category) {
   return cat;
 }
 
+function categoryHeadingText() {
+  if (app.category === 'All') return '';
+  const cat = String(app.category).trim().toLowerCase();
+  if (app.slug !== 'all') {
+    const meta = (app.index?.states || []).find((s) => s.slug === app.slug);
+    const stateName = String(meta?.state || app.slug || '').replace(/-/g, ' ').trim();
+    if (stateName) return `${stateName}(${cat})`;
+  }
+  return String(app.category).trim();
+}
+
 function clearAutoQuery() {
   if (!app.autoQuery) return;
   app.query = '';
@@ -915,8 +926,14 @@ function render() {
   const hasQuery = !!app.query.trim();
 
   const queryText = app.query.trim();
+  // Category tab se aayi query (goa(monument)) ka heading seedha
+  // "Goa(monument)" dikhta hai. "Search results for ..." sirf tab jab user
+  // khud koi keyword type kare.
+  const autoHeading = hasQuery && app.autoQuery && app.category !== 'All'
+    ? categoryHeadingText()
+    : '';
   $('#resultsTitle').textContent = hasQuery
-    ? `Search results for ${queryText}`
+    ? (autoHeading || `Search results for ${queryText}`)
     : (app.slug === 'all' ? 'All India' : tState(stateMeta.state));
   $('#resultsCount').innerHTML = `<b>${list.length}</b> ${list.length === 1 ? t('place') : t('places')}`;
 
