@@ -1,39 +1,39 @@
 # Coverage report
 
-Generated: 2026-12-18T18:47:20
+Generated: 2026-12-19T06:59:59
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
-| Andhra Pradesh | 186 | 169 | 26/28 | 13 | 24 | 52/238 |
-| Arunachal Pradesh | 45 | 34 | 17/27 | 10 | 23 | 21/78 |
-| Assam | 79 | 75 | 22/35 | 10 | 7 | 24/153 |
+| Andhra Pradesh | 188 | 171 | 26/28 | 13 | 24 | 53/238 |
+| Arunachal Pradesh | 48 | 34 | 17/27 | 10 | 23 | 21/78 |
+| Assam | 81 | 77 | 23/35 | 10 | 7 | 24/153 |
 | Bihar | 126 | 102 | 28/37 | 14 | 8 | 33/84 |
-| Chhattisgarh | 203 | 80 | 29/33 | 13 | 18 | 40/126 |
-| Goa | 111 | 99 | 3/3 | 10 | 8 | 5/6 |
-| Gujarat | 197 | 167 | 33/34 | 15 | 13 | 62/130 |
+| Chhattisgarh | 204 | 81 | 29/33 | 13 | 18 | 40/126 |
+| Goa | 113 | 99 | 3/3 | 10 | 8 | 5/6 |
+| Gujarat | 205 | 174 | 33/34 | 15 | 13 | 67/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
-| Himachal Pradesh | 115 | 107 | 10/12 | 10 | 9 | 19/48 |
-| Jharkhand | 59 | 55 | 17/24 | 9 | 7 | 22/54 |
-| Karnataka | 419 | 358 | 34/30 | 13 | 40 | 64/150 |
-| Kerala | 749 | 654 | 14/14 | 13 | 19 | 24/60 |
-| Madhya Pradesh | 259 | 228 | 50/57 | 13 | 21 | 76/247 |
-| Maharashtra | 645 | 469 | 39/36 | 15 | 47 | 106/221 |
-| Manipur | 28 | 24 | 9/17 | 8 | 25 | 8/35 |
-| Meghalaya | 34 | 30 | 8/12 | 9 | 21 | 12/28 |
+| Himachal Pradesh | 117 | 109 | 10/12 | 10 | 9 | 20/48 |
+| Jharkhand | 60 | 56 | 17/24 | 9 | 7 | 22/54 |
+| Karnataka | 420 | 359 | 34/30 | 13 | 40 | 64/150 |
+| Kerala | 751 | 656 | 14/14 | 13 | 19 | 24/60 |
+| Madhya Pradesh | 260 | 229 | 50/57 | 13 | 21 | 76/247 |
+| Maharashtra | 647 | 471 | 39/36 | 15 | 47 | 106/221 |
+| Manipur | 30 | 26 | 9/17 | 8 | 25 | 8/35 |
+| Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 167 | 144 | 29/30 | 12 | 7 | 48/130 |
+| Odisha | 168 | 145 | 29/30 | 12 | 8 | 48/130 |
 | Punjab | 68 | 66 | 14/14 | 10 | 11 | 14/49 |
 | Rajasthan | 265 | 241 | 40/50 | 15 | 8 | 73/285 |
-| Sikkim | 39 | 34 | 6/6 | 10 | 10 | 8/6 |
-| Tamil Nadu | 783 | 708 | 38/38 | 14 | 17 | 58/99 |
-| Telangana | 159 | 141 | 25/32 | 12 | 3 | 34/81 |
+| Sikkim | 42 | 36 | 6/6 | 11 | 10 | 8/6 |
+| Tamil Nadu | 785 | 710 | 38/38 | 14 | 17 | 58/99 |
+| Telangana | 160 | 142 | 26/32 | 12 | 3 | 35/81 |
 | Tripura | 25 | 23 | 8/8 | 9 | 22 | 6/12 |
 | Uttar Pradesh | 203 | 182 | 45/75 | 12 | 15 | 58/224 |
 | Uttarakhand | 79 | 77 | 12/13 | 8 | 9 | 19/56 |
-| West Bengal | 250 | 229 | 22/22 | 12 | 13 | 38/108 |
+| West Bengal | 253 | 232 | 22/22 | 12 | 13 | 39/108 |
 | Andaman and Nicobar Islands | 43 | 37 | 4/4 | 8 | 2 | 10/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 7 | 7 | 3/3 | 4 | 12 | 3/10 |
@@ -90,7 +90,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Assam
 
-**Districts with zero published places:** Baksa, Biswanath, Cachar, Chirang, Dhemaji, Dhubri, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
+**Districts with zero published places:** Baksa, Biswanath, Cachar, Chirang, Dhemaji, Hailakandi, Karimganj, Lakhimpur, Majuli, South Salmara-Mankachar, Tamulpur, Udalguri, West Karbi Anglong
 
 **Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Dargah, Desert, Nature
 
@@ -445,6 +445,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
+| Arjunesvara Siva Temple | Khordha | Temple | wikidata, wikipedia |
 | Ghanashyam Hemlata Vidya Mandir, Jharsuguda | Jharsuguda | Temple | geosearch, wikipedia |
 | Ib Valley Coalfield | Jharsuguda | Hill Station | geosearch, wikipedia |
 | Hirakud Airstrip | Sambalpur | Monument | category, wikipedia |
@@ -498,7 +499,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 **Districts with zero published places:** none 🎉
 
-**Categories missing entirely:** Fort, Palace, Cave, Stepwell, Dargah, Desert
+**Categories missing entirely:** Fort, Palace, Stepwell, Dargah, Desert
 
 **Top missing spots (review queue, highest signal first):**
 
@@ -540,7 +541,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Telangana
 
-**Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Mahabubabad, Mahabubnagar, Narayanpet, Rajanna Sircilla
+**Districts with zero published places:** Jagtial, Jangaon, Jayashankar Bhupalpally, Kamareddy, Mahabubabad, Narayanpet, Rajanna Sircilla
 
 **Categories missing entirely:** Hill Station, Dargah, Desert, Heritage Town
 
