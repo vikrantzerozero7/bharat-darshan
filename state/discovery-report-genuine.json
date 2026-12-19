@@ -54385,11 +54385,2248 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "gujarat:Anand": {
+   "state": "gujarat",
+   "district": "Anand",
+   "candidates": 656,
+   "considered": 53,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhadra-fort",
+     "parentName": "Bhadra Fort",
+     "name": "Ahmad Shah's Mosque",
+     "lat": 23.0226,
+     "lon": 72.5791,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque",
+     "wikidata": "Q19881775",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Balaram Ambaji Widelife Sanctuary",
+     "reason": "duplicate of Balaram Ambaji Wildlife Sanctuary (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Blackbuck National Park",
+     "reason": "duplicate of Blackbuck National Park, Velavadar (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahmad Shah's Mosque",
+     "reason": "merged into Bhadra Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "district mismatch (Devbhumi Dwarka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "district mismatch (Gir Somnath)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "district mismatch (Patan)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "district mismatch (Botad)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "district mismatch (Kutch)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "gujarat:Aravalli": {
+   "state": "gujarat",
+   "district": "Aravalli",
+   "candidates": 659,
+   "considered": 53,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhadra-fort",
+     "parentName": "Bhadra Fort",
+     "name": "Ahmad Shah's Mosque",
+     "lat": 23.0226,
+     "lon": 72.5791,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque",
+     "wikidata": "Q19881775",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Balaram Ambaji Widelife Sanctuary",
+     "reason": "duplicate of Balaram Ambaji Wildlife Sanctuary (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Blackbuck National Park",
+     "reason": "duplicate of Blackbuck National Park, Velavadar (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahmad Shah's Mosque",
+     "reason": "merged into Bhadra Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "district mismatch (Devbhumi Dwarka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "district mismatch (Gir Somnath)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "district mismatch (Patan)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "district mismatch (Botad)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "district mismatch (Kutch)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "gujarat:Banaskantha": {
+   "state": "gujarat",
+   "district": "Banaskantha",
+   "candidates": 658,
+   "considered": 51,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Blackbuck National Park",
+     "reason": "duplicate of Blackbuck National Park, Velavadar (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "district mismatch (Kutch)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "gujarat:Bharuch": {
+   "state": "gujarat",
+   "district": "Bharuch",
+   "candidates": 655,
+   "considered": 53,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhadra-fort",
+     "parentName": "Bhadra Fort",
+     "name": "Ahmad Shah's Mosque",
+     "lat": 23.0226,
+     "lon": 72.5791,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque",
+     "wikidata": "Q19881775",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Balaram Ambaji Widelife Sanctuary",
+     "reason": "duplicate of Balaram Ambaji Wildlife Sanctuary (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Blackbuck National Park",
+     "reason": "duplicate of Blackbuck National Park, Velavadar (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahmad Shah's Mosque",
+     "reason": "merged into Bhadra Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "district mismatch (Devbhumi Dwarka)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "district mismatch (Gir Somnath)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "district mismatch (Patan)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "district mismatch (Botad)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "district mismatch (Kutch)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "gujarat:Bhavnagar": {
+   "state": "gujarat",
+   "district": "Bhavnagar",
+   "candidates": 658,
+   "considered": 52,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 202,
+   "added": [],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhadra-fort",
+     "parentName": "Bhadra Fort",
+     "name": "Ahmad Shah's Mosque",
+     "lat": 23.0226,
+     "lon": 72.5791,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque",
+     "wikidata": "Q19881775",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Balaram Ambaji Widelife Sanctuary",
+     "reason": "duplicate of Balaram Ambaji Wildlife Sanctuary (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahmad Shah's Mosque",
+     "reason": "merged into Bhadra Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "district mismatch (Gir Somnath)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "district mismatch (Botad)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "gujarat:Botad": {
+   "state": "gujarat",
+   "district": "Botad",
+   "candidates": 655,
+   "considered": 53,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 203,
+   "added": [
+    {
+     "name": "Shri Swaminarayan Mandir, Gadhada",
+     "district": "Botad",
+     "category": "Temple",
+     "wikidata": "Q7503888",
+     "lat": 21.96663,
+     "lon": 71.57483,
+     "sources": [
+      "wikipedia",
+      "wikidata",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "gujarat-somnath-temple",
+     "parentName": "Somnath Temple",
+     "name": "Bhalka",
+     "lat": 20.888,
+     "lon": 70.4014,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bhalka",
+     "wikidata": "Q19798643",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-dwarkadhish-temple",
+     "parentName": "Dwarkadhish Temple",
+     "name": "Dvaraka Pitha",
+     "lat": 22.2376,
+     "lon": 68.96735,
+     "category": "Temple",
+     "distanceKm": 0.04,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dwarka_Sharada_Peetham",
+     "wikidata": "Q5317801",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-jama-masjid-champaner",
+     "parentName": "Jama Masjid, Champaner",
+     "name": "Nagina Masjid, Champaner",
+     "lat": 22.4859,
+     "lon": 73.5371,
+     "category": "Monument",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nagina_Mosque",
+     "wikidata": "Q6958836",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-siddhpur",
+     "parentName": "Siddhpur",
+     "name": "Rudra Mahalaya Temple",
+     "lat": 23.91917,
+     "lon": 72.37917,
+     "category": "Temple",
+     "distanceKm": 0.5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+     "wikidata": "Q13156158",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-sabarmati-ashram",
+     "parentName": "Sabarmati Ashram",
+     "name": "Achut Bibi's Mosque and Tomb",
+     "lat": 23.05561,
+     "lon": 72.58253,
+     "category": "Monument",
+     "distanceKm": 0.52,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Achut_Bibi%27s_Mosque",
+     "wikidata": "Q19456628",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-junagadh-buddhist-cave-groups",
+     "parentName": "Junagadh Buddhist Cave Groups",
+     "name": "Adi Kadi Vav",
+     "lat": 21.52663,
+     "lon": 70.47129,
+     "category": "Stepwell",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+     "wikidata": "Q64606244",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "gujarat-bhadra-fort",
+     "parentName": "Bhadra Fort",
+     "name": "Ahmad Shah's Mosque",
+     "lat": 23.0226,
+     "lon": 72.5791,
+     "category": "Monument",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque",
+     "wikidata": "Q19881775",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 1,
+   "rejected": [
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "duplicate of Swaminarayan Akshardham (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambika Mata Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avari Mata temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Balaram Ambaji Widelife Sanctuary",
+     "reason": "duplicate of Balaram Ambaji Wildlife Sanctuary (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalka",
+     "reason": "merged into Somnath Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharatiya Lok Kala Mandal",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Blackbuck National Park",
+     "reason": "duplicate of Blackbuck National Park, Velavadar (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Palace, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandai Devi",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dvaraka Pitha",
+     "reason": "merged into Dwarkadhish Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dwarakadhish Temple",
+     "reason": "duplicate of Dwarkadhish Temple (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fateh Sagar Lake",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangeshwar Mahadev Temple",
+     "reason": "online api: outside state (Dadra and Nagar Haveli and Daman and Diu, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "online api: outside state (Sindh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupteshwar Mahadev, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jag Mandir",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagdish Temple",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jaisamand Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jirawala Tirth",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Badi",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Pichola",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Monsoon Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mount Abu Wildlife Sanctuary",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagina Masjid, Champaner",
+     "reason": "merged into Jama Masjid, Champaner",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nakki Lake",
+     "reason": "online api: outside state (Rajasthan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nal Sarovar Bird Sanctuary",
+     "reason": "duplicate of Nalsarovar Bird Sanctuary (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pala Ganesh Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phulwari ki Nal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rudra Mahalaya Temple",
+     "reason": "merged into Siddhpur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sajjangarh Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Salher",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saptashrungi",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiv Niwas Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Hanuman Mandir",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Gadhada",
+     "reason": "no reusable photo",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sita Mata Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Rajasthan, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sun Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "nemtron: belongs to Dadra and Nagar Haveli and Daman and Diu, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Taranga",
+     "reason": "duplicate of Taranga Jain temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Umiya Temple, Unjha",
+     "reason": "duplicate of Umiya Mata Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achala Fort",
+     "reason": "nemtron: belongs to Maharashtra, not Gujarat",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achut Bibi's Mosque and Tomb",
+     "reason": "merged into Sabarmati Ashram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adi Kadi Vav",
+     "reason": "merged into Junagadh Buddhist Cave Groups",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahmad Shah's Mosque",
+     "reason": "merged into Bhadra Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nageshvara Jyotirlinga",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankheshwar Jain Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surkotada",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sana Caves",
+     "reason": "district mismatch (Gir Somnath)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
- "written": 9,
- "merged": 454,
- "review": 668,
+ "written": 10,
+ "merged": 495,
+ "review": 667,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
   "andaman-nicobar:North and Middle Andaman",
