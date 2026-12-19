@@ -29,6 +29,10 @@
   const K_MAX = 140;
   const PINCH_POWER = 2.0;   // pinch zoom sensitivity (1.0 = linear, >1 = stronger feel)
   const WHEEL_PINCH_BOOST = 3.0;  // trackpad pinch (ctrl+wheel) delta chhote hote hain
+  const DOUBLE_TAP_ZOOM = 1.7;    // globe double-tap zoom step (basic strength)
+  const GLOBE_TAP_DELAY = 320;    // single tap action itna wait kare taaki double tap jeet jaye
+  const GLOBE_DTAP_WINDOW = 300;  // do taps ke beech max gap (ms)
+  const GLOBE_DTAP_DIST = 34;     // double tap point tolerance (CSS px)
 
   const D3_SRC = 'https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js';
   const TOPO_SRC = 'https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js';
@@ -709,6 +713,36 @@
     zoomAbout(factor, W / 2, H / 2);
   }
 
+  let globeTapAction = null;
+
+  function cancelGlobeTapAction() {
+    if (!globeTapAction) return;
+    clearTimeout(globeTapAction.timer);
+    globeTapAction = null;
+  }
+
+  function queueGlobeTapAction(fn) {
+    cancelGlobeTapAction();
+    const item = { fn: fn, timer: 0 };
+    item.timer = setTimeout(function () {
+      if (globeTapAction === item) globeTapAction = null;
+      if (ctx.level === 0) fn();
+    }, GLOBE_TAP_DELAY);
+    globeTapAction = item;
+  }
+
+  /* Globe (world) par double tap/click se tapped point ke aas-paas hi zoom
+     hota hai. Zoom out: two-finger tap (touch) ya Shift + double-click. */
+  function globeDoubleTapZoom(cx, cy, zoomOut) {
+    if (!ctx.svg || ctx.busy || ctx.animating) return;
+    if (!isFinite(cx) || !isFinite(cy)) return;
+    cancelZoomAnim();
+    hideTip();
+    const factor = zoomOut ? (1 / DOUBLE_TAP_ZOOM) : DOUBLE_TAP_ZOOM;
+    zoomAbout(factor, cx, cy);
+    ctx.suppressUntil = performance.now() + 280;
+  }
+
   /* ---------------------------------------------------------- drawing */
 
   function initSvg() {
@@ -769,8 +803,14 @@
         event.stopPropagation();
         if (clickSuppressed() || ctx.animating || ctx.busy || ctx.level !== 0) return;
         const name = (d.properties && d.properties.name) || 'Unknown';
-        if (name === 'India') enterCountry(eventAnchor(event));
-        else showUnsupportedCountry(name);
+        const anchor = eventAnchor(event);
+        // Single tap/click ka action thoda wait karta hai; agar usi point par
+        // doosra tap aaya to double-tap zoom jeet jata hai.
+        queueGlobeTapAction(function () {
+          if (ctx.level !== 0 || ctx.busy) return;
+          if (name === 'India') enterCountry(anchor);
+          else showUnsupportedCountry(name);
+        });
       });
   }
 
@@ -1558,6 +1598,7 @@
     const svgNode = ctx.svg.node();
     const pointers = new Map();
     let pinch = null;
+    let lastGlobeTap = null;
     let wheelGesture = { kind: '', last: 0 };
     let wheelIdleTimer = 0;
 
@@ -1614,8 +1655,13 @@
         y: ctx.view.y,
         dist: Math.max(1, Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y)),
         midX: (pts[0].x + pts[1].x) / 2,
-        midY: (pts[0].y + pts[1].y) / 2
+        midY: (pts[0].y + pts[1].y) / 2,
+        moved: false,
+        at: performance.now(),
+        isTouch: pts.every((pt) => pt.type === 'touch')
       };
+      lastGlobeTap = null;
+      cancelGlobeTapAction();
       ctx.drag = null;
       ctx.gestureMode = 'pinch';
       cancelZoomAnim();
@@ -1625,6 +1671,32 @@
       pts.forEach((pt) => {
         try { svgNode.setPointerCapture(pt.id); } catch (err) { /* ignore */ }
       });
+    }
+
+    function handleGlobeTap(event) {
+      if (ctx.level !== 0 || ctx.busy || ctx.animating) return;
+      if (event.type !== 'pointerup') return;
+      const p = window.d3.pointer(event, svgNode);
+      if (!isFinite(p[0]) || !isFinite(p[1])) return;
+      const now = performance.now();
+      const type = event.pointerType || 'mouse';
+      if (lastGlobeTap &&
+          type === lastGlobeTap.type &&
+          now - lastGlobeTap.time <= GLOBE_DTAP_WINDOW &&
+          Math.hypot(event.clientX - lastGlobeTap.cx, event.clientY - lastGlobeTap.cy) <= GLOBE_DTAP_DIST) {
+        const zoomOut = type === 'mouse' && event.shiftKey;
+        lastGlobeTap = null;
+        cancelGlobeTapAction();
+        suppressClickSoon();
+        globeDoubleTapZoom(p[0], p[1], zoomOut);
+        return;
+      }
+      lastGlobeTap = {
+        time: now,
+        cx: event.clientX,
+        cy: event.clientY,
+        type: type
+      };
     }
 
     function endPointer(event) {
@@ -1639,8 +1711,15 @@
           startPinch();
           return;
         }
+        const pinchDone = pinch;
         pinch = null;
         suppressClickSoon();
+        if (ctx.level === 0 && pinchDone.isTouch && !pinchDone.moved &&
+            event.type === 'pointerup' &&
+            performance.now() - pinchDone.at <= 380) {
+          // Two-finger tap = fingers ke midpoint ke around zoom out.
+          globeDoubleTapZoom(pinchDone.midX, pinchDone.midY, true);
+        }
         if (pointers.size === 1) {
           const rem = Array.from(pointers.values())[0];
           ctx.drag = {
@@ -1661,9 +1740,12 @@
       }
 
       if (!ctx.drag || id !== ctx.drag.id) return;
-      if (ctx.drag.moved) {
+      const dragDone = ctx.drag;
+      if (dragDone.moved) {
         suppressClickSoon();
         svgNode.classList.remove('grabbing');
+      } else {
+        handleGlobeTap(event);
       }
       ctx.drag = null;
       if (ctx.gestureMode === 'drag') ctx.gestureMode = null;
@@ -1688,6 +1770,12 @@
             svgNode.classList.remove('grabbing');
           }
         }
+      }
+      if (ctx.level === 0 && lastGlobeTap &&
+          (event.pointerType || 'mouse') === lastGlobeTap.type &&
+          performance.now() - lastGlobeTap.time <= GLOBE_DTAP_WINDOW &&
+          Math.hypot(event.clientX - lastGlobeTap.cx, event.clientY - lastGlobeTap.cy) <= GLOBE_DTAP_DIST) {
+        cancelGlobeTapAction();
       }
       const p = window.d3.pointer(event, svgNode);
       pointers.set(event.pointerId, {
@@ -1725,6 +1813,9 @@
         const midX = (p1.x + p2.x) / 2;
         const midY = (p1.y + p2.y) / 2;
         const rawScale = dist / pinch.dist;
+        if (Math.abs(rawScale - 1) > 0.035 || Math.hypot(midX - pinch.midX, midY - pinch.midY) > 8) {
+          pinch.moved = true;
+        }
         const scale = Math.pow(rawScale, PINCH_POWER);
         const k = Math.min(K_MAX, Math.max(K_MIN, pinch.k * scale));
         const lx = (pinch.midX - pinch.x) / pinch.k;
@@ -1740,6 +1831,8 @@
       if (!ctx.drag.moved) {
         if (Math.hypot(dx, dy) < 4) return;
         ctx.drag.moved = true;
+        lastGlobeTap = null;
+        cancelGlobeTapAction();
         cancelZoomAnim();
         hideTip();
         svgNode.classList.add('grabbing');
@@ -1758,6 +1851,8 @@
 
     svgNode.addEventListener('wheel', function (event) {
       event.preventDefault();
+      lastGlobeTap = null;
+      cancelGlobeTapAction();
       cancelZoomAnim();
       const kind = classifyWheel(event);
       noteWheel(event);
@@ -1805,6 +1900,7 @@
 
   function closePanel() {
     if (!ctx.panel) return;
+    cancelGlobeTapAction();
     ctx.open = false;
     ctx.panel.hidden = true;
     hideTip();
