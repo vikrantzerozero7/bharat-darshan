@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:39:41",
+ "generatedAt": "2026-12-19T09:45:06",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 5500,
+ "scanned": 5828,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -694,6 +694,20 @@
    "sources": [
     "district-seed"
    ]
+  },
+  {
+   "name": "Hall of Fame museum",
+   "fromState": "ladakh",
+   "fromDistrict": "Kargil",
+   "toState": "ladakh",
+   "toDistrict": "Leh",
+   "confidence": "high",
+   "reason": "Hall of Fame museum is located in Leh town, Leh district, Ladakh.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -706,6 +720,7 @@
   "haryana",
   "karnataka",
   "kerala",
+  "ladakh",
   "maharashtra",
   "manipur",
   "meghalaya",
