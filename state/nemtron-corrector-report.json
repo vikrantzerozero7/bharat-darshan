@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:21:47",
+ "generatedAt": "2026-12-19T09:29:53",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 4500,
+ "scanned": 5000,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -596,12 +596,97 @@
    "sources": [
     "district-seed"
    ]
+  },
+  {
+   "name": "Mayannur Kavu Sri Kurumba Bagavathy Temple",
+   "fromState": "kerala",
+   "fromDistrict": "Palakkad",
+   "toState": "kerala",
+   "toDistrict": "Thrissur",
+   "confidence": "high",
+   "reason": "Mayannur (Mayannoor) is located on the banks of Bharathapuzha in Thrissur district (near the Palakkad border), not Palakkad district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jain Temple Kohima",
+   "fromState": "manipur",
+   "fromDistrict": "Senapati",
+   "toState": "nagaland",
+   "toDistrict": "Kohima",
+   "confidence": "high",
+   "reason": "Jain Temple Kohima is located in Kohima city, the capital of Nagaland; the current assignment to Manipur/Senapati is incorrect.",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "North Karbi-Anglong Wildlife Sanctuary",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Jaintia Hills",
+   "toState": "assam",
+   "toDistrict": "Karbi Anglong",
+   "confidence": "high",
+   "reason": "North Karbi-Anglong Wildlife Sanctuary is located in Karbi Anglong district, Assam; the current assignment to Meghalaya/West Jaintia Hills is incorrect.",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dhabaleswar",
+   "fromState": "odisha",
+   "fromDistrict": "Puri",
+   "toState": "odisha",
+   "toDistrict": "Cuttack",
+   "confidence": "high",
+   "reason": "Dhabaleswar Temple is on an island in the Mahanadi River near Cuttack city, in Cuttack district, not Puri.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Shri Radha Gopinath Ji Temple",
+   "fromState": "rajasthan",
+   "fromDistrict": "Jaipur Gramin",
+   "toState": "rajasthan",
+   "toDistrict": "Jaipur",
+   "confidence": "high",
+   "reason": "Temple is in Jaipur city; Jaipur Gramin is not a revenue district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Khangchung Lake",
+   "fromState": "sikkim",
+   "fromDistrict": "Gangtok",
+   "toState": "sikkim",
+   "toDistrict": "Mangan",
+   "confidence": "high",
+   "reason": "Khangchung Lake (also known as Khangchung Tso) is located in North Sikkim district (headquarters Mangan), near the Indo-China border.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [],
- "unresolved": 7,
+ "unresolved": 8,
  "statesTouched": [
   "arunachal-pradesh",
+  "assam",
   "delhi",
   "goa",
   "haryana",
@@ -609,8 +694,12 @@
   "kerala",
   "maharashtra",
   "manipur",
+  "meghalaya",
   "mizoram",
+  "nagaland",
+  "odisha",
   "rajasthan",
+  "sikkim",
   "tamil-nadu",
   "telangana"
  ]
