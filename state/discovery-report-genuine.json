@@ -229015,10 +229015,3654 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "uttarakhand:Bageshwar": {
+   "state": "uttarakhand",
+   "district": "Bageshwar",
+   "candidates": 189,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Chamoli": {
+   "state": "uttarakhand",
+   "district": "Chamoli",
+   "candidates": 189,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Champawat": {
+   "state": "uttarakhand",
+   "district": "Champawat",
+   "candidates": 191,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Dehradun": {
+   "state": "uttarakhand",
+   "district": "Dehradun",
+   "candidates": 197,
+   "considered": 35,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Haridwar": {
+   "state": "uttarakhand",
+   "district": "Haridwar",
+   "candidates": 193,
+   "considered": 37,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Buildings and structures in Haridwar",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Daksheswar Mahadev Temple",
+     "reason": "duplicate of Daksheswara Mahadev Temple (99% duplicate - already available)",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Buildings and structures in Haridwar"
+    },
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Nainital": {
+   "state": "uttarakhand",
+   "district": "Nainital",
+   "candidates": 197,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Pauri Garhwal": {
+   "state": "uttarakhand",
+   "district": "Pauri Garhwal",
+   "candidates": 189,
+   "considered": 36,
+   "accepted": 1,
+   "picked": 1,
+   "seedTotal": 81,
+   "added": [
+    {
+     "name": "Sonanadi Wildlife Sanctuary",
+     "district": "Pauri Garhwal",
+     "category": "Wildlife",
+     "wikidata": "Q137699186",
+     "lat": 29.6442,
+     "lon": 78.6417,
+     "sources": [
+      "wikipedia",
+      "wikidata",
+      "nemtron check"
+     ]
+    }
+   ],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Pithoragarh": {
+   "state": "uttarakhand",
+   "district": "Pithoragarh",
+   "candidates": 193,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Rudraprayag": {
+   "state": "uttarakhand",
+   "district": "Rudraprayag",
+   "candidates": 193,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Tehri Garhwal": {
+   "state": "uttarakhand",
+   "district": "Tehri Garhwal",
+   "candidates": 191,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Udham Singh Nagar": {
+   "state": "uttarakhand",
+   "district": "Udham Singh Nagar",
+   "candidates": 189,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "uttarakhand:Uttarkashi": {
+   "state": "uttarakhand",
+   "district": "Uttarkashi",
+   "candidates": 190,
+   "considered": 36,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 80,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttarakhand-umra-narayan",
+     "parentName": "Umra Narayan",
+     "name": "Koteshwar Mahadev",
+     "lat": 30.28,
+     "lon": 78.98,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Koteshwar_Mahadev",
+     "wikidata": "Q6433940",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttarakhand-haridwar",
+     "parentName": "Haridwar",
+     "name": "Maya Devi Temple, Haridwar",
+     "lat": 29.95,
+     "lon": 78.16194,
+     "category": "Temple",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+     "wikidata": "Q6796681",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "uttarakhand-bhimtal-lake",
+     "parentName": "Bhimtal Lake",
+     "name": "Nainital Lake",
+     "lat": 29.3875,
+     "lon": 79.4575,
+     "category": "Lake",
+     "distanceKm": 0.59,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nainital_Lake",
+     "wikidata": "Q7353282",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2026-12-19"
+    },
+    {
+     "parent": "uttarakhand-nainital",
+     "parentName": "Nainital",
+     "name": "Jama Masjid, Nainital",
+     "lat": 29.39107,
+     "lon": 79.45346,
+     "category": "Monument",
+     "distanceKm": 0.12,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Nainital",
+     "wikidata": "Q131583818",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Dudhwa National Park",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudhwa Tiger Reserve",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gauri Kund",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "nemtron: belongs to Rajasthan, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalesar National Park",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalinka, Pauri Garhwal",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Koteshwar Mahadev",
+     "reason": "merged into Umra Narayan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahasu Devta Temple, Hanol",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masjid-e-Rasheed",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maya Devi Temple, Haridwar",
+     "reason": "similar 71% merged into Haridwar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moteshwar Mahadev",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nainital Lake",
+     "reason": "similar 71% merged into Bhimtal Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pilibhit Tiger Reserve",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunathji Temple, Devprayag",
+     "reason": "duplicate of Raghunath Temple, Devprayag (98% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Robber's Cave",
+     "reason": "duplicate of Robber's Cave, India (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sapta Badri",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shahi Jama Masjid, Sambhal",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siddhpeeth Shri Shakumbhari Devi, Saharanpur",
+     "reason": "nemtron: belongs to Haryana, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sikri Mata Temple",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Uttarakhand",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valley of Flowers National Park",
+     "reason": "duplicate of Valley of Flowers (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "All Saints Church, Bulandshahr",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Api Nampa Conservation Area",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryabhatt Planetarium",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basilica of Our Lady of Graces",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hastinapur Sanctuary",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid mosque",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid, Nainital",
+     "reason": "similar 71% merged into Nainital",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaptad national park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kuchesar Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mangnang Monastery",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Najibabad Mosque",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shuklaphanta National Park",
+     "reason": "online api: outside state (Sudurpashchim Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John's Church, Meerut",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sonanadi Wildlife Sanctuary",
+     "reason": "district mismatch (Pauri Garhwal)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "west-bengal:Alipurduar": {
+   "state": "west-bengal",
+   "district": "Alipurduar",
+   "candidates": 31,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jaigaon",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Rajabhatkhawa",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Aryaman Tea Estate",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Tourist attractions in Alipurduar district"
+    },
+    {
+     "title": "Raimatang",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Santalabari",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Rovers point",
+     "reason": "district unconfirmed by online api",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Roopang valley",
+     "reason": "district unconfirmed by online api",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Lepchakha",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Chunabhati",
+     "reason": "district unconfirmed by online api",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Chipra Forest",
+     "reason": "district unconfirmed by online api",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "New Jalpaiguri–Alipurduar Tourist Express",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Tons of Tea Estates",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Kodalbasti",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Shilbarihat",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Nilpara",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Nimati",
+     "reason": "list-model: not a tourist place",
+     "category": "Alipurduar district: tourism section"
+    },
+    {
+     "title": "Ahalya Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Rishyap",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "online api: outside state (Khulna Division, osm-reverse)",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Review queue retry"
+    }
+   ]
+  },
+  "west-bengal:Bankura": {
+   "state": "west-bengal",
+   "district": "Bankura",
+   "candidates": 721,
+   "considered": 63,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31188,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04776,
+     "lon": 88.26796,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-murali-mohan-temple",
+     "parentName": "Murali Mohan Temple",
+     "name": "Malleswar Temple",
+     "lat": 23.07986,
+     "lon": 87.32018,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Malleswar_Temple",
+     "wikidata": "Q20824311",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee Temple",
+     "lat": 23.07269,
+     "lon": 87.32596,
+     "category": "Temple",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Temples in Bishnupur, Bankura",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Gobind Temple",
+     "lat": 23.06005,
+     "lon": 87.32318,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Gobind_Temple",
+     "wikidata": "Q56154579",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Temples in Bishnupur, Bankura",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-madan-mohan-temple-bishnupur",
+     "parentName": "Madan Mohan Temple, Bishnupur",
+     "name": "Radhabinod Temple",
+     "lat": 23.08079,
+     "lon": 87.32772,
+     "category": "Temple",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radhabinod_Temple",
+     "wikidata": "Q56154493",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Shyam Ray Temple",
+     "lat": 23.07111,
+     "lon": 87.32417,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shyam_Ray_Temple",
+     "wikidata": "Q16346744",
+     "source": "Hindu temples in Bankura district",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Burhanath temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Janaki Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "online api: outside state (Khulna Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswar Temple",
+     "reason": "merged into Murali Mohan Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mrinmoyee Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Radha Gobind Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Temples in Bishnupur, Bankura"
+    },
+    {
+     "title": "Radhabinod Temple",
+     "reason": "merged into Madan Mohan Temple, Bishnupur",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shyam Ray Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Hindu temples in Bankura district"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "nemtron: belongs to Assam, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Banda",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Vedic Planetarium",
+     "reason": "duplicate of Temple of the Vedic Planetarium (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorbangla temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohanpur Jagannath temple",
+     "reason": "duplicate of Jagannath Temple, Mohanpur (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunath temple",
+     "reason": "duplicate of Raghunatha Temple, Alangiri (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajarshi Janak Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rankini Temple, Jadugora",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jatar Deul",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshabeshwar temple",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "district mismatch (Paschim Medinipur)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
- "written": 31,
- "merged": 2988,
+ "written": 32,
+ "merged": 3049,
  "review": 673,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
