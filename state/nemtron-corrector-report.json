@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:15:56",
+ "generatedAt": "2026-12-19T09:21:47",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 4000,
+ "scanned": 4500,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -498,6 +498,104 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Nanda Lake",
+   "fromState": "goa",
+   "fromDistrict": "Kushavati",
+   "toState": "goa",
+   "toDistrict": "South Goa",
+   "confidence": "high",
+   "reason": "Nanda Lake is a Ramsar wetland in Quepem taluka, South Goa district; Kushavati is a river, not a district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Appu Ghar",
+   "fromState": "haryana",
+   "fromDistrict": "Gurgaon",
+   "toState": "haryana",
+   "toDistrict": "Gurugram",
+   "confidence": "high",
+   "reason": "Appu Ghar (now Oysters Beach Water Park) is located in Gurugram district, Haryana; 'Gurgaon' is the former name of the district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Gudavi Bird Sanctuary",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Gudavi Bird Sanctuary is located in Soraba taluk of Shivamogga district (formerly Shimoga).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kodachadri",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Kodachadri peak is in Hosanagara taluk of Shivamogga district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Thirthahalli",
+   "fromState": "karnataka",
+   "fromDistrict": "Shimoga",
+   "toState": "karnataka",
+   "toDistrict": "Shivamogga",
+   "confidence": "high",
+   "reason": "Thirthahalli is a town and taluk headquarters in Shivamogga district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kabini Reservoir Beechanahalli",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Kabini Reservoir (Kabini Dam) at Beechanahalli is in H.D. Kote taluk of Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Taraka Reservoir",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Taraka Reservoir (Taraka Dam) is on Taraka River in H.D. Kote taluk of Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -505,6 +603,8 @@
  "statesTouched": [
   "arunachal-pradesh",
   "delhi",
+  "goa",
+  "haryana",
   "karnataka",
   "kerala",
   "maharashtra",
