@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T08:54:18",
+ "generatedAt": "2026-12-19T09:02:00",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 2500,
+ "scanned": 3000,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -379,6 +379,65 @@
    "sources": [
     "seed"
    ]
+  },
+  {
+   "name": "Tokalo Wildlife Sanctuary",
+   "fromState": "mizoram",
+   "fromDistrict": "Saiha",
+   "toState": "mizoram",
+   "toDistrict": "Siaha",
+   "confidence": "high",
+   "reason": "Tokalo Wildlife Sanctuary is located in Siaha district (formerly Saiha) of Mizoram.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Khema Baba Temple",
+   "fromState": "rajasthan",
+   "fromDistrict": "Balotra",
+   "toState": "rajasthan",
+   "toDistrict": "Barmer",
+   "confidence": "high",
+   "reason": "Khema Baba Temple is located in Baytu (Barmer district); Balotra is a city/tehsil, not the revenue district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nakoda, Rajasthan",
+   "fromState": "rajasthan",
+   "fromDistrict": "Balotra",
+   "toState": "rajasthan",
+   "toDistrict": "Barmer",
+   "confidence": "high",
+   "reason": "Nakoda (Nakoda Ji) is a Jain tirth near Balotra city, which lies in Barmer district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Rani Bhatiyani Temple",
+   "fromState": "rajasthan",
+   "fromDistrict": "Balotra",
+   "toState": "rajasthan",
+   "toDistrict": "Barmer",
+   "confidence": "high",
+   "reason": "Rani Bhatiyani Temple (Jasol) is in Jasol village, Barmer district; Balotra is a nearby city/tehsil.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -388,6 +447,8 @@
   "karnataka",
   "kerala",
   "maharashtra",
-  "manipur"
+  "manipur",
+  "mizoram",
+  "rajasthan"
  ]
 }
