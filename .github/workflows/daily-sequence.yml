@@ -1,22 +1,25 @@
 name: Daily sequence (discovery -> genuine -> genuine full -> state -> corrector)
 
-# Har roz ek hi baar, isi order me (parallel nahi):
+# Har roz ek hi baar (koi fixed time nahi), isi order me (parallel nahi):
 #   1. District discovery 2 (full, manual)
 #   2. Genuine check (Nemtron)
 #   3. Genuine check full (Nemtron)2
 #   4. State refresh (full cycle)
 #   5. Nemtron corrector (state/district)   <- sabse last
 #
+# Schedule har 15 min par check karta hai: jab repo ka koi data workflow
+# active na ho (bus free) aur aaj ka sequence abhi tak start na hua ho,
+# tabhi chain start hoti hai. Din me ek hi sequence chalega (UTC day).
+#
 # Har stage pichhle stage ke successful complete hone ke baad hi dispatch
 # hota hai. Koi stage fail/cancel hua to aage ke stages nahi chalte.
 #
-# Manual trigger (workflow_dispatch) hamesha chalta hai; scheduled run
-# ek hi UTC din me ek baar.
+# Manual trigger (workflow_dispatch) hamesha turant chalta hai.
 
 on:
   schedule:
-    # Har roz 00:30 UTC (06:00 IST)
-    - cron: "30 0 * * *"
+    # Koi fixed time nahi - har 15 min try karta hai, jab bus free mile tab start
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -34,7 +37,7 @@ jobs:
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
-      - name: Aaj ka run already hua to skip (manual always runs)
+      - name: Bus free + aaj ka run check (manual always runs)
         id: check
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -46,16 +49,50 @@ jobs:
             echo "should_run=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+
+          echo "should_run=false" >> "$GITHUB_OUTPUT"
           today=$(date -u +%Y-%m-%d)
-          count=$(gh api "repos/$REPO/actions/workflows/daily-sequence.yml/runs?per_page=30" \
-            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .created_at[0:10] == \"$today\")] | length")
-          echo "aaj ($today) ke daily-sequence runs: $count"
-          if [ "$count" -gt 0 ]; then
-            echo "Aaj ka daily sequence already trigger ho chuka hai - skip."
-            echo "should_run=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          wf_url="repos/$REPO/actions/workflows/daily-sequence.yml"
+
+          # 1) Bus check: koi doosra workflow (deploy chhod kar) active ho to
+          # is tick par skip karo; agla 15-min tick phir check karega.
+          busy=0
+          for st in in_progress queued waiting requested pending; do
+            ids=$(gh api "repos/$REPO/actions/runs?per_page=100&status=$st" \
+              --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID}) | select(.name != \"Cloudflare Pages deploy\") | select(.status == \"in_progress\" or .status == \"queued\" or .status == \"waiting\" or .status == \"requested\" or .status == \"pending\") | .id] | @tsv" || true)
+            if [ -n "$ids" ]; then
+              echo "active run(s) [$st]: $ids"
+              busy=1
+              break
+            fi
+          done
+          if [ "$busy" = "1" ]; then
+            echo "Bus abhi busy hai - agla tick try karega."
+            exit 0
           fi
+
+          # 2) Aaj ka real sequence pehle hi chal chuka hai? Poll runs jinme
+          # guard ne skip kiya, unke saare stage jobs skipped hote hain unhe
+          # count nahi karna. Sirf wahi run real hai jisme koi stage job
+          # skipped nahi hua.
+          ran=0
+          run_ids=$(gh api "$wf_url/runs?per_page=100&created=$today" \
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID})] | sort_by(.id) | .[].id")
+          for rid in $run_ids; do
+            stage_count=$(gh api "repos/$REPO/actions/runs/$rid/jobs?per_page=100" \
+              --jq '[.jobs[] | select(.name != "guard") | select(.conclusion != "skipped")] | length')
+            if [ "${stage_count:-0}" -gt 0 ]; then
+              echo "Aaj ($today) ka daily sequence run #$rid already start/chal chuka hai (stage jobs=$stage_count) - skip."
+              ran=1
+              break
+            fi
+          done
+          if [ "$ran" = "1" ]; then
+            exit 0
+          fi
+
+          echo "Bus free hai aur aaj ($today) ka sequence baaki hai - start."
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
 
   district_discovery_2:
     needs: guard
