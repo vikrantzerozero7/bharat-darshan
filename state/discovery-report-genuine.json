@@ -232659,10 +232659,1738 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "west-bengal:Birbhum": {
+   "state": "west-bengal",
+   "district": "Birbhum",
+   "candidates": 706,
+   "considered": 65,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04776,
+     "lon": 88.26796,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31187,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee temple",
+     "lat": 23.0725,
+     "lon": 87.32583,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "nemtron: belongs to Assam, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Banda",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Vedic Planetarium",
+     "reason": "duplicate of Temple of the Vedic Planetarium (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ekteshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorbangla temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshto Ray Temple, Bishnupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohanpur Jagannath temple",
+     "reason": "duplicate of Jagannath Temple, Mohanpur (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mrinmoyee temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Binod Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Gobinda temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunath temple",
+     "reason": "duplicate of Raghunatha Temple, Alangiri (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajarshi Janak Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rankini Temple, Jadugora",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Santinath Siva temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jatar Deul",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshabeshwar temple",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "west-bengal:Cooch Behar": {
+   "state": "west-bengal",
+   "district": "Cooch Behar",
+   "candidates": 708,
+   "considered": 65,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04776,
+     "lon": 88.26796,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31187,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee temple",
+     "lat": 23.0725,
+     "lon": 87.32583,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "nemtron: belongs to Assam, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Banda",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Vedic Planetarium",
+     "reason": "duplicate of Temple of the Vedic Planetarium (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ekteshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorbangla temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshto Ray Temple, Bishnupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohanpur Jagannath temple",
+     "reason": "duplicate of Jagannath Temple, Mohanpur (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mrinmoyee temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Binod Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Gobinda temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunath temple",
+     "reason": "duplicate of Raghunatha Temple, Alangiri (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajarshi Janak Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rankini Temple, Jadugora",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Santinath Siva temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jatar Deul",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshabeshwar temple",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "district mismatch (Paschim Medinipur)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "west-bengal:Dakshin Dinajpur": {
+   "state": "west-bengal",
+   "district": "Dakshin Dinajpur",
+   "candidates": 714,
+   "considered": 65,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04776,
+     "lon": 88.26796,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31187,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee temple",
+     "lat": 23.0725,
+     "lon": 87.32583,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "merged into Chowrasta",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "nemtron: belongs to Assam, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Banda",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Vedic Planetarium",
+     "reason": "duplicate of Temple of the Vedic Planetarium (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ekteshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorbangla temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshto Ray Temple, Bishnupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohanpur Jagannath temple",
+     "reason": "duplicate of Jagannath Temple, Mohanpur (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mrinmoyee temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Binod Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Gobinda temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunath temple",
+     "reason": "duplicate of Raghunatha Temple, Alangiri (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajarshi Janak Mandir",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rankini Temple, Jadugora",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Santinath Siva temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jatar Deul",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "nemtron: different district",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshabeshwar temple",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    }
+   ]
+  },
+  "west-bengal:Darjeeling": {
+   "state": "west-bengal",
+   "district": "Darjeeling",
+   "candidates": 765,
+   "considered": 65,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 254,
+   "added": [],
+   "merged": [
+    {
+     "parent": "west-bengal-chowrasta",
+     "parentName": "Chowrasta",
+     "name": "Mahakal temple",
+     "lat": 27.04774,
+     "lon": 88.26793,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mahakal_temple",
+     "wikidata": "Q56278170",
+     "source": "Tourist attractions in Darjeeling",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Kalachand Temple",
+     "lat": 23.05921,
+     "lon": 87.32499,
+     "category": "Temple",
+     "distanceKm": 0.33,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalachand_Temple",
+     "wikidata": "Q56154049",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-vivekananda-setu",
+     "parentName": "Vivekananda Setu",
+     "name": "Kripamayee Kali Temple",
+     "lat": 22.655,
+     "lon": 88.35778,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple",
+     "wikidata": "Q6437106",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Lalji Temple",
+     "lat": 23.07336,
+     "lon": 87.32695,
+     "category": "Temple",
+     "distanceKm": 0.18,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalji_Temple",
+     "wikidata": "Q56154082",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-bishnupur",
+     "parentName": "Bishnupur",
+     "name": "Madan Gopal Temple",
+     "lat": 23.0765,
+     "lon": 87.31187,
+     "category": "Temple",
+     "distanceKm": 0.55,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Madan_Gopal_Temple",
+     "wikidata": "Q56154117",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Mrinmoyee temple",
+     "lat": 23.0725,
+     "lon": 87.32583,
+     "category": "Temple",
+     "distanceKm": 0.13,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mrinmoyee_Temple",
+     "wikidata": "Q16346267",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-kalighat-kali-temple",
+     "parentName": "Kalighat Kali Temple",
+     "name": "Pathrakaliamman Temple",
+     "lat": 22.52,
+     "lon": 88.34194,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathrakaliamman_Temple",
+     "wikidata": "Q15265664",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-mandir",
+     "parentName": "Jor Mandir",
+     "name": "Radha Madhab Temple",
+     "lat": 23.05961,
+     "lon": 87.32452,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Madhab_Temple",
+     "wikidata": "Q56154613",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "west-bengal-jor-bangla-temple",
+     "parentName": "Jor Bangla Temple",
+     "name": "Radha Shyam Temple",
+     "lat": 23.07246,
+     "lon": 87.3264,
+     "category": "Temple",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Radha_Shyam_Temple",
+     "wikidata": "Q56154637",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Jeshorehwari Kali Temple",
+     "reason": "online api: outside state (Khulna Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khirachora Gopinatha Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mittheswarnath Shiv Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shikharji",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sindurmati Tirthadham",
+     "reason": "nemtron: belongs to Assam, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Banda",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Vedic Planetarium",
+     "reason": "duplicate of Temple of the Vedic Planetarium (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaidyanath Jyotirlinga",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arjundhara Dham",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baba Mukteshwarnath Dham",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baidyanath Dham",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basuki Nath Mahadev Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Basukinath Temple",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimshankar Temple",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhusandeswar Temple",
+     "reason": "online api: outside state (Odisha, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bishnupaduka, Dharan",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Budhasubba",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandika Sthan",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chauchala Chhota Govinda Mandir",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakneshwori Temple",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dantakali Temple",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ekteshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Temple, Pabna",
+     "reason": "online api: outside state (Rajshahi Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harihar Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Harinandeshwar Mahadev Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jharkhand Dham",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorbangla temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalachand Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaliya jue Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kantajew Temple",
+     "reason": "online api: outside state (Rangpur Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kapileshwar Temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshto Ray Temple, Bishnupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kichakeshwari Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kripamayee Kali Temple",
+     "reason": "merged into Vivekananda Setu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lachhuar Jain temple",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalji Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maa Pathrol Kali Temple, Madhupur",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Gopal Temple",
+     "reason": "merged into Bishnupur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madan Mohan Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleshwar Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manokamna Mandir",
+     "reason": "nemtron: belongs to Bihar, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marichi Temple",
+     "reason": "nemtron: belongs to Odisha, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohanpur Jagannath temple",
+     "reason": "duplicate of Jagannath Temple, Mohanpur (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mrinmoyee temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naulakha Temple, Deoghar",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pananchery Mudikkode Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchalingeshwar Temple",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathrakaliamman Temple",
+     "reason": "merged into Kalighat Kali Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Binod Temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Gobinda temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Madhab Temple",
+     "reason": "merged into Jor Mandir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Shyam Temple",
+     "reason": "merged into Jor Bangla Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raghunath temple",
+     "reason": "duplicate of Raghunatha Temple, Alangiri (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajarshi Janak Mandir",
+     "reason": "online api: outside state (Madhesh Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rankini Temple, Jadugora",
+     "reason": "online api: outside state (Jharkhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Santinath Siva temple",
+     "reason": "nemtron: belongs to Jharkhand, not West Bengal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhakeshwari Mata Temple, Kumortuli",
+     "reason": "district mismatch (Kolkata)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jatar Deul",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Keshabeshwar temple",
+     "reason": "district mismatch (North 24 Parganas)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Malleswara Shiva Temple",
+     "reason": "district mismatch (Paschim Medinipur)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 32,
- "merged": 3049,
+ "merged": 3085,
  "review": 673,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
