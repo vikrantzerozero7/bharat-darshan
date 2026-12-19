@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T08:46:47",
+ "generatedAt": "2026-12-19T08:54:18",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 2000,
+ "scanned": 2500,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -261,6 +261,123 @@
    "sources": [
     "seed",
     "district-seed"
+   ]
+  },
+  {
+   "name": "Mandohol Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Mandohol Dam is located in Ahmednagar district, which was renamed Ahilyanagar district in 2024.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Nilwande Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Nilwande Dam is located in Ahmednagar district, which was renamed Ahilyanagar district in 2024.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Afghan Church",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Afghan Church (Church of St John the Evangelist) is located in Colaba, Mumbai City district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Aksa Beach",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Aksa Beach is located in Malad, Mumbai Suburban district, Maharashtra.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lower Vaitarna Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Nashik",
+   "toState": "maharashtra",
+   "toDistrict": "Palghar",
+   "confidence": "high",
+   "reason": "Lower Vaitarna Dam is located on the Vaitarna River in Palghar district, not Nashik.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lonimavla Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Lonimavla Dam is in Ahmednagar district, renamed Ahilyanagar in 2024.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Mula Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Mula Dam is in Ahmednagar district, renamed Ahilyanagar in 2024.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Pabargad",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahmednagar",
+   "toState": "maharashtra",
+   "toDistrict": "Ahilyanagar",
+   "confidence": "high",
+   "reason": "Pabargad fort is in Ahmednagar district, now Ahilyanagar.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
    ]
   }
  ],
