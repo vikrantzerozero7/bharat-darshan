@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T08:39:00",
+ "generatedAt": "2026-12-19T08:46:47",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 1500,
+ "scanned": 2000,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -157,6 +157,111 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Chhatrapati Shivaji Maharaj Terminus",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "CSMT is located in the Mumbai City district (South Mumbai), not Mumbai Suburban district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tulja Bhavani Temple",
+   "fromState": "maharashtra",
+   "fromDistrict": "Dharashiv District",
+   "toState": "maharashtra",
+   "toDistrict": "Osmanabad",
+   "confidence": "high",
+   "reason": "Tulja Bhavani Temple is located in Tuljapur, which is in Osmanabad district (recently renamed Dharashiv district, but the revenue district is still officially Osmanabad).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Vajreshwari Temple",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Palghar",
+   "confidence": "high",
+   "reason": "Vajreshwari Temple is located in Vajreshwari town, which is in Palghar district (formerly part of Thane district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Dongri Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai Suburban",
+   "confidence": "high",
+   "reason": "Dongri Fort (also known as Dongri Hill Fort) is located in Dongri, Mumbai, which falls under Mumbai Suburban district, not Thane.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lalbaugcha Raja",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Lalbaugcha Raja is the famous Ganesh pandal located in Lalbaug, which falls under Mumbai City district (not Mumbai Suburban).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Siddhivinayak Temple, Mumbai",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Siddhivinayak Temple is located in Prabhadevi, which falls under Mumbai City district (not Mumbai Suburban).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Worli Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai Suburban",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Worli Fort is located in Worli, which is part of Mumbai City district (not Mumbai Suburban).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -165,6 +270,7 @@
   "arunachal-pradesh",
   "karnataka",
   "kerala",
+  "maharashtra",
   "manipur"
  ]
 }
