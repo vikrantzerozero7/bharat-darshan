@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:02:00",
+ "generatedAt": "2026-12-19T09:07:18",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 3000,
+ "scanned": 3500,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -438,6 +438,36 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Anamalai Tiger Reserve",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Tiruppur",
+   "toState": "tamil-nadu",
+   "toDistrict": "Coimbatore",
+   "confidence": "high",
+   "reason": "Tiger reserve primarily located in Coimbatore district (also extends to Tiruppur)",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Warangal Fort",
+   "fromState": "telangana",
+   "fromDistrict": "Warangal",
+   "toState": "telangana",
+   "toDistrict": "Hanamkonda",
+   "confidence": "high",
+   "reason": "Warangal Fort is located in Warangal city, which falls under Hanumakonda district after 2016 reorganization.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -449,6 +479,8 @@
   "maharashtra",
   "manipur",
   "mizoram",
-  "rajasthan"
+  "rajasthan",
+  "tamil-nadu",
+  "telangana"
  ]
 }
