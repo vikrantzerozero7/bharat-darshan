@@ -1,12 +1,12 @@
 /* ============================================================
    Bharat Darshan â€” service worker
    Offline app shell + state data + third-party assets.
-   Caches: bd-static-v46 (app), bd-runtime-v1 (cross-origin).
+   Caches: bd-static-v47 (app), bd-runtime-v1 (cross-origin).
    Dependency-free.
    ============================================================ */
 'use strict';
 
-var STATIC_CACHE = 'bd-static-v46';
+var STATIC_CACHE = 'bd-static-v47';
 var RUNTIME_CACHE = 'bd-runtime-v1';
 var SCOPE = new URL('./', self.location.href);
 var INDEX_URL = new URL('./index.html', SCOPE).href;
@@ -18,8 +18,7 @@ var APP_SHELL = [
   './js/i18n.js', './js/world-map.js', './js/pwa.js', './favicon.svg', './icon.svg', './manifest.webmanifest',
   './data/map/india-states.js', './data/map/india-districts.js',
   './data/index.json', './data/manifest.json', './data/coverage.json',
-  './data/changelog.json', './data/desc-i18n.json', './data/desc-i18n.json?v=20',
-  './data/search-index.json', './data/search-index.json?v=23'
+  './data/changelog.json'
 ];
 
 /* Lookup set for shell URLs (normalised against the SW scope). */
@@ -28,7 +27,7 @@ APP_SHELL.forEach(function (path) { SHELL_URLS[new URL(path, SCOPE).href] = true
 
 /* These data files are part of the shell; every other data/<slug>.json
    is a state dataset and uses stale-while-revalidate. */
-var SHELL_DATA = { 'index.json': true, 'manifest.json': true, 'coverage.json': true, 'changelog.json': true, 'desc-i18n.json': true, 'search-index.json': true };
+var SHELL_DATA = { 'index.json': true, 'manifest.json': true, 'coverage.json': true, 'changelog.json': true };
 
 /* Cross-origin GETs that are safe to store in the runtime cache. */
 var CROSS_ORIGINS = [

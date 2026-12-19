@@ -45,6 +45,7 @@ const app = {
   slug: 'rajasthan',
   datasets: {},
   descI18n: null,
+  descI18nLoading: null,
   places: [],
   searchPlaces: null,
   searchLoading: null,
@@ -403,12 +404,106 @@ function hydratePlace(place) {
   return place._hydrating;
 }
 
-// All-India index sirf pehli search par load hota hai — initial load halka rehta hai.
+/* Compact columnar search index (~2.5 MB) ko wapas place objects me decode
+   karta hai. Purane object-list format ({ places: [...] }) par bhi kaam karta hai. */
+function decodeSearchIndex(data) {
+  if (!data) return [];
+  if (Array.isArray(data.places)) return data.places;
+  const cols = data.cols;
+  if (!cols || !Array.isArray(cols.n)) return [];
+  const states = data.states || [];
+  const districts = data.districts || [];
+  const categories = data.categories || [];
+  const tags = data.tags || [];
+  const bests = data.bests || [];
+  const dates = data.dates || [];
+  const sources = data.sources || [];
+  const highlightsDict = data.highlights || [];
+  const langs = data.langs || [];
+  const prefixes = data.imgPrefixes || [];
+  const ln = data.ln || {};
+  const hl = data.hl || {};
+  const wt = data.wt || {};
+  const ids = data.ids || {};
+  const tagListMode = data.tagMode === 'list';
+  const total = Number.isFinite(data.total) ? data.total : cols.n.length;
+  const decodeImage = (value) => {
+    if (!value) return '';
+    const bar = value.indexOf('|');
+    if (bar > 0) {
+      const pi = Number(value.slice(0, bar));
+      if (Number.isInteger(pi) && prefixes[pi]) {
+        return prefixes[pi] + value.slice(bar + 1);
+      }
+    }
+    return value;
+  };
+  const out = new Array(total);
+  for (let i = 0; i < total; i += 1) {
+    const st = states[cols.s[i]] || {};
+    const slug = cols.l[i] || '';
+    const stateSlug = st.slug || '';
+    const name = cols.n[i] || '';
+    const localNames = {};
+    const lnv = ln[i];
+    if (lnv) {
+      for (let j = 0; j + 1 < lnv.length; j += 2) {
+        if (langs[lnv[j]] !== undefined) localNames[langs[lnv[j]]] = lnv[j + 1];
+      }
+    }
+    let placeTags;
+    if (tagListMode) {
+      placeTags = (cols.g[i] || []).map((ti) => tags[ti]).filter(Boolean);
+    } else {
+      const mask = Number(cols.g[i]) || 0;
+      placeTags = [];
+      for (let ti = 0; ti < tags.length; ti += 1) {
+        if (mask & (1 << ti)) placeTags.push(tags[ti]);
+      }
+    }
+    const placeHighlights = (hl[i] || []).map((hi) => highlightsDict[hi]).filter(Boolean);
+    const source = (sources[cols.sr[i]] || []).slice();
+    const derivedId = stateSlug && slug ? `${stateSlug}-${slug}` : '';
+    out[i] = {
+      id: Object.prototype.hasOwnProperty.call(ids, i) ? ids[i] : derivedId,
+      name,
+      slug,
+      state: st.state || '',
+      stateSlug,
+      district: districts[cols.d[i]] || '',
+      category: categories[cols.c[i]] || '',
+      lat: cols.y[i],
+      lon: cols.x[i],
+      desc: cols.t[i] || '',
+      best: bests[cols.b[i]] || '',
+      highlights: placeHighlights,
+      localNames,
+      image: decodeImage(cols.im[i] || ''),
+      wikiTitle: Object.prototype.hasOwnProperty.call(wt, i) ? wt[i] : name,
+      source,
+      discoveredAt: dates[cols.dt[i]] || '',
+      tags: placeTags
+    };
+  }
+  return out;
+}
+
+async function loadDescI18n() {
+  if (app.descI18n) return app.descI18n;
+  if (app.descI18nLoading) return app.descI18nLoading;
+  app.descI18nLoading = fetchJson('data/desc-i18n.json?v=20')
+    .then((data) => { app.descI18n = data || {}; return app.descI18n; })
+    .catch(() => null)
+    .finally(() => { app.descI18nLoading = null; });
+  return app.descI18nLoading;
+}
+
+// All-India index par pehli All-India render/search par load hota hai.
 async function loadSearchIndex() {
   if (app.searchPlaces) return;
   if (app.searchLoading) return app.searchLoading;
-  app.searchLoading = fetchJson(`data/search-index.json?v=23`)
-    .then((data) => { app.searchPlaces = data.places || []; })
+  app.searchLoading = fetchJson(`data/search-index.json?v=24`)
+    .then((data) => { app.searchPlaces = decodeSearchIndex(data); })
     .catch(() => { app.searchPlaces = []; })
     .finally(() => { app.searchLoading = null; });
   return app.searchLoading;
@@ -536,13 +631,9 @@ async function boot() {
     return;
   }
 
-  // Description translations are optional — older/offline copies still work.
-  try {
-    app.descI18n = await fetchJson('data/desc-i18n.json?v=20');
-  } catch (err) {
-    app.descI18n = null;
-  }
-
+  // Description translations sirf non-Hinglish language me chahiye; default
+  // Hinglish par 5+ MB ki file load nahi hoti (switch par lazy aati hai).
+  if (tLang() !== 'hinglish') await loadDescI18n();
 
   const totalDistricts = new Set();
   app.index.states.forEach((s) => s.districts.forEach((d) => totalDistricts.add(s.slug + d)));
@@ -1732,8 +1823,9 @@ function enableNearMe(mode) {
 
 /* ------------------------------------------------------------- go */
 
-window.addEventListener('bd:langchange', () => {
+window.addEventListener('bd:langchange', async () => {
   if (!app.index) return;
+  if (tLang() !== 'hinglish' && !app.descI18n) await loadDescI18n();
   renderStateTabs();
   buildStateFilterOptions();
   buildChips();
