@@ -370,7 +370,7 @@ async function loadState(slug) {
   try {
     // State tab bhi All-India jaisa compact cards file load kare. Full
     // gallery/nearby/links record modal khulne par hydratePlace layega.
-    data = await fetchJson(`data/cards/${slug}.json?v=1`);
+    data = await fetchJson(`data/cards/${slug}.json?v=2`);
   } catch (err) {
     // Purane deploy / missing compact file par full state file fallback.
     data = await fetchJson(`data/${slug}.json?v=20`);
@@ -407,7 +407,7 @@ function hydratePlace(place) {
 async function loadSearchIndex() {
   if (app.searchPlaces) return;
   if (app.searchLoading) return app.searchLoading;
-  app.searchLoading = fetchJson(`data/search-index.json?v=22`)
+  app.searchLoading = fetchJson(`data/search-index.json?v=23`)
     .then((data) => { app.searchPlaces = data.places || []; })
     .catch(() => { app.searchPlaces = []; })
     .finally(() => { app.searchLoading = null; });
