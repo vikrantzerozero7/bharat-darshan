@@ -544,6 +544,7 @@ async function boot() {
   }
 
   bindEvents();
+  bindStateSwipe();
   setupScrollCover();
   syncUrl();
 }
@@ -573,6 +574,26 @@ function renderStateTabs() {
         ${esc(shortState(s.state))}
       </button>`),
   ].join('');
+  scrollActiveStateTab();
+}
+
+function scrollActiveStateTab() {
+  const wrap = $('#stateTabs');
+  if (!wrap) return;
+  const active = wrap.querySelector('button[aria-pressed="true"]');
+  if (!active) return;
+  requestAnimationFrame(() => {
+    if (!wrap.clientWidth) return;
+    const wrapRect = wrap.getBoundingClientRect();
+    const btnRect = active.getBoundingClientRect();
+    const target = wrap.scrollLeft + (btnRect.left - wrapRect.left)
+      - (wrap.clientWidth - btnRect.width) / 2;
+    if (typeof wrap.scrollTo === 'function') {
+      wrap.scrollTo({ left: Math.max(0, target), behavior: 'smooth' });
+    } else {
+      wrap.scrollLeft = Math.max(0, target);
+    }
+  });
 }
 
 function buildStateFilterOptions() {
@@ -630,6 +651,82 @@ async function switchState(slug, scroll = true) {
   buildDistricts();
   render();
   if (scroll) $('#resultsTitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* State tabs strip screen par dikh rahi ho tabhi left/right swipe se
+   agla/pichhla state khule. Swipe page ke kisi bhi hisse par ho sakta hai
+   (inputs, chips, modal, map aur gallery ko chhod kar). */
+function isStateBarVisible() {
+  const bar = $('#stateBar');
+  if (!bar) return false;
+  const r = bar.getBoundingClientRect();
+  const vh = window.innerHeight || document.documentElement.clientHeight;
+  if (r.width <= 0 || r.height <= 0) return false;
+  const visibleTop = Math.max(r.top, 66);
+  const visibleBottom = Math.min(r.bottom, vh);
+  if (visibleBottom - visibleTop < Math.min(28, r.height * 0.5)) return false;
+  const cs = getComputedStyle(bar);
+  if (cs.display === 'none' || cs.visibility === 'hidden') return false;
+  const opacity = Number(cs.opacity);
+  if (Number.isFinite(opacity) && opacity < 0.2) return false;
+  return true;
+}
+
+function swipeState(dir) {
+  if (!app.index) return;
+  const slugs = ['all', ...app.index.states.map((s) => s.slug)];
+  const idx = slugs.indexOf(app.slug);
+  if (idx < 0) return;
+  const next = slugs[idx + dir];
+  if (!next) return;
+  switchState(next, false);
+}
+
+function bindStateSwipe() {
+  let touch = null;
+  const ignored = (el) => !!(el && el.closest(
+    'input, textarea, select, [contenteditable="true"], .modal, .gallery-strip, .leaflet-container, #categoryChips, #tagChips'
+  ));
+
+  window.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1 || ignored(e.target) || $('#modal')?.classList.contains('open')) {
+      touch = null;
+      return;
+    }
+    const t = e.touches[0];
+    touch = { x: t.clientX, y: t.clientY, time: Date.now(), horizontal: false };
+  }, { passive: true });
+
+  window.addEventListener('touchmove', (e) => {
+    if (!touch || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    const dx = t.clientX - touch.x;
+    const dy = t.clientY - touch.y;
+    if (!touch.horizontal) {
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+      if (Math.abs(dx) <= Math.abs(dy) * 1.3) { touch = null; return; }
+      if (!isStateBarVisible()) { touch = null; return; }
+      touch.horizontal = true;
+    }
+    if (e.cancelable) e.preventDefault();
+  }, { passive: false });
+
+  window.addEventListener('touchend', (e) => {
+    if (!touch) return;
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t) { touch = null; return; }
+    const dx = t.clientX - touch.x;
+    const dy = t.clientY - touch.y;
+    const elapsed = Date.now() - touch.time;
+    const horizontal = touch.horizontal;
+    touch = null;
+    if (!horizontal) return;
+    if (Math.abs(dx) < 64 || Math.abs(dx) <= Math.abs(dy) * 1.5 || elapsed > 1200) return;
+    if (!isStateBarVisible()) return;
+    swipeState(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  window.addEventListener('touchcancel', () => { touch = null; }, { passive: true });
 }
 
 function buildChips() {
@@ -758,9 +855,11 @@ function render() {
   const stateMeta = app.index.states.find((s) => s.slug === app.slug) || { state: '' };
   const hasQuery = !!app.query.trim();
 
-  $('#resultsTitle').textContent = hasQuery ? 'Search results' : (app.slug === 'all' ? 'All India' : tState(stateMeta.state));
-  $('#resultsCount').innerHTML = `<b>${list.length}</b> ${list.length === 1 ? t('place') : t('places')} `
-    + `${hasQuery ? `${t('forQuery')} “${esc(app.query.trim())}”` : ''}`;
+  const queryText = app.query.trim();
+  $('#resultsTitle').textContent = hasQuery
+    ? `Search results for ${queryText}`
+    : (app.slug === 'all' ? 'All India' : tState(stateMeta.state));
+  $('#resultsCount').innerHTML = `<b>${list.length}</b> ${list.length === 1 ? t('place') : t('places')}`;
 
   const dot = $('#filterActiveDot');
   if (dot) dot.hidden = !(app.stateFilter !== 'All' || app.district !== 'All');
@@ -1212,10 +1311,13 @@ function bindEvents() {
     const slug = value === 'All' ? 'all' : value;
     app.stateFilter = value;
     app.district = 'All';
+    // Funnel filter lagte hi category tab "All places" par aa jaye.
+    app.category = 'All';
     if (slug !== app.slug) {
       await switchState(slug, false);
     } else {
       buildStateFilterOptions();
+      buildChips();
       buildDistricts();
       render();
     }
@@ -1260,6 +1362,9 @@ function bindEvents() {
   // district + sort
   $('#districtSelect')?.addEventListener('change', (e) => {
     app.district = e.target.value;
+    // Funnel filter lagte hi category tab "All places" par aa jaye.
+    app.category = 'All';
+    buildChips();
     render();
   });
 
@@ -1281,7 +1386,7 @@ function bindEvents() {
     searchTimer = setTimeout(async () => {
       app.query = value;
       if (value.trim() && !app.searchPlaces) {
-        $('#resultsTitle').textContent = 'Search results';
+        $('#resultsTitle').textContent = `Search results for ${value.trim()}`;
         renderSkeletons();
         await loadSearchIndex();
         if (app.query === value) render();
