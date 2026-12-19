@@ -288,6 +288,7 @@
     districtLabels: [],
     lastLabelK: 0,
     view: { k: 1, x: 0, y: 0 },
+    worldBaseK: 0,
     worldFeatures: null,
     statesFeatures: null
   };
@@ -731,14 +732,26 @@
     globeTapAction = item;
   }
 
-  /* Globe (world) par double tap/click se tapped point ke aas-paas hi zoom
-     hota hai. Zoom out: two-finger tap (touch) ya Shift + double-click. */
-  function globeDoubleTapZoom(cx, cy, zoomOut) {
+  /* Globe (world) par single-finger double tap toggle karta hai:
+     base view par pehla double tap tapped point ke around ~1.7x zoom in,
+     zoomed-in view par agla double tap utna hi zoom out. Explicit zoom-out
+     (two-finger tap / Shift + double-click) hamesha bahar le jata hai. */
+  function globeDoubleTapZoom(cx, cy, forceZoomOut) {
     if (!ctx.svg || ctx.busy || ctx.animating) return;
     if (!isFinite(cx) || !isFinite(cy)) return;
     cancelZoomAnim();
     hideTip();
-    const factor = zoomOut ? (1 / DOUBLE_TAP_ZOOM) : DOUBLE_TAP_ZOOM;
+    const baseK = ctx.worldBaseK > 0 ? ctx.worldBaseK : 0;
+    const isZoomedIn = baseK > 0
+      ? ctx.view.k > baseK * 1.04
+      : ctx.view.k > 1.04;
+    const zoomOut = forceZoomOut === true ? true : isZoomedIn;
+    let factor = zoomOut ? (1 / DOUBLE_TAP_ZOOM) : DOUBLE_TAP_ZOOM;
+    if (zoomOut && baseK > 0) {
+      // Zoom out kabhi base globe view se chhota na ho.
+      const minFactor = baseK / ctx.view.k;
+      if (minFactor > factor) factor = minFactor;
+    }
     zoomAbout(factor, cx, cy);
     ctx.suppressUntil = performance.now() + 280;
   }
@@ -1127,6 +1140,7 @@
         ctx.levelBounds = sphereBounds();
         drawWorld(features);
         zoomTo(features, 0);
+        ctx.worldBaseK = ctx.view.k;
         showLoading('');
         ctx.level = 0;
         setCanvasLevel(0);
@@ -1684,11 +1698,11 @@
           type === lastGlobeTap.type &&
           now - lastGlobeTap.time <= GLOBE_DTAP_WINDOW &&
           Math.hypot(event.clientX - lastGlobeTap.cx, event.clientY - lastGlobeTap.cy) <= GLOBE_DTAP_DIST) {
-        const zoomOut = type === 'mouse' && event.shiftKey;
+        const forceZoomOut = type === 'mouse' && event.shiftKey;
         lastGlobeTap = null;
         cancelGlobeTapAction();
         suppressClickSoon();
-        globeDoubleTapZoom(p[0], p[1], zoomOut);
+        globeDoubleTapZoom(p[0], p[1], forceZoomOut);
         return;
       }
       lastGlobeTap = {
