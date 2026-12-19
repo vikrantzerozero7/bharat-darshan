@@ -503,6 +503,11 @@ main { max-width: var(--max); margin: 0 auto; padding: 26px 20px 60px; }
 .distance-pill { color: var(--accent); font-weight: 700; }
 .distance-pill.distance-unknown { color: var(--muted); font-weight: 600; font-style: italic; }
 
+/* All India me hazaaron cards: offscreen cards ka layout/paint skip karo. */
+.card { content-visibility: auto; contain-intrinsic-size: auto 340px; }
+.load-more-wrap { display: flex; justify-content: center; padding: 22px 16px 10px; }
+.load-more-btn { min-width: 220px; }
+
 /* skeleton */
 .skeleton {
   border-radius: var(--radius); overflow: hidden;

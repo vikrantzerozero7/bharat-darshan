@@ -1,12 +1,12 @@
 /* ============================================================
    Bharat Darshan â€” service worker
    Offline app shell + state data + third-party assets.
-   Caches: bd-static-v36 (app), bd-runtime-v1 (cross-origin).
+   Caches: bd-static-v37 (app), bd-runtime-v1 (cross-origin).
    Dependency-free.
    ============================================================ */
 'use strict';
 
-var STATIC_CACHE = 'bd-static-v36';
+var STATIC_CACHE = 'bd-static-v37';
 var RUNTIME_CACHE = 'bd-runtime-v1';
 var SCOPE = new URL('./', self.location.href);
 var INDEX_URL = new URL('./index.html', SCOPE).href;
@@ -19,7 +19,7 @@ var APP_SHELL = [
   './data/map/india-states.js', './data/map/india-districts.js',
   './data/index.json', './data/manifest.json', './data/coverage.json',
   './data/changelog.json', './data/desc-i18n.json', './data/desc-i18n.json?v=20',
-  './data/search-index.json', './data/search-index.json?v=20'
+  './data/search-index.json', './data/search-index.json?v=21'
 ];
 
 /* Lookup set for shell URLs (normalised against the SW scope). */

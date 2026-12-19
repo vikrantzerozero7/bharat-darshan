@@ -61,8 +61,14 @@ const app = {
   tiles: null,
   cluster: null,
   initMapDone: false,
-  openId: null
+  openId: null,
+  renderList: [],
+  rendered: 0
 };
+
+// All India me 5,700+ cards ek saath render karne se page lag karta tha.
+// Pehle sirf itne cards, baaki scroll/click par chunks me append hote hain.
+const GRID_PAGE_SIZE = 60;
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -360,16 +366,34 @@ async function loadState(slug) {
   }
   renderSkeletons();
   const data = await fetchJson(`data/${slug}.json?v=20`);
+  (data.places || []).forEach((p) => { p._fullLoaded = true; });
   app.datasets[slug] = data;
   app.places = data.places;
   return data;
+}
+
+// All-India index compact hai (gallery/nearby/links hata kar). Modal khulne
+// par us place ka full state record background me load karke merge karte hain.
+function hydratePlace(place) {
+  if (!place || place._fullLoaded || !place.stateSlug) return Promise.resolve(place);
+  if (place._hydrating) return place._hydrating;
+  place._hydrating = fetchJson(`data/${place.stateSlug}.json?v=20`)
+    .then((data) => {
+      const full = (data.places || []).find((p) => p.id === place.id || p.slug === place.slug);
+      if (full) Object.assign(place, full, { _fullLoaded: true });
+      else place._fullLoaded = true;
+      return place;
+    })
+    .catch(() => place)
+    .finally(() => { place._hydrating = null; });
+  return place._hydrating;
 }
 
 // All-India index sirf pehli search par load hota hai — initial load halka rehta hai.
 async function loadSearchIndex() {
   if (app.searchPlaces) return;
   if (app.searchLoading) return app.searchLoading;
-  app.searchLoading = fetchJson(`data/search-index.json?v=20`)
+  app.searchLoading = fetchJson(`data/search-index.json?v=21`)
     .then((data) => { app.searchPlaces = data.places || []; })
     .catch(() => { app.searchPlaces = []; })
     .finally(() => { app.searchLoading = null; });
@@ -743,6 +767,8 @@ function render() {
 
   if (app.view === 'map') {
     $('#grid').style.display = 'none';
+    const lm = $('#loadMoreWrap');
+    if (lm) lm.hidden = true;
     renderMap(list);
   } else {
     $('#mapShell').classList.remove('is-active');
@@ -801,13 +827,68 @@ function cardHtml(place, index) {
     </article>`;
 }
 
-function renderGrid(list) {
+function ensureLoadMore() {
+  let wrap = $('#loadMoreWrap');
+  if (wrap) return wrap;
   const grid = $('#grid');
-  if (!list.length) {
-    grid.innerHTML = emptyHtml();
+  if (!grid || !grid.parentNode) return null;
+  wrap = document.createElement('div');
+  wrap.id = 'loadMoreWrap';
+  wrap.className = 'load-more-wrap';
+  wrap.hidden = true;
+  wrap.innerHTML = '<button class="btn btn-outline load-more-btn" id="loadMoreBtn" type="button"></button>';
+  grid.insertAdjacentElement('afterend', wrap);
+  return wrap;
+}
+
+function updateLoadMore() {
+  const wrap = ensureLoadMore();
+  if (!wrap) return;
+  const total = (app.renderList || []).length;
+  const remaining = total - app.rendered;
+  if (remaining <= 0) {
+    wrap.hidden = true;
     return;
   }
-  grid.innerHTML = list.map(cardHtml).join('');
+  wrap.hidden = false;
+  const btn = $('#loadMoreBtn', wrap);
+  if (btn) btn.textContent = `Aur places dikhayein (${remaining} baaki)`;
+}
+
+function appendGridCards(count = GRID_PAGE_SIZE) {
+  const grid = $('#grid');
+  const list = app.renderList || [];
+  const start = app.rendered;
+  const end = Math.min(list.length, start + count);
+  if (!grid || start >= end) return;
+  const html = list.slice(start, end).map((p, i) => cardHtml(p, start + i)).join('');
+  grid.insertAdjacentHTML('beforeend', html);
+  app.rendered = end;
+  updateLoadMore();
+}
+
+function maybeLoadMore() {
+  if (app.view !== 'grid') return;
+  const wrap = $('#loadMoreWrap');
+  if (!wrap || wrap.hidden) return;
+  const rect = wrap.getBoundingClientRect();
+  if (rect.top < window.innerHeight + 700) appendGridCards();
+}
+
+function renderGrid(list) {
+  const grid = $('#grid');
+  app.renderList = list;
+  app.rendered = 0;
+  if (!list.length) {
+    grid.innerHTML = emptyHtml();
+    updateLoadMore();
+    return;
+  }
+  grid.innerHTML = '';
+  updateLoadMore();
+  appendGridCards();
+  // Chhote viewport par sentinel pehle hi paas ho sakta hai; next frame check.
+  requestAnimationFrame(maybeLoadMore);
 }
 
 function emptyHtml() {
@@ -1037,6 +1118,14 @@ function openModal(place, updateHash = true) {
   $('.modal-close', modal)?.focus();
 
   if (updateHash) syncUrl(place.id);
+
+  // Compact all-India record se khula modal: full state record load karke
+  // gallery/nearby/links complete karo (ek hi baar).
+  if (!place._fullLoaded && place.stateSlug) {
+    hydratePlace(place).then(() => {
+      if (app.openId === place.id && $('#modal').classList.contains('open')) openModal(place, false);
+    });
+  }
 }
 
 function closeModal() {
@@ -1226,6 +1315,12 @@ function bindEvents() {
       installLink.hidden = true;
     });
   }
+
+  // Infinite-ish load more: scroll sentinel ke paas aane par next chunk.
+  window.addEventListener('scroll', maybeLoadMore, { passive: true });
+  $('#resultsShell')?.addEventListener('click', (e) => {
+    if (e.target.closest('#loadMoreBtn')) appendGridCards();
+  });
 
   // grid interactions
   $('#grid').addEventListener('click', (e) => {
