@@ -1,17 +1,17 @@
 # Coverage report
 
-Generated: 2026-12-19T08:09:08
+Generated: 2026-12-19T09:50:38
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
 | State | Places | Photos | Districts | Categories | Review queue | Cells with places |
 |---|---:|---:|---:|---:|---:|---:|
 | Andhra Pradesh | 188 | 171 | 26/28 | 13 | 24 | 53/238 |
-| Arunachal Pradesh | 48 | 34 | 17/27 | 10 | 23 | 21/78 |
+| Arunachal Pradesh | 47 | 33 | 16/27 | 10 | 24 | 21/78 |
 | Assam | 81 | 77 | 23/35 | 10 | 7 | 24/153 |
 | Bihar | 126 | 102 | 28/37 | 14 | 8 | 33/84 |
 | Chhattisgarh | 203 | 80 | 29/33 | 13 | 18 | 40/126 |
-| Goa | 114 | 100 | 3/3 | 10 | 8 | 5/6 |
+| Goa | 114 | 101 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 208 | 175 | 33/34 | 15 | 13 | 67/130 |
 | Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
 | Himachal Pradesh | 117 | 109 | 10/12 | 10 | 9 | 20/48 |
@@ -20,8 +20,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kerala | 753 | 658 | 14/14 | 13 | 19 | 24/60 |
 | Madhya Pradesh | 261 | 230 | 50/57 | 13 | 21 | 76/247 |
 | Maharashtra | 650 | 474 | 39/36 | 15 | 47 | 106/221 |
-| Manipur | 31 | 27 | 10/17 | 8 | 25 | 8/35 |
-| Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
+| Manipur | 31 | 27 | 9/17 | 8 | 25 | 8/35 |
+| Meghalaya | 34 | 30 | 8/12 | 9 | 22 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
 | Odisha | 168 | 145 | 29/30 | 12 | 8 | 48/130 |
@@ -67,7 +67,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Arunachal Pradesh
 
-**Districts with zero published places:** Bichom, East Kameng, Kamle, Keyi Panyor, Kurung Kumey, Lepa Rada, Longding, Siang, Tirap, West Siang
+**Districts with zero published places:** Anjaw, Bichom, East Kameng, Kamle, Keyi Panyor, Kurung Kumey, Lepa Rada, Longding, Siang, Tirap, West Siang
 
 **Categories missing entirely:** Palace, Cave, Stepwell, Garden, Desert, Heritage Town
 
@@ -75,6 +75,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
+| Nongmaiching Reserved Forest | Anjaw | Wildlife | article, wikipedia |
 | Thanga | West Siang | Lake | article, wikipedia |
 | Ajan Peer Dargah | Anjaw | Dargah | review-retry |
 | Anmu Cuo | Anjaw | Lake | review-retry |
@@ -86,7 +87,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Dzong of Lhuntse | Lhuntse | Fort | review-retry |
 | Fort Hertz | Anjaw | Fort | review-retry |
 | Geqen Co | Anjaw | Lake | review-retry |
-| Gyazakhang | Anjaw | Temple | review-retry |
 
 ## Assam
 
@@ -345,7 +345,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Manipur
 
-**Districts with zero published places:** Chandel, Churachandpur, Imphal, Jiribam, Kamjong, Kangpokpi, Noney
+**Districts with zero published places:** Chandel, Churachandpur, Imphal, Jiribam, Kamjong, Kangpokpi, Noney, Senapati
 
 **Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Dargah, Desert, Heritage Town, Nature
 
@@ -383,11 +383,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chakrashila Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Madina Mosque, Shillong | East Khasi Hills | Monument | geosearch, wikipedia |
 | Navagraha Mandir, Guwahati | — | Temple | wikidata, wikipedia |
+| North Karbi-Anglong Wildlife Sanctuary | West Jaintia Hills | Wildlife | wikidata, wikipedia |
 | Rudreswar Temple | — | Temple | wikidata, wikipedia |
 | Shri Kedar Temple | — | Temple | wikidata, wikipedia |
 | Silsako Lake | — | Lake | wikidata, wikipedia |
 | Amchang Wildlife Sanctuary | East Garo Hills | Wildlife | review-retry |
-| Bileswar Temple | East Garo Hills | Temple | review-retry |
 
 ## Mizoram
 

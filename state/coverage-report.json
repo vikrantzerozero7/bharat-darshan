@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:09:08",
+ "generatedAt": "2026-12-19T09:50:38",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -560,9 +560,9 @@
   "arunachal-pradesh": {
    "state": "Arunachal Pradesh",
    "slug": "arunachal-pradesh",
-   "places": 48,
-   "photos": 34,
-   "districtsCovered": 17,
+   "places": 47,
+   "photos": 33,
+   "districtsCovered": 16,
    "districtsReference": 27,
    "districts": {
     "Tawang": 11,
@@ -577,13 +577,13 @@
     "Shi Yomi": 2,
     "Upper Siang": 2,
     "Upper Subansiri": 2,
-    "Anjaw": 1,
     "Changlang": 1,
     "Dibang Valley": 1,
     "Kra Daadi": 1,
     "Namsai": 1
    },
    "missingDistricts": [
+    "Anjaw",
     "Bichom",
     "East Kameng",
     "Kamle",
@@ -597,7 +597,7 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Wildlife": 17,
+    "Wildlife": 16,
     "Hill Station": 9,
     "Temple": 5,
     "Waterfall": 5,
@@ -621,7 +621,6 @@
      "West Kameng": 3,
      "Lohit": 2,
      "Upper Siang": 2,
-     "Anjaw": 1,
      "Changlang": 1,
      "Dibang Valley": 1,
      "East Siang": 1,
@@ -680,8 +679,24 @@
     "cellsWithPlaces": 21,
     "cellsWithCandidates": 36
    },
-   "reviewQueue": 23,
+   "reviewQueue": 24,
    "famousGaps": [
+    {
+     "name": "Nongmaiching Reserved Forest",
+     "district": "Anjaw",
+     "category": "Wildlife",
+     "reasons": [
+      "no coords"
+     ],
+     "signals": [
+      "article",
+      "wikipedia"
+     ],
+     "score": 3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nongmaiching_Reserved_Forest",
+     "lat": null,
+     "lon": null
+    },
     {
      "name": "Thanga",
      "district": "West Siang",
@@ -2058,7 +2073,7 @@
    "state": "Goa",
    "slug": "goa",
    "places": 114,
-   "photos": 100,
+   "photos": 101,
    "districtsCovered": 3,
    "districtsReference": 3,
    "districts": {
@@ -2119,8 +2134,8 @@
      "South Goa": 1
     },
     "Lake": {
-     "Kushavati": 1,
-     "North Goa": 1
+     "North Goa": 1,
+     "Kushavati": 1
     },
     "Cave": {
      "South Goa": 1
@@ -5827,10 +5842,10 @@
      "Satara": 2,
      "Ahmednagar": 1,
      "Buldhana": 1,
-     "Dharashiv": 1,
      "Dhule": 1,
      "Latur": 1,
      "Nagpur": 1,
+     "Dharashiv": 1,
      "Sangli": 1,
      "Solapur": 1,
      "Washim": 1
@@ -6447,16 +6462,15 @@
    "slug": "manipur",
    "places": 31,
    "photos": 27,
-   "districtsCovered": 10,
+   "districtsCovered": 9,
    "districtsReference": 17,
    "districts": {
     "Bishnupur": 12,
     "Imphal West": 6,
-    "Imphal East": 4,
+    "Imphal East": 5,
     "Kakching": 2,
     "Ukhrul": 2,
     "Pherzawl": 1,
-    "Senapati": 1,
     "Tamenglong": 1,
     "Tengnoupal": 1,
     "Thoubal": 1
@@ -6468,14 +6482,15 @@
     "Jiribam",
     "Kamjong",
     "Kangpokpi",
-    "Noney"
+    "Noney",
+    "Senapati"
    ],
    "extraDistricts": [],
    "categories": {
     "Monument": 8,
-    "Temple": 7,
+    "Temple": 6,
+    "Wildlife": 5,
     "Lake": 4,
-    "Wildlife": 4,
     "Museum": 3,
     "Fort": 2,
     "Hill Station": 2,
@@ -6501,18 +6516,18 @@
     "Temple": {
      "Bishnupur": 3,
      "Imphal West": 2,
-     "Kakching": 1,
-     "Senapati": 1
+     "Kakching": 1
+    },
+    "Wildlife": {
+     "Bishnupur": 2,
+     "Imphal East": 1,
+     "Tengnoupal": 1,
+     "Ukhrul": 1
     },
     "Lake": {
      "Bishnupur": 2,
      "Kakching": 1,
      "Pherzawl": 1
-    },
-    "Wildlife": {
-     "Bishnupur": 2,
-     "Tengnoupal": 1,
-     "Ukhrul": 1
     },
     "Museum": {
      "Bishnupur": 2,
@@ -6918,13 +6933,13 @@
   "meghalaya": {
    "state": "Meghalaya",
    "slug": "meghalaya",
-   "places": 35,
+   "places": 34,
    "photos": 30,
    "districtsCovered": 8,
    "districtsReference": 12,
    "districts": {
     "East Khasi Hills": 16,
-    "West Jaintia Hills": 5,
+    "West Jaintia Hills": 4,
     "West Garo Hills": 4,
     "South Garo Hills": 3,
     "East Jaintia Hills": 2,
@@ -6941,7 +6956,7 @@
    "extraDistricts": [],
    "categories": {
     "Waterfall": 10,
-    "Wildlife": 7,
+    "Wildlife": 6,
     "Monument": 4,
     "Cave": 3,
     "Nature": 3,
@@ -6970,8 +6985,7 @@
      "East Jaintia Hills": 1,
      "Ri-Bhoi": 1,
      "West Khasi Hills": 1,
-     "West Garo Hills": 1,
-     "West Jaintia Hills": 1
+     "West Garo Hills": 1
     },
     "Monument": {
      "East Khasi Hills": 2,
@@ -7009,7 +7023,7 @@
     "cellsWithPlaces": 12,
     "cellsWithCandidates": 18
    },
-   "reviewQueue": 21,
+   "reviewQueue": 22,
    "famousGaps": [
     {
      "name": "Basistha Temple",
@@ -7125,6 +7139,22 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Navagraha_Mandir,_Guwahati",
      "lat": 26.19092,
      "lon": 91.76525
+    },
+    {
+     "name": "North Karbi-Anglong Wildlife Sanctuary",
+     "district": "West Jaintia Hills",
+     "category": "Wildlife",
+     "reasons": [
+      "no reusable photo"
+     ],
+     "signals": [
+      "wikidata",
+      "wikipedia"
+     ],
+     "score": 5,
+     "wikiUrl": "https://en.wikipedia.org/wiki/North_Karbi-Anglong_Wildlife_Sanctuary",
+     "lat": 25.55,
+     "lon": 92.16667
     },
     {
      "name": "Rudreswar Temple",
@@ -9397,9 +9427,9 @@
     "Salem": 13,
     "Chengalpattu": 11,
     "Tiruvannamalai": 11,
+    "Tiruppur": 10,
     "Dindigul": 10,
     "Vellore": 10,
-    "Tiruppur": 10,
     "Ariyalur": 8,
     "Virudhunagar": 8,
     "Karur": 7,
@@ -9528,10 +9558,10 @@
      "Chennai": 3,
      "Ramanathapuram": 3,
      "Erode": 2,
+     "Tiruppur": 1,
      "Kanyakumari": 1,
      "Nilgiris": 1,
-     "Tirunelveli": 1,
-     "Tiruppur": 1
+     "Tirunelveli": 1
     },
     "Museum": {
      "Chennai": 3,
@@ -9919,8 +9949,8 @@
     "Lake": 21,
     "Wildlife": 11,
     "Garden": 8,
-    "Palace": 8,
     "Fort": 8,
+    "Palace": 8,
     "Museum": 6,
     "Waterfall": 5,
     "Nature": 3,
@@ -9994,19 +10024,19 @@
      "Hyderabad": 7,
      "Hanamkonda": 1
     },
-    "Palace": {
-     "Hyderabad": 7,
-     "Karimnagar": 1
-    },
     "Fort": {
+     "Warangal": 1,
      "Hyderabad": 1,
      "Karimnagar": 1,
      "Mancherial": 1,
      "Medak": 1,
      "Nizamabad": 1,
      "Peddapalli": 1,
-     "Warangal": 1,
      "Yadadri Bhuvanagiri": 1
+    },
+    "Palace": {
+     "Hyderabad": 7,
+     "Karimnagar": 1
     },
     "Museum": {
      "Hyderabad": 4,
@@ -12538,8 +12568,8 @@
    ],
    "extraDistricts": [],
    "categories": {
-    "Museum": 4,
     "Monument": 4,
+    "Museum": 4,
     "Nature": 3,
     "Lake": 3,
     "Temple": 2,
@@ -12559,14 +12589,14 @@
     "Desert"
    ],
    "matrix": {
-    "Museum": {
-     "Leh": 3,
-     "Kargil": 1
-    },
     "Monument": {
      "Kargil": 2,
      "Drass": 1,
      "Leh": 1
+    },
+    "Museum": {
+     "Leh": 3,
+     "Kargil": 1
     },
     "Nature": {
      "Kargil": 1,
@@ -13338,10 +13368,10 @@
   }
  },
  "totals": {
-  "places": 5789,
+  "places": 5787,
   "photos": 4936,
-  "reviewQueue": 550,
-  "districtsCovered": 654,
+  "reviewQueue": 552,
+  "districtsCovered": 652,
   "districtsReference": 790
  }
 }
