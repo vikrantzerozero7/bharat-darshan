@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T09:07:18",
+ "generatedAt": "2026-12-19T09:15:56",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5828,
- "scanned": 3500,
+ "scanned": 4000,
  "batches": 292,
  "deadlineHit": false,
  "dryRun": false,
@@ -468,12 +468,43 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Jagannath Temple, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Central Delhi",
+   "toState": "delhi",
+   "toDistrict": "South Delhi",
+   "confidence": "high",
+   "reason": "Jagannath Temple (Sri Sri Jagannath Mandir) is located in Hauz Khas, South Delhi district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lal Masjid, Delhi",
+   "fromState": "delhi",
+   "fromDistrict": "Old Delhi",
+   "toState": "delhi",
+   "toDistrict": "Central Delhi",
+   "confidence": "high",
+   "reason": "Lal Masjid (Red Mosque) is near Bara Hindu Rao in the Old Delhi area, which administratively falls under Central Delhi district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
- "unresolved": 4,
+ "unresolved": 7,
  "statesTouched": [
   "arunachal-pradesh",
+  "delhi",
   "karnataka",
   "kerala",
   "maharashtra",
