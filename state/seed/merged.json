@@ -216,7 +216,7 @@
    "addedAt": "2026-12-15"
   }
  ],
- "updated": "2026-12-19T02:40:01",
+ "updated": "2026-12-19T02:50:35",
  "rajasthan": [
   {
    "parent": "rajasthan-mount-abu",
@@ -7944,6 +7944,20 @@
    "source": "Review queue retry",
    "nemtron": true,
    "addedAt": "2026-12-09"
+  },
+  {
+   "parent": "tripura-bijoy-sagar",
+   "parentName": "Bijoy Sagar",
+   "name": "Temple of Chaturdasa Devata",
+   "lat": 23.53989,
+   "lon": 91.49967,
+   "category": "Temple",
+   "distanceKm": 0.22,
+   "wikiUrl": "",
+   "wikidata": "Q56205308",
+   "source": "Wikidata",
+   "nemtron": true,
+   "addedAt": "2026-12-19"
   }
  ],
  "andaman-nicobar": [
@@ -12147,21 +12161,6 @@
    "addedAt": "2026-12-19"
   },
   {
-   "parent": "telangana-shrine-of-our-lady-of-health-hyderabad",
-   "parentName": "Shrine of Our Lady of Health, Hyderabad",
-   "name": "Basilica of Our Lady of the Assumption, Secunderabad",
-   "lat": 17.4421,
-   "lon": 78.5022,
-   "category": "Monument",
-   "distanceKm": 0.42,
-   "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Assumption,_Secunderabad",
-   "wikidata": "Q4302765",
-   "source": "Wikidata",
-   "nemtron": true,
-   "similarity": 0.776,
-   "addedAt": "2026-12-19"
-  },
-  {
    "parent": "telangana-secunderabad-clock-tower",
    "parentName": "Secunderabad Clock Tower",
    "name": "Centenary Baptist Church, Clock Tower, Secunderabad",
@@ -12201,6 +12200,35 @@
    "wikidata": "Q5686078",
    "source": "Wikidata",
    "nemtron": true,
+   "addedAt": "2026-12-19"
+  },
+  {
+   "parent": "telangana-purani-haveli",
+   "parentName": "Purani Haveli",
+   "name": "The Nizam's Museum",
+   "lat": 17.36649,
+   "lon": 78.48285,
+   "category": "Museum",
+   "distanceKm": 0.11,
+   "wikiUrl": "https://en.wikipedia.org/wiki/The_Nizam%27s_Museum",
+   "wikidata": "Q15727606",
+   "source": "Tourist attractions in Hyderabad, India",
+   "nemtron": true,
+   "addedAt": "2026-12-19"
+  },
+  {
+   "parent": "telangana-shrine-of-our-lady-of-health-hyderabad",
+   "parentName": "Shrine of Our Lady of Health, Hyderabad",
+   "name": "Basilica of Our Lady of the Assumption, Secunderabad",
+   "lat": 17.4421,
+   "lon": 78.5022,
+   "category": "Monument",
+   "distanceKm": 0.42,
+   "wikiUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Assumption,_Secunderabad",
+   "wikidata": "Q4302765",
+   "source": "Wikidata",
+   "nemtron": true,
+   "similarity": 0.776,
    "addedAt": "2026-12-19"
   }
  ],
