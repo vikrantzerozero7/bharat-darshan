@@ -50,6 +50,7 @@ const app = {
   searchLoading: null,
   globalFallback: false,
   query: '',
+  autoQuery: false,
   category: 'All',
   tag: 'All',
   stateFilter: 'All',
@@ -432,6 +433,28 @@ function placeIsAuto(place) {
   return Array.isArray(place?.source) && place.source.includes('wikidata-auto');
 }
 
+/* Category tab click par search box me active state(category) query dikhti
+   hai - jaise "goa(monument)". All India par sirf category naam. Search ka
+   baaki scoring/filtering waisa hi kaam karta hai. */
+function categorySearchQuery(category) {
+  if (!category || category === 'All') return '';
+  const cat = String(category).trim().toLowerCase();
+  if (app.slug !== 'all') {
+    const meta = (app.index?.states || []).find((s) => s.slug === app.slug);
+    const stateName = String(meta?.state || app.slug || '').replace(/-/g, ' ').trim().toLowerCase();
+    if (stateName) return `${stateName}(${cat})`;
+  }
+  return cat;
+}
+
+function clearAutoQuery() {
+  if (!app.autoQuery) return;
+  app.query = '';
+  app.autoQuery = false;
+  const input = $('#searchInput');
+  if (input) input.value = '';
+}
+
 
 /* Scroll push + fade:
    Page ka layout bilkul normal hai — koi sticky/overlay nahi, isliye cards
@@ -521,12 +544,24 @@ async function boot() {
   // Default page = All India (state tabs me All India sabse pehle, A&N uske baad).
   app.slug = validWanted ? wanted : 'all';
 
-  app.query = hash.get('q') || '';
+  const hashQuery = hash.get('q') || '';
+  app.query = hashQuery;
   app.category = hash.get('c') || 'All';
   app.tag = hash.get('t') || 'All';
   app.district = hash.get('d') || 'All';
   app.view = hash.get('v') === 'map' ? 'map' : 'grid';
   app.stateFilter = app.slug === 'all' ? 'All' : app.slug;
+
+  // Category deep link (#s=goa&c=Monument) par bhi search box state(category)
+  // dikhaye. User ka manually typed query ho to usko chhedna nahi.
+  app.autoQuery = false;
+  if (app.category !== 'All') {
+    const auto = categorySearchQuery(app.category);
+    if (auto && (!hashQuery.trim() || hashQuery.trim().toLowerCase() === auto.toLowerCase())) {
+      app.query = auto;
+      app.autoQuery = true;
+    }
+  }
 
   const input = $('#searchInput');
   if (input) input.value = app.query;
@@ -535,7 +570,9 @@ async function boot() {
   renderStateTabs();
   buildStateFilterOptions();
 
-  if (app.query.trim()) await loadSearchIndex();
+  // State tab par auto category query ke liye poora all-India index load
+  // karne ki zaroorat nahi - state ke compact cards hi kaafi hain.
+  if (app.query.trim() && (app.slug === 'all' || !app.autoQuery)) await loadSearchIndex();
 
   try {
     await loadState(app.slug);
@@ -653,11 +690,12 @@ async function switchState(slug, scroll = true) {
     showFatal();
     return;
   }
-  if (app.category !== 'All' && !app.places.some((p) => p.category === app.category)) {
-    app.category = 'All';
-  }
-  if (app.tag !== 'All' && !app.places.some((p) => (p.tags || []).includes(app.tag))) {
-    app.tag = 'All';
+  // Filters ko auto reset/fallback mat karo: agar naye state me selected
+  // category/tag ke places nahi hain to empty state + reset filter dikhega.
+  if (app.autoQuery && app.category !== 'All') {
+    app.query = categorySearchQuery(app.category);
+    const input = $('#searchInput');
+    if (input) input.value = app.query;
   }
   buildChips();
   buildTagChips();
@@ -746,6 +784,10 @@ function buildChips() {
   const counts = {};
   app.places.forEach((p) => { counts[p.category] = (counts[p.category] || 0) + 1; });
   const cats = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+  if (app.category !== 'All' && !cats.includes(app.category)) {
+    cats.push(app.category);
+    counts[app.category] = 0;
+  }
 
   const html = [`<button class="chip" type="button" data-cat="All" aria-pressed="${app.category === 'All'}">${t('allPlaces')} <span class="n">${app.places.length}</span></button>`];
   cats.forEach((cat) => {
@@ -762,10 +804,14 @@ function buildTagChips() {
   const counts = {};
   app.places.forEach((p) => (p.tags || []).forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
   const tags = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+  if (app.tag !== 'All' && !tags.includes(app.tag)) {
+    tags.push(app.tag);
+    counts[app.tag] = 0;
+  }
   if (!tags.length) { wrap.innerHTML = `<span class="mini">${t('noTags')}</span>`; return; }
   wrap.innerHTML = tags.map((t) => `
     <button class="tag-chip" type="button" data-tag="${esc(t)}" aria-pressed="${app.tag === t}">
-      ${esc(tTag(t))} <span class="n">${counts[t]}</span>
+      ${esc(tTag(t))} <span class="n">${counts[t] || 0}</span>
     </button>`).join('');
 }
 
@@ -1016,6 +1062,7 @@ function emptyHtml() {
 
 function resetFilters() {
   app.query = '';
+  app.autoQuery = false;
   app.category = 'All';
   app.tag = 'All';
   app.district = 'All';
@@ -1324,6 +1371,7 @@ function bindEvents() {
     app.district = 'All';
     // Funnel filter lagte hi category tab "All places" par aa jaye.
     app.category = 'All';
+    clearAutoQuery();
     if (slug !== app.slug) {
       await switchState(slug, false);
     } else {
@@ -1352,12 +1400,26 @@ function bindEvents() {
     setFilterPanel(false);
   });
 
-  // categories
+  // categories: click par search box me state(category) query, e.g. goa(monument).
+  // Empty result par auto reset/fallback nahi - normal empty state + reset button.
   $('#categoryChips').addEventListener('click', (e) => {
     const chip = e.target.closest('[data-cat]');
     if (!chip) return;
-    app.category = chip.dataset.cat;
-    $$('#categoryChips .chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    const cat = chip.dataset.cat;
+    app.category = cat;
+    const input = $('#searchInput');
+    if (cat === 'All') {
+      if (app.autoQuery) {
+        app.query = '';
+        app.autoQuery = false;
+        if (input) input.value = '';
+      }
+    } else {
+      app.query = categorySearchQuery(cat);
+      app.autoQuery = true;
+      if (input) input.value = app.query;
+    }
+    buildChips();
     render();
   });
 
@@ -1375,6 +1437,7 @@ function bindEvents() {
     app.district = e.target.value;
     // Funnel filter lagte hi category tab "All places" par aa jaye.
     app.category = 'All';
+    clearAutoQuery();
     buildChips();
     render();
   });
@@ -1393,6 +1456,7 @@ function bindEvents() {
   let searchTimer = null;
   $('#searchInput').addEventListener('input', (e) => {
     const value = e.target.value;
+    app.autoQuery = false;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(async () => {
       app.query = value;
