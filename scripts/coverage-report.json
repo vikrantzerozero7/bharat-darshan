@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:50:38",
+ "generatedAt": "2026-12-20T01:36:17",
  "states": {
   "andhra-pradesh": {
    "state": "Andhra Pradesh",
@@ -6460,9 +6460,9 @@
   "manipur": {
    "state": "Manipur",
    "slug": "manipur",
-   "places": 31,
-   "photos": 27,
-   "districtsCovered": 9,
+   "places": 32,
+   "photos": 28,
+   "districtsCovered": 10,
    "districtsReference": 17,
    "districts": {
     "Bishnupur": 12,
@@ -6471,6 +6471,7 @@
     "Kakching": 2,
     "Ukhrul": 2,
     "Pherzawl": 1,
+    "Senapati": 1,
     "Tamenglong": 1,
     "Tengnoupal": 1,
     "Thoubal": 1
@@ -6482,13 +6483,12 @@
     "Jiribam",
     "Kamjong",
     "Kangpokpi",
-    "Noney",
-    "Senapati"
+    "Noney"
    ],
    "extraDistricts": [],
    "categories": {
     "Monument": 8,
-    "Temple": 6,
+    "Temple": 7,
     "Wildlife": 5,
     "Lake": 4,
     "Museum": 3,
@@ -6516,7 +6516,8 @@
     "Temple": {
      "Bishnupur": 3,
      "Imphal West": 2,
-     "Kakching": 1
+     "Kakching": 1,
+     "Senapati": 1
     },
     "Wildlife": {
      "Bishnupur": 2,
@@ -6933,13 +6934,13 @@
   "meghalaya": {
    "state": "Meghalaya",
    "slug": "meghalaya",
-   "places": 34,
+   "places": 35,
    "photos": 30,
    "districtsCovered": 8,
    "districtsReference": 12,
    "districts": {
     "East Khasi Hills": 16,
-    "West Jaintia Hills": 4,
+    "West Jaintia Hills": 5,
     "West Garo Hills": 4,
     "South Garo Hills": 3,
     "East Jaintia Hills": 2,
@@ -6956,7 +6957,7 @@
    "extraDistricts": [],
    "categories": {
     "Waterfall": 10,
-    "Wildlife": 6,
+    "Wildlife": 7,
     "Monument": 4,
     "Cave": 3,
     "Nature": 3,
@@ -6985,7 +6986,8 @@
      "East Jaintia Hills": 1,
      "Ri-Bhoi": 1,
      "West Khasi Hills": 1,
-     "West Garo Hills": 1
+     "West Garo Hills": 1,
+     "West Jaintia Hills": 1
     },
     "Monument": {
      "East Khasi Hills": 2,
@@ -7023,7 +7025,7 @@
     "cellsWithPlaces": 12,
     "cellsWithCandidates": 18
    },
-   "reviewQueue": 22,
+   "reviewQueue": 21,
    "famousGaps": [
     {
      "name": "Basistha Temple",
@@ -7139,22 +7141,6 @@
      "wikiUrl": "https://en.wikipedia.org/wiki/Navagraha_Mandir,_Guwahati",
      "lat": 26.19092,
      "lon": 91.76525
-    },
-    {
-     "name": "North Karbi-Anglong Wildlife Sanctuary",
-     "district": "West Jaintia Hills",
-     "category": "Wildlife",
-     "reasons": [
-      "no reusable photo"
-     ],
-     "signals": [
-      "wikidata",
-      "wikipedia"
-     ],
-     "score": 5,
-     "wikiUrl": "https://en.wikipedia.org/wiki/North_Karbi-Anglong_Wildlife_Sanctuary",
-     "lat": 25.55,
-     "lon": 92.16667
     },
     {
      "name": "Rudreswar Temple",
@@ -13368,10 +13354,10 @@
   }
  },
  "totals": {
-  "places": 5787,
-  "photos": 4936,
-  "reviewQueue": 552,
-  "districtsCovered": 652,
+  "places": 5789,
+  "photos": 4937,
+  "reviewQueue": 551,
+  "districtsCovered": 653,
   "districtsReference": 790
  }
 }
