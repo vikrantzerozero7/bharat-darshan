@@ -43,6 +43,10 @@ on:
         type: boolean
         default: false
         required: false
+      model:
+        description: "Nemtron model override (khaali = default)"
+        default: ""
+        required: false
 
 permissions:
   contents: write
@@ -121,6 +125,7 @@ jobs:
         id: correct
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BD_NEMTRON_MODEL: ${{ github.event.inputs.model || '' }}
         run: |
           ARGS=""
           if [ -n "${{ github.event.inputs.state || '' }}" ]; then
@@ -154,7 +159,9 @@ jobs:
           echo "corrector: scanned=$SCANNED corrected=$CORRECTED review=$REVIEW"
 
       - name: Rebuild UI pages + coverage
-        if: ${{ success() && steps.report.outputs.corrected != '0' }}
+        # Corrector API degrade hone par partial scan exit 1 deta hai; agar
+        # kuch fixes ho chuke hain to bhi pages rebuild hone chahiye.
+        if: ${{ !cancelled() && steps.report.outputs.corrected != '0' }}
         env:
           PYTHONIOENCODING: utf-8
         run: |
