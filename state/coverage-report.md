@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-20T01:36:17
+Generated: 2026-12-20T03:25:54
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -11,12 +11,12 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Assam | 81 | 77 | 23/35 | 10 | 7 | 24/153 |
 | Bihar | 126 | 102 | 28/37 | 14 | 8 | 33/84 |
 | Chhattisgarh | 203 | 80 | 29/33 | 13 | 18 | 40/126 |
-| Goa | 114 | 101 | 3/3 | 10 | 8 | 5/6 |
+| Goa | 118 | 105 | 3/3 | 10 | 8 | 5/6 |
 | Gujarat | 208 | 175 | 33/34 | 15 | 13 | 67/130 |
-| Haryana | 63 | 60 | 18/23 | 13 | 36 | 18/56 |
-| Himachal Pradesh | 117 | 109 | 10/12 | 10 | 9 | 20/48 |
+| Haryana | 64 | 61 | 18/23 | 13 | 36 | 18/56 |
+| Himachal Pradesh | 118 | 110 | 10/12 | 10 | 9 | 20/48 |
 | Jharkhand | 60 | 56 | 17/24 | 9 | 7 | 22/54 |
-| Karnataka | 420 | 359 | 34/30 | 13 | 40 | 64/150 |
+| Karnataka | 422 | 361 | 34/30 | 13 | 39 | 64/150 |
 | Kerala | 753 | 658 | 14/14 | 13 | 19 | 24/60 |
 | Madhya Pradesh | 261 | 230 | 50/57 | 13 | 21 | 76/247 |
 | Maharashtra | 650 | 474 | 39/36 | 15 | 47 | 106/221 |
@@ -24,21 +24,21 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
-| Odisha | 168 | 145 | 29/30 | 12 | 8 | 48/130 |
+| Odisha | 170 | 146 | 29/30 | 12 | 7 | 48/130 |
 | Punjab | 69 | 67 | 14/14 | 10 | 11 | 14/49 |
 | Rajasthan | 267 | 243 | 40/50 | 15 | 8 | 73/285 |
 | Sikkim | 42 | 36 | 6/6 | 11 | 10 | 8/6 |
 | Tamil Nadu | 789 | 713 | 38/38 | 14 | 16 | 58/99 |
-| Telangana | 161 | 143 | 26/32 | 12 | 3 | 35/81 |
+| Telangana | 162 | 144 | 26/32 | 12 | 3 | 35/81 |
 | Tripura | 25 | 23 | 8/8 | 9 | 22 | 6/12 |
 | Uttar Pradesh | 209 | 187 | 45/75 | 12 | 15 | 59/224 |
 | Uttarakhand | 79 | 77 | 12/13 | 8 | 9 | 19/56 |
-| West Bengal | 257 | 236 | 22/22 | 12 | 13 | 39/108 |
+| West Bengal | 258 | 237 | 22/22 | 12 | 13 | 39/108 |
 | Andaman and Nicobar Islands | 43 | 37 | 4/4 | 8 | 2 | 10/102 |
 | Chandigarh | 20 | 20 | 1/1 | 6 | 1 | 3/1 |
 | Dadra and Nagar Haveli and Daman and Diu | 13 | 13 | 3/3 | 7 | 12 | 3/10 |
 | Delhi | 75 | 71 | 10/11 | 11 | 3 | 3/4 |
-| Jammu and Kashmir | 120 | 103 | 17/20 | 13 | 8 | 17/126 |
+| Jammu and Kashmir | 121 | 104 | 17/20 | 13 | 8 | 17/126 |
 | Ladakh | 23 | 22 | 5/8 | 10 | 16 | 10/88 |
 | Puducherry | 23 | 19 | 3/4 | 5 | 26 | 5/60 |
 
@@ -271,8 +271,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Mahalakshmi metro station | Bengaluru Urban | Palace | geosearch, wikipedia |
 | Masjid-e-Bilal | Bengaluru Urban | Monument | geosearch, wikipedia |
 | Palace Guttahalli | Bengaluru Urban | Palace | geosearch, wikipedia |
-| Agara Lake | Bengaluru | Lake | category, wikipedia |
 | Agaram Cemetery | Bengaluru Urban | Monument | category, wikipedia |
+| Bagmane Group | Bengaluru | Garden | category, wikipedia |
 
 ## Kerala
 
@@ -445,7 +445,6 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 | Place | District | Type | Signals |
 |---|---|---|---|
-| Arjunesvara Siva Temple | Khordha | Temple | wikidata, wikipedia |
 | Ghanashyam Hemlata Vidya Mandir, Jharsuguda | Jharsuguda | Temple | geosearch, wikipedia |
 | Ib Valley Coalfield | Jharsuguda | Hill Station | geosearch, wikipedia |
 | Hirakud Airstrip | Sambalpur | Monument | category, wikipedia |
