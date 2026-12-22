@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T03:46:46",
+ "generatedAt": "2026-12-22T03:50:02",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 500,
+ "scanned": 1000,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -38,6 +38,51 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Riverside Palace",
+   "fromState": "gujarat",
+   "fromDistrict": "Rajkot",
+   "toState": "gujarat",
+   "toDistrict": "Morbi",
+   "confidence": "high",
+   "reason": "Riverside Palace is located in Morbi city, Morbi district, Gujarat (not Rajkot district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Koldam Dam",
+   "fromState": "himachal-pradesh",
+   "fromDistrict": "Mandi",
+   "toState": "himachal-pradesh",
+   "toDistrict": "Bilaspur",
+   "confidence": "high",
+   "reason": "Koldam Dam (Koldam Hydroelectric Project) is located on the Satluj River in Bilaspur district, Himachal Pradesh, not Mandi.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kanakagiri Jain Shri kshetra",
+   "fromState": "karnataka",
+   "fromDistrict": "Chamarajanagar",
+   "toState": "karnataka",
+   "toDistrict": "Koppal",
+   "confidence": "high",
+   "reason": "Kanakagiri Jain pilgrimage site is in Kanakagiri town, Koppal district, Karnataka (not Chamarajanagar).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -45,6 +90,9 @@
  "apiDegraded": false,
  "apiError": "",
  "statesTouched": [
-  "goa"
+  "goa",
+  "gujarat",
+  "himachal-pradesh",
+  "karnataka"
  ]
 }
