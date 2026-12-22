@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:15:54",
+ "generatedAt": "2026-12-22T04:19:18",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 4500,
+ "scanned": 5000,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -495,6 +495,34 @@
    "sources": [
     "district-seed"
    ]
+  },
+  {
+   "name": "Jain Temple Kohima",
+   "fromState": "manipur",
+   "fromDistrict": "Senapati",
+   "toState": "nagaland",
+   "toDistrict": "Kohima",
+   "confidence": "high",
+   "reason": "Kohima is the capital of Nagaland, not Manipur. The Jain Temple is located in Kohima city, Kohima district, Nagaland.",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "North Karbi-Anglong Wildlife Sanctuary",
+   "fromState": "meghalaya",
+   "fromDistrict": "West Jaintia Hills",
+   "toState": "assam",
+   "toDistrict": "Karbi Anglong",
+   "confidence": "high",
+   "reason": "North Karbi-Anglong Wildlife Sanctuary is located in Karbi Anglong district of Assam, not Meghalaya.",
+   "stateChanged": true,
+   "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [
@@ -517,11 +545,12 @@
    "reason": "Tansa Dam is located in Palghar district, carved out of Thane district in 2014. The current assignment of Thane is outdated."
   }
  ],
- "unresolved": 3,
+ "unresolved": 4,
  "apiDegraded": false,
  "apiError": "",
  "statesTouched": [
   "andhra-pradesh",
+  "assam",
   "goa",
   "gujarat",
   "himachal-pradesh",
@@ -529,7 +558,10 @@
   "karnataka",
   "kerala",
   "maharashtra",
+  "manipur",
+  "meghalaya",
   "mizoram",
+  "nagaland",
   "sikkim",
   "tamil-nadu",
   "telangana"
