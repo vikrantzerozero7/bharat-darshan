@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:05:32",
+ "generatedAt": "2026-12-22T04:09:00",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 3000,
+ "scanned": 3500,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -321,6 +321,81 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Eri-Katha Ramar Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Chengalpattu",
+   "toState": "tamil-nadu",
+   "toDistrict": "Kanchipuram",
+   "confidence": "high",
+   "reason": "Located in Maduranthakam, which is in Kanchipuram district",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Amirthi Zoological Park",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirupathur",
+   "confidence": "high",
+   "reason": "Amirthi Zoological Park is located in the Javadu Hills near Amirthi village, which falls under Tirupathur district (formed in 2019 from Vellore district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jalantheeswarar Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirupathur",
+   "confidence": "high",
+   "reason": "Jalantheeswarar Temple is located in Thakkolam, which is in Tirupathur district (formerly part of Vellore district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lakshmi Narasimhar Temple, Narasinghapuram",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Vellore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Tirupathur",
+   "confidence": "high",
+   "reason": "Narasinghapuram is a town in Tirupathur district, Tamil Nadu.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Thousand Pillar Temple",
+   "fromState": "telangana",
+   "fromDistrict": "Warangal",
+   "toState": "telangana",
+   "toDistrict": "Hanamkonda",
+   "confidence": "high",
+   "reason": "Located in Hanamkonda, which is a separate district from Warangal since 2016",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [
@@ -354,6 +429,8 @@
   "kerala",
   "maharashtra",
   "mizoram",
-  "sikkim"
+  "sikkim",
+  "tamil-nadu",
+  "telangana"
  ]
 }
