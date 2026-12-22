@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:12:26",
+ "generatedAt": "2026-12-22T04:15:54",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 4000,
+ "scanned": 4500,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -476,6 +476,20 @@
    "toDistrict": "Sri Potti Sriramulu Nellore",
    "confidence": "high",
    "reason": "The Ranganayakula Swamy Temple is located in Nellore city, which is in Sri Potti Sriramulu Nellore district (formerly Nellore district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Andoor Kandan Sree Dharma Sastha Temple, Tholady",
+   "fromState": "kerala",
+   "fromDistrict": "Thiruvananthapuram",
+   "toState": "kerala",
+   "toDistrict": "Kottayam",
+   "confidence": "high",
+   "reason": "Located in Tholady near Changanassery in Kottayam district, not Thiruvananthapuram",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
