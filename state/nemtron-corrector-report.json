@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:09:00",
+ "generatedAt": "2026-12-22T04:12:26",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 3500,
+ "scanned": 4000,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -396,6 +396,91 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Gadsar Lake",
+   "fromState": "jammu-kashmir",
+   "fromDistrict": "Bandipore",
+   "toState": "jammu-kashmir",
+   "toDistrict": "Ganderbal",
+   "confidence": "high",
+   "reason": "Situated in Ganderbal district near Sonamarg",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sri Talpagiri Ranganadha Swamy Temple, Nellore",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Nellore",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Potti Sriramulu Nellore",
+   "confidence": "high",
+   "reason": "Temple is located in Nellore city, which is in Sri Potti Sriramulu Nellore district (formerly Nellore district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Kandaleru Dam",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Nellore",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Potti Sriramulu Nellore",
+   "confidence": "high",
+   "reason": "Kandaleru Dam is in Rapur mandal, Sri Potti Sriramulu Nellore district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sri Moolastaneswara Swamy Temple, Mulapeta",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Nellore",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Potti Sriramulu Nellore",
+   "confidence": "high",
+   "reason": "Mulapeta is a locality in Nellore city, Sri Potti Sriramulu Nellore district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ramatheertam",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Nellore",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Potti Sriramulu Nellore",
+   "confidence": "high",
+   "reason": "Ramatheertam is a village near Nellore in Sri Potti Sriramulu Nellore district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Ranganayakula swami Temple in Nellore it is only Temple in world.",
+   "fromState": "andhra-pradesh",
+   "fromDistrict": "Nellore",
+   "toState": "andhra-pradesh",
+   "toDistrict": "Sri Potti Sriramulu Nellore",
+   "confidence": "high",
+   "reason": "The Ranganayakula Swamy Temple is located in Nellore city, which is in Sri Potti Sriramulu Nellore district (formerly Nellore district).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
   }
  ],
  "review": [
@@ -418,13 +503,15 @@
    "reason": "Tansa Dam is located in Palghar district, carved out of Thane district in 2014. The current assignment of Thane is outdated."
   }
  ],
- "unresolved": 1,
+ "unresolved": 3,
  "apiDegraded": false,
  "apiError": "",
  "statesTouched": [
+  "andhra-pradesh",
   "goa",
   "gujarat",
   "himachal-pradesh",
+  "jammu-kashmir",
   "karnataka",
   "kerala",
   "maharashtra",
