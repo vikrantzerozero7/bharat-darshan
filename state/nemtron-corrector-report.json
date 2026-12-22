@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:19:18",
+ "generatedAt": "2026-12-22T04:22:40",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 5000,
+ "scanned": 5500,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -520,6 +520,34 @@
    "reason": "North Karbi-Anglong Wildlife Sanctuary is located in Karbi Anglong district of Assam, not Meghalaya.",
    "stateChanged": true,
    "districtChanged": false,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Tirunaarayur Soundaryeswarar Temple",
+   "fromState": "tamil-nadu",
+   "fromDistrict": "Cuddalore",
+   "toState": "tamil-nadu",
+   "toDistrict": "Mayiladuthurai",
+   "confidence": "high",
+   "reason": "Tirunarayur (Nachiyar Koil) is in Mayiladuthurai district; the Soundaryeswarar Temple is located there.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Sai Baba Temple, Dilsukhnagar",
+   "fromState": "telangana",
+   "fromDistrict": "Ranga Reddy",
+   "toState": "telangana",
+   "toDistrict": "Hyderabad",
+   "confidence": "high",
+   "reason": "Dilsukhnagar is a neighborhood in Hyderabad district, not Ranga Reddy",
+   "stateChanged": false,
+   "districtChanged": true,
    "sources": [
     "district-seed"
    ]
