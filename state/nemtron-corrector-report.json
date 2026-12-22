@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T04:02:03",
+ "generatedAt": "2026-12-22T04:05:32",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 2500,
+ "scanned": 3000,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -292,6 +292,35 @@
    "sources": [
     "seed"
    ]
+  },
+  {
+   "name": "Khawnglung Wildlife Sanctuary",
+   "fromState": "mizoram",
+   "fromDistrict": "Aizawl",
+   "toState": "mizoram",
+   "toDistrict": "Lunglei",
+   "confidence": "high",
+   "reason": "Khawnglung Wildlife Sanctuary is located in Lunglei district, not Aizawl.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
+  },
+  {
+   "name": "Yuksom",
+   "fromState": "sikkim",
+   "fromDistrict": "Gangtok",
+   "toState": "sikkim",
+   "toDistrict": "Gyalshing",
+   "confidence": "high",
+   "reason": "Yuksom is located in Gyalshing district (West Sikkim), not Gangtok district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [
@@ -323,6 +352,8 @@
   "himachal-pradesh",
   "karnataka",
   "kerala",
-  "maharashtra"
+  "maharashtra",
+  "mizoram",
+  "sikkim"
  ]
 }
