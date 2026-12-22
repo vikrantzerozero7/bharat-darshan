@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T03:53:37",
+ "generatedAt": "2026-12-22T03:58:06",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 1500,
+ "scanned": 2000,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -203,6 +203,81 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Chirakkal Mahadeva temple",
+   "fromState": "kerala",
+   "fromDistrict": "Ernakulam",
+   "toState": "kerala",
+   "toDistrict": "Kannur",
+   "confidence": "high",
+   "reason": "Chirakkal is in Kannur district, not Ernakulam",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Gateway of India",
+   "fromState": "maharashtra",
+   "fromDistrict": "Mumbai",
+   "toState": "maharashtra",
+   "toDistrict": "Mumbai City",
+   "confidence": "high",
+   "reason": "Gateway of India is located in South Mumbai, which falls under Mumbai City district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Paranda Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Dharashiv District",
+   "toState": "maharashtra",
+   "toDistrict": "Osmanabad",
+   "confidence": "high",
+   "reason": "Paranda Fort is located in Paranda town, which is in Osmanabad district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Siddhivinayak Mahaganapati Temple",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Raigad",
+   "confidence": "high",
+   "reason": "The Mahaganapati temple (Ashtavinayak) is in Titwala, which is in Raigad district (formerly part of Thane).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Alang Fort",
+   "fromState": "maharashtra",
+   "fromDistrict": "Ahilyanagar District",
+   "toState": "maharashtra",
+   "toDistrict": "Nashik",
+   "confidence": "high",
+   "reason": "Alang Fort is part of the Alang-Madan-Kulang range in Igatpuri taluka, Nashik district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
   }
  ],
  "review": [],
@@ -213,6 +288,8 @@
   "goa",
   "gujarat",
   "himachal-pradesh",
-  "karnataka"
+  "karnataka",
+  "kerala",
+  "maharashtra"
  ]
 }
