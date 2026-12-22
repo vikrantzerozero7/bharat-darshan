@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T03:50:02",
+ "generatedAt": "2026-12-22T03:53:37",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 1000,
+ "scanned": 1500,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -77,6 +77,126 @@
    "toDistrict": "Koppal",
    "confidence": "high",
    "reason": "Kanakagiri Jain pilgrimage site is in Kanakagiri town, Koppal district, Karnataka (not Chamarajanagar).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Daria Daulat Bagh",
+   "fromState": "karnataka",
+   "fromDistrict": "Mandya",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Daria Daulat Bagh (Tipu Sultan's Summer Palace) is located in Srirangapatna, which is in Srirangapatna taluk of Mysuru district, not Mandya district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Jayalakshmi Vilas",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysuru",
+   "toState": "karnataka",
+   "toDistrict": "Mysore",
+   "confidence": "high",
+   "reason": "Jayalakshmi Vilas Mansion is in Mysore city; the official district name is Mysore (Mysuru is the city name).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Cheluvamba Mansion",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Cheluvamba Mansion is a heritage building in Mysuru city, which is the headquarters of Mysuru district (officially renamed from Mysore).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Gunja Narasimha Swamy Temple, Tirumakudal Narasipura",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Tirumakudal Narasipura (T. Narasipura) is a town in Mysuru district where this temple is located.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Karighatta Hill",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Karighatta Hill is located near Srirangapatna in Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lakshmikanta Temple, Kalale",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Kalale village with Lakshmikanta Temple is located in Nanjangud taluk of Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Lingambudhi Lake",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Lingambudhi Lake is a prominent lake in Mysuru city, within Mysuru district.",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed",
+    "district-seed"
+   ]
+  },
+  {
+   "name": "Namdroling Monastery",
+   "fromState": "karnataka",
+   "fromDistrict": "Mysore",
+   "toState": "karnataka",
+   "toDistrict": "Mysuru",
+   "confidence": "high",
+   "reason": "Namdroling Monastery (Golden Temple) is located in Bylakuppe, which is in Mysuru district.",
    "stateChanged": false,
    "districtChanged": true,
    "sources": [
