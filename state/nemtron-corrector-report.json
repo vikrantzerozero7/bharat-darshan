@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T03:58:06",
+ "generatedAt": "2026-12-22T04:02:03",
  "source": "nemtron corrector",
  "seedRoot": "/home/runner/work/bharat-darshan/bharat-darshan/scripts",
  "states": 35,
  "places": 5842,
- "scanned": 2000,
+ "scanned": 2500,
  "batches": 293,
  "deadlineHit": false,
  "dryRun": false,
@@ -278,10 +278,43 @@
     "seed",
     "district-seed"
    ]
+  },
+  {
+   "name": "Tulshi Dam",
+   "fromState": "maharashtra",
+   "fromDistrict": "Thane",
+   "toState": "maharashtra",
+   "toDistrict": "Satara",
+   "confidence": "high",
+   "reason": "Tulshi Dam is located on the Tulshi River near Patan in Satara district, Maharashtra (not Thane).",
+   "stateChanged": false,
+   "districtChanged": true,
+   "sources": [
+    "seed"
+   ]
   }
  ],
- "review": [],
- "unresolved": 0,
+ "review": [
+  {
+   "name": "Middle Vaitarna Dam",
+   "state": "maharashtra",
+   "district": "Thane",
+   "suggestedState": "maharashtra",
+   "suggestedDistrict": "Palghar",
+   "confidence": "medium",
+   "reason": "Middle Vaitarna Dam is located in Palghar district, which was carved out of Thane district in 2014. The current assignment of Thane is outdated."
+  },
+  {
+   "name": "Tansa Dam",
+   "state": "maharashtra",
+   "district": "Thane",
+   "suggestedState": "maharashtra",
+   "suggestedDistrict": "Palghar",
+   "confidence": "medium",
+   "reason": "Tansa Dam is located in Palghar district, carved out of Thane district in 2014. The current assignment of Thane is outdated."
+  }
+ ],
+ "unresolved": 1,
  "apiDegraded": false,
  "apiError": "",
  "statesTouched": [
