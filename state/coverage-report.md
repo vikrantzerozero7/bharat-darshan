@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated: 2026-12-23T03:18:23
+Generated: 2026-12-24T01:29:09
 
 Automated audit: published places vs Wikipedia district list vs discovery review queue.
 
@@ -20,8 +20,8 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Kerala | 753 | 658 | 14/14 | 13 | 19 | 24/60 |
 | Madhya Pradesh | 261 | 230 | 50/57 | 13 | 21 | 76/247 |
 | Maharashtra | 650 | 474 | 39/36 | 15 | 47 | 106/221 |
-| Manipur | 31 | 27 | 9/17 | 8 | 25 | 8/35 |
-| Meghalaya | 34 | 30 | 8/12 | 9 | 22 | 12/28 |
+| Manipur | 32 | 28 | 10/17 | 8 | 25 | 8/35 |
+| Meghalaya | 35 | 30 | 8/12 | 9 | 21 | 12/28 |
 | Mizoram | 28 | 21 | 6/12 | 6 | 16 | 10/32 |
 | Nagaland | 20 | 18 | 6/17 | 8 | 25 | 6/20 |
 | Odisha | 170 | 146 | 29/30 | 12 | 7 | 48/130 |
@@ -345,7 +345,7 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 
 ## Manipur
 
-**Districts with zero published places:** Chandel, Churachandpur, Imphal, Jiribam, Kamjong, Kangpokpi, Noney, Senapati
+**Districts with zero published places:** Chandel, Churachandpur, Imphal, Jiribam, Kamjong, Kangpokpi, Noney
 
 **Categories missing entirely:** Palace, Waterfall, Cave, Stepwell, Dargah, Desert, Heritage Town, Nature
 
@@ -383,11 +383,11 @@ Automated audit: published places vs Wikipedia district list vs discovery review
 | Chakrashila Wildlife Sanctuary | — | Wildlife | wikidata, wikipedia |
 | Madina Mosque, Shillong | East Khasi Hills | Monument | geosearch, wikipedia |
 | Navagraha Mandir, Guwahati | — | Temple | wikidata, wikipedia |
-| North Karbi-Anglong Wildlife Sanctuary | West Jaintia Hills | Wildlife | wikidata, wikipedia |
 | Rudreswar Temple | — | Temple | wikidata, wikipedia |
 | Shri Kedar Temple | — | Temple | wikidata, wikipedia |
 | Silsako Lake | — | Lake | wikidata, wikipedia |
 | Amchang Wildlife Sanctuary | East Garo Hills | Wildlife | review-retry |
+| Bileswar Temple | East Garo Hills | Temple | review-retry |
 
 ## Mizoram
 
