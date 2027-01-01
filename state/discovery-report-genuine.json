@@ -239183,10 +239183,221 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "andaman-nicobar:South Andaman": {
+   "state": "andaman-nicobar",
+   "district": "South Andaman",
+   "candidates": 51,
+   "considered": 28,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 43,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Bamboo Island Wildlife Sanctuary",
+     "lat": 13.05111,
+     "lon": 92.93306,
+     "category": "Wildlife",
+     "distanceKm": 14.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bamboo_Island_Wildlife_Sanctuary",
+     "wikidata": "Q135350428",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    },
+    {
+     "parent": "andaman-nicobar-ross-island",
+     "parentName": "Ross Island",
+     "name": "Delanipur Jama Mosque, Port Blair",
+     "lat": 11.67,
+     "lon": 92.76,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Delanipur",
+     "wikidata": "Q24565824",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "andaman-nicobar-sri-vetrimalai-murugan-temple",
+     "parentName": "Sri Vetrimalai Murugan Temple",
+     "name": "Shree Munisuvrat Swami Jain Temple, Port Blair",
+     "lat": 11.66391,
+     "lon": 92.74761,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "",
+     "wikidata": "Q60222611",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Arial Island Wildlife Sanctuary",
+     "lat": 12.14939,
+     "lon": 92.84531,
+     "category": "Wildlife",
+     "distanceKm": 5.99,
+     "wikiUrl": "",
+     "wikidata": "Q140306443",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mount Manipur National Park",
+     "reason": "duplicate of Mount Harriet National Park (69% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Button Islands",
+     "reason": "district unconfirmed by online api",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Henry Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Inglis Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "John Lawrence Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Nicholson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "North Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Sir William Peel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "South Sentinel Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Wilson Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Bamboo Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Delanipur Jama Mosque, Port Blair",
+     "reason": "merged into Ross Island",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bombooflat",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Defence Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Ferrargunj",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Hutbay",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "James Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Kyd Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Manglutan",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Napier Bay Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "North Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "Shree Munisuvrat Swami Jain Temple, Port Blair",
+     "reason": "merged into Sri Vetrimalai Murugan Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "South Brother Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Islands of South Andaman district"
+    },
+    {
+     "title": "The Brothers",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Tushnabad",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "South Andaman Island"
+    },
+    {
+     "title": "Twin Islands",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "South Andaman district"
+    },
+    {
+     "title": "Arial Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3645,
+ "merged": 3649,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
