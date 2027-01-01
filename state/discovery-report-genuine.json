@@ -155398,10 +155398,277 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "punjab:Bathinda": {
+   "state": "punjab",
+   "district": "Bathinda",
+   "candidates": 228,
+   "considered": 37,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 72,
+   "added": [],
+   "merged": [
+    {
+     "parent": "punjab-lahore-fort",
+     "parentName": "Lahore Fort",
+     "name": "Lava temple, Lahore fort",
+     "lat": 31.54972,
+     "lon": 74.34361,
+     "category": "Temple",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lava_Temple",
+     "wikidata": "Q24952164",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    },
+    {
+     "parent": "punjab-aqsa-mosque",
+     "parentName": "Aqsa Mosque",
+     "name": "Mubarak Mosque",
+     "lat": 31.8183,
+     "lon": 75.37701,
+     "category": "Monument",
+     "distanceKm": 0.09,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mubarak_Mosque,_Qadian",
+     "wikidata": "Q1425550",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-haveli-of-nau-nihal-singh",
+     "parentName": "Haveli of Nau Nihal Singh",
+     "name": "Fakir Khana",
+     "lat": 31.58318,
+     "lon": 74.30971,
+     "category": "Museum",
+     "distanceKm": 0.42,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fakir_Khana",
+     "wikidata": "Q125589",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-badshahi-mosque",
+     "parentName": "Badshahi Mosque",
+     "name": "Hazuri Bagh",
+     "lat": 31.58839,
+     "lon": 74.31179,
+     "category": "Garden",
+     "distanceKm": 0.23,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Hazuri_Bagh",
+     "wikidata": "Q3783828",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "punjab-jagannath-temple-sialkot@gujranwala-division",
+     "parentName": "Jagannath Temple, Sialkot",
+     "name": "Iqbal Manzil",
+     "lat": 32.50058,
+     "lon": 74.53784,
+     "category": "Monument",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Iqbal_Manzil",
+     "wikidata": "Q6065794",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bagalamukhi Temple, Bankhandi, HP",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baijnath Temple, Himachal Pradesh",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bathu Temples, Himachal Pradesh",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhatner Fort",
+     "reason": "nemtron: belongs to Rajasthan, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhirrana",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brahma Sarovar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jwala Ji Kangra",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lama Dal and Chander Naun",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lava temple, Lahore fort",
+     "reason": "similar 71% merged into Lahore Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manimahesh Lake",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masroor Temples",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mubarak Mosque",
+     "reason": "merged into Aqsa Mosque",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Open Hand Monument",
+     "reason": "nemtron: belongs to Chandigarh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Chamunda Devi Mandir",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sthaneshwar Mahadev Temple",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vajreshwari Devi Temple, Kangra",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banni Mata Temple",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandigarh Bird Park",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "City Bird Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fakir Khana",
+     "reason": "merged into Haveli of Nau Nihal Singh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Government Museum and Art Gallery, Chandigarh",
+     "reason": "nemtron: belongs to Chandigarh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gurdwara Qila Anandgarh Sahib",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hazuri Bagh",
+     "reason": "merged into Badshahi Mosque",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hiran Minar",
+     "reason": "district unconfirmed by online api",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hiranagar Fort",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Iqbal Manzil",
+     "reason": "merged into Jagannath Temple, Sialkot",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalatop Khajjiar Sanctuary",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalayat Ancient Bricks Temple Complex",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kartikeya Temple, Pehowa",
+     "reason": "online api: outside state (Haryana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khajjiar Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Punjab",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kurukshetra Panorama and Science Centre",
+     "reason": "nemtron: belongs to Haryana, not Punjab",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2425,
+ "merged": 2430,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
