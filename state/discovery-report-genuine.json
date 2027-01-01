@@ -165383,10 +165383,348 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "rajasthan:Jaipur": {
+   "state": "rajasthan",
+   "district": "Jaipur",
+   "candidates": 768,
+   "considered": 46,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 267,
+   "added": [],
+   "merged": [
+    {
+     "parent": "rajasthan-city-palace-jaipur",
+     "parentName": "City Palace, Jaipur",
+     "name": "Govind Dev Ji Temple",
+     "lat": 26.92883,
+     "lon": 75.82395,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
+     "wikidata": "Q5589834",
+     "source": "Tourist attractions in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-anokhi-museum-of-hand-printing",
+     "parentName": "Anokhi Museum of Hand Printing",
+     "name": "Jagat Shiromani Temple, Amer",
+     "lat": 26.99127,
+     "lon": 75.85083,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jagat_Shiromani_Temple,_Amer",
+     "wikidata": "Q21503605",
+     "source": "Hindu temples in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-birla-mandir-jaipur",
+     "parentName": "Birla Mandir, Jaipur",
+     "name": "Moti Dungri",
+     "lat": 26.89462,
+     "lon": 75.81674,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Moti_Dungri",
+     "wikidata": "Q28154167",
+     "source": "Tourist attractions in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-amber-fort",
+     "parentName": "Amber Fort",
+     "name": "Shila Devi",
+     "lat": 26.98688,
+     "lon": 75.85047,
+     "category": "Temple",
+     "distanceKm": 0.11,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shila_Devi",
+     "wikidata": "Q7496623",
+     "source": "Hindu temples in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-jantar-mantar-jaipur",
+     "parentName": "Jantar Mantar, Jaipur",
+     "name": "Tarkeshwar Nath Temple",
+     "lat": 26.92296,
+     "lon": 75.82259,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tarkeshwar_Nath_Temple",
+     "wikidata": "Q65122612",
+     "source": "Tourist attractions in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-hawa-mahal",
+     "parentName": "Hawa Mahal",
+     "name": "Kalki Mandir",
+     "lat": 26.92628,
+     "lon": 75.82687,
+     "category": "Temple",
+     "distanceKm": 0.27,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kalki_Mandir",
+     "wikidata": "Q55615608",
+     "source": "Hindu temples in Jaipur",
+     "nemtron": true
+    },
+    {
+     "parent": "rajasthan-city-palace-udaipur",
+     "parentName": "City Palace, Udaipur",
+     "name": "Karni Mata, Udaipur",
+     "lat": 24.56586,
+     "lon": 73.6883,
+     "category": "Temple",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Karni_Mata,_Udaipur",
+     "wikidata": "Q24948316",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Govind Dev Ji Temple",
+     "reason": "merged into City Palace, Jaipur",
+     "category": "Tourist attractions in Jaipur"
+    },
+    {
+     "title": "Jagat Shiromani Temple, Amer",
+     "reason": "merged into Anokhi Museum of Hand Printing",
+     "category": "Hindu temples in Jaipur"
+    },
+    {
+     "title": "Moti Dungri",
+     "reason": "merged into Birla Mandir, Jaipur",
+     "category": "Tourist attractions in Jaipur"
+    },
+    {
+     "title": "Raj Mahal",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Tourist attractions in Jaipur"
+    },
+    {
+     "title": "Shila Devi",
+     "reason": "merged into Amber Fort",
+     "category": "Hindu temples in Jaipur"
+    },
+    {
+     "title": "Tarkeshwar Nath Temple",
+     "reason": "merged into Jantar Mantar, Jaipur",
+     "category": "Tourist attractions in Jaipur"
+    },
+    {
+     "title": "Achaleshwar Mahadev Temple",
+     "reason": "nemtron: belongs to Gujarat, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Agra Fort",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Agroha Dham",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahinsa Sthal",
+     "reason": "nemtron: belongs to Delhi, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham (Gandhinagar)",
+     "reason": "nemtron: belongs to Gujarat, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Asigarh Fort",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bada Gaon temple",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bagalamukhi Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banke Bihari Temple",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhojeshwar Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brahma Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Camp Hanuman Temple",
+     "reason": "nemtron: belongs to Gujarat, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Champavati Fort",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chanderi Fort",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandi Devi Temple, Haridwar",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chausath Yogini Temple, Mitaoli",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chhatarpur Temple",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Daksheswara Mahadev Temple",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dashavatara Temple, Deogarh",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dilwara Temple",
+     "reason": "nemtron: belongs to Gujarat, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fatehpur Sikri",
+     "reason": "nemtron: belongs to Uttar Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort Madhogarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gori Temple",
+     "reason": "nemtron: belongs to Gujarat, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hanuman Temple, Connaught Place",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hathras Fort",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "ISKCON Temple, Vrindavan",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jambudweep",
+     "reason": "online api: outside state (Uttar Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jhandewalan Temple",
+     "reason": "nemtron: belongs to Delhi, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jyotisar",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaila Devi",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kakanmath temple, Sihoniya",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kal Bhairav temple",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalka Mandir",
+     "reason": "nemtron: belongs to Haryana, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalki Mandir",
+     "reason": "merged into Hawa Mahal",
+     "category": "Hindu temples in Jaipur"
+    },
+    {
+     "title": "Kamlapati palace",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karni Mata, Udaipur",
+     "reason": "similar 71% merged into City Palace, Udaipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khas Mahal",
+     "reason": "nemtron: belongs to Delhi, not Rajasthan",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khatushyam",
+     "reason": "duplicate of Khatu Shyam Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2566,
+ "merged": 2573,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
