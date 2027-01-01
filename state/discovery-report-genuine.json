@@ -174129,10 +174129,191 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "sikkim:Namchi": {
+   "state": "sikkim",
+   "district": "Namchi",
+   "candidates": 50,
+   "considered": 28,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 43,
+   "added": [],
+   "merged": [
+    {
+     "parent": "sikkim-do-drul-chorten",
+     "parentName": "Do-drul Chorten",
+     "name": "Thakurbari Temple, Gangtok",
+     "lat": 27.3301,
+     "lon": 88.6131,
+     "category": "Temple",
+     "distanceKm": 0.51,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Thakurbari_Temple,_Gangtok",
+     "wikidata": "Q7709430",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "sikkim-nathu-la",
+     "parentName": "Nathu La",
+     "name": "Natula Memorial",
+     "lat": 27.38623,
+     "lon": 88.83039,
+     "category": "Monument",
+     "distanceKm": 0.08,
+     "wikiUrl": "",
+     "wikidata": "Q109421592",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Neora Valley National Park",
+     "reason": "nemtron: belongs to Assam, not Sikkim",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Changey Falls",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahakal temple",
+     "reason": "nemtron: belongs to West Bengal, not Sikkim",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Singalila National Park",
+     "reason": "nemtron: belongs to West Bengal, not Sikkim",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banjhakri falls and park",
+     "reason": "duplicate of Banjhakri Falls and Energy Park (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bengal Natural History Museum",
+     "reason": "nemtron: belongs to West Bengal, not Sikkim",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhirdham Temple",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lloyd's Botanical Garden",
+     "reason": "nemtron: belongs to West Bengal, not Sikkim",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. Andrew's Church",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thakurbari Temple, Gangtok",
+     "reason": "merged into Do-drul Chorten",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kitam bird sanctuary",
+     "reason": "online api: outside state (West Bengal, wikidata-p131)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Natula Memorial",
+     "reason": "merged into Nathu La",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sumin Reserve Forest",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Timbung Pokhari",
+     "reason": "online api: outside state (Koshi Province, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deshbandhu Museum",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Himalayan Tibet Museum",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Memorial of Sándor Kőrösi Csoma",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pagang Choling Monastery",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Step Aside",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tomb of George W. Aylmer Lloyd",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tomb of Sándor Kőrösi Csoma",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Union Church",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Singla Tea Garden",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikipedia geosearch"
+    },
+    {
+     "title": "Q1279649",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q31848759",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q31848800",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tibetan Refugee Self Help Centre Museum",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Victoria falls",
+     "reason": "online api: outside state (West Bengal, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2664,
+ "merged": 2666,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
