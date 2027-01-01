@@ -201571,10 +201571,371 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "uttar-pradesh:Agra": {
+   "state": "uttar-pradesh",
+   "district": "Agra",
+   "candidates": 813,
+   "considered": 51,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 214,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-birbal-mahal",
+     "parentName": "Birbal Mahal",
+     "name": "Buland Darwaza",
+     "lat": 27.09444,
+     "lon": 77.66278,
+     "category": "Monument",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+     "wikidata": "Q3535264",
+     "source": "Buildings and structures in Agra district",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Jahangiri Mahal",
+     "lat": 27.17789,
+     "lon": 78.023,
+     "category": "Palace",
+     "distanceKm": 0.26,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jahangiri_Mahal",
+     "wikidata": "Q3612475",
+     "source": "Agra Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Mankameshwar Temple",
+     "lat": 27.18368,
+     "lon": 78.0175,
+     "category": "Temple",
+     "distanceKm": 0.58,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mankameshwar_Temple",
+     "wikidata": "Q17058919",
+     "source": "Tourist attractions in Agra",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-anup-talao",
+     "parentName": "Anup Talao",
+     "name": "Panch Mahal, Fatehpur Sikri",
+     "lat": 27.09724,
+     "lon": 77.66566,
+     "category": "Palace",
+     "distanceKm": 0.06,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Panch_Mahal,_Fatehpur_Sikri",
+     "wikidata": "Q7130214",
+     "source": "Fatehpur Sikri",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Shah Jahani Mahal",
+     "lat": 27.17876,
+     "lon": 78.02314,
+     "category": "Palace",
+     "distanceKm": 0.22,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Shah_Jahani_Mahal",
+     "wikidata": "Q7461284",
+     "source": "Agra Fort",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-durga-mandir-varanasi",
+     "parentName": "Durga Mandir, Varanasi",
+     "name": "Tulsi Manas Mandir",
+     "lat": 25.2872,
+     "lon": 83.0004,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Manas_Mandir",
+     "wikidata": "Q19899048",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-agra-fort",
+     "parentName": "Agra Fort",
+     "name": "Akbari Mahal",
+     "lat": 27.177,
+     "lon": 78.0233,
+     "category": "Palace",
+     "distanceKm": 0.36,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Akbari_Mahal",
+     "wikidata": "Q97881897",
+     "source": "Agra Fort",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Agori Fort",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Buland Darwaza",
+     "reason": "merged into Birbal Mahal",
+     "category": "Buildings and structures in Agra district"
+    },
+    {
+     "title": "Jahangiri Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Krishna Janmasthan Temple Complex",
+     "reason": "duplicate of Krishna Janmabhoomi (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mankameshwar Temple",
+     "reason": "merged into Agra Fort",
+     "category": "Tourist attractions in Agra"
+    },
+    {
+     "title": "New Vishwanath Temple",
+     "reason": "nemtron: belongs to Bihar, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panch Mahal, Fatehpur Sikri",
+     "reason": "merged into Anup Talao",
+     "category": "Fatehpur Sikri"
+    },
+    {
+     "title": "Prem Mandir",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shah Jahani Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Shahi Qila",
+     "reason": "nemtron: belongs to Bihar, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tulsi Manas Mandir",
+     "reason": "merged into Durga Mandir, Varanasi",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahinsa Sthal",
+     "reason": "nemtron: belongs to Delhi, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akbari Mahal",
+     "reason": "merged into Agra Fort",
+     "category": "Agra Fort"
+    },
+    {
+     "title": "Akshardham",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aranya Devi Temple, Arrah",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Badkhal Lake",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bagnath Temple",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bahuti Falls",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baijnath Temple Complex",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimtal Lake",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bijai Garh",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Binsar Devta",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brahma Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brihaspati kund",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chachai Falls",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chanderi Fort",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandi Devi Temple, Haridwar",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "duplicate of Chandra Prabha Wildlife Sanctuary (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple, Khajuraho",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple, Orchha",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chausath Yogini Temple, Khajuraho",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chausath Yogini Temple, Mitaoli",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chhatarpur Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chitragupta Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Daksheswara Mahadev Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Datia Palace",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deeg Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deo Surya Mandir",
+     "reason": "nemtron: belongs to Bihar, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhari Devi",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Duladeo Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort Madhogarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gandhi Smriti",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ghantai temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gohad Fort",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Mandir",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3117,
+ "merged": 3124,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
