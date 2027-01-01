@@ -239528,10 +239528,204 @@
      "category": "Buildings and structures in Chandigarh"
     }
    ]
+  },
+  "dadra-nagar-haveli-daman-diu:Dadra and Nagar Haveli": {
+   "state": "dadra-nagar-haveli-daman-diu",
+   "district": "Dadra and Nagar Haveli",
+   "candidates": 35,
+   "considered": 25,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 15,
+   "added": [],
+   "merged": [
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "St. Paul's Church, Diu",
+     "lat": 20.7149,
+     "lon": 70.9906,
+     "category": "Monument",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+     "wikidata": "Q7591040",
+     "source": "Tourist attractions in Diu district",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-diu-fort",
+     "parentName": "Diu Fort",
+     "name": "Diu Island",
+     "lat": 20.71497,
+     "lon": 70.99058,
+     "category": "Nature",
+     "distanceKm": 0.57,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Diu_Island",
+     "wikidata": "Q5283744",
+     "source": "Islands of Dadra and Nagar Haveli and Daman and Diu",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-church-of-our-lady-of-the-sea",
+     "parentName": "Church of Our Lady of the Sea",
+     "name": "Saint Jeronimo's Fort",
+     "lat": 20.4136,
+     "lon": 72.83213,
+     "category": "Fort",
+     "distanceKm": 0.04,
+     "wikiUrl": "",
+     "wikidata": "Q20056238",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "dadra-nagar-haveli-daman-diu-church-of-our-lady-of-the-sea",
+     "parentName": "Church of Our Lady of the Sea",
+     "name": "The Church of Our Lady of Remedios",
+     "lat": 20.40286,
+     "lon": 72.83201,
+     "category": "Temple",
+     "distanceKm": 0.53,
+     "wikiUrl": "",
+     "wikidata": "Q97147338",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.791,
+     "addedAt": "2027-01-01"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "St. Paul's Church, Diu",
+     "reason": "merged into Diu Fort",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Tadkeshwar Mahadev Temple, Valsad",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gambhirgad",
+     "reason": "nemtron: belongs to Maharashtra, not Dadra and Nagar Haveli and Daman and Diu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "National Salt Satyagraha Memorial",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Swaminarayan Mandir, Tithal",
+     "reason": "nemtron: belongs to Gujarat, not Dadra and Nagar Haveli and Daman and Diu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Battle of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Dadra and Nagar Haveli Wildlife Sanctuary",
+     "reason": "non-tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Diu Fortress",
+     "reason": "duplicate of Diu Fort (71% duplicate - already available)",
+     "category": "Tourist attractions in Diu district"
+    },
+    {
+     "title": "Diu Island",
+     "reason": "merged into Diu Fort",
+     "category": "Islands of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Indian annexation of Dadra and Nagar Haveli",
+     "reason": "non-tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Siege of Diu",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "History of Daman and Diu"
+    },
+    {
+     "title": "Lady Wilson Museum",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Diu Head",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Diu district"
+    },
+    {
+     "title": "Nagoá Beach",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Beaches of Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+     "title": "Naroli",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Dadra and Nagar Haveli"
+    },
+    {
+     "title": "Saint Jeronimo's Fort",
+     "reason": "merged into Church of Our Lady of the Sea",
+     "category": "Wikidata"
+    },
+    {
+     "title": "The Church of Our Lady of Remedios",
+     "reason": "similar 79% merged into Church of Our Lady of the Sea",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Caves on Barad Hill",
+     "reason": "online api: outside state (Maharashtra, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gupta Prayag",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Makbaro of Hajarat Shah Tomb of Malik Ayaz",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Minaravali Masjid",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radhakrishna Temple",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shah Kotho",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple Two Inscriptions",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vejal Kotho",
+     "reason": "online api: outside state (Gujarat, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3653,
+ "merged": 3657,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
