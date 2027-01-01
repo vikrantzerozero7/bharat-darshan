@@ -141512,10 +141512,339 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "nagaland:Longleng": {
+   "state": "nagaland",
+   "district": "Longleng",
+   "candidates": 68,
+   "considered": 62,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 20,
+   "added": [],
+   "merged": [
+    {
+     "parent": "nagaland-kohima",
+     "parentName": "Kohima",
+     "name": "Kohima War Cemetery",
+     "lat": 25.66767,
+     "lon": 94.10336,
+     "category": "Monument",
+     "distanceKm": 0.42,
+     "wikiUrl": "",
+     "wikidata": "Q19841008",
+     "source": "OpenStreetMap",
+     "nemtron": true,
+     "similarity": 0.708
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Hoollongapar Gibbon Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jawaharlal Nehru State Museum",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sivasagar Sivadol",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bezar Doul",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Burhi Gosani Devalaya Jorhat",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deopani Durga Mandir",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dimapur Kalibari",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gourisagar Pukhuri",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jain Temple Kohima",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Joysagar Lake",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Joysagar Vishnudol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kareng Ghar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Ao Baptist Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Negheriting Shiva Doul",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pulie Badze Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raidongia Doul",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rangnath Dol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Siva Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Stonehenge of Manipur",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Loho Lake",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nambor Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pani Dihing Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Assam, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Botanical Garden",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nambor - Doigrung Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rangapahar Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sanctuary Falls",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Talley Valley Wildlife Sanctuary",
+     "reason": "online api: outside state (Arunachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahom Raja's Palace",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fakuwa Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gaurisagar Devidol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gaurisagar Sivadol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gaurisagar Vishnudol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gorokhiya Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Haragouri Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hatigarh Siva Dewalaya",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Joysagar Devidol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Joysagar Sivadol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Maghnowa Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moinaporia Namghar",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Piyali Phukanar Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Podumoni Than",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sasoni Merbil",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sivasagar Devidol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sivasagar Vishnudol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vasudeva Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima War Cemetery",
+     "reason": "similar 71% merged into Kohima",
+     "category": "OpenStreetMap"
+    },
+    {
+     "title": "Ajan Peer Dargah",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bongal Pukhuri",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Devi Doul",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhandi temple",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jokai Reserve Forest",
+     "reason": "nemtron: belongs to Arunachal Pradesh, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorhat Science Centre and Planetarium",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Meteka Rangnathdol",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ramkhapith Devalaya",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sri Sri Koli Aai Thaan",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Stone Cairn to the memory of G. H. Damant",
+     "reason": "nemtron: belongs to Manipur, not Nagaland",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thengal Cultural Centre & Museum",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shamator",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2063,
+ "merged": 2064,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
