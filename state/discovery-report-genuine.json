@@ -249093,10 +249093,291 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "jammu-kashmir:Doda": {
+   "state": "jammu-kashmir",
+   "district": "Doda",
+   "candidates": 362,
+   "considered": 48,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 121,
+   "added": [],
+   "merged": [
+    {
+     "parent": "jammu-kashmir-khanqah-e-mu-alla",
+     "parentName": "Khanqah-e-Mu'alla",
+     "name": "Pathar Masjid",
+     "lat": 34.09194,
+     "lon": 74.80583,
+     "category": "Monument",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pathar_Mosque",
+     "wikidata": "Q24911545",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "jammu-kashmir-mansar-lake",
+     "parentName": "Mansar Lake",
+     "name": "Surinsar Lake",
+     "lat": 32.69608,
+     "lon": 75.14681,
+     "category": "Lake",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Surinsar_Lake",
+     "wikidata": "Q97356201",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Avanti Swami Temple",
+     "reason": "duplicate of Avantiswami Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kheer Bhawani",
+     "reason": "duplicate of Kheer Bhawani Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pathar Masjid",
+     "reason": "merged into Khanqah-e-Mu'alla",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shalimar Bagh",
+     "reason": "duplicate of Shalimar Bagh, Srinagar (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankaracharya Temple, Srinagar",
+     "reason": "duplicate of Shankaracharya Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shankaragaurishvara Temple, Pattan",
+     "reason": "duplicate of Shankaragaurishvara Temple (96% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaishno Devi Temple",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ancient Temple at Ladhoo",
+     "reason": "duplicate of Ancient Temple, Ladhoo (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ansoo Lake",
+     "reason": "online api: outside state (Khyber Pakhtunkhwa, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ayub National Park",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ayubia National Park",
+     "reason": "online api: outside state (Khyber Pakhtunkhwa, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baijnath Temple, Himachal Pradesh",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bathu Temples, Himachal Pradesh",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhalei Mata Temple",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhrigu Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deosai National Park",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudipatsar",
+     "reason": "online api: outside state (Khyber Pakhtunkhwa, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Faisal Mosque",
+     "reason": "online api: outside state (Islamabad Capital Territory, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gil Sar",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Group of Temples at Kiramchi",
+     "reason": "duplicate of Krimchi temples (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hemis National Park",
+     "reason": "online api: outside state (Ladakh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hidimba Devi Temple, Dhungri Manali",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jwala Ji Temple, Khrew J&K",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Saiful Muluk",
+     "reason": "online api: outside state (Khyber Pakhtunkhwa, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lal Masjid",
+     "reason": "online api: outside state (Islamabad Capital Territory, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lama Dal and Chander Naun",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lulusar Lake",
+     "reason": "online api: outside state (Khyber Pakhtunkhwa, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mamaleshwar Temple",
+     "reason": "duplicate of Mamal Temple (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manimahesh Lake",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mankiala Stupa",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mansehra Shiva Temple",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Margala Hills National Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masroor Temples",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pakistan Monument",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pangong Tso",
+     "reason": "online api: outside state (Ladakh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rohtas Fort",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Saiful Muluk National Park",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sharada Peeth",
+     "reason": "online api: outside state (Azad Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sheosar Lake",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shivala Teja Singh temple",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shivkhori",
+     "reason": "duplicate of Shiv Khori (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Chamunda Devi Mandir",
+     "reason": "nemtron: belongs to Punjab, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sissu Falls",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "merged into Mansar Lake",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tso Kar",
+     "reason": "online api: outside state (Ladakh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tso Moriri",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Jammu and Kashmir",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 4029,
+ "merged": 4031,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
