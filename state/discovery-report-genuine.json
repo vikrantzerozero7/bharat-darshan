@@ -225058,10 +225058,371 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "uttar-pradesh:Varanasi": {
+   "state": "uttar-pradesh",
+   "district": "Varanasi",
+   "candidates": 800,
+   "considered": 51,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 214,
+   "added": [],
+   "merged": [
+    {
+     "parent": "uttar-pradesh-durga-mandir-varanasi",
+     "parentName": "Durga Mandir, Varanasi",
+     "name": "Tulsi Manas Mandir",
+     "lat": 25.28721,
+     "lon": 83.00042,
+     "category": "Temple",
+     "distanceKm": 0.19,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tulsi_Manas_Mandir",
+     "wikidata": "Q19899048",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Gyanvapi Mosque",
+     "lat": 25.31123,
+     "lon": 83.01046,
+     "category": "Monument",
+     "distanceKm": 0.05,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gyanvapi_Mosque",
+     "wikidata": "Q3154",
+     "source": "Tourist attractions in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Kaal Bhairav Mandir, Varanasi",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kaal_Bhairav_Mandir,_Varanasi",
+     "wikidata": "Q24906782",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Lalita Gauri Mandir",
+     "lat": 25.31001,
+     "lon": 83.01328,
+     "category": "Temple",
+     "distanceKm": 0.28,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lalita_Gauri_Mandir",
+     "wikidata": "Q24931982",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Nepali Mandir",
+     "lat": 25.30982,
+     "lon": 83.01286,
+     "category": "Temple",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Nepali_Mandir",
+     "wikidata": "Q24912881",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-kashi-vishwanath-temple",
+     "parentName": "Kashi Vishwanath Temple",
+     "name": "Ratneshwar Mahadev temple",
+     "lat": 25.3119,
+     "lon": 83.01603,
+     "category": "Temple",
+     "distanceKm": 0.56,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Ratneshwar_Mahadev_temple",
+     "wikidata": "Q30621788",
+     "source": "Shiva temples in Varanasi",
+     "nemtron": true
+    },
+    {
+     "parent": "uttar-pradesh-lahartara-pond",
+     "parentName": "Lahartara Pond",
+     "name": "Annapurna Devi Mandir",
+     "lat": 25.31764,
+     "lon": 82.97391,
+     "category": "Temple",
+     "distanceKm": 0.61,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Annapurna_Devi_Mandir",
+     "wikidata": "Q24907458",
+     "source": "Hindu temples in Varanasi",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tulsi Manas Mandir",
+     "reason": "merged into Durga Mandir, Varanasi",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Agori Fort",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gyanvapi Mosque",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Tourist attractions in Varanasi"
+    },
+    {
+     "title": "Kaal Bhairav Mandir, Varanasi",
+     "reason": "merged into Lahartara Pond",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Krishna Janmasthan Temple Complex",
+     "reason": "duplicate of Krishna Janmabhoomi (42% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalita Gauri Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Nepali Mandir",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Prem Mandir",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Radha Raman Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ratneshwar Mahadev temple",
+     "reason": "merged into Kashi Vishwanath Temple",
+     "category": "Shiva temples in Varanasi"
+    },
+    {
+     "title": "Shahi Qila",
+     "reason": "nemtron: belongs to Bihar, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "पंच महल",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ahinsa Sthal",
+     "reason": "nemtron: belongs to Delhi, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akshardham",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Annapurna Devi Mandir",
+     "reason": "merged into Lahartara Pond",
+     "category": "Hindu temples in Varanasi"
+    },
+    {
+     "title": "Aranya Devi Temple, Arrah",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Asola Bhatti Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Badkhal Lake",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bageshwar Dham Balaji Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bagnath Temple",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bahuti Falls",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baijnath Temple Complex",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhimtal Lake",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bijai Garh",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Binsar Devta",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brahma Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brihaspati kund",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chachai Falls",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chanderi Fort",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandi Devi Temple, Haridwar",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandra Prabha Sanctuary",
+     "reason": "duplicate of Chandra Prabha Wildlife Sanctuary (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple, Khajuraho",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaturbhuj Temple, Orchha",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chausath Yogini Temple, Khajuraho",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chausath Yogini Temple, Mitaoli",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chhatarpur Temple",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chitragupta Temple",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Daksheswara Mahadev Temple",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Datia Palace",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deeg Palace",
+     "reason": "nemtron: belongs to Rajasthan, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deo Surya Mandir",
+     "reason": "nemtron: belongs to Bihar, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhari Devi",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhua Kund",
+     "reason": "online api: outside state (Bihar, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Duladeo Temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort Madhogarh",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gandhi Smriti",
+     "reason": "nemtron: belongs to Haryana, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garjiya Devi Temple",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ghantai temple",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Uttar Pradesh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gohad Fort",
+     "reason": "online api: outside state (Madhya Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gopinath Mandir",
+     "reason": "online api: outside state (Uttarakhand, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3341,
+ "merged": 3348,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
