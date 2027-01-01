@@ -183773,10 +183773,354 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "tamil-nadu:Tiruchirappalli": {
+   "state": "tamil-nadu",
+   "district": "Tiruchirappalli",
+   "candidates": 1040,
+   "considered": 61,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 789,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tamil-nadu-tiruchirappalli-fort",
+     "parentName": "Tiruchirappalli Fort",
+     "name": "Our Lady of Lourdes Church, Tiruchirappalli",
+     "lat": 10.82694,
+     "lon": 78.6925,
+     "category": "Temple",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Church,_Tiruchirappalli",
+     "wikidata": "Q7110853",
+     "source": "Churches in Tiruchirappalli",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "tamil-nadu-anna-science-centre-tiruchirappalli",
+     "parentName": "Anna Science Centre, Tiruchirappalli",
+     "name": "Tiruchirappalli Rock Fort",
+     "lat": 10.828,
+     "lon": 78.697,
+     "category": "Fort",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tiruchirappalli_Rock_Fort",
+     "wikidata": "Q7809304",
+     "source": "Tourist attractions in Tiruchirappalli",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Tiruchirappalli Rock Fort",
+     "reason": "similar 71% merged into Anna Science Centre, Tiruchirappalli",
+     "category": "Tourist attractions in Tiruchirappalli"
+    },
+    {
+     "title": "Aazhimala Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ambalappuzha Sri Krishna Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amunthirathu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Attukal Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chottanikkara Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Guruvayur Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaviyoor Mahadeva Temple, Kerala",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kodungallur Bhagavathy Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mannarasala Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Padmanabhaswamy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Poonkunnam Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sabarimala temple complex",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sarada Mutt",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thrippara Shiva Kshetram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tirumanthamkunnu Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vadakkunnathan Temple, Thrissur",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vaikom Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valiya Koonambaikulam temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Valiyakoikkal Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vazhappally Maha Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Abaya Pradhan Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achankovil Sastha Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adat Shiva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Adithyapuram Sun Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aluva Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aluvamkudi Sree Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amaramkavu",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amaravila Rameswaram Sri Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anandavaleeswaram Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anandavalleeswaram Temple, Kollam",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anikkattilammakshethram",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Annamanada Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aranmula Parthasarathy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arattupuzha Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aryankavu Sastha Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ashram Sree Krishna Swamy Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ashtamangalam Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avanangattilkalari Vishnumaya Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Avanavanchery Sri Indilayappan Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chakkamkulangara Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chammanad devi temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Changankulangara Sri Mahadevar Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chelamattom Shree Krishna Swami Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chemmanthatta Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chengannur Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cheranalloor Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cherthala Karthyayani Temple",
+     "reason": "online api: outside state (Kerala, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cheruvally Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cheruvathur Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chettikulangara Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chinakkathoor Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chirakkadavu Sree Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chirakkal Mahadeva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chittoorkavu Devi Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Choorakkottukavu Bhagavathy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowalloor Siva Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chowara Chidambaraswamy Temple",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Cochin Thirumala Devaswom",
+     "reason": "nemtron: organisation - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dakshina Mookambika Temple, North Paravur",
+     "reason": "nemtron: belongs to Kerala, not Tamil Nadu",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2700,
+ "merged": 2702,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
