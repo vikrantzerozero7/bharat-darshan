@@ -199968,10 +199968,407 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "tripura:Sipahijala": {
+   "state": "tripura",
+   "district": "Sipahijala",
+   "candidates": 74,
+   "considered": 58,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 25,
+   "added": [],
+   "merged": [
+    {
+     "parent": "tripura-neermahal",
+     "parentName": "Neermahal",
+     "name": "Rudrasagar Lake",
+     "lat": 23.504,
+     "lon": 91.315,
+     "category": "Lake",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Rudrasagar_Lake",
+     "wikidata": "Q7377525",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "tripura-ujjayanta-palace",
+     "parentName": "Ujjayanta Palace",
+     "name": "Tripura Government Museum",
+     "lat": 23.8374,
+     "lon": 91.2827,
+     "category": "Museum",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tripura_Government_Museum",
+     "wikidata": "Q24932448",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "tripura-ujjayanta-palace",
+     "parentName": "Ujjayanta Palace",
+     "name": "Lakshmi Narayan Temple, Agartala",
+     "lat": 23.83423,
+     "lon": 91.2829,
+     "category": "Temple",
+     "distanceKm": 0.35,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narayan_Temple,_Agartala",
+     "wikidata": "Q6479900",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "tripura-ujjayanta-palace",
+     "parentName": "Ujjayanta Palace",
+     "name": "Agartala Jagannath Mandir",
+     "lat": 23.83628,
+     "lon": 91.27989,
+     "category": "Temple",
+     "distanceKm": 0.31,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Agartala_Jagannath_Mandir",
+     "wikidata": "Q4691380",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "tripura-sepahijala-wildlife-sanctuary",
+     "parentName": "Sepahijala Wildlife Sanctuary",
+     "name": "Gumti Wildlife Sanctuary",
+     "lat": 23.66444,
+     "lon": 91.31167,
+     "category": "Wildlife",
+     "distanceKm": 0.0,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Gumti_Wildlife_Sanctuary",
+     "wikidata": "Q5618257",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708
+    },
+    {
+     "parent": "tripura-bijoy-sagar",
+     "parentName": "Bijoy Sagar",
+     "name": "Gunavati Group of Temples",
+     "lat": 23.53811,
+     "lon": 91.50266,
+     "category": "Temple",
+     "distanceKm": 0.37,
+     "wikiUrl": "",
+     "wikidata": "Q56205595",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "tripura-bijoy-sagar",
+     "parentName": "Bijoy Sagar",
+     "name": "Temple of Chaturdasa Devata",
+     "lat": 23.53989,
+     "lon": 91.49967,
+     "category": "Temple",
+     "distanceKm": 0.22,
+     "wikiUrl": "",
+     "wikidata": "Q56205308",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Kasbeswari Kali Mata",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Tourism in Tripura: Major attractions by place"
+    },
+    {
+     "title": "Rudrasagar Lake",
+     "reason": "merged into Neermahal",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tripura Government Museum",
+     "reason": "merged into Ujjayanta Palace",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Alutila Cave",
+     "reason": "nemtron: belongs to Mizoram, not Tripura",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arifil Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Comilla Jagannath Temple",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hum hum waterfall",
+     "reason": "nemtron: belongs to Mizoram, not Tripura",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kal Bhairab Temple",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kotila Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lakshmi Narayan Temple, Agartala",
+     "reason": "merged into Ujjayanta Palace",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lalmai Chandi Temple",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lawachara National Park",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Madhobpur Lake",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mainamati",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pablakhali Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Mizoram, not Tripura",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Qasba Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Qutub Mosque",
+     "reason": "online api: outside state (Dhaka Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rema-Kalenga Wildlife Sanctuary",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sat Matha",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Satchari National Park",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shah Shuja Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shalban Vihara",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "উচাইল ঐতিহ্যবাহী শাহী জামে মসজিদ",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Tripura",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Agartala Jagannath Mandir",
+     "reason": "merged into Ujjayanta Palace",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Comilla Zoo and Botanical Garden",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Goyghor Mosque",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gumti Wildlife Sanctuary",
+     "reason": "similar 71% merged into Sepahijala Wildlife Sanctuary",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pittachhara Forest",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anand Bihar",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Anandamayi Kali Temple, Brahmanbaria",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arifail Shrine",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bijoy Singh Dighi",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandgaji Bhuiyan Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandi Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort of Shamsher Gazi",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort of Shamsher Gazi, Mirsharai Upazila",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Itakhola Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lotikot Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mainamati Museum",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mohammad Ali Chowdhury Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Palace and Temple of Queen Mainamati",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panchari Shantipur Aranya Kutir",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rupban Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sharshadi Shahi Mosque",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Charpatra Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Colonel Mura",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gunavati Group of Temples",
+     "reason": "merged into Bijoy Sagar",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalyandi Durga Mondir",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q115965752",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21745873",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747594",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747676",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747688",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747694",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747844",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747864",
+     "reason": "nemtron: generic - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shilua Temple",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Temple of Chaturdasa Devata",
+     "reason": "merged into Bijoy Sagar",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3089,
+ "merged": 3096,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
