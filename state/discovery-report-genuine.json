@@ -127948,10 +127948,390 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "manipur:Imphal": {
+   "state": "manipur",
+   "district": "Imphal",
+   "candidates": 86,
+   "considered": 57,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 32,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.8049,
+     "lon": 93.9371,
+     "category": "Museum",
+     "distanceKm": 0.45,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple, Kangla",
+     "lat": 24.80823,
+     "lon": 93.94203,
+     "category": "Temple",
+     "distanceKm": 0.21,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manung Kangjeibung",
+     "lat": 24.8061,
+     "lon": 93.9427,
+     "category": "Monument",
+     "distanceKm": 0.34,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manung_Kangjeibung",
+     "wikidata": "Q107668546",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Statue of Meidingu Nara Singh",
+     "lat": 24.8075,
+     "lon": 93.9387,
+     "category": "Monument",
+     "distanceKm": 0.14,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Statue_of_Meidingu_Nara_Singh",
+     "wikidata": "Q114194219",
+     "source": "Monuments and memorials in Imphal",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-imphal-war-cemetery",
+     "parentName": "Imphal War Cemetery",
+     "name": "Imphal",
+     "lat": 24.8074,
+     "lon": 93.9384,
+     "category": "Heritage Town",
+     "distanceKm": 0.17,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Imphal",
+     "wikidata": "",
+     "source": "Tourism in Manipur: Reserved forest",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Jama Mosque, Imphal",
+     "lat": 24.811,
+     "lon": 93.946,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "",
+     "wikidata": "Q24882984",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "St. Joseph's Cathedral, Imphal",
+     "reason": "duplicate of St. Joseph's Cathedral (100% duplicate - already available)",
+     "category": "Buildings and structures in Imphal"
+    },
+    {
+     "title": "Bhairabi Temple",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deopahar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garampani Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hoollongapar Gibbon Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaziranga National Park",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lengteng Wildlife Sanctuary",
+     "reason": "online api: outside state (Mizoram, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Pakhangba Temple, Kangla",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Samaguri Beel",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharali Namghar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Burhi Gosani Devalaya Jorhat",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deopani Durga Mandir",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dimapur Jain Temple",
+     "reason": "nemtron: belongs to Nagaland, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dimapur Kalibari",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ebudhou Thangjing Temple",
+     "reason": "duplicate of Thangjing Temple, Moirang (69% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Govinda Temple, Hojai",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hatimura Temple",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Ao Baptist Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagaland State Museum",
+     "reason": "nemtron: belongs to Nagaland, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagsankar Mandir",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Negheriting Shiva Doul",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panimur",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pulie Badze Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Loho Lake",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manung Kangjeibung",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Nambor Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ntangki National Park",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Statue of Meidingu Nara Singh",
+     "reason": "merged into Kangla Fort",
+     "category": "Monuments and memorials in Imphal"
+    },
+    {
+     "title": "Akashiganga water falls",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "East Karbi-Anglong Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fakim Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Imphal",
+     "reason": "similar 71% merged into Imphal War Cemetery",
+     "category": "Tourism in Manipur: Reserved forest"
+    },
+    {
+     "title": "Khonoma Nature Conservation and Tragopan Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Botanical Garden",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Shilloi",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Marat Longri Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nambor - Doigrung Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pualreng Wildlife Sanctuary",
+     "reason": "online api: outside state (Mizoram, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rangapahar Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sanctuary Falls",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Champawati Falls",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hatigarh Siva Dewalaya",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lok Bhavan, Imphal",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Buildings and structures in Imphal"
+    },
+    {
+     "title": "Memorial of G. H. Damant",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moinaporia Namghar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baradwari of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bongal Pukhuri",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bordol temple",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dah Parvatiya",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangmou Than",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Mosque, Imphal",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorhat Science Centre and Planetarium",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Le In",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Stone Cairn to the memory of G. H. Damant",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "The Snan mandir of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1976,
+ "merged": 1982,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
