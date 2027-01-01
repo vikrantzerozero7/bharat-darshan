@@ -239082,10 +239082,111 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "andaman-nicobar:Port Blair": {
+   "state": "andaman-nicobar",
+   "district": "Port Blair",
+   "candidates": 18,
+   "considered": 6,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 43,
+   "added": [],
+   "merged": [
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Bamboo Island Wildlife Sanctuary",
+     "lat": 13.05111,
+     "lon": 92.93306,
+     "category": "Wildlife",
+     "distanceKm": 14.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Bamboo_Island_Wildlife_Sanctuary",
+     "wikidata": "Q135350428",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    },
+    {
+     "parent": "andaman-nicobar-ross-island",
+     "parentName": "Ross Island",
+     "name": "Delanipur Jama Mosque, Port Blair",
+     "lat": 11.67,
+     "lon": 92.76,
+     "category": "Monument",
+     "distanceKm": 0.67,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Jama_Mosque,_Delanipur",
+     "wikidata": "Q24565824",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "andaman-nicobar-sri-vetrimalai-murugan-temple",
+     "parentName": "Sri Vetrimalai Murugan Temple",
+     "name": "Shree Munisuvrat Swami Jain Temple, Port Blair",
+     "lat": 11.66391,
+     "lon": 92.74761,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "",
+     "wikidata": "Q60222611",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "andaman-nicobar-middle-andaman-island",
+     "parentName": "Middle Andaman Island",
+     "name": "Arial Island Wildlife Sanctuary",
+     "lat": 12.14939,
+     "lon": 92.84531,
+     "category": "Wildlife",
+     "distanceKm": 5.99,
+     "wikiUrl": "",
+     "wikidata": "Q140306443",
+     "source": "Wikidata",
+     "nemtron": true,
+     "similarity": 0.708,
+     "addedAt": "2027-01-01"
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Mount Manipur National Park",
+     "reason": "duplicate of Mount Harriet National Park (69% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bamboo Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Delanipur Jama Mosque, Port Blair",
+     "reason": "merged into Ross Island",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shree Munisuvrat Swami Jain Temple, Port Blair",
+     "reason": "merged into Sri Vetrimalai Murugan Temple",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Arial Island Wildlife Sanctuary",
+     "reason": "similar 71% merged into Middle Andaman Island",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garacharma Island",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 3641,
+ "merged": 3645,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
