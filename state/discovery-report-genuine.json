@@ -130043,10 +130043,354 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "manipur:Kangpokpi": {
+   "state": "manipur",
+   "district": "Kangpokpi",
+   "candidates": 77,
+   "considered": 58,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 32,
+   "added": [],
+   "merged": [
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Manipur State Museum",
+     "lat": 24.80485,
+     "lon": 93.93709,
+     "category": "Museum",
+     "distanceKm": 0.46,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Manipur_State_Museum",
+     "wikidata": "Q110501212",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Pakhangba Temple",
+     "lat": 24.808,
+     "lon": 93.941,
+     "category": "Temple",
+     "distanceKm": 0.1,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Pakhangba_Temple,_Kangla",
+     "wikidata": "Q107667796",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "manipur-kangla-fort",
+     "parentName": "Kangla Fort",
+     "name": "Jama Mosque, Imphal",
+     "lat": 24.811,
+     "lon": 93.946,
+     "category": "Monument",
+     "distanceKm": 0.69,
+     "wikiUrl": "",
+     "wikidata": "Q24882984",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Bhairabi Temple",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deopahar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Garampani Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hoollongapar Gibbon Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaziranga National Park",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lengteng Wildlife Sanctuary",
+     "reason": "online api: outside state (Mizoram, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Samaguri Beel",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sanamahi Lainingkol",
+     "reason": "duplicate of Lainingthou Sanamahi Kiyong (69% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shree Govindajee Temps",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bharali Namghar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Burhi Gosani Devalaya Jorhat",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Deopani Durga Mandir",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dimapur Jain Temple",
+     "reason": "nemtron: belongs to Nagaland, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dimapur Kalibari",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ebudhou Thangjing Temple",
+     "reason": "duplicate of Thangjing Temple, Moirang (69% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Golaghat Baptist Church",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Govinda Temple, Hojai",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hatimura Temple",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Ao Baptist Church",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manipur State Museum",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagaland State Museum",
+     "reason": "nemtron: belongs to Nagaland, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nagsankar Mandir",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Negheriting Shiva Doul",
+     "reason": "nemtron: belongs to Assam, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pakhangba Temple",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Panimur",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pulie Badze Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Loho Lake",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nambor Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ntangki National Park",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Akashiganga water falls",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "East Karbi-Anglong Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fakim Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khonoma Nature Conservation and Tragopan Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kohima Botanical Garden",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lake Shilloi",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manipur",
+     "reason": "list-model: not a tourist place",
+     "category": "Tourism in Manipur: Waterfalls"
+    },
+    {
+     "title": "Marat Longri Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nambor - Doigrung Wildlife Sanctuary",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pualreng Wildlife Sanctuary",
+     "reason": "online api: outside state (Mizoram, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rangapahar Wildlife Sanctuary",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sanctuary Falls",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Champawati Falls",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hatigarh Siva Dewalaya",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Memorial of G. H. Damant",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Moinaporia Namghar",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baradwari of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bongal Pukhuri",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bordol temple",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dah Parvatiya",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gangmou Than",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Mosque, Imphal",
+     "reason": "merged into Kangla Fort",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jorhat Science Centre and Planetarium",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Le In",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Stone Cairn to the memory of G. H. Damant",
+     "reason": "online api: outside state (Nagaland, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "The Snan mandir of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "The temple of Ranachandi of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thengal Cultural Centre & Museum",
+     "reason": "nemtron: belongs to Nagaland, not Manipur",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Two small temples of Cachari ruins",
+     "reason": "online api: outside state (Assam, osm-reverse)",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1998,
+ "merged": 2001,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
