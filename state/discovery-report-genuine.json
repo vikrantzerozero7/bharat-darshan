@@ -139867,10 +139867,326 @@
      "category": "Review queue retry"
     }
    ]
+  },
+  "mizoram:Siaha": {
+   "state": "mizoram",
+   "district": "Siaha",
+   "candidates": 69,
+   "considered": 55,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 28,
+   "added": [],
+   "merged": [
+    {
+     "parent": "mizoram-aizawl",
+     "parentName": "Aizawl",
+     "name": "Mizoram State Museum",
+     "lat": 23.7381,
+     "lon": 92.7156,
+     "category": "Museum",
+     "distanceKm": 0.62,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Mizoram_State_Museum",
+     "wikidata": "Q26218153",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "mizoram-kawtchhuah-ropui",
+     "parentName": "Kawtchhuah Ropui",
+     "name": "menhirs and caves in Vangchhia",
+     "lat": 23.20136,
+     "lon": 93.34173,
+     "category": "Monument",
+     "distanceKm": 0.05,
+     "wikiUrl": "",
+     "wikidata": "Q56247759",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Adinath Temple",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nafa-khum",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Palak dïl",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Phawngpui National Park",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rangkut Banasram Pilgrimage Monastery",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Solomon's Temple, Aizawl Mizoram, India",
+     "reason": "duplicate of Solomon's Temple, Aizawl (94% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Unakoti",
+     "reason": "nemtron: belongs to Assam, not Mizoram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Alutila Cave",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amiakhum Waterfall",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bagakain Lake",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Buddha Dhatu Jadi",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chunati Wildlife Sanctuary",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Damtua Waterfall",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhuppani waterfall",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dudpukuria-Dhopachari Wildlife Sanctuary",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fashiakhali Wildlife Sanctuary",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Himchari National Park",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hum hum waterfall",
+     "reason": "online api: outside state (Sylhet Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Inani National Park",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jadipai waterfall",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kaptai National Park",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Love Point, Bangladesh",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Medhakachhapia National Park",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mizoram State Museum",
+     "reason": "merged into Aizawl",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pablakhali Wildlife Sanctuary",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rih dïl",
+     "reason": "online api: outside state (Chin, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rijuk Waterfall",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sangu Wildlife Sanctuary",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shoilo Propat",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Aizwal Mosque",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ajgobi Mosque",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chin State Cultural Museum",
+     "reason": "online api: outside state (Chin, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pualreng Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Manipur, not Mizoram",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rowa Wildlife Sanctuary",
+     "reason": "online api: outside state (Tripura, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tinap Saitar",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chairman Lake",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Himchari Waterfall",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jum Museum",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Meghla Park Lake",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rajabhuban Rajbari",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Rama Zadi Temple",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ramkot Tirthadham",
+     "reason": "online api: outside state (Chattogram Division, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Raozan Monument",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sreepur Bura Mosque",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tuirihiau waterfall",
+     "reason": "duplicate",
+     "category": "Wikidata"
+    },
+    {
+     "title": "menhirs and caves in Vangchhia",
+     "reason": "merged into Kawtchhuah Ropui",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bacha Shah Jame Masjid",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chakma Rajbari",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lung pher Va Saitar",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21747968",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q21752297",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Q54317610",
+     "reason": "nemtron: generic name (not a specific place)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tlabong Waterfalls",
+     "reason": "online api: outside state (Chattogram Division, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sakawrhmuituai",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    },
+    {
+     "title": "Sesawng",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Review queue retry"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 2056,
+ "merged": 2058,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
