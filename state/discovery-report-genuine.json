@@ -253871,10 +253871,338 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "ladakh:Drass": {
+   "state": "ladakh",
+   "district": "Drass",
+   "candidates": 186,
+   "considered": 72,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 23,
+   "added": [],
+   "merged": [
+    {
+     "parent": "ladakh-leh-palace",
+     "parentName": "Leh Palace",
+     "name": "Old Castle at Tsemo Hill",
+     "lat": 34.1675,
+     "lon": 77.5906,
+     "category": "Fort",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Tsemo_Castle",
+     "wikidata": "Q59657882",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Himani Chamunda",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kareri Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Krishansar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lama Dal and Chander Naun",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mamaleshwar Temple",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manimahesh Lake",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mansar Lake",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Martand Sun Temple",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Masroor Temples",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Old Castle at Tsemo Hill",
+     "reason": "merged into Leh Palace",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pangong Tso",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sheosar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sheshnag Lake",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shiva Bhagwati Temple Akingam",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shri Chamunda Devi Mandir",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sissu Falls",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surinsar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tulian Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vajreshwari Devi Temple, Kangra",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Vishansar Lake",
+     "reason": "nemtron: belongs to Jammu and Kashmir, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Achabal Gardens",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amburiq Mosque",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Baltistan Wildlife Sanctuary",
+     "reason": "nemtron: place - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banni Mata Temple",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Brighu Lake",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Central Karakoram National Park",
+     "reason": "online api: outside state (Xinjiang, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chandratal Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Chaqchan Mosque",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dal Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dehnasar Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhankar Lake",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Hiranagar Fort",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jama Masjid Dharamshala",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kalatop Khajjiar Sanctuary",
+     "reason": "nemtron: belongs to Punjab, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khajjiar Lake",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khanaq-e-Mullah Noorbakshia Khaplu Bala",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khaplu Palace",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kharfaq Lake",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kibber Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kiāgar Tso",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lakshana Devi Temple, Bharmour",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Lower Kachura Lake",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mansar-Surinsar Wildlife sanctuary",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Manthokha Waterfall",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mukteshwar Temple, Punjab",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artifacts",
+     "reason": "duplicate of Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artefacts (99% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Naggar Castle",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nargu Wildlife Sanctuary",
+     "reason": "online api: outside state (Himachal Pradesh, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Nyak Tso",
+     "reason": "online api: outside state (Xizang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Overa-Aru Wildlife Sanctuary",
+     "reason": "online api: outside state (Jammu and Kashmir, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pohlani Mata Temple",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Pong Dam Lake Wildlife Sanctuary",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Shigar Fort",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Skardu Fort",
+     "reason": "online api: outside state (Gilgit-Baltistan, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "St. John in the Wilderness Church",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Surigh Yilganing Kol",
+     "reason": "online api: outside state (Xinjiang, )",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thakurdwara Bhagwan Narainji",
+     "reason": "online api: outside state (Punjab, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Thoksikhar",
+     "reason": "nemtron: village - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tibet Museum",
+     "reason": "nemtron: belongs to Himachal Pradesh, not Ladakh",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Tso Tang",
+     "reason": "online api: outside state (Xinjiang, )",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 4070,
+ "merged": 4071,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
