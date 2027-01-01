@@ -124728,10 +124728,286 @@
      "category": "Wikidata"
     }
    ]
+  },
+  "maharashtra:Sangli": {
+   "state": "maharashtra",
+   "district": "Sangli",
+   "candidates": 886,
+   "considered": 34,
+   "accepted": 0,
+   "picked": 0,
+   "seedTotal": 655,
+   "added": [],
+   "merged": [
+    {
+     "parent": "maharashtra-jejuri",
+     "parentName": "Jejuri",
+     "name": "Khandoba Temple, Jejuri",
+     "lat": 18.27238,
+     "lon": 74.16042,
+     "category": "Temple",
+     "distanceKm": 0.32,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Khandoba_Temple,_Jejuri",
+     "wikidata": "Q110823714",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-church-of-our-lady-of-good-counsel-and-shrine-of-st-anthony-sion",
+     "parentName": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "name": "Riwa Fort",
+     "lat": 19.05111,
+     "lon": 72.85998,
+     "category": "Fort",
+     "distanceKm": 0.69,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Riwa_Fort",
+     "wikidata": "Q7338999",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-church-of-our-lady-of-good-counsel-and-shrine-of-st-anthony-sion",
+     "parentName": "Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "name": "Sion Hillock Fort",
+     "lat": 19.04666,
+     "lon": 72.86773,
+     "category": "Fort",
+     "distanceKm": 0.41,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Sion_Hillock_Fort",
+     "wikidata": "Q7525357",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Dagadusheth Halwai Ganapati Temple",
+     "lat": 18.51639,
+     "lon": 73.85583,
+     "category": "Temple",
+     "distanceKm": 0.3,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Dagadusheth_Halwai_Ganapati_Temple",
+     "wikidata": "Q5208445",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-chhatrapati-shivaji-maharaj-terminus",
+     "parentName": "Chhatrapati Shivaji Maharaj Terminus",
+     "name": "Fort George",
+     "lat": 18.9409,
+     "lon": 72.83759,
+     "category": "Fort",
+     "distanceKm": 0.25,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Fort_George,_Mumbai",
+     "wikidata": "Q5471207",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-ellora-caves",
+     "parentName": "Ellora Caves",
+     "name": "Kailasa Temple, Ellora",
+     "lat": 20.02389,
+     "lon": 75.17917,
+     "category": "Temple",
+     "distanceKm": 0.39,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+     "wikidata": "Q1268562",
+     "source": "Wikidata",
+     "nemtron": true
+    },
+    {
+     "parent": "maharashtra-shaniwar-wada",
+     "parentName": "Shaniwar Wada",
+     "name": "Kasba Ganapati Temple",
+     "lat": 18.51889,
+     "lon": 73.85694,
+     "category": "Temple",
+     "distanceKm": 0.16,
+     "wikiUrl": "https://en.wikipedia.org/wiki/Kasba_Ganapati",
+     "wikidata": "Q6374068",
+     "source": "Wikidata",
+     "nemtron": true
+    }
+   ],
+   "review": 0,
+   "rejected": [
+    {
+     "title": "Ajinkyatara Fort",
+     "reason": "duplicate of Ajinkyatara (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khandoba Temple, Jejuri",
+     "reason": "merged into Jejuri",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahalakshmi Temple",
+     "reason": "nemtron: belongs to Karnataka, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Riwa Fort",
+     "reason": "merged into Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Sion Hillock Fort",
+     "reason": "merged into Church of Our Lady of Good Counsel & Shrine of St. Anthony, Sion",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Trimbakeshwar Shiva Temple",
+     "reason": "duplicate of Trimbakeshwar Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Alampur Jogulamba Temple",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Amararama",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Ananthagiri Temple",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Badami Shivalaya",
+     "reason": "online api: outside state (Karnataka, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Badami cave temples",
+     "reason": "online api: outside state (Karnataka, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Banashankari Amma Temple",
+     "reason": "online api: outside state (Karnataka, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bawangaja",
+     "reason": "nemtron: belongs to Madhya Pradesh, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhadrachalam Temple",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhagyalakshmi temple",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhainsdehi",
+     "reason": "nemtron: town - not a tourist place",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhuleshwar Temple, Pune",
+     "reason": "duplicate of Bhuleshwar Temple (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Bhutanatha group of temples, Badami",
+     "reason": "nemtron: belongs to Karnataka, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Birla Mandir, Hyderabad",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dagadusheth Halwai Ganapati Temple",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Dhodap Fort",
+     "reason": "nemtron: belongs to Gujarat, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Durga temple, Aihole",
+     "reason": "nemtron: belongs to Karnataka, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Erakeswara Temple, Pillalamarri",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Fort George",
+     "reason": "merged into Chhatrapati Shivaji Maharaj Terminus",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Gnana Saraswati Temple",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jagannath Temple, Hyderabad",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Jamalapuram Temple",
+     "reason": "online api: outside state (Telangana, osm-reverse)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kailasa Temple, Ellora",
+     "reason": "merged into Ellora Caves",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kanaka Durga Temple",
+     "reason": "nemtron: belongs to Andhra Pradesh, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Karmanghat Hanuman Temple",
+     "reason": "nemtron: belongs to Telangana, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kasba Ganapati Temple",
+     "reason": "merged into Shaniwar Wada",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Khānderi Island",
+     "reason": "duplicate of Khanderi (100% duplicate - already available)",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Kittur Fort",
+     "reason": "nemtron: belongs to Karnataka, not Maharashtra",
+     "category": "Wikidata"
+    },
+    {
+     "title": "Mahakuta group of temples",
+     "reason": "nemtron: belongs to Karnataka, not Maharashtra",
+     "category": "Wikidata"
+    }
+   ]
   }
  },
  "written": 0,
- "merged": 1911,
+ "merged": 1918,
  "review": 672,
  "scannedScopes": [
   "andaman-nicobar:Nicobar",
